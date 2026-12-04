@@ -11,6 +11,7 @@ command cheat-sheet; `references/` holds the per-step detail.
 - `references/` — formula.md, look.md, kit.md, sound.md, voice.md, traps.md (read the one each step names).
 - `scripts/` — pipeline scripts (Python 3.9+, numpy+Pillow, Whisper for word times): `voice.py`, `voice_story.py`
   (multi-page stories), `plan_srt.py` (user-SRT planner — the story pipeline), `plan_story.py`+`plan.py` (legacy), `stills.mjs`, `board.py`, `sfx.py`, `mixcheck.py`,
+  `camaudit.py`+`bordercheck.py` (camera/black-margin checks), `ci_fetch.py` (artifact download),
   `motiongrid.py`, `master.py`, `wi.py` (shared helpers). Run studio-dependent scripts **from `studio/`**.
 - `studio/` — the Remotion project (Node 18+): `src/engine/` (rig, kit, sets, ui), `src/episodes/<slug>/`
   (episode.json, shots.tsx, index.tsx, shots/*.tsx, timeline.json, words.json), `public/<slug>/` (generated
@@ -30,6 +31,7 @@ python ../scripts/camaudit.py rules              # audit camT bounds vs set cove
 python ../scripts/sfx.py <slug> --dry             # list clips, show what's cached (no API spend)
 python ../scripts/master.py <slug>                # local render + loudnorm to -14 LUFS
 python ../scripts/master.py <slug> --skip-render  # loudnorm/copy an already-rendered <slug>-raw.mp4
+python ../scripts/ci_fetch.py <slug>              # download latest CI video artifact (aria2 x16, curl fallback)
 ```
 
 ## Conventions
@@ -72,8 +74,10 @@ python ../scripts/master.py <slug> --skip-render  # loudnorm/copy an already-ren
   them, and uploads `what-if-<slug>-video` + `what-if-<slug>` artifacts. Concurrency group cancels stale runs.
 - Must be committed for a render: `episode.json`, `shots.tsx`, `index.tsx`, `timeline.json`, `words.json` under
   the episode dir. `public/` audio and `out/` are gitignored; `library/sfx/` IS committed (SFX cache).
-- Artifact download needs a GitHub token even on public repos. Finish audio locally afterwards — the ffmpeg
-  amix recipe is in SKILL.md → Rendering on GitHub Actions.
+- Artifact download needs a GitHub token even on public repos — `scripts/ci_fetch.py` handles token lookup
+  (git credential), finds the latest successful run's `what-if-<slug>-video` artifact, and downloads it with
+  aria2c 16-connection ranges (`winget install aria2.aria2`; falls back to curl). Finish audio locally afterwards —
+  the ffmpeg amix recipe is in SKILL.md → Rendering on GitHub Actions.
 - `scripts/`, `references/`, `SKILL.md` doc-only pushes still trigger a render of the latest episode; keep
   that in mind before pushing docs mid-render.
 

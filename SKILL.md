@@ -221,7 +221,8 @@ a slug. The shipped workflow is **video-only**: it never calls the voice or soun
 credits. Audio
 (`public/<slug>/*.wav`) is generated locally ahead of time if wanted, but the CI pass strips the audio entries from
 `timeline.json` and produces a **silent** `<slug>-final.mp4` plus `report.json` as artifacts; mux the voice/sfx/music
-onto it locally afterwards.
+onto it locally afterwards. Fetch the artifact with `python scripts/ci_fetch.py <slug>` — it finds the latest
+successful run and downloads `what-if-<slug>-video` with aria2 multi-connection ranges (fast) or curl.
 
 What the workflow needs committed: `episode.json`, `shots.tsx`, `index.tsx`, `timeline.json` and `words.json` (the
 timing files `voice.py`/`plan.py` write — without them there is nothing to render). `public/<slug>/` audio stays

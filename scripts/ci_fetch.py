@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Download the latest CI-rendered video artifact for an episode.
+
+Finds the newest successful run of render-what-if.yml, picks the
+`what-if-<slug>-video` artifact, and downloads it with aria2c (16 connections)
+when available, falling back to curl. Extracts <slug>-final.mp4 into
+studio/out/<slug>/ci/.
+
+Usage (from anywhere in the repo):
+    python scripts/ci_fetch.py rules [--run <id>] [--out <dir>]
+
+Needs: git credential for github.com (push access), aria2c on PATH for the
+fast path (winget install aria2.aria2).
+"""
+import argparse
+import json
+import shutil
+import subprocess
+import sys
+import urllib.request
+import zipfile
+from pathlib import Path
+
+API = "https://api.github.com"
+
+
+def sh(cmd, **kw):
+    return subprocess.run(cmd, capture_output=True, text=True, **kw)
+
+
+def repo_root():
+    r = sh(["git", "rev-parse", "--show-toplevel"])
+    if r.returncode != 0:
+        sys.exit("not inside a git repo")
+    return Path(r.stdout.strip())
+
+
+def github_repo(root):
+    url = sh(["git", "remote", "get-url", "origin"], cwd=root).stdout.strip()
+    # https://github.com/owner/repo(.git) or git@github.com:owner/repo
+    url = url.replace("git@github.com:", "https://github.com/").rstrip("/")
+    if url.endswith(".git"):
+        url = url[:-4]
+    return url.split("github.com/")[-1]
+
+
+def token():
+    r = subprocess.run(
+        ["git", "credential", "fill"],
+        input="protocol=https\nhost=github.com\n\n",
+        capture_output=True, text=True,
+    )
+    for line in r.stdout.splitlines():
+        if line.startswith("password="):
+            return line.split("=", 1)[1]
+    sys.exit("no github.com credential in git credential manager")
+
+
+def api(tok, path):
+    req = urllib.request.Request(
+        f"{API}{path}", headers={"Authorization": f"Bearer {tok}",
+                                 "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req) as r:
+        return json.load(r)
+
+
+def find_artifact(tok, repo, slug, run_id):
+    if run_id is None:
+        wf = api(tok, f"/repos/{repo}/actions/workflows")
+        wf_id = next(w["id"] for w in wf["workflows"]
+                     if w["path"].endswith("render-what-if.yml"))
+        runs = api(tok, f"/repos/{repo}/actions/workflows/{wf_id}/runs"
+                         "?status=success&per_page=10")["workflow_runs"]
+        run = next((r for r in runs if r["head_branch"] == "main"), runs[0])
+        run_id = run["id"]
+        print(f"latest successful run: {run_id} ({run['head_sha'][:7]})")
+    arts = api(tok, f"/repos/{repo}/actions/runs/{run_id}/artifacts")["artifacts"]
+    want = f"what-if-{slug}-video"
+    art = next((a for a in arts if a["name"] == want), None)
+    if art is None:
+        sys.exit(f"artifact {want!r} not in run {run_id}; have: "
+                 + ", ".join(a["name"] for a in arts if not a["name"].startswith("part-")))
+    return art["id"], art["size_in_bytes"] // 2**20
+
+
+def find_aria2():
+    aria = shutil.which("aria2c")
+    if aria:
+        return aria
+    # winget installs to Links/, which a shell started before the install won't have on PATH
+    links = Path.home() / "AppData/Local/Microsoft/WinGet/Links/aria2c.exe"
+    return str(links) if links.exists() else None
+
+
+def download(tok, repo, art_id, size_mb, dest_zip):
+    url = f"{API}/repos/{repo}/actions/artifacts/{art_id}/zip"
+    aria = find_aria2()
+    if aria:
+        cmd = [aria, "-x", "16", "-s", "16", "-k", "1M", "--file-allocation=none",
+               "--summary-interval=10", "--console-log-level=warn",
+               "--header", f"Authorization: Bearer {tok}",
+               "--dir", str(dest_zip.parent), "--out", dest_zip.name, url]
+    else:
+        cmd = ["curl", "-sL", "-H", f"Authorization: Bearer {tok}",
+               "-o", str(dest_zip), url]
+    print(f"downloading {size_mb} MB via {'aria2c x16' if aria else 'curl'} ...")
+    r = subprocess.run(cmd)
+    if r.returncode != 0 or not dest_zip.exists():
+        sys.exit("download failed")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slug")
+    ap.add_argument("--run", type=int, help="workflow run id (default: latest success)")
+    ap.add_argument("--out", help="output dir (default: studio/out/<slug>/ci)")
+    a = ap.parse_args()
+
+    root = repo_root()
+    repo = github_repo(root)
+    tok = token()
+    art_id, size_mb = find_artifact(tok, repo, a.slug, a.run)
+
+    out = Path(a.out) if a.out else root / "studio" / "out" / a.slug / "ci"
+    out.mkdir(parents=True, exist_ok=True)
+    dest_zip = out / f"{a.slug}-video.zip"
+    download(tok, repo, art_id, size_mb, dest_zip)
+
+    with zipfile.ZipFile(dest_zip) as z:
+        names = z.namelist()
+        z.extractall(out)
+    dest_zip.unlink()
+    mp4 = out / f"{a.slug}-final.mp4"
+    print(f"done: {mp4} ({mp4.stat().st_size // 2**20} MB) from {names}")
+
+
+if __name__ == "__main__":
+    main()
