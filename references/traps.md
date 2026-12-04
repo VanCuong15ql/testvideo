@@ -175,3 +175,12 @@ stills — check them deliberately.
   looked for fully-black frames. Rule: keep `s ≥ ~1.0` for wides and clamp `cx ∈ [960/s, 1920-960/s]`,
   `cy ∈ [540/s, 1080-540/s]`; if the action genuinely travels further, the set or the blocking is wrong, not
   the camera. Verify by rendering the shot's FIRST and LAST frame at the extreme `t`, not just mid-shot.
+
+## rules episode review round 2 (elbow direction)
+
+- **`facing: -1` used to leave arm angles unmirrored — elbows bent backward.** In `joints()`, legs took
+  `dir = pose.facing` but arms took `dir = s` (side only), so every `facing: -1` pose (40 in rules: walk-left
+  and turned shots) had forearm flexion pointing away from the walk direction. Fixed: arm dir is now
+  `s * pose.facing` — `facing: 1` is bit-identical, `-1` mirrors arm kinematics like the legs/shoes already did.
+  `handWorld`/held props follow automatically since they read `joints()`. When authoring arm poses, think in
+  the character's facing space (positive `a`/`b` = toward `facing`), same convention as legs.

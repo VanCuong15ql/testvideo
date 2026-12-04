@@ -194,7 +194,9 @@ export const limbSpread = (yaw: number) => 1 - 0.85 * Math.min(1, Math.abs(yaw))
 
 export const joints = (pose: Pose, hipX: number = HIP.x, shX: number = SHOULDER.x) => {
   const side = (s: 1 | -1, limb: Limb, root: P, l1: number, l2: number, isLeg: boolean) => {
-    const dir = isLeg ? pose.facing : s;
+    // legs swing in facing space (both share it, split by hip root); arms keep their per-side mirror but
+    // flip with facing too, so elbows bend toward the way the character walks — facing=-1 mirrors arm angles
+    const dir = isLeg ? pose.facing : s * pose.facing;
     const d1 = { x: dir * Math.sin(rad(limb.a)), y: Math.cos(rad(limb.a)) };
     const mid = { x: root.x + d1.x * l1, y: root.y + d1.y * l1 };
     const a2 = limb.a + limb.b;

@@ -59,7 +59,7 @@ collar). Arm joints sit at `SHOULDER_BUST_X` (`SHOULDER.x (same as male)`). Prop
 |---|---|
 | `x, y, scale` | the hip point in world units; feet are `LEG_LEN * scale` below it |
 | `yaw` | -1 profile facing left, 0 front, 1 profile facing right; the body narrows and the face slides |
-| `facing` | 1 or -1: which way legs swing forward |
+| `facing` | 1 or -1: which way legs swing forward; arms mirror with it too, so elbows bend toward the walk direction |
 | `tilt`, `spin`, `headTilt` | lean at the hips, whole-body rotation about the chest (tumbles), head tilt |
 | `armL, armR, legL, legR` | `{ a, b }`: upper segment angle from straight down, bend of the lower segment (degrees) |
 | `handL, handR` | `'open'` (mitten with a thumb) or `'point'` |
