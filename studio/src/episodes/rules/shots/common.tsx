@@ -116,10 +116,10 @@ export const Yard: React.FC<{ t?: number; id?: string; sky?: 'day' | 'dusk' | 'm
   const sunO = sky === 'day' ? 0.9 : 0.7;
   return (
     <g>
-      {/* sky */}
-      <rect x={0} y={0} width={1920} height={1080} fill={`url(#${id}sky)`} />
+      {/* sky — overscanned past the canvas like the engine sets, so camT can zoom out/pan without black edges */}
+      <rect x={-400} y={-400} width={2800} height={1900} fill={`url(#${id}sky)`} />
       <defs>
-        <linearGradient id={`${id}sky`} x1={0} y1={0} x2={0} y2={1}>
+        <linearGradient id={`${id}sky`} gradientUnits="userSpaceOnUse" x1={0} y1={0} x2={0} y2={1080}>
           <stop offset="0%" stopColor={skyTop} />
           <stop offset="62%" stopColor="#7A5A8E" />
           <stop offset="100%" stopColor={skyBot} />
@@ -147,10 +147,10 @@ export const Yard: React.FC<{ t?: number; id?: string; sky?: 'day' | 'dusk' | 'm
       <line x1={960} y1={120} x2={960} y2={300} stroke="#8A93AE" strokeWidth={8} />
       <path d={`M 960 130 L ${960 + 120} ${150 + Math.sin(t * 0.12) * 8} L 960 ${170 + Math.sin(t * 0.12) * 8} Z`} fill="#D9534F" />
       {/* ground: walkway + grass */}
-      <rect x={0} y={680} width={1920} height={400} fill="#4A6B46" />
-      <polygon points="0,1080 1920,1080 1500,680 420,680" fill="#6E6A80" />
+      <rect x={-400} y={680} width={2800} height={820} fill="#4A6B46" />
+      <polygon points="420,680 1500,680 2361,1500 -441,1500" fill="#6E6A80" />
       {[0, 1, 2, 3, 4].map((i) => (
-        <line key={i} x1={960 + (i - 2) * 260} y1={680} x2={960 + (i - 2) * 620} y2={1080} stroke="#575270" strokeWidth={4} opacity={0.6} />
+        <line key={i} x1={960 + (i - 2) * 260} y1={680} x2={960 + (i - 2) * 998} y2={1500} stroke="#575270" strokeWidth={4} opacity={0.6} />
       ))}
       {/* grass tufts */}
       {Array.from({ length: 26 }, (_, i) => {
@@ -248,7 +248,9 @@ export const Hallway: React.FC<{ t?: number; id?: string; glow?: number; clock?:
   ];
   return (
     <g>
-      <polygon points="0,0 640,300 1280,300 1920,0" fill="#241F42" />
+      {/* overscan base: everything the corridor doesn't paint stays dark wall, never the episode bg */}
+      <rect x={-400} y={-400} width={2800} height={1900} fill="#171327" />
+      <polygon points="-400,-188 640,300 1280,300 2400,-225" fill="#241F42" />
       <path d="M 700 60 L 960 330 L 1220 60" stroke="#171327" strokeWidth={14} fill="none" />
       <path d="M 780 40 L 960 300 L 1140 40" stroke="#1E1834" strokeWidth={8} fill="none" />
       <rect x={890} y={310} width={140} height={34} rx={5} fill="#1E5C3A" stroke={INK} strokeWidth={3} />
@@ -279,8 +281,8 @@ export const Hallway: React.FC<{ t?: number; id?: string; glow?: number; clock?:
       <NoticeBoard x={1200} y={380} w={190} h={120} seed={3} tint="#7A8AB8" />
       {clock ? <HallClock x={960} y={345} r={34} id={`${id}clk`} /> : null}
       <rect x={640} y={690} width={640} height={30} fill="#221D3C" />
-      <polygon points="0,0 640,300 640,720 0,1080" fill="#2B2547" />
-      <polygon points="1920,0 1280,300 1280,720 1920,1080" fill="#1F1A36" />
+      <polygon points="-800,-375 640,300 640,720 -800,1530" fill="#2B2547" />
+      <polygon points="2720,-375 1280,300 1280,720 2720,1530" fill="#1F1A36" />
       {(() => {
         const p = '150,420 330,390 330,640 150,680';
         return (
@@ -300,7 +302,7 @@ export const Hallway: React.FC<{ t?: number; id?: string; glow?: number; clock?:
           <line x1={(+wn.p.split(',')[0] + +wn.p.split(',')[2]) / 2} y1={(+wn.p.split(',')[1] + +wn.p.split(',')[3]) / 2} x2={(+wn.p.split(',')[4] + +wn.p.split(',')[6]) / 2} y2={(+wn.p.split(',')[5] + +wn.p.split(',')[7]) / 2} stroke="#141126" strokeWidth={4} />
         </g>
       ))}
-      <polygon points="0,1080 640,720 1280,720 1920,1080" fill="#171327" />
+      <polygon points="-747,1500 640,720 1280,720 2667,1500" fill="#171327" />
       {wins.map((wn, i) => (
         <polygon key={i} points={wn.shaft} fill="#F2B95C" opacity={shaftO * (1 - i * 0.22)} />
       ))}
@@ -375,8 +377,8 @@ export const Canteen: React.FC<{ t?: number; id?: string; glow?: number }> = ({ 
   return (
     <g>
       {/* back wall + serving counter */}
-      <rect x={0} y={0} width={1920} height={1080} fill="#3A3050" />
-      <rect x={0} y={0} width={1920} height={330} fill="#2C2444" />
+      <rect x={-400} y={-400} width={2800} height={1900} fill="#3A3050" />
+      <rect x={-400} y={-400} width={2800} height={730} fill="#2C2444" />
       {/* menu board */}
       <rect x={620} y={90} width={680} height={180} rx={10} fill="#1E1834" stroke="#4A4480" strokeWidth={5} />
       <text x={960} y={140} textAnchor="middle" fontFamily="'Segoe Print',cursive" fontSize={40} fontWeight={700} fill="#F2B95C">CĂNG-TIN</text>
@@ -409,9 +411,9 @@ export const Canteen: React.FC<{ t?: number; id?: string; glow?: number }> = ({ 
         );
       })}
       {/* floor */}
-      <rect x={0} y={730} width={1920} height={350} fill="#2E2850" />
+      <rect x={-400} y={730} width={2800} height={770} fill="#2E2850" />
       {[0, 1, 2, 3].map((i) => (
-        <line key={i} x1={0} y1={790 + i * 80} x2={1920} y2={790 + i * 80} stroke="#221D3C" strokeWidth={3} opacity={0.5} />
+        <line key={i} x1={-400} y1={790 + i * 80} x2={2400} y2={790 + i * 80} stroke="#221D3C" strokeWidth={3} opacity={0.5} />
       ))}
       {/* pendant lamps */}
       {[0.25, 0.5, 0.75].map((u, i) => (
@@ -454,18 +456,18 @@ export const Gate: React.FC<{ t?: number; id?: string; sky?: 'day' | 'dusk' | 'm
   return (
     <g>
       <defs>
-        <linearGradient id={`${id}sky`} x1={0} y1={0} x2={0} y2={1}>
+        <linearGradient id={`${id}sky`} gradientUnits="userSpaceOnUse" x1={0} y1={0} x2={0} y2={1080}>
           <stop offset="0%" stopColor={skyTop} />
           <stop offset="62%" stopColor="#7A5A8E" />
           <stop offset="100%" stopColor={skyBot} />
         </linearGradient>
       </defs>
-      <rect x={0} y={0} width={1920} height={1080} fill={`url(#${id}sky)`} />
+      <rect x={-400} y={-400} width={2800} height={1900} fill={`url(#${id}sky)`} />
       <circle cx={1420} cy={430} r={80} fill="#FFD9A0" opacity={0.85} />
       <Glow x={1420} y={430} r={340} o={0.28} />
       {/* perimeter wall */}
-      <rect x={0} y={560} width={1920} height={140} fill="#4A4468" />
-      <rect x={0} y={560} width={1920} height={18} fill="#5A5478" />
+      <rect x={-400} y={560} width={2800} height={140} fill="#4A4468" />
+      <rect x={-400} y={560} width={2800} height={18} fill="#5A5478" />
       {/* gate pillars + arch sign */}
       <rect x={700} y={380} width={90} height={320} fill="#3A3468" stroke={INK} strokeWidth={5} />
       <rect x={1130} y={380} width={90} height={320} fill="#3A3468" stroke={INK} strokeWidth={5} />
@@ -503,8 +505,8 @@ export const Gate: React.FC<{ t?: number; id?: string; sky?: 'day' | 'dusk' | 'm
         <rect x={-30} y={-110} width={60} height={10} fill="#F4EEE0" opacity={0.7} />
       </g>
       {/* ground */}
-      <rect x={0} y={700} width={1920} height={380} fill="#4A6B46" />
-      <polygon points="0,1080 1920,1080 1560,700 360,700" fill="#6E6A80" />
+      <rect x={-400} y={700} width={2800} height={800} fill="#4A6B46" />
+      <polygon points="360,700 1560,700 2318,1500 -398,1500" fill="#6E6A80" />
       {/* bushes */}
       {[0, 1, 2, 3].map((i) => (
         <ellipse key={i} cx={200 + i * 480} cy={730} rx={90} ry={34} fill="#3A5A38" />
@@ -518,8 +520,8 @@ export const Infirmary: React.FC<{ t?: number; id?: string; glow?: number }> = (
   const flick = 1 + Math.sin(t * 0.1) * 0.02;
   return (
     <g>
-      <rect x={0} y={0} width={1920} height={1080} fill="#3E4A56" />
-      <rect x={0} y={0} width={1920} height={300} fill="#2C3640" />
+      <rect x={-400} y={-400} width={2800} height={1900} fill="#3E4A56" />
+      <rect x={-400} y={-400} width={2800} height={700} fill="#2C3640" />
       {/* window with morning light */}
       <rect x={1300} y={140} width={360} height={300} rx={10} fill="#F2D9A0" opacity={0.75 * glow} stroke={INK} strokeWidth={6} />
       <line x1={1480} y1={140} x2={1480} y2={440} stroke={INK} strokeWidth={5} />
@@ -550,8 +552,8 @@ export const Infirmary: React.FC<{ t?: number; id?: string; glow?: number }> = (
         <rect x={322} y={-190} width={18} height={120} fill="#8A93AE" />
       </g>
       {/* floor */}
-      <rect x={0} y={900} width={1920} height={180} fill="#5A6470" />
-      {[0, 1, 2].map((i) => <line key={i} x1={0} y1={960 + i * 50} x2={1920} y2={960 + i * 50} stroke="#4A5460" strokeWidth={3} />)}
+      <rect x={-400} y={900} width={2800} height={600} fill="#5A6470" />
+      {[0, 1, 2].map((i) => <line key={i} x1={-400} y1={960 + i * 50} x2={2400} y2={960 + i * 50} stroke="#4A5460" strokeWidth={3} />)}
       {/* ceiling light */}
       <line x1={960} y1={0} x2={960} y2={80} stroke="#171327" strokeWidth={5} />
       <ellipse cx={960} cy={100} rx={120} ry={30} fill="#FFF4D0" opacity={0.9 * flick} />

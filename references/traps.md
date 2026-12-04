@@ -78,8 +78,9 @@ shot or a character.
 
 ## Pipeline
 
-- **Storyboard first.** A still renders in about two seconds, a full 23 s episode in about two and a half minutes.
-  Iterate on stills.
+- **Stills are a spot-check, not a gate.** A still renders in about two seconds, but a 149-shot board pass costs
+  tens of minutes — for long episodes skip it, run `camaudit.py` + `tsc`, and push to CI. Review happens on the
+  rendered video; render one or two suspect stills only when a shot looks risky.
 - **Never cut to an empty frame.** Whatever a shot builds, something is already on at its first frame (start a pop at
   `t + 3`, not `t - 1`).
 - **plan.py lists only audio that exists:** a missing `staticFile` fails the render.
@@ -137,8 +138,8 @@ stills — check them deliberately.
 - **SFX level:** ~25 event gains summed loud enough to fight the voice even after mixcheck's 3 dB flags were
   accepted. For long episodes start lower (`sfx_lu` ≈ -7, event gains ≈ 0.6x) — you can always raise, never
   un-clip a delivered mix.
-- **Review flow:** user watches the final video and lists fixes → fix → re-render board stills → show board →
-  only push to CI after approval. The CI render is cheap but the review loop is the real gate.
+- **Review flow:** user watches the final video and lists fixes → fix → spot-check stills only if needed →
+  push to CI → mux audio → user reviews the new video. The CI render is cheap; the review loop is the gate.
 
 ## Rig & set changes from the thermos review round 2
 
@@ -164,3 +165,13 @@ stills — check them deliberately.
   `len * fontSize * ~0.6` (monospace) or `~0.58-0.62` (proportional 'Segoe Print') and derive the frame width from
   it; a `w` prop is a MINIMUM, not the size. Vietnamese diacritics are wide — measure `chars`, not `bytes`.
   If text would clip the screen edge, shrink `fontSize` instead of widening past the frame.
+
+## rules episode review round 1 (camera black margins)
+
+- **Zoom below 1.0 or a `cx`/`cy` pushed past the world edge shows the episode bg as black bars.** Sets draw
+  inside the 1920×1080 world only; `camT(cx, cy, s)` shows world `cx ± 960/s` × `cy ± 540/s`, so any part of
+  that rect outside `[0,1920]×[0,1080]` is bare `#0E0C1E`. ~15 shots shipped with `s` floors of 0.8–0.98 or pans
+  leading action past the edge (P4S10, P4S14–16, P4S18, P4S23, P4S28…). Stills passed because the check only
+  looked for fully-black frames. Rule: keep `s ≥ ~1.0` for wides and clamp `cx ∈ [960/s, 1920-960/s]`,
+  `cy ∈ [540/s, 1080-540/s]`; if the action genuinely travels further, the set or the blocking is wrong, not
+  the camera. Verify by rendering the shot's FIRST and LAST frame at the extreme `t`, not just mid-shot.

@@ -38,8 +38,9 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
   episode — no credits); ElevenLabs credits for sound clips are logged to `out/<slug>/costs.json` and totalled
   in `report.json`, read fresh from the account at hand-over time (the counter can lag; re-read before reporting).
   Say the numbers when you hand the episode over.
-- **Storyboard before animation.** No video render until the stills pass the self-check (step 5) and, when the person
-  is in the loop, they've seen the board.
+- **No mandatory storyboard.** Stills are a spot-check tool for suspicious shots (`stills.mjs <slug> <shot ids>`),
+  not a gate — long episodes skip the full board pass and go straight to the CI render; review happens on the
+  rendered video.
 - **Depth order is explicit.** Any set with several object or character layers declares its draw order
   back-to-front (background → midground → foreground → near-camera). Characters and props slot into that order by
   depth, so a far object can never cover something nearer — verify on the board stills, not by eye at render time.
@@ -70,9 +71,9 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
   only toward the thing the shot is focusing on — never a generic slow push or drift on every shot; a static or
   barely-moving camera is fine when nothing needs emphasis. Sets are shared kit pieces in `shots/common.tsx`; extend
   them rather than inventing one-off backgrounds. See `episodes/crush/shots/common.tsx` (`Hallway`,
-  `Question5Board`, `HallForeground`) for the pattern. **Scene-by-scene review:** render the scene's board
-  stills (`node scripts/stills.mjs <slug> <shot ids>`) and check them before writing the next scene — fix the
-  set and motion in that scene's file rather than letting a weak background propagate to the rest.
+  `Question5Board`, `HallForeground`) for the pattern. **Spot-check, don't gate:** if a scene looks risky, render
+  just its key stills (`node scripts/stills.mjs <slug> <shot ids>`) and eyeball them — but the full-board pass is
+  optional and skipped for long episodes.
 - **Model and reasoning.** Plumbing (pipeline scripts, type fixes) is fine on fast models; the design passes —
   set dressing, layout, motion feel — deserve the strongest available model at high reasoning. If a video
   looks stiff or ugly, the fix is usually a design pass, not more code.
@@ -144,34 +145,25 @@ python <skill>/scripts/plan.py <slug>
 It writes `timeline.json` and `out/<slug>/shotlist.md` and prints the pace. Aim for 27+ cuts a minute in the
 opening and no static shot over about 3 s; fix what it flags before drawing anything.
 
-### 4. Storyboard
+### 4. Shots
 
 Read `references/kit.md` for the building blocks. Write `src/episodes/<slug>/shots.tsx`, one component per shot,
 each a pure function of its clock `t` (copy the patterns in the two examples' `shots.tsx`), and `index.tsx` (the
-episode and its power look), then add the episode to `src/episodes/index.ts`. At this step each shot only needs to
-be right at its `key` frame. When a topic needs a place the library lacks, build it with the room kit and save it to
-the shared `room` folder (`src/engine/sets/`, and to the skill's copy) so the next episode has it, as the
-copy-paste run did with the kitchen and the schematic. A new character or costume: add the look, then check it on the cast sheet
+episode and its power look), then add the episode to `src/episodes/index.ts`. When a topic needs a place the
+library lacks, build it with the room kit and save it to the shared `room` folder (`src/engine/sets/`, and to the
+skill's copy) so the next episode has it, as the copy-paste run did with the kitchen and the schematic. A new
+character or costume: add the look, then check it on the cast sheet
 (`npx remotion still src/index.ts Cast out/cast.png`).
 
 ```bash
 npx tsc --noEmit
-node <skill>/scripts/stills.mjs <slug>
-python <skill>/scripts/board.py <slug>
 ```
 
-`out/<slug>/storyboard.jpg`: one captioned still per shot. For multi-page stories (`P{n}S{k}` shot ids) `board.py`
-also writes one sheet per page — `out/<slug>/storyboard_p{n}.jpg` — review those; the combined sheet is huge.
+**Set backgrounds must overscan the canvas** like the engine sets (`[-400,2400]×[-400,1500]` or more): a shot's
+`camT` frame that reaches past the painted bounds shows the episode bg as black margins. Audit cameras with
+`scripts/camaudit.py` before pushing — see `references/traps.md` → camera black margins.
 
-### 5. Self-check the stills
-
-Look at the storyboard, then open every still in `out/<slug>/board/` at full size, and run the storyboard checklist
-in `references/look.md` honestly, shot by shot. Write down what fails, fix it, re-render just those shots
-(`stills.mjs <slug> S3 S7`), rebuild the sheet and look again. Repeat until it passes. Check `references/traps.md`
-for the failure you're seeing before inventing a fix. If the person is in the loop, show them the board now and
-take their notes before animating.
-
-### 6. Animate
+### 5. Animate
 
 Bring each shot to life from its key pose: `poseAt` keys with anticipation, holds and overshoot, `faceAt` for
 expressions, camera moves with `kf`, the power's look, the `fx`. Then render a draft and check the motion:
@@ -185,7 +177,7 @@ node <skill>/scripts/stills.mjs <slug> --frames 120 240
 Read the grids like a flipbook against the motion checklist in `references/look.md`; fix and re-render until it
 reads.
 
-### 7. Sound
+### 6. Sound
 
 Read `references/sound.md`. Add `sound` to `episode.json`: the clips (prompt and length), one event per visible
 action cued to its shot, ambiences per location, the music bed and the levels. Check what the library already has,
@@ -211,16 +203,16 @@ illustrates a word lands in the pause just after it, never on it; a bed (a hum, 
 if most of the stem crowds the voice, lower `sfx_lu`. Re-run sfx.py and the check until only deliberate overlaps
 remain (a title boom, a turn).
 
-### 8. Master and hand over
+### 7. Master and hand over
 
 ```bash
 python <skill>/scripts/master.py <slug>
 ```
 
 Renders, brings the mix to -14 LUFS with peaks under -1 dBTP, and writes `out/<slug>/report.json` (length, loudness,
-pace, costs). Watch the final file once through with sound. Hand over `out/<slug>/<slug>-final.mp4` and
-`out/<slug>/storyboard.jpg`, with the length, the Gemini quota and ElevenLabs credits used, and anything you'd
-still improve.
+pace, costs). Watch the final file once through with sound. Hand over `out/<slug>/<slug>-final.mp4`, with the
+length, the Gemini quota and ElevenLabs credits used, and anything you'd still improve. When the CI artifact is the
+video source, mux voice/sfx/music onto it per "Rendering on GitHub Actions" instead of `master.py`.
 
 ## Rendering on GitHub Actions
 

@@ -43,7 +43,7 @@ export const P4S29: React.FC<ShotProps> = ({ t, len }) => {
   const full = { ...pose, ...faceAt(t, [[0, 'neutral'], [len * 0.5, 'happy'], [len, 'neutral']]) };
   const hp = handWorld(full, 'L');
   return (
-    <g transform={camT(kf(t, [[0, 420], [len, 445]]), kf(t, [[0, 650], [len, 645]]), kf(t, [[0, 1.15], [len, 1.25]]))}>
+    <g transform={camT(kf(t, [[0, 450], [len, 445]]), kf(t, [[0, 650], [len, 645]]), kf(t, [[0, 1.15], [len, 1.25]]))}>
       <Gate t={t} id="gt29" open={1} />
       <Hero look={THAY} pose={full} rimId="rimL" shadow={0.5} />
       {/* notebook in hand */}

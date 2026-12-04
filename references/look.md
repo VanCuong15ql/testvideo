@@ -35,7 +35,10 @@ or any other tool.
 
 ## Shot vocabulary
 
-- **Establishing wide:** the whole lit room, the character small in it.
+- **Establishing wide:** the whole lit room, the character small in it. The camera frame must stay inside the
+  set's drawn bounds: `camT` shows world `cx ± 960/s` × `cy ± 540/s`, and anything outside `[0,1920]×[0,1080]`
+  is bare background — never let `s < 1` or a pan push the frame past the edge (see `traps.md` → camera
+  black margins).
 - **Medium** (waist up, camera zoom about 1.6 to 2) and **close-up** (head; 3 to 4.5 for an extreme close-up).
 - **Macro insert:** an object huge in frame, shallow focus (a mug, a cookie, a hand), often a high or top-down angle.
 - **Over the shoulder:** a big, dark, blurred foreground figure filling a third of the frame.
@@ -75,10 +78,12 @@ KỲ" bug). Decorative shapes around the box (cloud bumps, sign posts) derive th
 size, not the other way round. Self-check: zoom every still that has text in a border and confirm the ink never
 crosses the stroke.
 
-## The storyboard self-check (step 5)
+## The still self-check (spot-check only — no mandatory board pass)
 
-Look at `storyboard.jpg`, then open every still at full size. Fix anything that fails, re-render those shots, look
-again. Only a board that passes goes to animation.
+For long episodes the full-board pass is skipped: stills are rendered only for shots that look risky, and review
+happens on the CI-rendered video. When you do check stills, look at `storyboard.jpg` (or the single PNGs in
+`out/<slug>/board/` at full size) and run this checklist on what you see. Fix anything that fails, re-render those
+shots, look again.
 
 1. **One read in a second.** At phone size the subject and the action are clear. If it needs the voice to make
    sense, reframe it.

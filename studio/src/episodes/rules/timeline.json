@@ -2543,6 +2543,10 @@
  "fx": [],
  "audio": {
   "voice": "rules/voice.wav",
-  "voiceVol": 0.9
+  "voiceVol": 0.482,
+  "sfx": "rules/sfx.wav",
+  "sfxVol": 0.5,
+  "music": "rules/music.wav",
+  "musicVol": 0.1019
  }
 }

@@ -428,7 +428,7 @@ export const P4S15: React.FC<ShotProps> = ({ t, len }) => {
   const bipO = clamp((t - 14) / 8) * (1 - clamp((t - 55) / 22));
   const strike = clamp((t - 42) / 10);
   return (
-    <g transform={camT(kf(t, [[0, 1680], [len, 1990]]), kf(t, [[0, 705], [len, 725]]), kf(t, [[0, 1.48], [len, 1.34]]))}>
+    <g transform={camT(kf(t, [[0, 1680], [len, 1670]]), kf(t, [[0, 705], [len, 725]]), kf(t, [[0, 1.48], [len, 1.34]]))}>
       <Stairwell t={t + 560} id="p4c2s15" />
       {/* the penalty shimmer dies as they pass under it */}
       <RuleWall x0={mx - 620} y0={620} x1={mx + 260} y1={585} o={0.5 * (1 - easeIn(clamp((t - 6) / 30)))} t={t} />
@@ -510,7 +510,7 @@ export const P4S16: React.FC<ShotProps> = ({ t, len }) => {
 
   return (
     <g transform={camT(
-      kf(t, [[0, 300], [45, 430], [len, 660]]),
+      kf(t, [[0, 350], [45, 430], [len, 660]]),
       kf(t, [[0, 650], [60, 690], [len, 735]]),
       kf(t, [[0, 1.32], [55, 1.12], [len, 1.02]]),
     )}>
@@ -607,7 +607,7 @@ export const P4S18: React.FC<ShotProps> = ({ t, len }) => {
     <g transform={camT(
       kf(t, [[0, 1330], [56, 1360], [106, 1610], [len, 1660]]),
       kf(t, [[0, 600], [56, 610], [106, 645], [len, 650]]),
-      kf(t, [[0, 1.08], [56, 1.15], [106, 1.34], [len, 1.3]]),
+      kf(t, [[0, 1.08], [56, 1.15], [106, 1.34], [len, 1.33]]),
     )}>
       <Gate t={t + 900} sky="dusk" alarm={plugOn ? 1 : 0} open={0} />
       {/* PA control box + plug on the flagpole */}

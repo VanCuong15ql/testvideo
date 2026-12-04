@@ -6,8 +6,8 @@ command cheat-sheet; `references/` holds the per-step detail.
 
 ## Layout
 
-- `SKILL.md` — the pipeline (script → voice → shot list → storyboard → self-check → animate → sound → master)
-  and the GitHub Actions render flow. Follow it in order.
+- `SKILL.md` — the pipeline (script → voice → shot list → shots → animate → sound → master; stills are a
+  spot-check tool, not a gate) and the GitHub Actions render flow. Follow it in order.
 - `references/` — formula.md, look.md, kit.md, sound.md, voice.md, traps.md (read the one each step names).
 - `scripts/` — pipeline scripts (Python 3.9+, numpy+Pillow, Whisper for word times): `voice.py`, `voice_story.py`
   (multi-page stories), `plan_srt.py` (user-SRT planner — the story pipeline), `plan_story.py`+`plan.py` (legacy), `stills.mjs`, `board.py`, `sfx.py`, `mixcheck.py`,
@@ -24,8 +24,9 @@ command cheat-sheet; `references/` holds the per-step detail.
 ```bash
 cd studio
 npx tsc --noEmit                                  # typecheck (always run after editing shots)
-node ../scripts/stills.mjs <slug>                 # storyboard stills -> out/<slug>/board/
+node ../scripts/stills.mjs <slug> <shot ids>     # spot-check stills -> out/<slug>/board/ (optional)
 node ../scripts/stills.mjs <slug> --frames 700 745 # arbitrary frames of the main comp -> out/<slug>/frames/
+python ../scripts/camaudit.py rules              # audit camT bounds vs set coverage (run before push)
 python ../scripts/sfx.py <slug> --dry             # list clips, show what's cached (no API spend)
 python ../scripts/master.py <slug>                # local render + loudnorm to -14 LUFS
 python ../scripts/master.py <slug> --skip-render  # loudnorm/copy an already-rendered <slug>-raw.mp4
@@ -51,12 +52,17 @@ python ../scripts/master.py <slug> --skip-render  # loudnorm/copy an already-ren
   Once the SRT arrives, plan with `python scripts/plan_srt.py <slug> --srt-dir "I:/My Drive/audiovideo/caption"`
   (writes plan.json/timeline.json/episode.json from cue timings — do not correct user timings); thermos-run
   traps are in `references/traps.md` → "Captioned-story run".
-  **Storyboard is per page:** `board.py` writes `out/<slug>/storyboard_p{n}.jpg` for every page plus the
-  combined `storyboard.jpg` — review the per-page sheets for long stories (the combined one is too big to
-  check honestly).
+  **No full-board pass:** stills are spot-checks for risky shots only — long episodes go straight to the CI
+  render and get reviewed on the video. `board.py` still writes `storyboard_p{n}.jpg` per page + combined
+  `storyboard.jpg` if you do build one. Before pushing, run `scripts/camaudit.py <slug>` — camera frames that
+  exceed set bounds render as black margins (see `references/traps.md` → rules review round 1).
 - Speech bubbles for quoted dialogue: comic style, timed to word spans, tail on the speaker — pattern in
   `references/look.md` → On-screen text. Any border/box/cloud around text must auto-fit it via `wrapWords` +
   `textW` (`src/engine/ui.tsx`) — never hardcode box size for variable text.
+- **Bug → trap, always.** Every defect found and fixed — by self-check, motion check, or user report at any
+  review stage — gets one line in `references/traps.md` (matching section, or a new "<episode> review round N"
+  section) BEFORE the fix counts as done. Format: symptom → root cause → prevention. Mandatory, not
+  nice-to-have.
 
 ## Git & CI
 
