@@ -1,4 +1,6 @@
-"""Plan a multi-page story episode: shots are time slices cut on the audio's own pauses.
+"""LEGACY — superseded by plan_srt.py (user-made SRT captions are now the only story flow).
+
+Plan a multi-page story episode: shots are time slices cut on the audio's own pauses.
 
     python scripts/plan_story.py <slug>
 

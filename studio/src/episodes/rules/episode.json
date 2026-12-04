@@ -1,0 +1,756 @@
+{
+ "id": "Rules",
+ "slug": "rules",
+ "title": [
+  "Nếu Mọi Nội Quy Trường Học Đều Thành Luật Vật Lý Thì Sao?"
+ ],
+ "tail": 2.5,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "P1S1",
+   "size": "story",
+   "note": "Nếu mọi nội quy trường học đều thành luật vật lý thì sao?"
+  },
+  {
+   "id": "P1S2",
+   "size": "story",
+   "note": "Ngay lúc này, mình đang lơ lưỡng cách mặt đất nửa mét giữa sân trường."
+  },
+  {
+   "id": "P1S3",
+   "size": "story",
+   "note": "Hai chân cậu đạp liên hồi vào không khí, không tài nào chạm xuống gạch được."
+  },
+  {
+   "id": "P1S4",
+   "size": "story",
+   "note": "Chỉ vì một phút lỡ bước chân vào thảm cỏ có tấm biển, cấm giảm lên cỏ."
+  },
+  {
+   "id": "P1S5",
+   "size": "story",
+   "note": "Tùng ơi, kéo tao xuống!"
+  },
+  {
+   "id": "P1S6",
+   "size": "story",
+   "note": "Tao cũng muốn lắm, nhưng mà..."
+  },
+  {
+   "id": "P1S7",
+   "size": "story",
+   "note": "Dưới đất, thằng bạn thân của mình đang đứng chôn chân như tượng."
+  },
+  {
+   "id": "P1S8",
+   "size": "story",
+   "note": "Hai chiếc giày dính chặt vào nền hành lang như đổ keo 502."
+  },
+  {
+   "id": "P1S9",
+   "size": "story",
+   "note": "Tất cả chỉ viện 5 giây trước, nó lỡ chạy với tốc độ hơi nhanh một chút."
+  },
+  {
+   "id": "P1S10",
+   "size": "story",
+   "note": "Khoan đã, để tua lại 3 tiếng trước."
+  },
+  {
+   "id": "P1S11",
+   "size": "story",
+   "note": "Mình là học sinh lớp 11 điển hình, đi học sát giờ,"
+  },
+  {
+   "id": "P1S12",
+   "size": "story",
+   "note": "chép bài đối phó và ước mơ lớn nhất chỉ là sống sót qua học kỳ mà không bị mời phụ huynh."
+  },
+  {
+   "id": "P1S13",
+   "size": "story",
+   "note": "Ngồi cạnh mình là Tùng, thánh lách luật của lớp, trong cặp lúc nào cũng thủ sẵn bánh mì kẹp thịt."
+  },
+  {
+   "id": "P1S14",
+   "size": "story",
+   "note": "Còn bạn trên là Chi, lớp trưởng gương mẫu,"
+  },
+  {
+   "id": "P1S15",
+   "size": "story",
+   "note": "người tuân thủ nội quy đến mức 2 đêm liền thức trắng chỉ để làm đúng quy trình ôn thi."
+  },
+  {
+   "id": "P1S16",
+   "size": "story",
+   "note": "Sáng thứ 2 hôm đó, như mỗi tuần, thầy Hùng Giám Thị bước lên một phát thanh."
+  },
+  {
+   "id": "P1S17",
+   "size": "story",
+   "note": "Thầy hắn giọng, đọc lại 10 điều nội quy quen thuộc qua loa trường."
+  },
+  {
+   "id": "P1S18",
+   "size": "story",
+   "note": "Các em học sinh lưu ý, nghiêm túc thực hiện."
+  },
+  {
+   "id": "P1S19",
+   "size": "story",
+   "note": "Ngay khi chữ cuối cùng vừa dứt, một tiếng tiếp chói tai vang lên từ chiếc loa cũ."
+  },
+  {
+   "id": "P1S20",
+   "size": "story",
+   "note": "Không khí trong sâm trường khẽ rung nhẹ."
+  },
+  {
+   "id": "P1S21",
+   "size": "story",
+   "note": "Mình ngáp dài, chẳng để tâm, cho đến giờ ra chơi."
+  },
+  {
+   "id": "P1S22",
+   "size": "story",
+   "note": "Này! Này! Này! Tùng mua cái bánh bao nóng hổi."
+  },
+  {
+   "id": "P1S23",
+   "size": "story",
+   "note": "Tùng thi thầm, lén thò tay vào ngang bàn."
+  },
+  {
+   "id": "P1S24",
+   "size": "story",
+   "note": "Cố chừng thầy Hùng đi qua đấy. Kệ đi,"
+  },
+  {
+   "id": "P1S25",
+   "size": "story",
+   "note": "đói muốn xỉu."
+  },
+  {
+   "id": "P1S26",
+   "size": "story",
+   "note": "Tùng vừa bẻ đôi chiếc bánh bao."
+  },
+  {
+   "id": "P1S27",
+   "size": "story",
+   "note": "Cả miếng bánh lập tức giật bắn ra khỏi tay nó."
+  },
+  {
+   "id": "P1S28",
+   "size": "story",
+   "note": "Bay vèo một đường công tuyệt đẹp, xuyên qua cả lớp,"
+  },
+  {
+   "id": "P1S29",
+   "size": "story",
+   "note": "rời thẳng tắp vào thùng rác ở góc phòng."
+  },
+  {
+   "id": "P1S30",
+   "size": "story",
+   "note": "Cả lớp im phẳng phát."
+  },
+  {
+   "id": "P1S31",
+   "size": "story",
+   "note": "Tùng trố mắt nhìn đôi tay trống rỗng."
+  },
+  {
+   "id": "P1S32",
+   "size": "story",
+   "note": "Cái quái gì vừa xảy ra vậy?"
+  },
+  {
+   "id": "P1S33",
+   "size": "story",
+   "note": "Mình nhìn lên tấm bản nội quy treo trên tường."
+  },
+  {
+   "id": "P1S34",
+   "size": "story",
+   "note": "Dòng chữ thứ ba đập vào mắt cậu."
+  },
+  {
+   "id": "P1S35",
+   "size": "story",
+   "note": "Không ăn quà vặt trong lớp học."
+  },
+  {
+   "id": "P1S36",
+   "size": "story",
+   "note": "Đừng nói với tao lạ. Để kiểm chứng, mình thử lấy một mẫu giấy nháp."
+  },
+  {
+   "id": "P1S37",
+   "size": "story",
+   "note": "Vo tròn, rồi ném nhẹ xuống sàn."
+  },
+  {
+   "id": "P1S38",
+   "size": "story",
+   "note": "Mẫu giấy chưa kịp chạm đất, đã bật ngược lại như lò so, vỗ thẳng vào tráng cậu."
+  },
+  {
+   "id": "P1S39",
+   "size": "story",
+   "note": "Giữ gìn vệ sinh chung. Đỉnh thật."
+  },
+  {
+   "id": "P1S40",
+   "size": "story",
+   "note": "Tùng sáng mắt lên."
+  },
+  {
+   "id": "P1S41",
+   "size": "story",
+   "note": "Thế nghĩ là tụi mình đang sống trong game à? Ban đầu, mọi thứ vui không tưởng."
+  },
+  {
+   "id": "P2S1",
+   "size": "story",
+   "note": "Giờ kiểm tra 15 phút,"
+  },
+  {
+   "id": "P2S2",
+   "size": "story",
+   "note": "đứa nào định liết bài bạn là hai mắt tự động mơ tịt như đeo kính cận 10 độ."
+  },
+  {
+   "id": "P2S3",
+   "size": "story",
+   "note": "Trung thực trong thi cử."
+  },
+  {
+   "id": "P2S4",
+   "size": "story",
+   "note": "Lúc xuống canteen,"
+  },
+  {
+   "id": "P2S5",
+   "size": "story",
+   "note": "mấy anh lớp 12 định chặn đường xin đẻo tiền ăn sáng của Tùng."
+  },
+  {
+   "id": "P2S6",
+   "size": "story",
+   "note": "Mình chẳng cần động tay, cậu chỉ cần bước tới, chỉ thẳng vào tấm biển quy định ở hành lang và đọc to."
+  },
+  {
+   "id": "P2S7",
+   "size": "story",
+   "note": "Nghiêm cấm hành vi bắt nạt bạn bè."
+  },
+  {
+   "id": "P2S8",
+   "size": "story",
+   "note": "Ngay lập tức, một bức tường không khí vô hình hức văng cả đám kia lùi lại 2 mét."
+  },
+  {
+   "id": "P2S9",
+   "size": "story",
+   "note": "Mấy ông anh lớn ngã nhào ra sàn, mặt cắt không còn giọt máu."
+  },
+  {
+   "id": "P2S10",
+   "size": "story",
+   "note": "Mình và Tùng đập tại cái bốp, cười hả hê."
+  },
+  {
+   "id": "P2S11",
+   "size": "story",
+   "note": "Cuối cùng thì thế giới học đường cũng công bằng tuyệt đối."
+  },
+  {
+   "id": "P2S12",
+   "size": "story",
+   "note": "Nhưng sự công bằng không có tình người sớm biến thành cơn ác mộng."
+  },
+  {
+   "id": "P2S13",
+   "size": "story",
+   "note": "Đến tiết thứ tư, mọi mặt trái bắt đầu lộ rõ."
+  },
+  {
+   "id": "P2S14",
+   "size": "story",
+   "note": "Cổng trường đóng sập bằng một lớp màn lực vô hình đúng 7 giờ 00."
+  },
+  {
+   "id": "P2S15",
+   "size": "story",
+   "note": "Đến thầy Hùng chạy ra ngoài mua ly cà phê, quên đeo thẻ giáo viên, cũng bị nhốt luôn ở vỉa hè."
+  },
+  {
+   "id": "P2S16",
+   "size": "story",
+   "note": "Trong lớp, nội quy không nói chuyện riêng,"
+  },
+  {
+   "id": "P2S17",
+   "size": "story",
+   "note": "biến mọi tiếng thị thầm thành những quả bóng nước vỡ tan tành trước khi kịp chạm tới tay người nghe."
+  },
+  {
+   "id": "P2S18",
+   "size": "story",
+   "note": "Còn quy tắc không đi vệ sinh quá 5 phút,"
+  },
+  {
+   "id": "P2S19",
+   "size": "story",
+   "note": "khiến một chiếc đồng hồ đếm ngược đỏ rực hiện lên ngay trên cửa phòng,"
+  },
+  {
+   "id": "P2S20",
+   "size": "story",
+   "note": "báo hại cả lớp không ai dám bước vào."
+  },
+  {
+   "id": "P2S21",
+   "size": "story",
+   "note": "Nhưng tệ nhất là với Chi."
+  },
+  {
+   "id": "P2S22",
+   "size": "story",
+   "note": "Từ đầu buổi lớp trưởng đã gục xuống bàn vì thiếu ngủ."
+  },
+  {
+   "id": "P2S23",
+   "size": "story",
+   "note": "Bình thường cô bạn chỉ cần chập mắt 10 phút là ổn."
+  },
+  {
+   "id": "P2S24",
+   "size": "story",
+   "note": "Nhưng hôm nay, mỗi lần mấy mắt Chi vừa sụp xuống. Quy tắc không ngủ gật trong giờ học,"
+  },
+  {
+   "id": "P2S25",
+   "size": "story",
+   "note": "lại giật nhẹ một cái, ép lưng cô bật thẳng dậy như con lật đật."
+  },
+  {
+   "id": "P2S26",
+   "size": "story",
+   "note": "Chi, cậu sao thế? Mình quay lên, hốt hoảng khi thấy mặt bạn mình trắng bệt,"
+  },
+  {
+   "id": "P2S27",
+   "size": "story",
+   "note": "mồ hôi lắm tấm trên tráng."
+  },
+  {
+   "id": "P2S28",
+   "size": "story",
+   "note": "Trông mặt quá. Chi theo thào, giọng rung rảy."
+  },
+  {
+   "id": "P2S29",
+   "size": "story",
+   "note": "Mà không thể nào gục xuống nghỉ được."
+  },
+  {
+   "id": "P2S30",
+   "size": "story",
+   "note": "Cả lớp nhốn nháo hẳn lên,"
+  },
+  {
+   "id": "P2S31",
+   "size": "story",
+   "note": "cô giáo chủ nhiệm vội chạy từ bục giảng xuống đỡ Chi."
+  },
+  {
+   "id": "P2S32",
+   "size": "story",
+   "note": "Nhưng... Nhưng tay cô vừa chạm vào vai Chi."
+  },
+  {
+   "id": "P2S33",
+   "size": "story",
+   "note": "Cả hai bị tách nhẹ ra vì Chi sắp ngớt và cơ thể cô bạn cứ bị lực vô hình kéo dần đứng dậy."
+  },
+  {
+   "id": "P3S1",
+   "size": "story",
+   "note": "Em phải xuống phòng y tế ngay."
+  },
+  {
+   "id": "P3S2",
+   "size": "story",
+   "note": "Cô giáo hoảng hốt, rút điện thoại, định gọi y tế trường."
+  },
+  {
+   "id": "P3S3",
+   "size": "story",
+   "note": "Tiếp, chiếc điện thoại tự động tắt ngớm màn hình."
+  },
+  {
+   "id": "P3S4",
+   "size": "story",
+   "note": "Không sử dụng điện thoại trong giờ học."
+  },
+  {
+   "id": "P3S5",
+   "size": "story",
+   "note": "Để em đưa bằng ấy đi. Mình đứng bật dậy, bước nhanh ra cửa lớp."
+  },
+  {
+   "id": "P3S6",
+   "size": "story",
+   "note": "Kẹt."
+  },
+  {
+   "id": "P3S7",
+   "size": "story",
+   "note": "Cánh cưa gỗ nặng trịch như bị hàng chết vào khung."
+  },
+  {
+   "id": "P3S8",
+   "size": "story",
+   "note": "Phía trên tay nắm cửa, dòng chữ M hiện ra."
+  },
+  {
+   "id": "P3S9",
+   "size": "story",
+   "note": "Trong giờ học, học sinh không được tự ý rời khỏi lớp."
+  },
+  {
+   "id": "P3S10",
+   "size": "story",
+   "note": "Thưa cô, cô cho phép bọn em ra ngoài đi."
+  },
+  {
+   "id": "P3S11",
+   "size": "story",
+   "note": "Mình hét lên. Được, được, cô cho phép hai em."
+  },
+  {
+   "id": "P3S12",
+   "size": "story",
+   "note": "Ngay khi lời cho phép vừa dứt, khóa cửa bật mở cái tách."
+  },
+  {
+   "id": "P3S13",
+   "size": "story",
+   "note": "Mình sóc chi lên lưng, định lao ra hành lang."
+  },
+  {
+   "id": "P3S14",
+   "size": "story",
+   "note": "Nhưng cậu vừa nhất chân định chạy thì..."
+  },
+  {
+   "id": "P3S15",
+   "size": "story",
+   "note": "Phịch."
+  },
+  {
+   "id": "P3S16",
+   "size": "story",
+   "note": "Đôi giày của mình dính chắc xuống sàn gạch."
+  },
+  {
+   "id": "P3S17",
+   "size": "story",
+   "note": "Tùng lao theo định đỡ, cũng bị kẹt cứng ngay cạnh cậu."
+  },
+  {
+   "id": "P3S18",
+   "size": "story",
+   "note": "Cấm chạy nhảy trên hành lang."
+  },
+  {
+   "id": "P3S19",
+   "size": "story",
+   "note": "Mình thử bước đi thật chậm. Từng bước, từng bước một."
+  },
+  {
+   "id": "P3S20",
+   "size": "story",
+   "note": "Như người đi trên mặt trăng."
+  },
+  {
+   "id": "P3S21",
+   "size": "story",
+   "note": "Phòng y tế ở tận tầng trệt."
+  },
+  {
+   "id": "P3S22",
+   "size": "story",
+   "note": "Cách đây ba giải cầu thang."
+  },
+  {
+   "id": "P3S23",
+   "size": "story",
+   "note": "Đi với tốc độ rùa bò này, chưa xuống tới nơi thì chi đã kiệt sức mất rồi."
+  },
+  {
+   "id": "P3S24",
+   "size": "story",
+   "note": "Chết tiệt, phải làm sao bây giờ?"
+  },
+  {
+   "id": "P3S25",
+   "size": "story",
+   "note": "Mình nghiến răng, nhìn đồng hồ trên tường."
+  },
+  {
+   "id": "P3S26",
+   "size": "story",
+   "note": "Còn tận hai mươi phút nữa mới hết tiếc."
+  },
+  {
+   "id": "P3S27",
+   "size": "story",
+   "note": "Hay là tao ném cái gì đó để phá luật?"
+  },
+  {
+   "id": "P3S28",
+   "size": "story",
+   "note": "Tùng cuốn quýt. Không được,"
+  },
+  {
+   "id": "P3S29",
+   "size": "story",
+   "note": "phá luật chỉ bị phạt ngược lại thôi, phải có cách nào hợp lệ."
+  },
+  {
+   "id": "P3S30",
+   "size": "story",
+   "note": "Mắt mình quét dọc hành lang vắng tanh."
+  },
+  {
+   "id": "P3S31",
+   "size": "story",
+   "note": "Cậu nhìn thấy bình cú hỏa, nhìn thấy thùng rác."
+  },
+  {
+   "id": "P3S32",
+   "size": "story",
+   "note": "Và rồi ánh mắt cậu dừng lại ở chiếc hộp kính đỏ gắn trên thường."
+  },
+  {
+   "id": "P3S33",
+   "size": "story",
+   "note": "Chuồng báo cháy khẩn cấp."
+  },
+  {
+   "id": "P3S34",
+   "size": "story",
+   "note": "Mình sực nhớ đến điều luật cuối cùng trong cuốn sổ tay học sinh mà hồi sáng thầy Hùng đã đọc."
+  },
+  {
+   "id": "P3S35",
+   "size": "story",
+   "note": "Khi có tín hiệu báo động khẩn cấp, toàn bộ giáo viên và học sinh phải lập tức chạy thoát hiểm ra sân trường."
+  },
+  {
+   "id": "P3S36",
+   "size": "story",
+   "note": "Nhưng ngay bên dưới hộp kính cũng có một dòng cảnh báo nhỏ."
+  },
+  {
+   "id": "P3S37",
+   "size": "story",
+   "note": "Nghiêm cấm tự ý bấm chuông báo động khi không có sự cố."
+  },
+  {
+   "id": "P3S38",
+   "size": "story",
+   "note": "Nếu không có cháy thật, hệ thống có hất văng tay cậu ra không?"
+  },
+  {
+   "id": "P4S1",
+   "size": "story",
+   "note": "Mình! Nhanh lên! Chị lả đi rồi!"
+  },
+  {
+   "id": "P4S2",
+   "size": "story",
+   "note": "Tùng hét lên. Mình không còn lựa chọn nào khác."
+  },
+  {
+   "id": "P4S3",
+   "size": "story",
+   "note": "Cậu đặt chi tựa nhẹ vào Tùng,"
+  },
+  {
+   "id": "P4S4",
+   "size": "story",
+   "note": "hít một hơi thật sâu, rồi bước tới trước hộp kính."
+  },
+  {
+   "id": "P4S5",
+   "size": "story",
+   "note": "Cậu nhìn thẳng vào tấm biển nội quy, nói rành giọt từng chữ."
+  },
+  {
+   "id": "P4S6",
+   "size": "story",
+   "note": "Đây là tình huống khẩn cấp về y tế."
+  },
+  {
+   "id": "P4S7",
+   "size": "story",
+   "note": "Tôi cần sự ưu tiên. Mình vung tay,"
+  },
+  {
+   "id": "P4S8",
+   "size": "story",
+   "note": "đấm vỡ lớp kính mỏng và gạt mạnh cần gạt."
+  },
+  {
+   "id": "P4S9",
+   "size": "story",
+   "note": "Một giây im lặng nghẹt thở."
+  },
+  {
+   "id": "P4S10",
+   "size": "story",
+   "note": "Reng! Reng! Reng! Reng! Reng! Reng! Tiếng chuông báo động vang rội khắp toàn trường."
+  },
+  {
+   "id": "P4S11",
+   "size": "story",
+   "note": "Lập tức, lực dính dưới đế giày biến mất."
+  },
+  {
+   "id": "P4S12",
+   "size": "story",
+   "note": "Cánh cửa các lớp học đồng loạt bật tung."
+  },
+  {
+   "id": "P4S13",
+   "size": "story",
+   "note": "Quy tắc khẩn cấp đã ghi đẻ lên mọi lệnh cầm khác."
+  },
+  {
+   "id": "P4S14",
+   "size": "story",
+   "note": "Đi thôi! Mình cõng chi lên lưng, cùng Tùng lao như bay xuống cầu thang."
+  },
+  {
+   "id": "P4S15",
+   "size": "story",
+   "note": "Không còn lực cản, không còn tiếng bíp vạt lỗi."
+  },
+  {
+   "id": "P4S16",
+   "size": "story",
+   "note": "Chỉ trong chưa đầy một phút, cả ba đã có mặt trước cửa phòng y tế."
+  },
+  {
+   "id": "P4S17",
+   "size": "story",
+   "note": "Chiều hôm đó,"
+  },
+  {
+   "id": "P4S18",
+   "size": "story",
+   "note": "nhờ thầy hiệu trưởng rút phít cắm hệ thống loa phát thanh dòng chữ trên bản tin trường."
+  },
+  {
+   "id": "P4S19",
+   "size": "story",
+   "note": "Mọi thứ mới trở lại bình thường."
+  },
+  {
+   "id": "P4S20",
+   "size": "story",
+   "note": "Chị nằm nghỉ trên giường bệnh,"
+  },
+  {
+   "id": "P4S21",
+   "size": "story",
+   "note": "đã qua cơn mệt mỏi, khẽ miễn cười khi thấy Minh và Tùng đứng lắp ló ngoài cửa."
+  },
+  {
+   "id": "P4S22",
+   "size": "story",
+   "note": "Sáng thứ ba hôm sau,"
+  },
+  {
+   "id": "P4S23",
+   "size": "story",
+   "note": "trường học lại nhộn nhịp như chưa từng có chuyện gì xảy ra."
+  },
+  {
+   "id": "P4S24",
+   "size": "story",
+   "note": "Đúng 6 giờ 55,"
+  },
+  {
+   "id": "P4S25",
+   "size": "story",
+   "note": "Minh có mặt ở cổng trường."
+  },
+  {
+   "id": "P4S26",
+   "size": "story",
+   "note": "Sớm hơn mọi ngày hẳn 5 phút."
+  },
+  {
+   "id": "P4S27",
+   "size": "story",
+   "note": "Trên tay cầm thấy một hộp sữa tươi cho chi."
+  },
+  {
+   "id": "P4S28",
+   "size": "story",
+   "note": "Thầy Hùng đứng ngay cổng, không còn lăm lăm cuốn sổ đầu bài nữa."
+  },
+  {
+   "id": "P4S29",
+   "size": "story",
+   "note": "Chỉ khẽ gật đầu khi thấy cậu đi qua."
+  },
+  {
+   "id": "P4S30",
+   "size": "story",
+   "note": "Mình thở vào nhẹ nhõm."
+  },
+  {
+   "id": "P4S31",
+   "size": "story",
+   "note": "Cuối cùng cũng hết phép rồi. Đúng lúc đó, Tùng từ đâu chạy tới,"
+  },
+  {
+   "id": "P4S32",
+   "size": "story",
+   "note": "mặt hớn hở dơ cao chiếc bánh mì kẹp thịt vừa mua ngoài cổng."
+  },
+  {
+   "id": "P4S33",
+   "size": "story",
+   "note": "Ê Minh, tự do rồi, ăn miếng không?"
+  },
+  {
+   "id": "P4S34",
+   "size": "story",
+   "note": "Tùng vừa đưa chiếc bánh lên miệng, bỏng, véo."
+  },
+  {
+   "id": "P4S35",
+   "size": "story",
+   "note": "Ổ bánh mì tự động bay thẳng khỏi tay nó, lao vút vào thùng rác bên cạnh."
+  },
+  {
+   "id": "P4S36",
+   "size": "story",
+   "note": "Cả hai đứa đứng hình, từ từ ngước mắt nhìn lên chiếc loa phát thanh trên cột cờ."
+  },
+  {
+   "id": "P4S37",
+   "size": "story",
+   "note": "Đèn tính hình, thầy hiệu màu đỏ trên loa vẫn đang nhấp nháy và giọng thầy hiệu trưởng lại vừa vang lên đầy nghiêm nghị."
+  }
+ ]
+}

@@ -1,5 +1,11 @@
 import React from 'react';
-import { clamp, backOut, easeOut } from './anim';
+import { clamp, backOut, easeOut, spring } from './anim';
+import { IconType } from 'react-icons';
+import {
+  BsHeartFill, BsEyeFill, BsSnow, BsSearch, BsBoxArrowInRight, BsHandThumbsUpFill,
+  BsExclamationTriangleFill, BsDropletFill, BsEmojiFrown, BsEmojiSunglasses, BsQuestionLg,
+} from 'react-icons/bs';
+import { GiSparkles } from 'react-icons/gi';
 import { C } from './rig';
 import { FONT } from './fonts';
 
@@ -15,6 +21,24 @@ export const UI = {
   bad: '#FF5A4A',
 };
 
+/** Rough advance width of a string at fontSize fs in the hand/UI faces (~0.62em per glyph — same
+ *  estimate Say uses; err wide so auto-sized borders never clip). */
+export const textW = (s: string, fs: number) => [...s].length * fs * 0.62;
+
+/** Greedy word-wrap `text` to lines no wider than maxW px at fontSize fs (honours \n). */
+export const wrapWords = (text: string, maxW: number, fs: number): string[] => {
+  const per = Math.max(4, Math.floor(maxW / (fs * 0.62)));
+  const out: string[] = [];
+  for (const para of text.split('\n')) {
+    let cur = '';
+    for (const w of para.split(/\s+/).filter(Boolean)) {
+      if (cur && (cur + ' ' + w).length > per) { out.push(cur); cur = w; } else { cur = cur ? cur + ' ' + w : w; }
+    }
+    if (cur || !para.trim()) out.push(cur);
+  }
+  return out;
+};
+
 /** A four-point sparkle that blooms and fades over 18 frames from t = 0 (a glint, a win). */
 export const Sparkle: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y, t, s = 1 }) => {
   if (t <= 0 || t > 18) return null;
@@ -23,22 +47,24 @@ export const Sparkle: React.FC<{ x: number; y: number; t: number; s?: number }> 
 };
 
 /** A short answer or value as a small label (a sum's answer, a price, "x10"), with an optional mark drawn on after markT. */
-export const Tag: React.FC<{ x: number; y: number; t: number; text: string; mark?: 'x' | 'check'; markT?: number; w?: number }> = ({ x, y, t, text, mark, markT = 8, w = 148 }) => {
+export const Tag: React.FC<{ x: number; y: number; t: number; text: string; mark?: 'x' | 'check'; markT?: number; w?: number }> = ({ x, y, t, text, mark, markT = 8, w }) => {
   if (t < 0) return null;
   const s = backOut(clamp(t / 6));
   const m = clamp((t - markT) / 4);
+  // FONT.ui is monospace: 0.6em per glyph — auto-fit the pill so text never overflows (w = minimum width)
+  const ww = Math.max(w ?? 0, Math.ceil([...text].length * 58 * 0.6) + 58 * 0.95);
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <rect x={-w / 2} y={-46} width={w} height={92} rx={46} fill={UI.pill} opacity={0.72} />
-      <rect x={-w / 2} y={-46} width={w} height={92} rx={46} fill="none" stroke={UI.text} strokeWidth={3} opacity={0.85} />
+      <rect x={-ww / 2} y={-46} width={ww} height={92} rx={46} fill={UI.pill} opacity={0.72} />
+      <rect x={-ww / 2} y={-46} width={ww} height={92} rx={46} fill="none" stroke={UI.text} strokeWidth={3} opacity={0.85} />
       <text y={20} textAnchor="middle" fontFamily={FONT.ui} fontSize={58} fill={UI.text}>
         {text}
       </text>
       {mark && m > 0 ? (
         mark === 'x' ? (
-          <path d={`M ${w / 2 + 18} -30 L ${w / 2 + 76} 28 M ${w / 2 + 76} -30 L ${w / 2 + 18} 28`} stroke={UI.bad} strokeWidth={13} strokeLinecap="round" strokeDasharray={170} strokeDashoffset={170 * (1 - m)} />
+          <path d={`M ${ww / 2 + 18} -30 L ${ww / 2 + 76} 28 M ${ww / 2 + 76} -30 L ${ww / 2 + 18} 28`} stroke={UI.bad} strokeWidth={13} strokeLinecap="round" strokeDasharray={170} strokeDashoffset={170 * (1 - m)} />
         ) : (
-          <path d={`M ${w / 2 + 16} 0 L ${w / 2 + 38} 26 L ${w / 2 + 82} -32`} stroke={UI.good} strokeWidth={13} strokeLinecap="round" strokeLinejoin="round" fill="none" strokeDasharray={110} strokeDashoffset={110 * (1 - m)} />
+          <path d={`M ${ww / 2 + 16} 0 L ${ww / 2 + 38} 26 L ${ww / 2 + 82} -32`} stroke={UI.good} strokeWidth={13} strokeLinecap="round" strokeLinejoin="round" fill="none" strokeDasharray={110} strokeDashoffset={110 * (1 - m)} />
         )
       ) : null}
     </g>
@@ -48,7 +74,7 @@ export const Tag: React.FC<{ x: number; y: number; t: number; text: string; mark
 /** A chip in the corner naming the power while it runs (REWIND, COPY, PAUSED...), with an icon that blinks. */
 export const HudChip: React.FC<{ x?: number; y?: number; f: number; label: string; icon?: 'rewind' | 'pause' | 'copy' | 'paste' | 'dot' | 'skip' }> = ({ x = 96, y = 112, f, label, icon = 'dot' }) => {
   const blink = Math.floor(f / 5) % 2 ? 1 : 0.5;
-  const w = 168 + label.length * 27;
+  const w = 168 + [...label].length * 33;
   return (
     <g transform={`translate(${x} ${y})`}>
       <rect x={-30} y={-46} width={w} height={92} rx={46} fill={UI.pill} opacity={0.55} />
@@ -247,6 +273,117 @@ export const TitleCard: React.FC<{ t: number; lines: [string, string]; accent?: 
           ))}
         </text>
       </g>
+    </g>
+  );
+};
+
+// ---------- comic speech bubble (captioned stories / dialogue) ----------
+const BUBBLE_INK = '#0D0A14';
+const BUBBLE_PAPER = '#F6EFDF';
+
+/** Hand-drawn comic speech bubble in screen space (1920x1080). Render as a SIBLING after the shot's
+ *  camT group. x,y = bubble centre, tx,ty = tail tip on the speaker's head (screen px),
+ *  at/until = shot-clock frames, t = current shot clock. */
+export const Say: React.FC<{
+  x: number; y: number; tx: number; ty: number;
+  text: string; at: number; until: number; t: number;
+  maxW?: number; fs?: number;
+}> = ({ x, y, tx, ty, text, at, until, t, maxW = 520, fs = 44 }) => {
+  if (t < at - 2 || t > until + 2) return null;
+  const pin = spring(t - at, { damping: 11, stiffness: 170 });
+  const pout = clamp((until - t) / 8);
+  const sc = Math.max(0.01, pin * (0.72 + 0.28 * pout));
+  const o = clamp(pin * 2.5) * pout;
+  const cw = fs * 0.62;
+  const per = Math.max(8, Math.floor(maxW / cw));
+  const lines: string[] = [];
+  let cur = '';
+  for (const w of text.split(/\s+/)) {
+    if (cur && (cur + ' ' + w).length > per) { lines.push(cur); cur = w; } else { cur = cur ? cur + ' ' + w : w; }
+  }
+  if (cur) lines.push(cur);
+  const w = Math.max(...lines.map((l) => l.length)) * cw + fs * 1.5;
+  const h = lines.length * fs * 1.3 + fs * 1.25;
+  const wob = t - at > 14 ? Math.sin((t - at) * 0.16) * 1.3 + Math.sin((t - at) * 0.061) * 0.7 : 0;
+  const down = ty > y;
+  const ey = down ? h / 2 : -h / 2;
+  const lx = clamp(tx - x, -w * 0.3, w * 0.3);
+  const tipx = tx - x;
+  const tipy = ty - y - (down ? 8 : -8);
+  const bw = fs * 0.62;
+  const tail = `M ${lx - bw} ${ey} L ${tipx} ${tipy} L ${lx + bw} ${ey} Q ${lx} ${ey + (down ? fs * 0.34 : -fs * 0.34)} ${lx - bw} ${ey} Z`;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${wob}) scale(${sc})`} opacity={o}>
+      <path d={tail} fill={BUBBLE_PAPER} stroke={BUBBLE_INK} strokeWidth={4.5} strokeLinejoin="round" />
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={fs * 0.55} fill={BUBBLE_PAPER} stroke={BUBBLE_INK} strokeWidth={5} />
+      <rect x={-w / 2 + 3} y={-h / 2 + 2} width={w - 6} height={h - 4} rx={fs * 0.5} fill="none" stroke={BUBBLE_INK} strokeWidth={1.6} opacity={0.25} />
+      {lines.map((l, i) => (
+        <text key={i} x={0} y={-h / 2 + fs * 0.98 + i * fs * 1.26} textAnchor="middle"
+          fontFamily="'Segoe Print','Comic Sans MS',cursive" fontSize={fs} fontWeight={700} fill={BUBBLE_INK}>
+          {l}
+        </text>
+      ))}
+    </g>
+  );
+};
+
+// ---------- chat / messaging UI ----------
+export type ChatMsg = { from: string; text: string; at: number; typing?: number };
+/** A chat screen drawn in world space: header + message bubbles that pop in at `at` frames.
+ *  `live` = how many TRAILING messages animate this shot; earlier ones render instantly
+ *  (each shot's t restarts at 0 — without this every old message re-pops). Omit live to animate all. */
+export const ChatScreen: React.FC<{ x: number; y: number; w?: number; msgs: ChatMsg[]; t: number; name?: string; live?: number }> = ({ x, y, w = 460, msgs, t, name = 'Minh Anh', live }) => {
+  const h = 90 + msgs.length * 86 + 30;
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={26} fill="#1B1830" stroke="#3A3358" strokeWidth={4} />
+      <rect x={-w / 2} y={-h / 2} width={w} height={58} rx={26} fill="#262146" />
+      <rect x={-w / 2} y={-h / 2 + 30} width={w} height={28} fill="#262146" />
+      <circle cx={-w / 2 + 34} cy={-h / 2 + 29} r={17} fill="#F7A8C4" stroke="#FFF1B8" strokeWidth={3} />
+      <text x={-w / 2 + 62} y={-h / 2 + 37} fontFamily="'Segoe Print',cursive" fontSize={26} fill="#F6EFDF" fontWeight={700}>{name}</text>
+      <text x={w / 2 - 30} y={-h / 2 + 37} textAnchor="end" fontFamily="'Segoe Print',cursive" fontSize={20} fill="#8B84A8">online</text>
+      {msgs.map((m, i) => {
+        const my = -h / 2 + 58 + i * 86 + 34;
+        const isLive = live === undefined ? true : i >= msgs.length - live;
+        const on = isLive ? spring(t - m.at, { damping: 14, stiffness: 200 }) : 1;
+        if (isLive && t < m.at - 2) return null;
+        const mine = m.from === 'me';
+        // proportional font: ~0.58em per glyph; shrink the font if the bubble would clip the screen edge
+        const maxBw = w - 110;
+        const need = [...m.text].length * 23 * 0.58 + 44;
+        const fsMsg = need > maxBw ? Math.max(14, 23 * (maxBw / need)) : 23;
+        const bw = Math.min(maxBw, Math.max(120, [...m.text].length * fsMsg * 0.62 + 36));
+        const bx = mine ? w / 2 - 26 - bw : -w / 2 + 26;
+        const dots = isLive && m.typing && t < m.at + m.typing ? '...' : '';
+        return (
+          <g key={i} transform={`translate(${bx + bw / 2} ${my}) scale(${Math.max(0.01, on)})`} opacity={isLive ? clamp(on * 2) : 1}>
+            <rect x={-bw / 2} y={-26} width={bw} height={52} rx={18} fill={mine ? '#4E6E9E' : '#342D55'} stroke={mine ? '#6E8EC0' : '#4A4270'} strokeWidth={3} />
+            <text x={mine ? bw / 2 - 20 : -bw / 2 + 20} y={6} textAnchor={mine ? 'end' : 'start'} fontFamily="'Segoe Print',cursive" fontSize={fsMsg} fill="#F6EFDF" fontWeight={600}>
+              {m.text}{dots}
+            </text>
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
+// ---------- icon badges: expression cues as icons instead of text ----------
+export const IC = {
+  heart: BsHeartFill, eye: BsEyeFill, snow: BsSnow, search: BsSearch, cut: BsBoxArrowInRight,
+  thumb: BsHandThumbsUpFill, warn: BsExclamationTriangleFill, drop: BsDropletFill,
+  frown: BsEmojiFrown, cool: BsEmojiSunglasses, ask: BsQuestionLg, spark: GiSparkles,
+};
+/** Round badge with an icon, pops in over the first 6 frames of `t` (pass t - at to delay), fades after ~75f. */
+export const IconTag: React.FC<{ x: number; y: number; t: number; icon: IconType; color?: string; r?: number }> = ({ x, y, t, icon: Icon, color = '#FFE9B0', r = 56 }) => {
+  if (t < 0) return null;
+  const s = backOut(clamp(t / 6));
+  const o = t > 60 ? clamp(1 - (t - 60) / 15) : 1;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} opacity={o}>
+      <circle cx={0} cy={0} r={r} fill={BUBBLE_PAPER} stroke={BUBBLE_INK} strokeWidth={5} />
+      <circle cx={0} cy={0} r={r - 7} fill="none" stroke={BUBBLE_INK} strokeWidth={1.6} opacity={0.25} />
+      <Icon x={-r * 0.6} y={-r * 0.6} size={r * 1.2} color={color} />
     </g>
   );
 };

@@ -1,0 +1,43 @@
+{
+ "language": "vi",
+ "voices": {"male": "Narrator/Charon", "female": "Emma/Leda"},
+ "female": ["chi", "co"],
+ "note": "you -> Minh (nam chính), other -> Tùng + thầy Hùng + biển báo, loa -> giọng loa trường, chi -> Chi (lớp trưởng), co -> cô giáo chủ nhiệm. Chỉ chi+co dùng giọng nữ.",
+ "quotes": [
+  "other","you","other","loa","other","you","other","other","you","other","other",
+  "you","you","chi","chi","co","you","you","co","you","other","you","other","you","you","other"
+ ],
+ "base_styles": {
+  "chi": "young female student, natural",
+  "co": "adult female teacher, clear",
+  "loa": "flat public-address announcer voice"
+ },
+ "styles": {
+  "0": "flat, matter-of-fact sign reading",
+  "1": "panicked, shouting upward",
+  "2": "strained, embarrassed, low",
+  "3": "flat PA announcement, echoing",
+  "4": "hushed, excited whisper",
+  "5": "cautious whisper, glancing around",
+  "6": "dismissive whisper, defiant",
+  "7": "shocked, whispering",
+  "8": "hushed, dawning realization",
+  "9": "excited, delighted",
+  "10": "amazed, joking",
+  "11": "reading aloud, satisfied, a little smug",
+  "12": "worried, quick",
+  "13": "weak, dizzy, frightened",
+  "14": "frightened, breathless",
+  "15": "urgent, alarmed teacher",
+  "16": "eager, quick",
+  "17": "pleading, loud",
+  "18": "flustered, reassuring, hurried",
+  "19": "frustrated, gritted teeth",
+  "20": "desperate, scheming, quick",
+  "21": "quick thinking, urgent",
+  "22": "panicked shout, urgent",
+  "23": "formal, resolute, calm under pressure",
+  "24": "urgent shout",
+  "25": "cheerful, friendly offer"
+ }
+}

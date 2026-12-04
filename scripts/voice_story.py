@@ -31,10 +31,12 @@ pub.mkdir(parents=True, exist_ok=True)
 out.mkdir(parents=True, exist_ok=True)
 
 spec = json.loads((script_dir / 'speakers.json').read_text(encoding='utf-8'))
-QUOTE_TAGS = spec['quotes']          # 'emma' -> female voice, anything else -> male voice
+QUOTE_TAGS = spec['quotes']          # any tag in spec['female'] -> female voice, else male
+FEMALE = set(spec.get('female', ['emma']))
 STYLE_OVERRIDE = spec.get('styles', {})  # {quote_index: style}
 NARR_STYLE = spec.get('narration', 'warm, clear, engaging storyteller')
 BASE_STYLE = {'emma': 'sweet, warm, youthful, natural', 'you': 'casual, friendly, natural', 'other': 'neutral, clear'}
+BASE_STYLE.update(spec.get('base_styles', {}))
 
 QUOTE = re.compile(r'"([^"]+)"')
 
@@ -51,8 +53,8 @@ def turns_of(text, qi=0):
                 turns.append(('Narrator', before, NARR_STYLE))
             tag = QUOTE_TAGS[qi]
             qi += 1
-            key = 'Emma' if tag == 'emma' else 'Narrator'
-            style = STYLE_OVERRIDE.get(str(qi - 1), BASE_STYLE[tag])
+            key = 'Emma' if tag in FEMALE else 'Narrator'
+            style = STYLE_OVERRIDE.get(str(qi - 1), BASE_STYLE.get(tag, 'neutral, clear'))
             turns.append((key, m.group(1).strip(), style))
             pos = m.end()
         tail = para[pos:].strip()

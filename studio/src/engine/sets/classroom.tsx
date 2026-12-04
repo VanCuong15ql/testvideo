@@ -59,8 +59,20 @@ const KidDesk: React.FC<{ u: number; w: number }> = ({ u, w }) => {
   );
 };
 
-/** `board` replaces the default sum (7 x 8 = ?) with your own chalk; the writing area is x 426-1054, y 196-524. */
-export const Classroom: React.FC<{ t: number; solved?: boolean; wrong?: boolean; laugh?: number; id?: string; board?: React.ReactNode }> = ({ t, solved = false, wrong = false, laugh = 0, id = 'cls', board }) => {
+export type ClassTime = 'dusk' | 'morning' | 'day' | 'night';
+/** Per-time-of-day palette: window sky gradient, sun-pool colour/strength, ceiling panels. */
+export const TIME: Record<ClassTime, { sky: [string, string, string]; pool: string; poolO: [number, number]; wlO: number; panel: string; panelGlow: number }> = {
+  dusk:    { sky: ['#5A3A6E', '#E08A5E', '#FFC27A'], pool: '#FFC27A', poolO: [0.07, 0.16], wlO: 0.12, panel: '#4A4458', panelGlow: 0 },
+  morning: { sky: ['#6FB7E8', '#BFE3FF', '#EAF7FF'], pool: '#FFF3C4', poolO: [0.10, 0.22], wlO: 0.18, panel: '#7A7E96', panelGlow: 0.5 },
+  day:     { sky: ['#7EC8F0', '#D6F0FF', '#F2FAFF'], pool: '#FFFFFF', poolO: [0.08, 0.18], wlO: 0.14, panel: '#8A8EA6', panelGlow: 0.65 },
+  night:   { sky: ['#1E2440', '#3A3F66', '#6A6E9A'], pool: '#8A90B8', poolO: [0.02, 0.04], wlO: 0.03, panel: '#2E2A3A', panelGlow: 0 },
+};
+
+/** `board` replaces the default sum (7 x 8 = ?) with your own chalk; the writing area is x 426-1054, y 196-524.
+ *  `time` sets the light: 'dusk' (default, the genre look), 'morning'/'day' brighten the windows and pools,
+ *  'night' goes dark. */
+export const Classroom: React.FC<{ t: number; solved?: boolean; wrong?: boolean; laugh?: number; id?: string; board?: React.ReactNode; time?: ClassTime }> = ({ t, solved = false, wrong = false, laugh = 0, id = 'cls', board, time = 'dusk' }) => {
+  const TM = TIME[time];
   const r = CLS;
   const { P, Q } = r;
   const tiles: React.ReactNode[] = [];
@@ -89,9 +101,9 @@ export const Classroom: React.FC<{ t: number; solved?: boolean; wrong?: boolean;
     <g>
       <defs>
         <linearGradient id={`${id}winsky`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor="#5A3A6E" />
-          <stop offset="70%" stopColor="#E08A5E" />
-          <stop offset="100%" stopColor="#FFC27A" />
+          <stop offset="0%" stopColor={TM.sky[0]} />
+          <stop offset="70%" stopColor={TM.sky[1]} />
+          <stop offset="100%" stopColor={TM.sky[2]} />
         </linearGradient>
       </defs>
       <polygon points={Q([[0, 0, 0], [1, 0, 0], [1, 0, 1], [0, 0, 1]])} fill={S3.ceiling} />
@@ -101,7 +113,10 @@ export const Classroom: React.FC<{ t: number; solved?: boolean; wrong?: boolean;
         [0.3, 0.45, 0.55, 0.63],
         [0.55, 0.7, 0.55, 0.63],
       ].map(([u0, u1, w0, w1], i) => (
-        <polygon key={`cl${i}`} points={Q([[u0, 0, w0], [u1, 0, w0], [u1, 0, w1], [u0, 0, w1]])} fill="#4A4458" />
+        <g key={`cl${i}`}>
+          <polygon points={Q([[u0, 0, w0], [u1, 0, w0], [u1, 0, w1], [u0, 0, w1]])} fill={TM.panel} />
+          {TM.panelGlow > 0 ? <polygon points={Q([[u0, 0, w0], [u1, 0, w0], [u1, 0, w1], [u0, 0, w1]])} fill="#FFF6D8" opacity={TM.panelGlow} style={{ mixBlendMode: 'screen' }} /> : null}
+        </g>
       ))}
       <polygon points={Q([[0, 0, 0], [0, 0, 1], [0, 1, 1], [0, 1, 0]])} fill={S3.wallSide} />
       <polygon points={Q([[1, 0, 0], [1, 0, 1], [1, 1, 1], [1, 1, 0]])} fill="#2A2331" />
@@ -120,13 +135,13 @@ export const Classroom: React.FC<{ t: number; solved?: boolean; wrong?: boolean;
           <polygon points={Q([[0, 0.16, w0], [0, 0.16, w1], [0, 0.74, w1], [0, 0.74, w0]])} fill="none" stroke="#1E1824" strokeWidth={10} />
           <path d={`M ${P(0, 0.16, (w0 + w1) / 2).x} ${P(0, 0.16, (w0 + w1) / 2).y} L ${P(0, 0.74, (w0 + w1) / 2).x} ${P(0, 0.74, (w0 + w1) / 2).y}`} stroke="#1E1824" strokeWidth={7} />
           <path d={`M ${P(0, 0.42, w0).x} ${P(0, 0.42, w0).y} L ${P(0, 0.42, w1).x} ${P(0, 0.42, w1).y}`} stroke="#1E1824" strokeWidth={7} />
-          <polygon points={Q([[0, 0.74, w0], [0, 0.74, w1], [0.32, 1, w1 + 0.08], [0.32, 1, w0 + 0.08]])} fill="#FFC27A" opacity={0.07} style={{ mixBlendMode: 'screen' }} />
-          <polygon points={Q([[0.22, 1, w0 + 0.06], [0.5, 1, w0 + 0.1], [0.5, 1, w1 + 0.1], [0.22, 1, w1 + 0.06]])} fill="#FFB46A" opacity={0.16} style={{ mixBlendMode: 'screen' }} />
+          <polygon points={Q([[0, 0.74, w0], [0, 0.74, w1], [0.32, 1, w1 + 0.08], [0.32, 1, w0 + 0.08]])} fill={TM.pool} opacity={TM.poolO[0]} style={{ mixBlendMode: 'screen' }} />
+          <polygon points={Q([[0.22, 1, w0 + 0.06], [0.5, 1, w0 + 0.1], [0.5, 1, w1 + 0.1], [0.22, 1, w1 + 0.06]])} fill={TM.pool} opacity={TM.poolO[1]} style={{ mixBlendMode: 'screen' }} />
         </g>
       ))}
       {/* the low sun lands on the back wall too */}
       {[0, 1].map((i) => (
-        <polygon key={`wl${i}`} points={pts([{ x: 1130 + i * 150, y: 420 }, { x: 1250 + i * 150, y: 440 }, { x: 1250 + i * 150, y: 640 }, { x: 1130 + i * 150, y: 616 }])} fill="#FFB46A" opacity={0.12} style={{ mixBlendMode: 'screen' }} />
+        <polygon key={`wl${i}`} points={pts([{ x: 1130 + i * 150, y: 420 }, { x: 1250 + i * 150, y: 440 }, { x: 1250 + i * 150, y: 640 }, { x: 1130 + i * 150, y: 616 }])} fill={TM.pool} opacity={TM.wlO} style={{ mixBlendMode: 'screen' }} />
       ))}
       {/* the board: a sum, faded working from an earlier lesson, chalk and a duster */}
       <rect x={410} y={180} width={660} height={360} rx={8} fill="#5A3A3E" />
@@ -212,6 +227,27 @@ export const Classroom: React.FC<{ t: number; solved?: boolean; wrong?: boolean;
           );
         }),
       )}
+      {/* bunting garland strung along the top of the back wall */}
+      <path d="M 320 138 Q 900 192 1480 138" fill="none" stroke="#4A3A50" strokeWidth={4} />
+      {[0.06, 0.18, 0.3, 0.42, 0.54, 0.66, 0.78, 0.9].map((bt, i) => {
+        const u = 1 - bt;
+        const fx = u * u * 320 + 2 * u * bt * 900 + bt * bt * 1480;
+        const fy = u * u * 138 + 2 * u * bt * 192 + bt * bt * 138;
+        const cols = ['#E88A8A', '#E9C46A', '#8AC6E9', '#A0D49A', '#C9A0E0', '#F4A27A', '#F4EEE0', '#8AC6E9'];
+        return <path key={`fl${i}`} d={`M ${fx - 15} ${fy} L ${fx + 15} ${fy} L ${fx} ${fy + 32} Z`} fill={cols[i]} opacity={0.92} />;
+      })}
+      {/* posters on the left strip of the back wall */}
+      <g transform="rotate(-2 360 268)">
+        <rect x={318} y={212} width={86} height={112} fill="#F4EEE0" stroke="#1E1824" strokeWidth={4} />
+        <text x={361} y={300} textAnchor="middle" fontFamily={FONT.hand} fontSize={64} fill="#B0463A">A+</text>
+      </g>
+      <g transform="rotate(2.5 362 420)">
+        <rect x={322} y={368} width={82} height={104} fill="#9FC0D6" stroke="#1E1824" strokeWidth={4} />
+        <path d="M 363 396 l 10 22 l 24 3 l -17 17 l 4 24 l -21 -11 l -21 11 l 4 -24 l -17 -17 l 24 -3 Z" fill="#FFE9B0" stroke="#1E1824" strokeWidth={3} />
+      </g>
+      {/* floor plants */}
+      <ClassPlant x={352} y={662} s={1.1} />
+      <ClassPlant x={1236} y={668} s={0.95} c="#7A9A5A" />
       <LightVeil id={`${id}veil`} lights={[[P(0, 0.45, 0.35).x, P(0, 0.45, 0.35).y, 900], [1280, 530, 420], [740, 360, 560]]} o={0.42} />
       <Dust t={t} seed={21} x0={300} y0={300} w={1000} h={560} n={50} o={0.5} />
       {/* the rows of desks and the class */}
@@ -237,6 +273,19 @@ export const Classroom: React.FC<{ t: number; solved?: boolean; wrong?: boolean;
     </g>
   );
 };
+
+/** A small potted plant for the classroom floor (screen-space, back wall). */
+export const ClassPlant: React.FC<{ x: number; y: number; s?: number; c?: string }> = ({ x, y, s = 1, c = '#5A8A4A' }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <ellipse cx={0} cy={6} rx={52} ry={10} fill="#000" opacity={0.25} />
+    <path d="M -34 -46 L 34 -46 L 26 4 L -26 4 Z" fill="#B0603A" stroke="#1E1824" strokeWidth={4} strokeLinejoin="round" />
+    <rect x={-38} y={-54} width={76} height={12} rx={4} fill="#C96F4A" stroke="#1E1824" strokeWidth={4} />
+    <ellipse cx={-20} cy={-92} rx={20} ry={34} fill={c} transform="rotate(-24 -20 -92)" />
+    <ellipse cx={20} cy={-92} rx={20} ry={34} fill={c} transform="rotate(24 20 -92)" />
+    <ellipse cx={0} cy={-104} rx={18} ry={40} fill={c} />
+    <path d="M -30 -60 Q 0 -80 30 -60" fill="none" stroke="#3E6A34" strokeWidth={4} strokeLinecap="round" />
+  </g>
+);
 
 /** The hero's own desk in the classroom, toward the classroom's vanishing point. */
 export const SchoolDesk: React.FC<{ x: number }> = ({ x }) => {

@@ -102,3 +102,65 @@ shot or a character.
   (30-60 minute videos need the full 32).
 - **Concat chunks with `-c copy`,** not re-encode: same renderer settings mean identical streams, and re-encoding
   1080p for minutes costs more than the render saved.
+
+## Captioned-story run (thermos, ~300 s, 83 shots)
+
+Everything the first long captioned episode taught. Most of these only show up at video-review time, not on
+stills — check them deliberately.
+
+- **Never wrap `Hero` in a transform `<g>`.** `pose.x/y/scale` already IS the world transform; a
+  `<g transform="translate(X Y) scale(S)">` around it draws the character at ~2x position and ~2x size —
+  off-screen or giant. This hid Minh Anh for three whole shots and broke ~15 shots across the episode before
+  anyone noticed (stills "passed" because we only checked for black frames). If you need opacity or a beat,
+  use `<g opacity>` with NO transform, or fold the motion into the pose (`x`, `y`, `scale` are all animatable).
+  Grep for it before shipping: `grep -n -B3 "Hero look" shots/*.tsx` and check every `translate(` above a Hero.
+- **Held props must touch the hand.** A thermos placed at a hand-*ish* offset always reads as floating. Anchor
+  it to the rig's own joints: `joints(pose)` → arm `.end` is the wrist; see `handWorld`/`HeldThermos` in
+  `episodes/thermos/shots/common.tsx`. Animate the arm pose, not the prop's position, when the character lifts
+  or drinks — the prop follows for free.
+- **Draw order hides desks.** A desk drawn before the character is covered by their body — "đặt phịch xuống
+  bàn" showed nothing because the desk was behind the torso AND the thermos fell 100+ px above the desktop.
+  Draw set dressing that sits in front of a seated character AFTER the Hero, and land props on the surface
+  (y = tabletop - half prop height), then confirm the camera's bottom edge actually frames it.
+- **Speech bubbles: measure wider than you think.** Vietnamese glyphs are wide; `cw = fs * 0.52` let text spill
+  out of the rounded rect. Use `fs * 0.62` per char and ~`fs * 1.5` horizontal padding in `Say` — and check a
+  long line on the board still, not just short ones.
+- **Chat/log UI across shots:** each shot's `t` restarts at 0, so a `spring(t - m.at)` replays every old message.
+  `ChatScreen` takes `live={n}` = how many trailing messages animate this shot; everything before renders
+  instantly. Same rule for any accumulating UI (inventory, score, subtitles).
+- **Expression callouts are icons, not text.** "tinh nghịch!" / "cau mày!" read as lazy — use `IconTag`
+  (react-icons badge) for mood cues; keep `Tag`/text only for information (names, signs, units).
+- **Leaning pose arm order:** rig default now puts the same-side arm behind the body when `yaw > 0` (lean right).
+  When adding a lean via raw `yaw` (not `turnPose`), check which arm should hide and set `armBack` explicitly.
+- **"Focus on X" means remove everyone else.** A script beat like "Khải nheo mắt nhìn bạn rồi nhìn sang Minh
+  Anh" wants a tight `camT` on Khải alone — don't leave the other two in frame "for context".
+- **SFX level:** ~25 event gains summed loud enough to fight the voice even after mixcheck's 3 dB flags were
+  accepted. For long episodes start lower (`sfx_lu` ≈ -7, event gains ≈ 0.6x) — you can always raise, never
+  un-clip a delivered mix.
+- **Review flow:** user watches the final video and lists fixes → fix → re-render board stills → show board →
+  only push to CI after approval. The CI render is cheap but the review loop is the real gate.
+
+## Rig & set changes from the thermos review round 2
+
+- **Limb thickness is global now.** `Look.bulk` defaults to 1.15 for every character (present and future) — only
+  override in a look when someone should be thinner/thicker than the house style. Don't hardcode bulk in shots.
+- **`bust: true` = female silhouette, and the narrow shoulder is BODY geometry, not joints.** `Hero` draws
+  `TORSO_BUST_D` (shoulder line ±36 vs male ±46, hourglass bust, pinched waist) plus a narrower collar. Arm joints
+  use `SHOULDER_BUST_X` (`SHOULDER.x (same as male)`) — do NOT confuse joint `shX` with the visible shoulder line; narrowing
+  `shX` only moves where arms attach. `handWorld`/prop helpers take `shX` — pass `SHOULDER_BUST_X` for bust
+  characters. To slim shoulders further, edit `TORSO_BUST_D` top edge, not the constant.
+- **Time of day is a set prop, not a grade.** `Classroom` accepts `time: 'dusk' | 'morning' | 'day' | 'night'`
+  — it swaps the window-sky gradient, sun-pool colour/opacity and ceiling-panel glow. A "morning" scene graded
+  dusk reads as a mistake; pick the prop that matches the script's stated time BEFORE judging brightness.
+  Same rule for any new set: give it a `time`/`light` prop instead of one baked look.
+- **Shared UI lives in `engine/ui.tsx`:** `Say` (comic bubble, sized for Vietnamese — `fs * 0.62`/char),
+  `ChatScreen` + `ChatMsg` (`live={n}` = trailing messages that animate; older ones render instantly because
+  shot `t` restarts), `IconTag` + `IC` (expression icons from react-icons, not text). `handWorld` is in `rig.tsx`.
+  Reuse these — don't copy them into an episode's `common.tsx`.
+- **Set dressing order:** anything a character sits behind/inside (desks, sills) draws AFTER the Hero or it is
+  hidden by the body; land props on surfaces (top - half height) and confirm the camera frame includes them.
+- **Text inside frames must auto-fit — never hand-size a pill to a string.** `FONT.ui` is monospace
+  (Fragment Mono, ~0.6em per glyph), so `Tag`, `HudChip`, `Toast`, `FloatLabel`, chat bubbles etc. must measure
+  `len * fontSize * ~0.6` (monospace) or `~0.58-0.62` (proportional 'Segoe Print') and derive the frame width from
+  it; a `w` prop is a MINIMUM, not the size. Vietnamese diacritics are wide — measure `chars`, not `bytes`.
+  If text would clip the screen edge, shrink `fontSize` instead of widening past the frame.

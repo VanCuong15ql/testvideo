@@ -164,7 +164,9 @@ const UPPER_ARM = 62;
 const FORE_ARM = 58;
 const THIGH = 72;
 const SHIN = 68;
-const SHOULDER = { x: 42, y: -108 };
+export const SHOULDER = { x: 42, y: -108 };
+// bust looks: arm joints sit at the same spot as the male default — only the torso path differs
+export const SHOULDER_BUST_X = SHOULDER.x;
 const HIP = { x: 28, y: 0 };
 export const HEAD = { x: 0, y: -176, r: 62 };
 export const LEG_LEN = THIGH + SHIN;
@@ -190,7 +192,7 @@ const rot = (p: P, deg: number, c: P = { x: 0, y: 0 }): P => {
 export const turnWidth = (yaw: number) => 1 - 0.4 * Math.min(1, Math.abs(yaw));
 export const limbSpread = (yaw: number) => 1 - 0.85 * Math.min(1, Math.abs(yaw));
 
-export const joints = (pose: Pose, hipX: number = HIP.x) => {
+export const joints = (pose: Pose, hipX: number = HIP.x, shX: number = SHOULDER.x) => {
   const side = (s: 1 | -1, limb: Limb, root: P, l1: number, l2: number, isLeg: boolean) => {
     const dir = isLeg ? pose.facing : s;
     const d1 = { x: dir * Math.sin(rad(limb.a)), y: Math.cos(rad(limb.a)) };
@@ -201,8 +203,8 @@ export const joints = (pose: Pose, hipX: number = HIP.x) => {
   };
   const torsoRot = (p: P) => rot(p, pose.tilt);
   const sp = limbSpread(pose.yaw);
-  const shL = { x: -SHOULDER.x * sp + pose.yaw * 6, y: SHOULDER.y };
-  const shR = { x: SHOULDER.x * sp + pose.yaw * 6, y: SHOULDER.y };
+  const shL = { x: -shX * sp + pose.yaw * 6, y: SHOULDER.y };
+  const shR = { x: shX * sp + pose.yaw * 6, y: SHOULDER.y };
   const armL = side(-1, pose.armL, shL, UPPER_ARM, FORE_ARM, false);
   const armR = side(1, pose.armR, shR, UPPER_ARM, FORE_ARM, false);
   const legL = side(-1, pose.legL, { x: -hipX * sp, y: 0 }, THIGH, SHIN, true);
@@ -233,6 +235,14 @@ export const reachAngle = (pose: Pose, target: P) => {
   return world - pose.tilt;
 };
 
+/** World position of a hand (wrist joint) plus the forearm's absolute angle — for props that must touch it. */
+export const handWorld = (pose: Pose, side: 'L' | 'R', hipX: number = HIP.x, shX: number = SHOULDER.x) => {
+  const j = joints(pose, hipX, shX);
+  const arm = side === 'L' ? j.armL : j.armR;
+  const l = side === 'L' ? pose.armL : pose.armR;
+  return { x: pose.x + arm.end.x * pose.scale, y: pose.y + arm.end.y * pose.scale, a: l.a + l.b };
+};
+
 const PUPIL = '#1B1830';
 const SCLERA = '#F6EFE3';
 const TEETH = '#F4EEE0';
@@ -240,9 +250,9 @@ const TONGUE = '#FF8A96';
 const BLUSH = '#F0806E';
 
 const TORSO_D = 'M -46 -112 Q 0 -124 46 -112 L 40 2 Q 0 12 -40 2 Z';
-// female silhouette: wider through the bust, pinched at the waist, same hem
+// female silhouette: narrow shoulder line, wider through the bust, pinched at the waist, same hem
 const TORSO_BUST_D =
-  'M -48 -112 Q 0 -126 48 -112 C 54 -84 52 -58 42 -34 C 46 -12 44 4 40 8 Q 0 16 -40 8 C -44 4 -46 -12 -42 -34 C -52 -58 -54 -84 -48 -112 Z';
+  'M -36 -110 Q 0 -122 36 -110 C 46 -86 52 -60 44 -36 C 48 -14 46 4 40 8 Q 0 16 -40 8 C -46 4 -48 -14 -44 -36 C -52 -60 -46 -86 -36 -110 Z';
 
 const Face: React.FC<{ expr: Expr; blink: number; look: number; glasses: number; yaw?: number; ink?: string; glint?: number; glintColor?: string }> = ({ expr, blink, look, glasses, yaw = 0, ink = C.ink, glint = 0, glintColor = '#8FF0FF' }) => {
   const ex = look * 8;
@@ -411,8 +421,9 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
   look = LOOKS.pipHood,
 }) => {
   const L = look;
-  const bulk = L.bulk ?? 1;
-  const j = joints(pose, L.hipX);
+  const bulk = L.bulk ?? 1.15;
+  const shX = L.bust ? SHOULDER_BUST_X : SHOULDER.x;
+  const j = joints(pose, L.hipX, shX);
   const uid = React.useId().replace(/[^a-zA-Z0-9]/g, '');
   const pants = L.pants ?? tint(L.jacket, 0.45);
   const pantsDark = L.pantsDark ?? tint(pants, 0.72);
@@ -530,7 +541,7 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
 
   const kw = turnWidth(pose.yaw);
   const back = pose.back ?? 0;
-  const armRBack = pose.armBack === 'R' || (pose.armBack === undefined && pose.yaw < 0);
+  const armRBack = pose.armBack ? pose.armBack === 'R' : pose.yaw > 0;
 
   const torso = (
     <g transform={`rotate(${pose.tilt}) translate(${pose.yaw * 6} 0) scale(${kw} 1)`}>
@@ -549,8 +560,8 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
           </g>
         ) : null}
       </g>
-      {/* collar */}
-      <path d="M -38 -114 Q 0 -94 38 -114 Q 0 -102 -38 -114 Z" fill={L.jacketShade} opacity={0.95} />
+      {/* collar (narrower on the bust silhouette to match the shoulder line) */}
+      <path d={L.bust ? 'M -29 -112 Q 0 -95 29 -112 Q 0 -103 -29 -112 Z' : 'M -38 -114 Q 0 -94 38 -114 Q 0 -102 -38 -114 Z'} fill={L.jacketShade} opacity={0.95} />
       {L.extra === 'suit' ? (
         <g opacity={1 - back}>
           <path d="M -26 -116 L 0 -50 L 26 -116 Z" fill="#EDE8DE" />

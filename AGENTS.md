@@ -10,7 +10,7 @@ command cheat-sheet; `references/` holds the per-step detail.
   and the GitHub Actions render flow. Follow it in order.
 - `references/` — formula.md, look.md, kit.md, sound.md, voice.md, traps.md (read the one each step names).
 - `scripts/` — pipeline scripts (Python 3.9+, numpy+Pillow, Whisper for word times): `voice.py`, `voice_story.py`
-  (multi-page stories), `plan_story.py`+`plan.py`, `stills.mjs`, `board.py`, `sfx.py`, `mixcheck.py`,
+  (multi-page stories), `plan_srt.py` (user-SRT planner — the story pipeline), `plan_story.py`+`plan.py` (legacy), `stills.mjs`, `board.py`, `sfx.py`, `mixcheck.py`,
   `motiongrid.py`, `master.py`, `wi.py` (shared helpers). Run studio-dependent scripts **from `studio/`**.
 - `studio/` — the Remotion project (Node 18+): `src/engine/` (rig, kit, sets, ui), `src/episodes/<slug>/`
   (episode.json, shots.tsx, index.tsx, shots/*.tsx, timeline.json, words.json), `public/<slug>/` (generated
@@ -41,16 +41,22 @@ python ../scripts/master.py <slug> --skip-render  # loudnorm/copy an already-ren
   `src/episodes/drawings/shots/common.tsx`.
 - The character rig (`src/engine/rig.tsx`) is shared by every episode — API changes affect all of them;
   check the cast sheet (`npx remotion still src/index.ts Cast out/cast.png`) after look changes.
-- Long-story episodes (e.g. `drawings`) split the script into `script/<slug>/pageN.txt`, voice per page with
-  `voice_story.py`, plan with `plan_story.py`+`plan.py`; `turns_pN.json` marks all turns "Narrator" — quoted
-  dialogue only differs by `style`, so re-parse quotes + align to `words.json` for dialogue timing.
-- **Captioned-story variant:** for stories the user captions themselves, stop after voicing — **clean
-  `I:\My Drive\audiovideo\audio\` first** (remove stale takes), then copy each
-  `studio/public/<slug>/voice_pN.wav` to `I:\My Drive\audiovideo\audio\pageN.wav` and hand over. The user makes
-  the SRT into `I:\My Drive\audiovideo\caption\` and replies; word timestamps/`plan_story.py` are not needed
-  for that flow. `voice_story.py` accepts `"language"` in `speakers.json` for Whisper (e.g. `"vi"`).
+- Long-story episodes split the script into `script/<slug>/pageN.txt`, voice per page with
+  `voice_story.py`, then **stop for the user's own captions** — this is the only story flow
+  (`plan_story.py`+`plan.py` are legacy). **Clean `I:\My Drive\audiovideo\audio\` first** (remove stale
+  takes), copy each `studio/public/<slug>/voice_pN.wav` to `I:\My Drive\audiovideo\audio\pageN.wav` and hand
+  over. The user makes the SRT into `I:\My Drive\audiovideo\caption\` and replies; word
+  timestamps/`plan_story.py` are not needed for that flow. `voice_story.py` accepts `"language"` in
+  `speakers.json` for Whisper (e.g. `"vi"`).
+  Once the SRT arrives, plan with `python scripts/plan_srt.py <slug> --srt-dir "I:/My Drive/audiovideo/caption"`
+  (writes plan.json/timeline.json/episode.json from cue timings — do not correct user timings); thermos-run
+  traps are in `references/traps.md` → "Captioned-story run".
+  **Storyboard is per page:** `board.py` writes `out/<slug>/storyboard_p{n}.jpg` for every page plus the
+  combined `storyboard.jpg` — review the per-page sheets for long stories (the combined one is too big to
+  check honestly).
 - Speech bubbles for quoted dialogue: comic style, timed to word spans, tail on the speaker — pattern in
-  `references/look.md` → On-screen text.
+  `references/look.md` → On-screen text. Any border/box/cloud around text must auto-fit it via `wrapWords` +
+  `textW` (`src/engine/ui.tsx`) — never hardcode box size for variable text.
 
 ## Git & CI
 

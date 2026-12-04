@@ -16,7 +16,7 @@ or any other tool.
 - Cuts come from **changing shot size**, not from motion: wide, then a macro insert, then a medium, then a close-up
   of a hand, then a reaction. No two neighbouring shots share a size and angle.
 - A shot is a **time slice, not a sentence**: group short lines into one shot, split a long speech across two.
-  The story planner (`plan_story.py`) already does this — cut at silence gaps, ~2.4 s per shot.
+  The story planner (`plan_srt.py`) already does this — shots grouped at the user's SRT cue boundaries, ~3 s target.
 - The opening runs about twice as fast as the rest. Cut on the word: `plan.py` lands each cut 2 frames before its
   cue word.
 
@@ -67,6 +67,14 @@ idle wobble, greedy word wrap, fade before the line ends. For a line that crosse
 settled (`at` negative) in the next shot rather than re-popping it. If a speaker moves across frame, compute the
 tail tip per frame from the same pose/camera math the shot uses.
 
+**Borders auto-fit their text — never hardcode a box around words.** Any bubble, sign, card or cloud that frames
+text must measure it: wrap with `wrapWords(text, maxW, fs)` and size the border from `textW(line, fs)` (both in
+`src/engine/ui.tsx`, ~0.62em per glyph — err wide) plus padding, the way `Say` and `Tag` already do. A fixed-size
+border around hand-typed strings WILL overflow the moment the wording changes (the rules P1S12 "SỐNG SÓT QUA HỌC
+KỲ" bug). Decorative shapes around the box (cloud bumps, sign posts) derive their positions from the measured
+size, not the other way round. Self-check: zoom every still that has text in a border and confirm the ink never
+crosses the stroke.
+
 ## The storyboard self-check (step 5)
 
 Look at `storyboard.jpg`, then open every still at full size. Fix anything that fails, re-render those shots, look
@@ -94,7 +102,8 @@ again. Only a board that passes goes to animation.
 8. **Acting matches the line.** The expression and pose say the line without the voice; the hand that moves is the
    near one (with `yaw < 0` the far arm hides behind the body).
 9. **Continuity.** Same costume, same set layout, same props in the same places across shots of one place.
-10. **Only the title and readouts as text,** spelled right, inside the frame.
+10. **Only the title and readouts as text,** spelled right, inside the frame — and every border around text
+    auto-fits it (see On-screen text); ink never crosses a stroke.
 11. **Ours.** Nothing resembles a famous character, a channel's hero or a brand.
 
 ## Palette and type

@@ -17,7 +17,7 @@ export const S4: React.FC<ShotProps> = ({ t, len }) => {
     <g transform={camT(kf(t, [[0, 980], [len, 960]]), 580, kf(t, [[0, 1.75], [len, 1.9]]))}>
       {/* offset t so the set's dust and sways don't restart at every cut */}
       <Study t={t + 80} id="s4" />
-      <Hero look={LOOKS.pipHood} pose={{ ...pose, ...face }} rimId="rimR" shadow={0} />
+      <Hero look={LOOKS.pip} pose={{ ...pose, ...face }} rimId="rimR" shadow={0} />
       <Desk x0={520} x1={1300} y={700} />
       <Foreground blur={10}>{/* a dark shape near camera */}</Foreground>
     </g>
@@ -41,11 +41,17 @@ export const S4: React.FC<ShotProps> = ({ t, len }) => {
 
 ## The cast (`rig.tsx`)
 
-One rig, a costume per character (`LOOKS`): `pip` (A, mustard jacket), `pipHood` (B, the hero: dark hoodie, mustard
-drawstrings), `pipInk` (C, dark head), `mo` (the friend: curls, olive jacket, headphones), `sis` (the little sister:
+One rig, a costume per character (`LOOKS`): `pip` (A, mustard jacket — **the default male lead** unless the brief
+says otherwise), `pipHood` (B, alternate hero look: dark hoodie, mustard drawstrings), `pipInk` (C, dark head), `mo` (the friend: curls, olive jacket, headphones), `sis` (the little sister:
 bunches with coral bands, teal; draw her at about 0.7 of Pip's scale), `mom` (a bob, a rose cardigan), `suit` (the
 man in a suit: combed hair, charcoal suit, red tie). Render the cast sheet with
 `npx remotion still src/index.ts Cast out/cast.png`.
+
+House look rules (all in `rig.tsx`, apply to every character): `Look.bulk` defaults to **1.15** (thicker limbs —
+only override per-character); `bust: true` marks the female silhouette — it switches the torso path, draws the bust
+mounds, narrows the waist and uses a narrower shoulder line (`TORSO_BUST_D` ±36 vs male ±46, plus a smaller
+collar). Arm joints sit at `SHOULDER_BUST_X` (`SHOULDER.x (same as male)`). Prop helpers that need the wrist (`handWorld`,
+`HeldThermos`) take `shX`/`hipX` — pass `SHOULDER_BUST_X` for bust characters.
 
 `<Hero look pose rimId shadow />` (alias `Actor`). The **pose**:
 
@@ -104,7 +110,8 @@ episodes — don't leave one-off backgrounds inside scene files.
 |---|---|---|
 | `Study` (`sets/study.tsx`) | `STUDY = makeRoom({980,500}, back 530-1430 x 335-740)`. `night` puts the moon in the window and turns the pendant off (the `Desk` lamp becomes the light); `shelf` (0..1) empties the bookcase, books flying from `STUDY_SHELF_V`. Window 782-1178 x 380-606 with the sun at (1085, 596); bookcase on the left wall, door and print on the right, pendant at u 0.32 w 0.42, wall light on the left. `Desk x0 x1 y` stands mid-room (the proof clip: x0 560, x1 1360, y 700, Pip behind it at hips (960, 712) scale 1). | `veil` (0.28 for a wide that must show the floor) |
 | `Stairwell` (`sets/stairwell.tsx`) | Side-on: 7 steps of 150 x 70 down to the right from a landing at y 420 (`SW`). `stepTop(x)`, `hipGround(x)`. Lit doorway upper left, arched window lower right, lantern, sconces. `Banister` is the near layer, drawn after the characters. Walk at scale 0.9. | |
-| `Classroom` (`sets/classroom.tsx`) | `CLS = makeRoom({900,470}, back 300-1500 x 130-720)`. Board 426-1054 x 196-524, windows on the left wall, two rows of desks with `Kid`s from behind. `SchoolDesk x` is the hero's desk (y 750); the proof clip's Pip stood at (1260, 760), yaw -0.35. `Kid` with `turn` and `laugh` works as a blurred foreground figure for over-the-shoulder shots. | `board` (your own chalk), `solved`, `wrong`, `laugh` |
+| `Classroom` (`sets/classroom.tsx`) | `CLS = makeRoom({900,470}, back 300-1500 x 130-720)`. Board 426-1054 x 196-524, windows on the left wall, two rows of desks with `Kid`s from behind. `SchoolDesk x` is the hero's desk (y 750); the proof clip's Pip stood at (1260, 760), yaw -0.35. `Kid` with `turn` and `laugh` works as a blurred foreground figure for over-the-shoulder shots. | `board` (your own chalk), `solved`, `wrong`, `laugh`, `time` ('dusk' default / 'morning' / 'day' / 'night' — window sky, sun pools, ceiling lights) |
+| `Classroom2` (`sets/classroom2.tsx`) | Classroom B — a different room, not a recolor: warm wood palette (`S4`), `CL2 = makeRoom({960,480}, back 300-1500 x 120-720, 3.0)`. Tall windows on the RIGHT wall (sun pools from the right), a whiteboard (writing area ~x 600-1140, y 210-460), lockers on the back wall, bookshelf + teacher's desk on the left wall, reading rug, paper-lantern string lights, floorboards. Reuses `Kid`/`KIDS`/`ClassTime`/`TIME`/`ClassPlant` from classroom.tsx. `SchoolDesk2 x` is the hero's desk (y 750). Preview comp: `Cls2`. | `board` (your own whiteboard writing), `time` ('morning' default), `id` |
 | `Rooftop` (`sets/rooftop.tsx`) | Parapet at y 790, deck below (feet at about y 820). The sun at (`sunX`, `sunY`), r 170, optionally a clock (`clock`, `spin`, `crack`). City in three depths, string lights between poles at x 140 and 1780. | `red` (the turn's red sky), `lightsOut`, `blackout` (city windows go dark in a sweep from the left), `cityLit` (more lit windows: about 2.5 for a blackout), `low` (camera lower: the city and roof drop by `low`, so feet go lower too) |
 | `Kitchen` (`sets/kitchen.tsx`) | Built with the room kit: `KITCHEN = makeRoom({960,500}, back 500-1420 x 330-745, 3.4)`. Counter run along the back wall with a sink under the window (sun at 860, 530), hob and kettle, splashback, open shelves with jars, fridge on the right, wall cabinets and a wall light on the left, two pendants. Characters stand behind the island at w 0.4 (`stand(KITCHEN, u, 0.4)`), then draw `KitchenIsland` (with two bar stools) so it hides their legs; `islandTop(u, d)` is a point on its top. | `veil`, `red` |
 | `Bedroom` (`sets/bedroom.tsx`) | At night, built with the room kit: `BEDROOM = makeRoom({940,500}, back 480-1440 x 320-742, 3.4)`. Bed in the back left corner (headboard on the back wall, u 0.03-0.4, foot at w 0.47), nightstand with the lamp (`LAMP`) and the clock, `WINDOW` 1070-1330 x 374-600 onto the moon and the lit city, fairy lights and posters over the bed, `CAL` (the wall calendar), a dresser under the window, wardrobe on the right wall, door ajar on the left with the hall light, rug, beanbag, trainers. In bed: draw it with `duvet={false}`, then the character at `bedSit(u)`, then `BedDuvet` (with `knees`) over their legs. `bedTop(u, w)` is a point on the mattress. | `clock`, `lamp` (0..1: flicker it, kill it), `crossed` (the calendar), `veil` |
@@ -153,6 +160,11 @@ All in the mono face on a dark translucent pill, cream text, orange for the live
 | `FocusRings`, `DizzyStars`, `Sparkle` | a realisation, a daze, a glint |
 | `TapeLines f` | VHS lines for time powers (full frame, in a look's overlay) |
 | `FONT.title / ui / hand` | the three faces |
+
+Sizes are auto-fit, not fixed: `Tag`/`HudChip`/`Toast`/`FloatLabel`/`ChatScreen` bubbles measure the string
+(`FONT.ui` is monospace ≈0.6em/glyph; `'Segoe Print'` ≈0.58–0.62em) and derive the frame — `w` props are minimums.
+When adding a framed-text block, do the same; never hardcode a width for a dynamic string. See traps.md →
+"Captioned-story run" for the overflow bug this rule came from.
 
 ## Adding to the kit
 

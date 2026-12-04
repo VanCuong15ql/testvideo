@@ -25,7 +25,8 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
 
 ## Rules
 
-- **Original characters only.** Pip (the hero, look B) and Mo (his friend) are ours, and so are the sister, mum and
+- **Original characters only.** Pip (the hero — **look A `pip`, the mustard jacket, unless the brief names another
+  look**) and Mo (his friend) are ours, and so are the sister, mum and
   the suit on the rig. Never a channel's own hero, and nothing that resembles a famous cartoon character: check every
   new look on the cast sheet (Mo's first hat was dropped for drifting toward one).
 - **Original stories.** The formula is shared; the episode isn't anyone else's. Don't remake a channel's title.
@@ -48,20 +49,20 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
 - **Every fact is real.** A number in the script is worked out and sourced in the episode's `science` field first.
 - **Script splitting.** If the script is too long, manually split it into pages (script/page1.txt, script/page2.txt, etc.)
   by content boundaries - do NOT use code for splitting. Each page should be a coherent section.
-- **Story pipeline (long scripts).** After `voice_story.py` voices the pages, run `python scripts/plan_story.py <slug>`
-  from `studio/`: it writes `episode.json` (shots `P{n}S{k}` + `s:` cues) and a brief per scene in
-  `out/<slug>/scenes/`. **Shots are time slices, not sentences** — the planner cuts the audio at Whisper
-  silence gaps into ~2.4 s shots (1.2–4.6 s bounds), so a shot can cover several short paragraphs or half of a
-  long one; paragraphs are aligned to the word stream for content labels only (which paragraphs each shot
-  illustrates), and timing never depends on that alignment. Scenes (~10 shots) are the unit of parallel work —
-  each agent implements `shots/p{n}c{m}.tsx` exporting `{mod}Shots: ShotMap`; `shots.tsx` merges them all. Then
-  `plan.py` builds `timeline.json` as usual. See `episodes/crush/` for the pattern.
-- **Captioned-story variant (user-made SRT).** When the person captions the audio themselves, the pipeline stops
-  after voicing: **clean `I:\My Drive\audiovideo\audio\` first** (delete stale `pageN.wav`/old takes so only the
-  current run's files remain), then copy each `studio/public/<slug>/voice_pN.wav` there as `pageN.wav`, hand
-  over, and wait — they produce the SRT into `I:\My Drive\audiovideo\caption\` and reply. Skip
-  `plan_story.py`/`plan.py`/shots entirely for that flow. `speakers.json` may set `"language"` (e.g. `"vi"`) for
-  Whisper word timestamps.
+- **Story pipeline (long scripts) — user-captions flow.** `voice_story.py` voices the pages, then the
+  pipeline STOPS for the person to caption: **clean `I:\My Drive\audiovideo\audio\` first** (delete stale
+  `pageN.wav`/old takes so only the current run's files remain), copy each `studio/public/<slug>/voice_pN.wav`
+  there as `pageN.wav`, hand over, and wait — they produce the SRT into `I:\My Drive\audiovideo\caption\`
+  and reply. `speakers.json` may set `"language"` (e.g. `"vi"`) for Whisper word timestamps. This is the ONLY
+  long-story flow — `plan_story.py`/`plan.py` are legacy, do not run them for stories.
+  **After the SRT arrives:** `python scripts/plan_srt.py <slug> --srt-dir "I:/My Drive/audiovideo/caption"`
+  (run from the project root) parses `pageN.srt` + the real wav durations and writes `plan.json`,
+  `timeline.json` and `episode.json` — shots are `P{n}S{k}` grouped at SRT cue boundaries (~3 s target),
+  **follow the user's timings as-is, do not "correct" them**.
+  Then build the shots exactly like the long-story flow: scenes are the unit of parallel work — each agent
+  implements `shots/p{n}c{m}.tsx` exporting `{mod}Shots: ShotMap`; `shots.tsx` merges them all. See
+  `episodes/thermos/` and `episodes/crush/` for the pattern; the thermos run's traps are in
+  `references/traps.md` → "Captioned-story run".
 - **Design before code, per scene.** Before writing a scene's shots, write its design note (in the scene file's
   header comment or the brief): the set's object inventory, the depth layers (foreground/midground/background),
   where each character blocks, and the keyframe budget — every shot gets ≥3 independently moving elements
@@ -159,7 +160,8 @@ node <skill>/scripts/stills.mjs <slug>
 python <skill>/scripts/board.py <slug>
 ```
 
-`out/<slug>/storyboard.jpg`: one captioned still per shot.
+`out/<slug>/storyboard.jpg`: one captioned still per shot. For multi-page stories (`P{n}S{k}` shot ids) `board.py`
+also writes one sheet per page — `out/<slug>/storyboard_p{n}.jpg` — review those; the combined sheet is huge.
 
 ### 5. Self-check the stills
 

@@ -1,11 +1,13 @@
-"""Step 4: the storyboard sheet. Lays the board stills out as one captioned contact sheet: shot number and size, start
-time, the words over it, and the note. This is what gets reviewed (by you, then by the person) before any animation.
+"""Step 4: the storyboard sheet. Lays the board stills out as captioned contact sheets: shot number and size,
+start time, the words over it, and the note. This is what gets reviewed (by you, then by the person) before any
+animation.
 
 python <skill>/scripts/board.py <slug> [--cols 3]
 Reads  out/<slug>/board/<shot>.png (from stills.mjs) and src/episodes/<slug>/timeline.json
-Writes out/<slug>/storyboard.jpg
+Writes out/<slug>/storyboard.jpg — and, for multi-page stories (shot ids P{n}S{k}), one sheet per page:
+out/<slug>/storyboard_p{n}.jpg. Review per-page sheets for long episodes; the combined sheet is the hand-over.
 """
-import json, pathlib, sys
+import json, pathlib, re, sys
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -32,15 +34,10 @@ def font(size, bold=True):
 
 head, body, note = font(34), font(28), font(23, False)
 W, H, CAP, PAD = 960, 540, 160, 24
-n = len(tl['shots'])
-rows = (n + cols - 1) // cols
-sheet = Image.new('RGB', (cols * W + (cols + 1) * PAD, rows * (H + CAP + PAD) + PAD + 90), (20, 17, 26))
-d = ImageDraw.Draw(sheet)
 title = ' '.join(ep['title']) if isinstance(ep.get('title'), list) else ep.get('topic', slug)
-d.text((PAD, 26), f'{title}  ·  storyboard, one key frame per shot  ·  {tl["total"] / tl["fps"]:.1f} s', font=head, fill=(246, 239, 227))
 
 
-def fit(text, f, width):
+def fit(d, text, f, width):
     """Wrap text into at most two lines that fit the caption."""
     words, lines, cur = text.split(), [], ''
     for w in words:
@@ -57,26 +54,45 @@ def fit(text, f, width):
     return lines
 
 
-for i, s in enumerate(tl['shots']):
-    x = PAD + (i % cols) * (W + PAD)
-    y = 90 + PAD + (i // cols) * (H + CAP + PAD)
-    p = src / f'{s["id"]}.png'
-    if p.exists():
-        sheet.paste(Image.open(p).convert('RGB').resize((W, H)), (x, y))
-    else:
-        d.rectangle([x, y, x + W, y + H], fill=(60, 30, 40))
-        d.text((x + 20, y + 20), f'missing {p.name}', font=body, fill=(255, 120, 120))
-    d.rectangle([x, y + H, x + W, y + H + CAP], fill=(32, 27, 40))
-    d.text((x + 18, y + H + 12), f'{i + 1}  {s["id"]}  {s["size"].upper()}', font=head, fill=(255, 177, 90))
-    at = f'{s["first"] / tl["fps"]:.1f} s'
-    d.text((x + W - 18 - d.textlength(at, font=note), y + H + 20), at, font=note, fill=(170, 160, 185))
-    line = f'"{s["line"]}"' if s.get('line') else '(no words)'
-    yy = y + H + 58
-    for ln in fit(line, body, W - 36):
-        d.text((x + 18, yy), ln, font=body, fill=(246, 239, 227))
-        yy += 34
-    if s.get('note'):
-        d.text((x + 18, yy + 2), fit(s['note'], note, W - 36)[0], font=note, fill=(170, 160, 185))
-out = out_dir(slug) / 'storyboard.jpg'
-sheet.save(out, quality=88)
-print(out, sheet.size)
+def build(shots, path, label=''):
+    n = len(shots)
+    rows = (n + cols - 1) // cols
+    sheet = Image.new('RGB', (cols * W + (cols + 1) * PAD, rows * (H + CAP + PAD) + PAD + 90), (20, 17, 26))
+    d = ImageDraw.Draw(sheet)
+    d.text((PAD, 26), f'{title}{label}  ·  storyboard, one key frame per shot  ·  {tl["total"] / tl["fps"]:.1f} s', font=head, fill=(246, 239, 227))
+    for i, s in enumerate(shots):
+        x = PAD + (i % cols) * (W + PAD)
+        y = 90 + PAD + (i // cols) * (H + CAP + PAD)
+        p = src / f'{s["id"]}.png'
+        if p.exists():
+            sheet.paste(Image.open(p).convert('RGB').resize((W, H)), (x, y))
+        else:
+            d.rectangle([x, y, x + W, y + H], fill=(60, 30, 40))
+            d.text((x + 20, y + 20), f'missing {p.name}', font=body, fill=(255, 120, 120))
+        d.rectangle([x, y + H, x + W, y + H + CAP], fill=(32, 27, 40))
+        d.text((x + 18, y + H + 12), f'{i + 1}  {s["id"]}  {s["size"].upper()}', font=head, fill=(255, 177, 90))
+        at = f'{s["first"] / tl["fps"]:.1f} s'
+        d.text((x + W - 18 - d.textlength(at, font=note), y + H + 20), at, font=note, fill=(170, 160, 185))
+        line = f'"{s["line"]}"' if s.get('line') else '(no words)'
+        yy = y + H + 58
+        for ln in fit(d, line, body, W - 36):
+            d.text((x + 18, yy), ln, font=body, fill=(246, 239, 227))
+            yy += 34
+        if s.get('note'):
+            d.text((x + 18, yy + 2), fit(d, s['note'], note, W - 36)[0], font=note, fill=(170, 160, 185))
+    sheet.save(path, quality=88)
+    print(path, sheet.size)
+
+
+# Multi-page stories name shots P{n}S{k}: one sheet per page plus the combined one.
+pages = {}
+for s in tl['shots']:
+    m = re.match(r'P(\d+)S\d+$', s['id'])
+    if m:
+        pages.setdefault(int(m.group(1)), []).append(s)
+
+if pages:
+    for n, shots in sorted(pages.items()):
+        build(shots, out_dir(slug) / f'storyboard_p{n}.jpg', f' — page {n}')
+
+build(tl['shots'], out_dir(slug) / 'storyboard.jpg')
