@@ -1,6 +1,6 @@
 ---
 name: what-if-animation
-description: Make a "What If" animated episode from one topic line ("What if you could rewind 10 seconds?"), in the dusk-lit stick-figure style of the What If channels that broke out on YouTube in October 2026. Writes the script on the seven-beat What If formula, voices it with Gemini TTS (two speakers, one request, per-line emotion), lays out a shot list at the genre's pace, renders a storyboard of stills and self-checks it before animating, animates every frame in code (Remotion and SVG, with an original cast on one rig, rooms in perspective and light from lamps and windows), generates and syncs the sound (ElevenLabs SFX), and masters a finished 15-25 s episode to -14 LUFS. Use when someone asks for a What If episode, animation or cartoon, "make a what if video about X", a stick-figure explainer in this style, or to run the free What If skill.
+description: Make a "What If" animated episode from one topic line ("What if you could rewind 10 seconds?"), in the dusk-lit stick-figure style of the What If channels that broke out on YouTube in October 2026. Writes the script on the seven-beat What If formula, voices it with Gemini TTS (two speakers, one request, per-line emotion), lays out a shot list at the genre's pace, animates every frame in code (Remotion and SVG, with an original cast on one rig, rooms in perspective and light from lamps and windows), generates and syncs the sound (ElevenLabs SFX), and masters a finished 15-25 s episode to -14 LUFS. Use when someone asks for a What If episode, animation or cartoon, "make a what if video about X", a stick-figure explainer in this style, or to run the free What If skill.
 ---
 
 # What If animation
@@ -15,13 +15,13 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
 | File | What's in it |
 |---|---|
 | `references/formula.md` | The seven-beat What If formula, the 15-25 s shape, script rules, choosing a topic |
-| `references/look.md` | The measured look, pace, shot vocabulary, and the storyboard and motion checklists |
+| `references/look.md` | The measured look, pace and shot vocabulary |
 | `references/kit.md` | The building blocks: engine, cast, sets, room kit, light, UI, looks, and how to add each |
 | `references/sound.md` | Writing sound events, prompts, levels, costs |
 | `references/voice.md` | The Gemini TTS voice: two speakers, per-line emotion, one request, Whisper timestamps |
 | `references/traps.md` | Everything that cost time on the two example episodes |
 | `studio/` | The Remotion project: copy it once, then every episode lives in it |
-| `scripts/` | voice, plan, stills, board, sfx, mixcheck, motiongrid, master (Python 3.9+ and Node) |
+| `scripts/` | voice, plan, sfx, mixcheck, master (Python 3.9+ and Node) |
 
 ## Rules
 
@@ -38,12 +38,11 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
   episode — no credits); ElevenLabs credits for sound clips are logged to `out/<slug>/costs.json` and totalled
   in `report.json`, read fresh from the account at hand-over time (the counter can lag; re-read before reporting).
   Say the numbers when you hand the episode over.
-- **No mandatory storyboard.** Stills are a spot-check tool for suspicious shots (`stills.mjs <slug> <shot ids>`),
-  not a gate — long episodes skip the full board pass and go straight to the CI render; review happens on the
-  rendered video.
+- **No image passes.** There is no storyboard, no stills and no motion grids — the pre-push checks are
+  `npx tsc --noEmit` and `scripts/camaudit.py <slug>`; everything visual is reviewed on the CI-rendered video.
 - **Depth order is explicit.** Any set with several object or character layers declares its draw order
   back-to-front (background → midground → foreground → near-camera). Characters and props slot into that order by
-  depth, so a far object can never cover something nearer — verify on the board stills, not by eye at render time.
+  depth, so a far object can never cover something nearer — verify on the rendered video, not by eye at render time.
 - **New sets are shared.** A background/room built for one episode is saved into the shared `room` folder
   (`src/engine/sets/`, mirrored to the skill's copy) so later episodes reuse or improve it — never left inline in a
   scene file.
@@ -71,9 +70,7 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
   only toward the thing the shot is focusing on — never a generic slow push or drift on every shot; a static or
   barely-moving camera is fine when nothing needs emphasis. Sets are shared kit pieces in `shots/common.tsx`; extend
   them rather than inventing one-off backgrounds. See `episodes/crush/shots/common.tsx` (`Hallway`,
-  `Question5Board`, `HallForeground`) for the pattern. **Spot-check, don't gate:** if a scene looks risky, render
-  just its key stills (`node scripts/stills.mjs <slug> <shot ids>`) and eyeball them — but the full-board pass is
-  optional and skipped for long episodes.
+  `Question5Board`, `HallForeground`) for the pattern.
 - **Model and reasoning.** Plumbing (pipeline scripts, type fixes) is fine on fast models; the design passes —
   set dressing, layout, motion feel — deserve the strongest available model at high reasoning. If a video
   looks stiff or ugly, the fix is usually a design pass, not more code.
@@ -166,16 +163,8 @@ npx tsc --noEmit
 ### 5. Animate
 
 Bring each shot to life from its key pose: `poseAt` keys with anticipation, holds and overshoot, `faceAt` for
-expressions, camera moves with `kf`, the power's look, the `fx`. Then render a draft and check the motion:
-
-```bash
-python <skill>/scripts/master.py <slug>
-python <skill>/scripts/motiongrid.py <slug> S2 S5
-node <skill>/scripts/stills.mjs <slug> --frames 120 240
-```
-
-Read the grids like a flipbook against the motion checklist in `references/look.md`; fix and re-render until it
-reads.
+expressions, camera moves with `kf`, the power's look, the `fx`. Then render a draft and check the motion on the
+video (`master.py <slug>` for a local render, or the CI artifact for long episodes).
 
 ### 6. Sound
 
@@ -271,5 +260,5 @@ would cut the tail. Result lands around -15 to -16 LUFS — close enough; only r
 | `src/episodes/<slug>/shots.tsx`, `index.tsx` | The drawing: one component per shot, the power's look |
 | `src/episodes/<slug>/words.json`, `timeline.json` | Written by voice.py and plan.py (sfx.py adds the volumes) |
 | `public/<slug>/` | voice.wav, sfx.wav, music.wav |
-| `out/<slug>/` | board stills, storyboard.jpg, shotlist.md, motion grids, renders, costs.json, report.json |
+| `out/<slug>/` | renders, costs.json, report.json |
 | `library/sfx/` | Every generated sound clip, shared by all episodes |

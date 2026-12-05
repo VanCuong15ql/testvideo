@@ -75,19 +75,16 @@ text must measure it: wrap with `wrapWords(text, maxW, fs)` and size the border 
 `src/engine/ui.tsx`, ~0.62em per glyph — err wide) plus padding, the way `Say` and `Tag` already do. A fixed-size
 border around hand-typed strings WILL overflow the moment the wording changes (the rules P1S12 "SỐNG SÓT QUA HỌC
 KỲ" bug). Decorative shapes around the box (cloud bumps, sign posts) derive their positions from the measured
-size, not the other way round. Self-check: zoom every still that has text in a border and confirm the ink never
-crosses the stroke.
+size, not the other way round. Self-check on the rendered video: confirm the ink never crosses the stroke.
 
-## The still self-check (spot-check only — no mandatory board pass)
+## The review checklist (run on the CI-rendered video)
 
-For long episodes the full-board pass is skipped: stills are rendered only for shots that look risky, and review
-happens on the CI-rendered video. When you do check stills, look at `storyboard.jpg` (or the single PNGs in
-`out/<slug>/board/` at full size) and run this checklist on what you see. Fix anything that fails, re-render those
-shots, look again.
+There are no stills or storyboards — review happens on the rendered video, shot by shot. Run this checklist on
+what you see and fix anything that fails, then re-render.
 
 1. **One read in a second.** At phone size the subject and the action are clear. If it needs the voice to make
    sense, reframe it.
-2. **Sizes change.** No two neighbours share a size and angle; the board has wides, inserts, mediums, close-ups and
+2. **Sizes change.** No two neighbours share a size and angle; the video has wides, inserts, mediums, close-ups and
    at least one high or low angle.
 3. **Light from a source.** Every shot has a visible practical or sunlight, and the subject sits in or against a
    pool of it. Mid-tones are dark; nothing is evenly lit.
@@ -153,7 +150,7 @@ Rules:
 
 ## The motion check (step 6)
 
-Pull frame grids of every action shot with `motiongrid.py` and read them like a flipbook.
+Review the rendered video like a flipbook.
 
 - Anticipation before a big move (a crouch before a step, a wind-up before a grab), a hold of 2 frames on the beat
   where the character realises, overshoot and settle on landings and catches.

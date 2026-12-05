@@ -6,16 +6,16 @@ command cheat-sheet; `references/` holds the per-step detail.
 
 ## Layout
 
-- `SKILL.md` — the pipeline (script → voice → shot list → shots → animate → sound → master; stills are a
-  spot-check tool, not a gate) and the GitHub Actions render flow. Follow it in order.
+- `SKILL.md` — the pipeline (script → voice → shot list → shots → animate → sound → master; no image
+  passes — typecheck + camaudit, review on the CI video) and the GitHub Actions render flow. Follow it in order.
 - `references/` — formula.md, look.md, kit.md, sound.md, voice.md, traps.md (read the one each step names).
 - `scripts/` — pipeline scripts (Python 3.9+, numpy+Pillow, Whisper for word times): `voice.py`, `voice_story.py`
-  (multi-page stories), `plan_srt.py` (user-SRT planner — the story pipeline), `plan_story.py`+`plan.py` (legacy), `stills.mjs`, `board.py`, `sfx.py`, `mixcheck.py`,
+  (multi-page stories), `plan_srt.py` (user-SRT planner — the story pipeline), `plan_story.py`+`plan.py` (legacy), `sfx.py`, `mixcheck.py`,
   `camaudit.py`+`bordercheck.py` (camera/black-margin checks), `ci_fetch.py` (artifact download),
-  `motiongrid.py`, `master.py`, `wi.py` (shared helpers). Run studio-dependent scripts **from `studio/`**.
+  `master.py`, `wi.py` (shared helpers). Run studio-dependent scripts **from `studio/`**.
 - `studio/` — the Remotion project (Node 18+): `src/engine/` (rig, kit, sets, ui), `src/episodes/<slug>/`
   (episode.json, shots.tsx, index.tsx, shots/*.tsx, timeline.json, words.json), `public/<slug>/` (generated
-  audio, gitignored), `out/<slug>/` (stills, storyboard.jpg, renders, report.json), `library/sfx/` (SFX cache,
+  audio, gitignored), `out/<slug>/` (renders, costs.json, report.json), `library/sfx/` (SFX cache,
   committed).
 - `script/<slug>/` — pageN.txt scripts + speakers.json (long-story format; `script.txt` at root is source text).
 - `.github/workflows/render-what-if.yml` — CI render, video-only.
@@ -25,9 +25,7 @@ command cheat-sheet; `references/` holds the per-step detail.
 ```bash
 cd studio
 npx tsc --noEmit                                  # typecheck (always run after editing shots)
-node ../scripts/stills.mjs <slug> <shot ids>     # spot-check stills -> out/<slug>/board/ (optional)
-node ../scripts/stills.mjs <slug> --frames 700 745 # arbitrary frames of the main comp -> out/<slug>/frames/
-python ../scripts/camaudit.py rules              # audit camT bounds vs set coverage (run before push)
+python ../scripts/camaudit.py <slug>             # audit camT bounds vs set coverage (run before push)
 python ../scripts/sfx.py <slug> --dry             # list clips, show what's cached (no API spend)
 python ../scripts/master.py <slug>                # local render + loudnorm to -14 LUFS
 python ../scripts/master.py <slug> --skip-render  # loudnorm/copy an already-rendered <slug>-raw.mp4
@@ -54,9 +52,8 @@ python ../scripts/ci_fetch.py <slug>              # download latest CI video art
   Once the SRT arrives, plan with `python scripts/plan_srt.py <slug> --srt-dir "I:/My Drive/audiovideo/caption"`
   (writes plan.json/timeline.json/episode.json from cue timings — do not correct user timings); thermos-run
   traps are in `references/traps.md` → "Captioned-story run".
-  **No full-board pass:** stills are spot-checks for risky shots only — long episodes go straight to the CI
-  render and get reviewed on the video. `board.py` still writes `storyboard_p{n}.jpg` per page + combined
-  `storyboard.jpg` if you do build one. Before pushing, run `scripts/camaudit.py <slug>` — camera frames that
+  **No image passes at all:** no storyboard, no stills, no motion grids — long episodes go straight to the CI
+  render and get reviewed on the video. Before pushing, run `scripts/camaudit.py <slug>` — camera frames that
   exceed set bounds render as black margins (see `references/traps.md` → rules review round 1).
 - Speech bubbles for quoted dialogue: comic style, timed to word spans, tail on the speaker — pattern in
   `references/look.md` → On-screen text. Any border/box/cloud around text must auto-fit it via `wrapWords` +

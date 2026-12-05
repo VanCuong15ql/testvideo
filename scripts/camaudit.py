@@ -4,7 +4,8 @@
 # Run from studio/:  python ../scripts/camaudit.py
 import re, sys, os, json
 
-SHOTS_DIR = os.path.join(os.path.dirname(__file__), '..', 'studio', 'src', 'episodes', 'rules', 'shots')
+SLUG = sys.argv[1] if len(sys.argv) > 1 else 'rules'
+SHOTS_DIR = os.path.join(os.path.dirname(__file__), '..', 'studio', 'src', 'episodes', SLUG, 'shots')
 
 # set name -> (minX, minY, maxX, maxY) world coverage
 SETS = {
@@ -13,8 +14,12 @@ SETS = {
     'Yard': (-400, -400, 2400, 1500), 'Gate': (-400, -400, 2400, 1500),
     'Infirmary': (-400, -400, 2400, 1500), 'Canteen': (-400, -400, 2400, 1500),
     'Hallway': (-400, -400, 2400, 1500), 'Stairwell': (-400, -400, 2400, 1500),
+    # stepback custom sets: all paint the full overscan rect
+    'Hall': (-400, -400, 2400, 1500), 'Gym': (-400, -400, 2400, 1500),
+    'Street': (-400, -400, 2400, 1500), 'Bleachers': (-400, -400, 2400, 1500),
+    'Cls2': (-1020, -618, 2820, 1270), 'Classroom2': (-1020, -618, 2820, 1270),
 }
-SET_RE = re.compile(r'<(Cls|Classroom|Yard|Gate|Infirmary|Canteen|Hallway|Stairwell)\b')
+SET_RE = re.compile(r'<(Cls2|Classroom2|Cls|Classroom|Yard|Gate|Infirmary|Canteen|Hallway|Stairwell|Hall|Gym|Street|Bleachers)\b')
 
 def parse_kf(arg):
     """arg like kf(t, [[0, 1.2], [len, 1.3]]) -> list of keyframe values (2nd of each pair)."""

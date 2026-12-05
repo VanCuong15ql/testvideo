@@ -100,7 +100,7 @@ idle motion carries across cuts.
 **Depth order.** A set with several layers must draw strictly back-to-front: background furniture and walls →
 midground props → characters sorted by depth → foreground occluders (near-camera shapes, `Foreground`, window
 frames). Nothing drawn earlier may overlap something nearer; if a far object would cover a character or a close
-prop, it belongs to a later layer or the character moves. Check the board stills for accidental overlaps.
+prop, it belongs to a later layer or the character moves. Check for accidental overlaps on the rendered video.
 
 **Where new sets live.** A new room or background is a shared kit piece: write it under `src/engine/sets/` (the
 `room` folder) with its coordinates and props documented in the table below, commit it, and reuse it in later

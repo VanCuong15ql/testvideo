@@ -78,9 +78,9 @@ shot or a character.
 
 ## Pipeline
 
-- **Stills are a spot-check, not a gate.** A still renders in about two seconds, but a 149-shot board pass costs
-  tens of minutes — for long episodes skip it, run `camaudit.py` + `tsc`, and push to CI. Review happens on the
-  rendered video; render one or two suspect stills only when a shot looks risky.
+- **No image passes.** `stills.mjs`, `board.py` and `motiongrid.py` were removed — stills cost render time and
+  couldn't be reviewed anyway. The pre-push checks are `tsc --noEmit` + `camaudit.py <slug>`; everything visual
+  is reviewed on the CI-rendered video.
 - **Never cut to an empty frame.** Whatever a shot builds, something is already on at its first frame (start a pop at
   `t + 3`, not `t - 1`).
 - **plan.py lists only audio that exists:** a missing `staticFile` fails the render.
@@ -106,8 +106,8 @@ shot or a character.
 
 ## Captioned-story run (thermos, ~300 s, 83 shots)
 
-Everything the first long captioned episode taught. Most of these only show up at video-review time, not on
-stills — check them deliberately.
+Everything the first long captioned episode taught. Most of these only show up at video-review time, not in
+code review — check them deliberately.
 
 - **Never wrap `Hero` in a transform `<g>`.** `pose.x/y/scale` already IS the world transform; a
   `<g transform="translate(X Y) scale(S)">` around it draws the character at ~2x position and ~2x size —
@@ -125,7 +125,7 @@ stills — check them deliberately.
   (y = tabletop - half prop height), then confirm the camera's bottom edge actually frames it.
 - **Speech bubbles: measure wider than you think.** Vietnamese glyphs are wide; `cw = fs * 0.52` let text spill
   out of the rounded rect. Use `fs * 0.62` per char and ~`fs * 1.5` horizontal padding in `Say` — and check a
-  long line on the board still, not just short ones.
+  long line on the video, not just short ones.
 - **Chat/log UI across shots:** each shot's `t` restarts at 0, so a `spring(t - m.at)` replays every old message.
   `ChatScreen` takes `live={n}` = how many trailing messages animate this shot; everything before renders
   instantly. Same rule for any accumulating UI (inventory, score, subtitles).
@@ -138,8 +138,8 @@ stills — check them deliberately.
 - **SFX level:** ~25 event gains summed loud enough to fight the voice even after mixcheck's 3 dB flags were
   accepted. For long episodes start lower (`sfx_lu` ≈ -7, event gains ≈ 0.6x) — you can always raise, never
   un-clip a delivered mix.
-- **Review flow:** user watches the final video and lists fixes → fix → spot-check stills only if needed →
-  push to CI → mux audio → user reviews the new video. The CI render is cheap; the review loop is the gate.
+- **Review flow:** user watches the final video and lists fixes → fix → push to CI → mux audio → user reviews
+  the new video. The CI render is cheap; the review loop is the gate.
 
 ## Rig & set changes from the thermos review round 2
 
