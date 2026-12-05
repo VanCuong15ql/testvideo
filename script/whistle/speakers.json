@@ -1,0 +1,49 @@
+{
+ "language": "vi",
+ "voices": {"male": "Narrator/Charon", "female": "Emma/Leda"},
+ "female": ["lan", "phuong"],
+ "note": "khoa=nam chính (bạn), huy=bạn thân, lan=lớp trưởng, phuong=bạn nữ hé lộ sự thật, hoang=đội trưởng văn nghệ, member=thành viên đội nhảy, loa=loa trường. Chỉ lan+phuong dùng giọng nữ; còn lại giọng nam. styles keys = index quote toàn cục (0-25).",
+ "quotes": [
+  "khoa","khoa","loa","huy","khoa","loa","huy",
+  "lan","khoa","huy","khoa","hoang",
+  "member","khoa","hoang","lan","huy","khoa",
+  "phuong","lan","huy","khoa","hoang","huy","khoa","loa"
+ ],
+ "base_styles": {
+  "khoa": "casual, friendly, natural",
+  "huy": "casual, teasing, a bit sarcastic",
+  "lan": "bright, warm, confident",
+  "phuong": "gentle, warm, sincere",
+  "hoang": "gruff, blunt",
+  "member": "weak, whiny",
+  "loa": "flat, robotic public-address announcer"
+ },
+ "styles": {
+  "0": "smug, show-off, loud",
+  "1": "cocky, confident, show-off",
+  "2": "blaring PA announcement, echoing",
+  "3": "teasing, mocking, hushed crowd around",
+  "4": "nervous, defensive, sweating",
+  "5": "blaring PA announcement, grim verdict",
+  "6": "teasing, speculative, hushed",
+  "7": "bright, warm, inviting, pleased",
+  "8": "cocky, triumphant, overconfident",
+  "9": "sarcastic, doubtful",
+  "10": "flustered, defensive, rapid-fire",
+  "11": "gruff, blunt, intimidating",
+  "12": "weak, whiny, uncomfortable",
+  "13": "reckless, scheming, too pleased with himself",
+  "14": "sheepish, cautious, backpedaling",
+  "15": "urgent, stressed, serious",
+  "16": "sarcastic, doubtful, hushed",
+  "17": "quiet, heavy, sincere confession",
+  "18": "gentle, warm, sincere reveal",
+  "19": "calm, knowing, gentle",
+  "20": "stressed, urgent",
+  "21": "resolute, honest, heavy",
+  "22": "approving, teasing, light",
+  "23": "warm, honest, relieved",
+  "24": "light, honest, cheerful",
+  "25": "flat robotic PA announcer, approving twist"
+ }
+}

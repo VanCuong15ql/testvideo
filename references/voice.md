@@ -1,74 +1,56 @@
-# Voice — Gemini TTS
+# Voice — Gemini TTS (story pipeline)
 
-The voice is **Gemini TTS** (`gemini-2.5-flash-preview-tts` by default), not ElevenLabs. One API request per
-episode produces the whole soundtrack's dialogue: two speakers (male and female) interleaved, each turn with
-its own emotion. ElevenLabs is kept for **sound effects only** (`references/sound.md`).
+The voice is **Gemini TTS** (`gemini-3.8-flash-tts` in `voice_story.py`), not ElevenLabs. **One API request per
+page** produces that page's whole audio: two speakers (male narrator `Charon` and female `Leda` by default)
+interleaved, each turn with its own delivery style. ElevenLabs is kept for **sound effects only**
+(`references/sound.md`).
 
-## The script becomes dialogue
+## The script pages and speakers.json
 
-`episode.json`'s `script` entries gain two fields:
-
-```json
-"script": [
-  {"beat": "1 cold open", "who": "pip", "style": "cheerful, quick", "text": "Copy a cookie. Paste."},
-  {"beat": "1 cold open", "who": "mo",  "style": "amazed, a little worried", "text": "Free cookies, forever?"}
-]
-```
-
-- `who` maps to a speaker name in `episode.json`'s `voice` block; `style` is the turn's delivery (emotion,
-  pace, tone). Omit `style` for a neutral read.
-- The cast is Pip and Mo on the rig: `who` names map to the `speakers` voices, so keep the same `who` across
-  episodes for the same character. Assign `who` so the voices alternate like a real conversation — the genre's
-  pace comes from quick exchanges, not one narrator.
-- `text` is a **verbatim transcript**: the model reads exactly what's there. Never put stage directions in it —
-  emotion goes in `style`, momentary sounds (a gasp, a short pause, a laugh) go inline as `<gasp>`,
-  `<short pause>` etc.
-
-`episode.json` "voice" (all optional):
+The person supplies the story; you split it into `script/<slug>/pageN.txt` and write
+`script/<slug>/speakers.json`:
 
 ```json
-"voice": {
-  "model": "gemini-2.5-flash-preview-tts",
-  "speakers": { "pip": "Puck", "mo": "Kore" }
+{
+ "quotes": ["you", "emma", "other", ...],   // one tag per "..." quoted line, in order across ALL pages
+ "female": ["emma"],                          // tags spoken by the female voice (default: ["emma"])
+ "styles": {"0": "teasing, playful", ...},    // optional per-quote-index delivery overrides
+ "base_styles": {"you": "casual, friendly"},  // optional per-tag default styles
+ "narration": "warm, clear, engaging storyteller"  // optional narrator style
 }
 ```
 
-`speakers` maps each `who` to a Gemini prebuilt voice name (exactly two speakers per request — male and
-female). Pick contrasting voices; audition a few on the cast sheet's acting row before committing.
+- `"..."` quoted spans become dialogue turns; the narration around them becomes Narrator turns.
+- Only tags in `female` get the second voice — `you`/`other` are **delivery styles on the narrator voice**,
+  not separate speakers. So the voice can't tell you which words are spoken lines; quote tags only steer the
+  style.
+- `styles` keys are the **global quote index** (0-based across all pages), not per page.
+- Count the quotes: the run fails if the number of `"..."` spans doesn't match `quotes`.
+- `text` is a verbatim transcript — never put stage directions in the script; emotion goes in `style` /
+  `speakers.json`, momentary sounds inline as `<gasp>`, `<short pause>` etc.
 
-## One request per episode
+## One request per page
 
-`voice.py` builds **one** `generateContent` call: `contents` is a single user turn whose `parts` are the
-script's lines in order, each `part.text` = the line and `part.speech_metadata` = `{"speaker": <voice name>,
-"style": <style>}`. `generation_config.speech_config.multi_speaker_voice_config` lists the two
-`speaker_voice_configs`. The response's inline audio data **is the whole episode's voice track** — one WAV,
-no stitching.
+`voice_story.py` builds one `generateContent` call per page: `contents` is a single user turn whose `parts`
+are the page's lines in order, each with `speechMetadata` = `{"speaker": <Charon|Leda>, "style": <style>}`.
+`multiSpeakerVoiceConfig` lists both voices. The response's inline audio **is the page's track** — one WAV,
+no stitching. Pages are voiced independently, then concatenated into `voice.wav`.
 
-- **Free tier is ~15 requests/day** (3 RPM). Budget it: one take per episode. Get the script, the speaker
-  mapping and the styles right *before* calling; retuning `gaps` afterwards reuses the cached take for free.
-- **Key fallback:** `GEMINI_API_KEY`, then `GEMINI_API_KEY_2`, then `GEMINI_API_KEY_3`, from the environment
-  or `.env` above the studio. On 429/403 move to the next key automatically. Never print or hardcode a key.
-- The take is cached by a hash of (lines, speakers, model, styles): re-running `voice.py` with unchanged
-  input never calls the API again.
+- **Free tier is ~15 requests/day.** Budget it: one take per page. Get the pages and `speakers.json` right
+  *before* running; a page whose wav exists with a matching signature is skipped for free.
+- **Key fallback:** `GEMINI_API_KEY`, then `_2`, then `_3`, from the environment or `.env` above the studio.
+  On failure move to the next key automatically. Never print or hardcode a key.
+- Review `studio/out/<slug>/turns_pN.json` — the exact turns sent to the API — before spending quota.
 
-## Timestamps come from Whisper
+## No word timestamps — the person captions
 
-Gemini TTS returns audio only — no word alignment. `voice.py` transcribes `voice_raw.wav` with **Whisper**
-(word timestamps on) to produce `words.json` for `plan.py` and the `edit` cues. Whisper's word times are
-good enough for shot cues; if a cue lands off, nudge the cue word rather than the audio.
-
-Then the same post-pass as before: `gaps` in `episode.json` tighten pauses to the genre's pace, writing
-`public/<slug>/voice.wav` and the final `words.json`. Check the length stays 15-25 s.
-
-**Dialogue vs narration.** In the long-story format (`voice_story.py`), `turns_pN.json` marks *every* turn
-`"Narrator"` — the `you`/`other` tags in `speakers.json` only pick the delivery `style`, not a different voice
-(only `emma` gets the second voice). So the voice can't tell you which words are spoken lines. To time dialogue
-(for speech bubbles or lip-sync-ish acting), re-parse the quoted spans out of `script/<slug>/pageN.txt` and align
-them sequentially against `words.json` — narration words sit between them, so match each quote's full word
-sequence and skip forward. Watch for Whisper merging stutters ("I... I" can come back as one "I"); fix those few
-by hand from the word list.
+Gemini TTS returns audio only, and **Whisper is no longer run**: there is no `words.json`. After voicing,
+copy each `studio/public/<slug>/voice_pN.wav` to `I:\My Drive\audiovideo\audio\pageN.wav` (clean that folder
+of stale takes first) and stop. The person writes `pageN.srt` into `I:\My Drive\audiovideo\caption\`; timing
+for every shot and sound cue comes from `scripts/plan_srt.py` + those SRT files. Cue sounds on shot ids,
+frames and seconds (`P1S3+2`, `f:46`, `s:1.5`) — never on individual words.
 
 ## Costs
 
-Gemini TTS on the free tier costs **no credits** — it spends daily quota instead. Report the quota used
-(1 request = 1 episode) and the ElevenLabs credits for sound effects; `out/<slug>/costs.json` logs both.
+Gemini TTS on the free tier costs **no credits** — it spends daily quota instead (~1 request per page).
+Report the quota used and the ElevenLabs credits for sound effects; `out/<slug>/costs.json` logs the latter.

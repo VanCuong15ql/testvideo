@@ -17,8 +17,8 @@ or any other tool.
   of a hand, then a reaction. No two neighbouring shots share a size and angle.
 - A shot is a **time slice, not a sentence**: group short lines into one shot, split a long speech across two.
   The story planner (`plan_srt.py`) already does this — shots grouped at the user's SRT cue boundaries, ~3 s target.
-- The opening runs about twice as fast as the rest. Cut on the word: `plan.py` lands each cut 2 frames before its
-  cue word.
+- The opening runs about twice as fast as the rest. Cuts land on SRT cue boundaries: `plan_srt.py` groups cues
+  into ~3 s shots, so the pace comes from the caption file, not from word-level timing.
 
 ## Light does most of the work
 
@@ -62,8 +62,11 @@ Almost none. The title card, and small UI readouts in the mono face (a timer, a 
 label). No "HA HA", no captions of the narration.
 
 Exception: when the script carries **quoted dialogue** the voice performs (the long-story format), comic speech
-bubbles are the genre's equivalent of lip-sync — the voice gives no visual cue for who is talking. Time each bubble
-to its word span in `words.json` (see `references/voice.md`), draw it in screen space as a sibling *after* the
+bubbles are the genre's equivalent of lip-sync — the voice gives no visual cue for who is talking. There is no
+`words.json` anymore: time each bubble to its **cue span** — `plan.json` lists every shot's cues with their
+global times, so a bubble for cue `k` in shot `P{n}S{m}` runs from `(cue.a - shot.a_f/FPS)` to
+`(cue.b - shot.a_f/FPS)` on the shot clock (see `references/voice.md`). Draw it in screen space as a sibling
+*after* the
 shot's `camT` group so it doesn't inherit the camera, and point the tail at the speaker's head. The `Say`
 component in `src/episodes/drawings/shots/common.tsx` is the working example: paper fill, ink stroke, spring pop,
 idle wobble, greedy word wrap, fade before the line ends. For a line that crosses a cut, show the bubble already

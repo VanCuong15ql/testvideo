@@ -1,20 +1,23 @@
 # AGENTS.md
 
-What If animation studio. One topic line → a finished animated episode (Remotion + SVG, Gemini TTS voice,
-ElevenLabs SFX). **Read `SKILL.md` first — it is the pipeline and the rules.** This file is the map and the
-command cheat-sheet; `references/` holds the per-step detail.
+What If animation studio. A user-supplied story script + user-made SRT captions → a finished animated episode
+(Remotion + SVG, Gemini TTS voice, ElevenLabs SFX). **Read `.devin/skills/what-if-animation/SKILL.md` first —
+it is the pipeline and the rules** (mirrored at `.opencode/skills/what-if-animation/SKILL.md`; there is no
+root `SKILL.md`). This file is the map and the command cheat-sheet; `references/` holds the per-step detail.
 
 ## Layout
 
-- `SKILL.md` — the pipeline (script → voice → shot list → shots → animate → sound → master; no image
-  passes — typecheck + camaudit, review on the CI video) and the GitHub Actions render flow. Follow it in order.
-- `references/` — formula.md, look.md, kit.md, sound.md, voice.md, traps.md (read the one each step names).
-- `scripts/` — pipeline scripts (Python 3.9+, numpy+Pillow, Whisper for word times): `voice.py`, `voice_story.py`
-  (multi-page stories), `plan_srt.py` (user-SRT planner — the story pipeline), `plan_story.py`+`plan.py` (legacy), `sfx.py`, `mixcheck.py`,
+- Skill — `.devin/skills/what-if-animation/SKILL.md` (pipeline: script pages → voice → user captions →
+  plan_srt → shots → sound → CI render; no image passes — typecheck + camaudit, review on the CI video) and
+  the GitHub Actions render flow. Follow it in order.
+- `references/` — look.md, kit.md, sound.md, voice.md, traps.md (read the one each step names).
+- `scripts/` — pipeline scripts (Python 3.9+, numpy+Pillow; **no Whisper** — timing comes from the user's
+  SRT): `voice_story.py` (multi-page stories), `plan_srt.py` (user-SRT planner — the only planner),
+  `voice.py`, `plan_story.py`+`plan.py` (legacy short-episode flow), `sfx.py`, `mixcheck.py`,
   `camaudit.py`+`bordercheck.py` (camera/black-margin checks), `ci_fetch.py` (artifact download),
   `master.py`, `wi.py` (shared helpers). Run studio-dependent scripts **from `studio/`**.
 - `studio/` — the Remotion project (Node 18+): `src/engine/` (rig, kit, sets, ui), `src/episodes/<slug>/`
-  (episode.json, shots.tsx, index.tsx, shots/*.tsx, timeline.json, words.json), `public/<slug>/` (generated
+  (episode.json, plan.json, shots.tsx, index.tsx, shots/*.tsx, timeline.json), `public/<slug>/` (generated
   audio, gitignored), `out/<slug>/` (renders, costs.json, report.json), `library/sfx/` (SFX cache,
   committed).
 - `script/<slug>/` — pageN.txt scripts + speakers.json (long-story format; `script.txt` at root is source text).
@@ -45,11 +48,11 @@ python ../scripts/ci_wait.py <slug>               # poll until the HEAD render f
   check the cast sheet (`npx remotion still src/index.ts Cast out/cast.png`) after look changes.
 - Long-story episodes split the script into `script/<slug>/pageN.txt`, voice per page with
   `voice_story.py`, then **stop for the user's own captions** — this is the only story flow
-  (`plan_story.py`+`plan.py` are legacy). **Clean `I:\My Drive\audiovideo\audio\` first** (remove stale
-  takes), copy each `studio/public/<slug>/voice_pN.wav` to `I:\My Drive\audiovideo\audio\pageN.wav` and hand
-  over. The user makes the SRT into `I:\My Drive\audiovideo\caption\` and replies; word
-  timestamps/`plan_story.py` are not needed for that flow. `voice_story.py` accepts `"language"` in
-  `speakers.json` for Whisper (e.g. `"vi"`).
+  (`plan_story.py`+`plan.py` are legacy). **Delete everything in `I:\My Drive\audiovideo\audio\` first** —
+  stale takes are removed outright, no backups; the folder must hold only this run's files. Then copy each
+  `studio/public/<slug>/voice_pN.wav` to `I:\My Drive\audiovideo\audio\pageN.wav` and hand
+  over. The user makes the SRT into `I:\My Drive\audiovideo\caption\` and replies; no word
+  timestamps are produced at all (`voice_story.py` does not run Whisper).
   Once the SRT arrives, plan with `python scripts/plan_srt.py <slug> --srt-dir "I:/My Drive/audiovideo/caption"`
   (writes plan.json/timeline.json/episode.json from cue timings — do not correct user timings); thermos-run
   traps are in `references/traps.md` → "Captioned-story run".
@@ -70,13 +73,14 @@ python ../scripts/ci_wait.py <slug>               # poll until the HEAD render f
   video-only/silent — no API spend. It resolves the slug from the push diff (falls back to the most recently
   touched episode), splits `timeline.json` into ~320-frame jobs (cap 20), renders chunks in parallel, joins
   them, and uploads `what-if-<slug>-video` + `what-if-<slug>` artifacts. Concurrency group cancels stale runs.
-- Must be committed for a render: `episode.json`, `shots.tsx`, `index.tsx`, `timeline.json`, `words.json` under
-  the episode dir. `public/` audio and `out/` are gitignored; `library/sfx/` IS committed (SFX cache).
+- Must be committed for a render: `episode.json`, `shots.tsx`, `index.tsx`, `timeline.json`, `plan.json` under
+  the episode dir (`words.json` is legacy — story episodes don't produce one). `public/` audio and `out/` are
+  gitignored; `library/sfx/` IS committed (SFX cache).
 - Artifact download needs a GitHub token even on public repos — `scripts/ci_fetch.py` handles token lookup
   (git credential), finds the latest successful run's `what-if-<slug>-video` artifact, and downloads it with
   aria2c 16-connection ranges (`winget install aria2.aria2`; falls back to curl). Finish audio locally afterwards —
-  the ffmpeg amix recipe is in SKILL.md → Rendering on GitHub Actions.
-- `scripts/`, `references/`, `SKILL.md` doc-only pushes still trigger a render of the latest episode; keep
+  the ffmpeg amix recipe is in the skill → Rendering on GitHub Actions.
+- `scripts/`, `references/`, `.devin/skills/` doc-only pushes still trigger a render of the latest episode; keep
   that in mind before pushing docs mid-render.
 
 ## Costs

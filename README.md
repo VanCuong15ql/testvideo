@@ -106,7 +106,7 @@ Tips for the free model:
 
 | Path | What |
 |---|---|
-| `SKILL.md` | The pipeline the AI follows |
+| `.devin/skills/what-if-animation/SKILL.md` | The pipeline the AI follows (mirrored in `.opencode/skills/`) |
 | `references/` | The formula, the measured look and checklists, the building-block catalogue, sound, traps |
 | `studio/` | The Remotion project: the engine (rig, sets, light, UI, the episode engine) and two example episodes |
 | `scripts/` | voice, plan, stills, board, sfx, mixcheck, motiongrid, master |

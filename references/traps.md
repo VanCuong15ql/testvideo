@@ -184,3 +184,18 @@ code review — check them deliberately.
   `s * pose.facing` — `facing: 1` is bit-identical, `-1` mirrors arm kinematics like the legs/shoes already did.
   `handWorld`/held props follow automatically since they read `joints()`. When authoring arm poses, think in
   the character's facing space (positive `a`/`b` = toward `facing`), same convention as legs.
+
+## Emotion-props run (~663 s, 191 shots, 6 pages)
+
+- **`camT` args must be literal numbers for camaudit.** Expressions like `L.x - 60`, `cam.cx`, `ex + 40`
+  make the audit report "nonliteral cam" and skip the shot entirely — black margins then ship unseen.
+  Either inline the numbers in the `camT(...)` call or accept the shot is unaudited; prefer inlining.
+- **Mass-generated scene files share one typo class.** Writing ~20 files in one pass produced 60+ copies of
+  `s: kf(t, [[...]]) };` with an extra `)` — one `sed`-style pass (`]])) };` → `]]) };`) fixed all of them.
+  When a syntax error repeats at the same column across many files, grep the pattern once and fix globally
+  before reading them one by one.
+- **Component helpers defined AFTER first use still work** (function-body evaluation), but `const` position
+  tables used in the same component must be declared before the pose that reads them — `COACH_P` used before
+  its `const` is a TDZ error tsc catches; keep position consts at file top.
+- **`walkPose(x, phase, ground, scale, extra, facing)`** — ground is a y-coordinate (feet baseline ~1000–1100
+  on these sets), not a pose field; passing `(t, x, y, s, 'right')` type-errors immediately.

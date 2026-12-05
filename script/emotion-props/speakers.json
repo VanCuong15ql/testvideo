@@ -1,0 +1,52 @@
+{
+ "voices": {"male": "Narrator/Charon", "female": "Emma/Leda"},
+ "note": "me -> nhan vat chinh 'I' (nam, 12t). sam -> Sam (anh, doi truong bong). emma -> Maya (ban cung ban). coach -> Coach Rivera. other -> Mr. Gable (lao cong).",
+ "quotes": [
+  "other",
+  "sam","me","me","sam","sam","me","me","sam","sam",
+  "me","me","emma","me","emma","emma",
+  "me","me","sam","sam","me","me",
+  "coach","coach","sam","me","me","sam","sam","me"
+ ],
+ "female": ["emma"],
+ "base_styles": {
+  "me": "twelve-year-old boy, earnest, a little nervous",
+  "sam": "teenage boy, guarded, trying to play it cool",
+  "emma": "twelve-year-old girl, casual, direct, a little cheeky",
+  "coach": "calm adult man, gentle but firm",
+  "other": "warm, easygoing older man, a bit teasing"
+ },
+ "narration": "warm, gentle, slightly mysterious storyteller",
+ "styles": {
+  "0": "warm, teasing, unbothered",
+  "1": "dismissive, casual",
+  "2": "curious, soft",
+  "3": "worried, gentle",
+  "4": "defensive, casual, minimizing",
+  "5": "defensive, casual, minimizing",
+  "6": "quiet, pressing, worried",
+  "7": "quiet, firm, worried",
+  "8": "vulnerable, low, ashamed",
+  "9": "vulnerable, low, ashamed",
+  "10": "urgent, blunt",
+  "11": "firm, worried",
+  "12": "direct, simple",
+  "13": "defensive, quiet",
+  "14": "wise, calm, matter-of-fact",
+  "15": "wise, calm, matter-of-fact",
+  "16": "urgent, loud, breaking through fear",
+  "17": "frantic, honest, scared",
+  "18": "angry, low, defensive",
+  "19": "angry, low, defensive",
+  "20": "steady, brave, voice shaking but firm",
+  "21": "steady, brave, voice shaking but firm",
+  "22": "gentle, measured",
+  "23": "relieved, matter-of-fact, kind",
+  "24": "sheepish, low",
+  "25": "resigned, honest",
+  "26": "gentle, understanding",
+  "27": "grudging, honest, a bit sheepish",
+  "28": "gruff, teasing, warm",
+  "29": "light, easy, warm"
+ }
+}

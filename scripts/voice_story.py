@@ -1,12 +1,15 @@
-"""Voice a multi-page story script with Gemini TTS (two speakers, per-line style), then Whisper word times.
+"""Voice a multi-page story script with Gemini TTS (two speakers, per-line style).
 
     python scripts/voice_story.py <slug> [page ...]
 
 Reads   script/<slug>/pageN.txt  (plain story text; "..." spans are dialogue)
         script/<slug>/speakers.json  {"quotes": ["emma"|"you"|"other", ...]} — one tag per quoted line, in order
 Writes  studio/public/<slug>/voice_pN.wav  (44.1 kHz mono) and voice.wav (all pages concatenated)
-        studio/out/<slug>/words_pN.json, words.json (word timings, pages offset)
         studio/out/<slug>/turns_pN.json (the exact turns sent to the API, for review)
+        studio/out/<slug>/voice_pN_meta.json (cache signature per page)
+
+No word timestamps: the person captions the audio themselves (SRT), and
+scripts/plan_srt.py plans the episode from those cues.
 
 Gemini keys: GEMINI_API_KEY, _2, _3 from the environment or a .env above the studio. One API request per
 page; a page whose wav already exists is skipped (free re-runs).
@@ -142,23 +145,6 @@ def pcm_to_wav(path, data, mime):
     return secs
 
 
-def whisper_words(wav_path, language=None):
-    from faster_whisper import WhisperModel
-    model = WhisperModel('base', device='cpu', compute_type='int8')
-    with wave.open(str(wav_path), 'rb') as w:
-        x = np.frombuffer(w.readframes(w.getnframes()), dtype='<i2').astype(np.float32) / 32768.0
-        rate = w.getframerate()
-    if rate != 16000:
-        t = np.arange(len(x)) / rate
-        x = np.interp(np.arange(0, len(x) * 16000 / rate) / 16000, t, x).astype(np.float32)
-    segs, _ = model.transcribe(x, word_timestamps=True, language=language)
-    words = []
-    for s in segs:
-        for w in (s.words or []):
-            words.append({'w': w.word.strip(), 's': round(w.start, 3), 'e': round(w.end, 3)})
-    return words
-
-
 page_files = sorted(script_dir.glob('page*.txt'), key=lambda p: int(re.search(r'\d+', p.stem).group()))
 if pages:
     page_files = [p for p in page_files if int(re.search(r'\d+', p.stem).group()) in pages]
@@ -194,26 +180,6 @@ for pf in page_files:
 if not pages and qi != len(QUOTE_TAGS):
     raise SystemExit(f'{slug}: {qi} quoted lines found but speakers.json lists {len(QUOTE_TAGS)}')
 
-durs = {}
-for pf in page_files:
-    n = re.search(r'\d+', pf.stem).group()
-    wav = pub / f'voice_p{n}.wav'
-    if not wav.exists():
-        raise SystemExit(f'page {n}: no wav produced')
-    with wave_mod.open(str(wav), 'rb') as wh:
-        durs[n] = wh.getnframes() / wh.getframerate()
-    words_p = out / f'words_p{n}.json'
-    if not words_p.exists():
-        print(f'page {n}: whisper...')
-        words_p.write_text(json.dumps(whisper_words(wav, spec.get('language')), ensure_ascii=False), encoding='utf-8')
-
-all_words, acc = [], 0.0
-for pf in page_files:
-    n = re.search(r'\d+', pf.stem).group()
-    ws = json.loads((out / f'words_p{n}.json').read_text(encoding='utf-8'))
-    all_words += [{'w': w['w'], 's': round(w['s'] + acc, 3), 'e': round(w['e'] + acc, 3)} for w in ws]
-    acc += durs[n]
-
 # concatenate page wavs into voice.wav
 chunks = []
 for pf in page_files:
@@ -224,5 +190,4 @@ y = np.concatenate(chunks)
 with wave_mod.open(str(pub / 'voice.wav'), 'wb') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())
-(out / 'words.json').write_text(json.dumps(all_words, ensure_ascii=False), encoding='utf-8')
-print(f'DONE {slug}: {len(page_files)} pages, {len(all_words)} words, {len(y)/SR:.1f}s total -> public/{slug}/voice.wav')
+print(f'DONE {slug}: {len(page_files)} pages, {len(y)/SR:.1f}s total -> public/{slug}/voice.wav')
