@@ -9,5 +9,6 @@ import { redString } from './red-string';
 import { thermos } from './thermos';
 import { rules } from './rules';
 import { stepback } from './stepback';
+import { emotionProps } from './emotion-props';
 
-export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback];
+export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps];

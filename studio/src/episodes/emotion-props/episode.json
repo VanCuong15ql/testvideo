@@ -1,0 +1,1505 @@
+{
+ "id": "Emotion-Props",
+ "slug": "emotion-props",
+ "title": [
+  "Emotion-Props"
+ ],
+ "tail": 2.5,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "P1S1",
+   "size": "story",
+   "note": "At this school,"
+  },
+  {
+   "id": "P1S2",
+   "size": "story",
+   "note": "whatever emotion you keep bottled up for too long leaks out as a tiny,"
+  },
+  {
+   "id": "P1S3",
+   "size": "story",
+   "note": "visible prop that floats beside your ear."
+  },
+  {
+   "id": "P1S4",
+   "size": "story",
+   "note": "And the heavier the feeling,"
+  },
+  {
+   "id": "P1S5",
+   "size": "story",
+   "note": "the louder the prop clicks."
+  },
+  {
+   "id": "P1S6",
+   "size": "story",
+   "note": "Joy looks like a glowing dandelion seed,"
+  },
+  {
+   "id": "P1S7",
+   "size": "story",
+   "note": "anger like a miniature kettle whistling under its breath,"
+  },
+  {
+   "id": "P1S8",
+   "size": "story",
+   "note": "and fear looks like a tiny,"
+  },
+  {
+   "id": "P1S9",
+   "size": "story",
+   "note": "trembling glass marble that clinks every time you turn your head."
+  },
+  {
+   "id": "P1S10",
+   "size": "story",
+   "note": "If you leave a feeling unspoken for a whole school day,"
+  },
+  {
+   "id": "P1S11",
+   "size": "story",
+   "note": "the prop locks onto your uniform collar like a brass badge until you either admit the truth out loud or pass it along to someone brave enough to carry it."
+  },
+  {
+   "id": "P1S12",
+   "size": "story",
+   "note": "By third period,"
+  },
+  {
+   "id": "P1S13",
+   "size": "story",
+   "note": "the hallway outside the cafeteria sounds like a jewelry store in an earthquake."
+  },
+  {
+   "id": "P1S14",
+   "size": "story",
+   "note": "Nobody is allowed to wear noise-canceling headphones during class,"
+  },
+  {
+   "id": "P1S15",
+   "size": "story",
+   "note": "mostly because Principal Vance says pretending you can't hear your own feelings is how you end up with a bad day."
+  },
+  {
+   "id": "P1S16",
+   "size": "story",
+   "note": "It's like a three-inch iron anchor floating next to your ear at recess."
+  },
+  {
+   "id": "P1S17",
+   "size": "story",
+   "note": "My classmate Leo has a tiny,"
+  },
+  {
+   "id": "P1S18",
+   "size": "story",
+   "note": "blinking red bicycle taillight orbiting his left temple,"
+  },
+  {
+   "id": "P1S19",
+   "size": "story",
+   "note": "because he has been hiding the fact that he accidentally dropped the science lab's glass beaker into the recycling bin on Tuesday."
+  },
+  {
+   "id": "P1S20",
+   "size": "story",
+   "note": "Every time Mr. Chen writes a formula on the whiteboard,"
+  },
+  {
+   "id": "P1S21",
+   "size": "story",
+   "note": "Leo's taillight blinks twice, blip-blip,"
+  },
+  {
+   "id": "P1S22",
+   "size": "story",
+   "note": "like a tiny warning sign."
+  },
+  {
+   "id": "P1S23",
+   "size": "story",
+   "note": "Leo tries to cover it with his hair, which only makes it look good. It makes the red light glow brighter through his bangs."
+  },
+  {
+   "id": "P1S24",
+   "size": "story",
+   "note": "Even the school janitor, Mr. Gable,"
+  },
+  {
+   "id": "P1S25",
+   "size": "story",
+   "note": "has a permanent collection of floating oddities bobbing around his flannel cap."
+  },
+  {
+   "id": "P1S26",
+   "size": "story",
+   "note": "Because he sweeps up everyone's forgotten excuses and quiet regrets after the final bell,"
+  },
+  {
+   "id": "P1S27",
+   "size": "story",
+   "note": "a miniature brass padlock and a tiny,"
+  },
+  {
+   "id": "P1S28",
+   "size": "story",
+   "note": "folded paper airplane drift lazily behind his left ear."
+  },
+  {
+   "id": "P1S29",
+   "size": "story",
+   "note": "When a student drops a milk carton and panics, Mr. Gable just leans on his mop and says,"
+  },
+  {
+   "id": "P1S30",
+   "size": "story",
+   "note": "careful, kid."
+  },
+  {
+   "id": "P1S31",
+   "size": "story",
+   "note": "Drop enough guilt on that linoleum and I'll need a shovel, not a broom."
+  },
+  {
+   "id": "P1S32",
+   "size": "story",
+   "note": "I am 12, in seventh grade,"
+  },
+  {
+   "id": "P1S33",
+   "size": "story",
+   "note": "and usually pretty good at keeping my floating props small."
+  },
+  {
+   "id": "P1S34",
+   "size": "story",
+   "note": "If I'm nervous about a pop quiz,"
+  },
+  {
+   "id": "P1S35",
+   "size": "story",
+   "note": "a marble no bigger than a pea taps softly against my cheek."
+  },
+  {
+   "id": "P1S36",
+   "size": "story",
+   "note": "If I'm annoyed that my little sister drew a mustache on my history notes,"
+  },
+  {
+   "id": "P1S37",
+   "size": "story",
+   "note": "a tiny kettle mutters like a sleepy teabag."
+  },
+  {
+   "id": "P1S38",
+   "size": "story",
+   "note": "Easy in, easy out."
+  },
+  {
+   "id": "P1S39",
+   "size": "story",
+   "note": "Except for the last three weeks, there's no way I'm going to be able to get out of bed."
+  },
+  {
+   "id": "P1S40",
+   "size": "story",
+   "note": "There has been a tiny silver pocket watch hovering right beside my right ear."
+  },
+  {
+   "id": "P1S41",
+   "size": "story",
+   "note": "It doesn't tick loudly."
+  },
+  {
+   "id": "P1S42",
+   "size": "story",
+   "note": "It makes a soft, rhythmic shh-shh sound,"
+  },
+  {
+   "id": "P1S43",
+   "size": "story",
+   "note": "like wind brushing through dry grass."
+  },
+  {
+   "id": "P1S44",
+   "size": "story",
+   "note": "Every time I walk past the gym bleachers,"
+  },
+  {
+   "id": "P1S45",
+   "size": "story",
+   "note": "the little silver watch spins three times in midair and drops an inch closer to my collar."
+  },
+  {
+   "id": "P2S1",
+   "size": "story",
+   "note": "My older brother, Sam,"
+  },
+  {
+   "id": "P2S2",
+   "size": "story",
+   "note": "is the captain of the eighth grade basketball team."
+  },
+  {
+   "id": "P2S3",
+   "size": "story",
+   "note": "Two months ago, he sprained his wrist badly during a practice game,"
+  },
+  {
+   "id": "P2S4",
+   "size": "story",
+   "note": "right before the regional qualifiers."
+  },
+  {
+   "id": "P2S5",
+   "size": "story",
+   "note": "He didn't tell Coach Rivera."
+  },
+  {
+   "id": "P2S6",
+   "size": "story",
+   "note": "He didn't even tell our parents,"
+  },
+  {
+   "id": "P2S7",
+   "size": "story",
+   "note": "because the team was already short a guard and Sam swore his wrist would heal by tip-off."
+  },
+  {
+   "id": "P2S8",
+   "size": "story",
+   "note": "It didn't. On Tuesday afternoon,"
+  },
+  {
+   "id": "P2S9",
+   "size": "story",
+   "note": "during the final minute of the semifinal, Sam went up for a rebound,"
+  },
+  {
+   "id": "P2S10",
+   "size": "story",
+   "note": "came down hard on his right hand, and heard a sickening little pop."
+  },
+  {
+   "id": "P2S11",
+   "size": "story",
+   "note": "He finished the game with his jaw clenched so tight his teeth squeaked,"
+  },
+  {
+   "id": "P2S12",
+   "size": "story",
+   "note": "and then spent the whole bus ride home staring out the window with his right hand tucked inside his varsity jacket."
+  },
+  {
+   "id": "P2S13",
+   "size": "story",
+   "note": "When we got home that evening,"
+  },
+  {
+   "id": "P2S14",
+   "size": "story",
+   "note": "I noticed the silver watch next to my ear had grown from the size of a grape to the size of a walnut."
+  },
+  {
+   "id": "P2S15",
+   "size": "story",
+   "note": "Sam? I asked, while we sat on the back steps."
+  },
+  {
+   "id": "P2S16",
+   "size": "story",
+   "note": "The backyard was dark,"
+  },
+  {
+   "id": "P2S17",
+   "size": "story",
+   "note": "except for the porch light buzzing above us."
+  },
+  {
+   "id": "P2S18",
+   "size": "story",
+   "note": "Does it hurt?"
+  },
+  {
+   "id": "P2S19",
+   "size": "story",
+   "note": "Nah, Sam said automatically,"
+  },
+  {
+   "id": "P2S20",
+   "size": "story",
+   "note": "flexing his left fingers."
+  },
+  {
+   "id": "P2S21",
+   "size": "story",
+   "note": "His right hand stayed hidden inside his sleeve."
+  },
+  {
+   "id": "P2S22",
+   "size": "story",
+   "note": "Just jammed it."
+  },
+  {
+   "id": "P2S23",
+   "size": "story",
+   "note": "Coach says ice and rest."
+  },
+  {
+   "id": "P2S24",
+   "size": "story",
+   "note": "Coach didn't see you land, I say quietly."
+  },
+  {
+   "id": "P2S25",
+   "size": "story",
+   "note": "And you haven't eaten with your right hand since then. It's Tuesday."
+  },
+  {
+   "id": "P2S26",
+   "size": "story",
+   "note": "Sam looked down at his sneakers."
+  },
+  {
+   "id": "P2S27",
+   "size": "story",
+   "note": "For a second, the tough 8th grade captain disappeared,"
+  },
+  {
+   "id": "P2S28",
+   "size": "story",
+   "note": "leaving just my brother,"
+  },
+  {
+   "id": "P2S29",
+   "size": "story",
+   "note": "the guy who used to let me stand on his shoes so I could reach the top shelf of the pantry."
+  },
+  {
+   "id": "P2S30",
+   "size": "story",
+   "note": "If I tell them it's broken,"
+  },
+  {
+   "id": "P2S31",
+   "size": "story",
+   "note": "Sam murmured,"
+  },
+  {
+   "id": "P2S32",
+   "size": "story",
+   "note": "so low I almost didn't hear him over the crickets."
+  },
+  {
+   "id": "P2S33",
+   "size": "story",
+   "note": "They'll bench me for the championship on Friday."
+  },
+  {
+   "id": "P2S34",
+   "size": "story",
+   "note": "Okay. And if I'm on the bench,"
+  },
+  {
+   "id": "P2S35",
+   "size": "story",
+   "note": "the whole team falls apart."
+  },
+  {
+   "id": "P2S36",
+   "size": "story",
+   "note": "He didn't say the rest out loud,"
+  },
+  {
+   "id": "P2S37",
+   "size": "story",
+   "note": "though I could hear it in the way his shoulders slumped."
+  },
+  {
+   "id": "P2S38",
+   "size": "story",
+   "note": "If I let them down, I'm nothing."
+  },
+  {
+   "id": "P3S1",
+   "size": "story",
+   "note": "By Thursday afternoon at school,"
+  },
+  {
+   "id": "P3S2",
+   "size": "story",
+   "note": "my walnut-sized silver watch had turned into a heavy antique pocket watch with a dangling chain pulling at the air beside my ear."
+  },
+  {
+   "id": "P3S3",
+   "size": "story",
+   "note": "Every time I turned my head toward the clock on the classroom wall,"
+  },
+  {
+   "id": "P3S4",
+   "size": "story",
+   "note": "the chain swung and tapped against my cheek."
+  },
+  {
+   "id": "P3S5",
+   "size": "story",
+   "note": "I wasn't the one who broke my wrist. Yet, because I was carrying Sam's secret,"
+  },
+  {
+   "id": "P3S6",
+   "size": "story",
+   "note": "and my own quiet terror that he'd get hurt worse if he played tomorrow,"
+  },
+  {
+   "id": "P3S7",
+   "size": "story",
+   "note": "the rule had claimed my worry as its own."
+  },
+  {
+   "id": "P3S8",
+   "size": "story",
+   "note": "At lunch, Sam sat at the far end of the senior eighth-grade table,"
+  },
+  {
+   "id": "P3S9",
+   "size": "story",
+   "note": "his right sleeve pulled down past his knuckles,"
+  },
+  {
+   "id": "P3S10",
+   "size": "story",
+   "note": "refusing to open his milk carton."
+  },
+  {
+   "id": "P3S11",
+   "size": "story",
+   "note": "Across the cafeteria,"
+  },
+  {
+   "id": "P3S12",
+   "size": "story",
+   "note": "Coach Rivera was watching him with narrowed eyes."
+  },
+  {
+   "id": "P3S13",
+   "size": "story",
+   "note": "If he plays tomorrow, I told Maya,"
+  },
+  {
+   "id": "P3S14",
+   "size": "story",
+   "note": "who was sitting next to me with a glowing dandelion seed bobbing happily above her lunch tray,"
+  },
+  {
+   "id": "P3S15",
+   "size": "story",
+   "note": "he's going to shatter his wrist."
+  },
+  {
+   "id": "P3S16",
+   "size": "story",
+   "note": "Maya poked her dandelion seed with a fry."
+  },
+  {
+   "id": "P3S17",
+   "size": "story",
+   "note": "Then tell him. He won't listen to me."
+  },
+  {
+   "id": "P3S18",
+   "size": "story",
+   "note": "He thinks telling the truth is quitting."
+  },
+  {
+   "id": "P3S19",
+   "size": "story",
+   "note": "Then stop carrying the watch for him."
+  },
+  {
+   "id": "P3S20",
+   "size": "story",
+   "note": "Maya said simply. In this school,"
+  },
+  {
+   "id": "P3S21",
+   "size": "story",
+   "note": "the prop only stays yours as long as you keep holding the secret inside."
+  },
+  {
+   "id": "P3S22",
+   "size": "story",
+   "note": "Say what you actually mean, out loud,"
+  },
+  {
+   "id": "P3S23",
+   "size": "story",
+   "note": "not the polite version, the real one, and see what happens."
+  },
+  {
+   "id": "P3S24",
+   "size": "story",
+   "note": "I stared down at my untouched applesauce."
+  },
+  {
+   "id": "P3S25",
+   "size": "story",
+   "note": "My stomach felt like it was... full of cold pennies."
+  },
+  {
+   "id": "P3S26",
+   "size": "story",
+   "note": "If I spoke up in front of half the eighth grade and Coach Rivera,"
+  },
+  {
+   "id": "P3S27",
+   "size": "story",
+   "note": "Sam would be furious."
+  },
+  {
+   "id": "P3S28",
+   "size": "story",
+   "note": "He might not talk to me for a month."
+  },
+  {
+   "id": "P3S29",
+   "size": "story",
+   "note": "Worse, if I was wrong and his wrist was fine,"
+  },
+  {
+   "id": "P3S30",
+   "size": "story",
+   "note": "I'd look like a tattletale little brother making a scene."
+  },
+  {
+   "id": "P4S1",
+   "size": "story",
+   "note": "The bell for fifth period rang, a sharp,"
+  },
+  {
+   "id": "P4S2",
+   "size": "story",
+   "note": "metallic chime that echoed off the tile walls."
+  },
+  {
+   "id": "P4S3",
+   "size": "story",
+   "note": "Sam stood up to dump his tray,"
+  },
+  {
+   "id": "P4S4",
+   "size": "story",
+   "note": "his movements stiff and lopsided."
+  },
+  {
+   "id": "P4S5",
+   "size": "story",
+   "note": "As he walked past our table, his right hand brushed the edge of a bench,"
+  },
+  {
+   "id": "P4S6",
+   "size": "story",
+   "note": "and he winced."
+  },
+  {
+   "id": "P4S7",
+   "size": "story",
+   "note": "Just a fraction of a second, quick enough that anyone else would have missed it."
+  },
+  {
+   "id": "P4S8",
+   "size": "story",
+   "note": "I didn't miss it."
+  },
+  {
+   "id": "P4S9",
+   "size": "story",
+   "note": "And the antique pocket watch beside my ear suddenly felt like it weighed ten pounds."
+  },
+  {
+   "id": "P4S10",
+   "size": "story",
+   "note": "I stood up before my legs could talk me out of it."
+  },
+  {
+   "id": "P4S11",
+   "size": "story",
+   "note": "My voice came out thinner than I wanted, cracking slightly on the first word,"
+  },
+  {
+   "id": "P4S12",
+   "size": "story",
+   "note": "but loud enough to cut through the clatter of trays."
+  },
+  {
+   "id": "P4S13",
+   "size": "story",
+   "note": "Sam!"
+  },
+  {
+   "id": "P4S14",
+   "size": "story",
+   "note": "Stop pretending your wrist doesn't hurt!"
+  },
+  {
+   "id": "P4S15",
+   "size": "story",
+   "note": "Half the table turned around."
+  },
+  {
+   "id": "P4S16",
+   "size": "story",
+   "note": "A few kids snickered. Sam froze,"
+  },
+  {
+   "id": "P4S17",
+   "size": "story",
+   "note": "his back to me, his shoulders stiffening like boards."
+  },
+  {
+   "id": "P4S18",
+   "size": "story",
+   "note": "Sam. I took a breath, my heart hammering against my ribs."
+  },
+  {
+   "id": "P4S19",
+   "size": "story",
+   "note": "You haven't used your right hand in two days."
+  },
+  {
+   "id": "P4S20",
+   "size": "story",
+   "note": "You're scared that if you tell Coach, you'll lose your spot."
+  },
+  {
+   "id": "P4S21",
+   "size": "story",
+   "note": "And you're more scared of letting everyone down than hurting yourself."
+  },
+  {
+   "id": "P4S22",
+   "size": "story",
+   "note": "The cafeteria went dead quiet for three seconds."
+  },
+  {
+   "id": "P4S23",
+   "size": "story",
+   "note": "Coach Rivera stopped mid-stride near the double doors,"
+  },
+  {
+   "id": "P4S24",
+   "size": "story",
+   "note": "looking from me to Sam's stiff back."
+  },
+  {
+   "id": "P4S25",
+   "size": "story",
+   "note": "Shut up, kid, Sam said under his breath,"
+  },
+  {
+   "id": "P4S26",
+   "size": "story",
+   "note": "not turning around. Mind your business."
+  },
+  {
+   "id": "P4S27",
+   "size": "story",
+   "note": "No, I said, my voice steadier now."
+  },
+  {
+   "id": "P4S28",
+   "size": "story",
+   "note": "It is my business. You're my brother."
+  },
+  {
+   "id": "P4S29",
+   "size": "story",
+   "note": "If you break it for real tomorrow, you won't play at all. I'm sorry. Above my ear,"
+  },
+  {
+   "id": "P5S1",
+   "size": "story",
+   "note": "the antique pocket watch gave a sudden, sharp click."
+  },
+  {
+   "id": "P5S2",
+   "size": "story",
+   "note": "Instead of shrinking, it snapped open,"
+  },
+  {
+   "id": "P5S3",
+   "size": "story",
+   "note": "and a tiny glowing blue spark jumped from the gears straight across the cafeteria,"
+  },
+  {
+   "id": "P5S4",
+   "size": "story",
+   "note": "landing right on Sam's collar."
+  },
+  {
+   "id": "P5S5",
+   "size": "story",
+   "note": "A miniature silver whistle materialized beside Sam's left ear."
+  },
+  {
+   "id": "P5S6",
+   "size": "story",
+   "note": "It didn't make a sound, just hovered there, waiting."
+  },
+  {
+   "id": "P5S7",
+   "size": "story",
+   "note": "Sam reached up instinctively, his fingers brushing the empty air where the whistle floated."
+  },
+  {
+   "id": "P5S8",
+   "size": "story",
+   "note": "He looked at Coach Rivera, who had walked over, arms crossed,"
+  },
+  {
+   "id": "P5S9",
+   "size": "story",
+   "note": "his expression unreadable."
+  },
+  {
+   "id": "P5S10",
+   "size": "story",
+   "note": "Let me see your right hand, Sam,"
+  },
+  {
+   "id": "P5S11",
+   "size": "story",
+   "note": "Coach Rivera said gently."
+  },
+  {
+   "id": "P5S12",
+   "size": "story",
+   "note": "Sam hesitated. For a long moment, I thought he was going to walk out."
+  },
+  {
+   "id": "P5S13",
+   "size": "story",
+   "note": "Then, slowly,"
+  },
+  {
+   "id": "P5S14",
+   "size": "story",
+   "note": "he pulled his right hand out of his jacket sleeve."
+  },
+  {
+   "id": "P5S15",
+   "size": "story",
+   "note": "His wrist was swollen twice its normal size,"
+  },
+  {
+   "id": "P5S16",
+   "size": "story",
+   "note": "purple and puffy around the joint."
+  },
+  {
+   "id": "P5S17",
+   "size": "story",
+   "note": "Coach Rivera let out a long, low whistle of his own."
+  },
+  {
+   "id": "P5S18",
+   "size": "story",
+   "note": "Yeah, that's not a gym. A gym."
+  },
+  {
+   "id": "P5S19",
+   "size": "story",
+   "note": "Nurse's office. Now."
+  },
+  {
+   "id": "P5S20",
+   "size": "story",
+   "note": "And you're still traveling with the team tomorrow."
+  },
+  {
+   "id": "P5S21",
+   "size": "story",
+   "note": "As assistant coach. On the clipboard."
+  },
+  {
+   "id": "P5S22",
+   "size": "story",
+   "note": "Someone has to keep the bench from losing their minds."
+  },
+  {
+   "id": "P5S23",
+   "size": "story",
+   "note": "Sam didn't smile. Not quite."
+  },
+  {
+   "id": "P5S24",
+   "size": "story",
+   "note": "But the tight knot in his jaw loosened a fraction."
+  },
+  {
+   "id": "P5S25",
+   "size": "story",
+   "note": "As he walked toward the nurse's office,"
+  },
+  {
+   "id": "P5S26",
+   "size": "story",
+   "note": "the little silver whistle beside his ear spun once and faded into thin air."
+  },
+  {
+   "id": "P5S27",
+   "size": "story",
+   "note": "Beside my own ear, the heavy antique pocket watch didn't vanish all at once."
+  },
+  {
+   "id": "P5S28",
+   "size": "story",
+   "note": "It shrank down to the size of a dime,"
+  },
+  {
+   "id": "P5S29",
+   "size": "story",
+   "note": "spun lazily and settled into a tiny,"
+  },
+  {
+   "id": "P5S30",
+   "size": "story",
+   "note": "warm brass compass that pointed straight toward the gym doors."
+  },
+  {
+   "id": "P6S1",
+   "size": "story",
+   "note": "That evening at dinner,"
+  },
+  {
+   "id": "P6S2",
+   "size": "story",
+   "note": "Sam ate his spaghetti left-handed with dramatic,"
+  },
+  {
+   "id": "P6S3",
+   "size": "story",
+   "note": "clumsy sweeps that sent marinara flying onto his napkin."
+  },
+  {
+   "id": "P6S4",
+   "size": "story",
+   "note": "Mom and Dad hovered over him with ice packs and lecturing tones,"
+  },
+  {
+   "id": "P6S5",
+   "size": "story",
+   "note": "while Sam accepted the sympathy with grudging grace."
+  },
+  {
+   "id": "P6S6",
+   "size": "story",
+   "note": "Later, when we were brushing our teeth side-by-side in the bathroom,"
+  },
+  {
+   "id": "P6S7",
+   "size": "story",
+   "note": "Sam leaned against the sink and looked at me in the mirror."
+  },
+  {
+   "id": "P6S8",
+   "size": "story",
+   "note": "You really embarrassed me in front of eighth grade,"
+  },
+  {
+   "id": "P6S9",
+   "size": "story",
+   "note": "he muttered, spitting toothpaste into the basin."
+  },
+  {
+   "id": "P6S10",
+   "size": "story",
+   "note": "I know, I said, rinsing my brush."
+  },
+  {
+   "id": "P6S11",
+   "size": "story",
+   "note": "Are you mad? A little."
+  },
+  {
+   "id": "P6S12",
+   "size": "story",
+   "note": "Mostly mad that you were right. He paused,"
+  },
+  {
+   "id": "P6S13",
+   "size": "story",
+   "note": "wiping his mouth with a towel. Hey, thanks for not letting me break it in half tomorrow,"
+  },
+  {
+   "id": "P6S14",
+   "size": "story",
+   "note": "even if you did it like a loudmouth."
+  },
+  {
+   "id": "P6S15",
+   "size": "story",
+   "note": "Anytime, I said. At this school,"
+  },
+  {
+   "id": "P6S16",
+   "size": "story",
+   "note": "whatever emotion you keep... bottled up for too long, leaks out as a tiny,"
+  },
+  {
+   "id": "P6S17",
+   "size": "story",
+   "note": "visible prop that floats beside your ear."
+  },
+  {
+   "id": "P6S18",
+   "size": "story",
+   "note": "And sometimes the hardest part isn't admitting what you feel."
+  },
+  {
+   "id": "P6S19",
+   "size": "story",
+   "note": "It's letting someone else share the weight before it pulls you under."
+  }
+ ],
+ "sound": {
+  "clips": {
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "paste_pop": [
+    "a bright magical pop as an object appears out of thin air, a soft shimmering whoosh into a pop",
+    0.7
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "laugh": [
+    "a small classroom of kids bursting out laughing",
+    1.6
+   ],
+   "class_murmur": [
+    "a quiet classroom murmur, kids whispering, chairs shuffling",
+    2.0
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "chime": [
+    "a small brass wind chime ringing softly in a breeze, three gentle notes",
+    2.0
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "school_bell": [
+    "a school hallway bell ringing, a bright chime",
+    1.5
+   ],
+   "bonk": [
+    "two cartoon heads bonking together, a soft boing",
+    0.6
+   ],
+   "fade_shimmer": [
+    "a glowing red light fading out, a soft descending magical shimmer",
+    1.4
+   ],
+   "notify": [
+    "a soft smartphone notification chime, a friendly digital ding",
+    0.7
+   ],
+   "bulb_pop": [
+    "a small light bulb popping out, a tiny glass tink and fizz",
+    0.5
+   ],
+   "whoosh_by": [
+    "a fast object zipping past close by through the air, a short cartoon whoosh",
+    0.7
+   ],
+   "trash_splat": [
+    "a soft bread bun splatting into a metal trash can, a dull thud and small rattle",
+    0.6
+   ],
+   "boing": [
+    "a rubbery spring boing, a paper ball bouncing high, cartoon",
+    0.7
+   ],
+   "mag_unlock": [
+    "a small magnetic door lock releasing with a crisp electronic clack",
+    0.6
+   ],
+   "body_jolt": [
+    "a tired body jolting upright in a chair, a cartoon creak and bonk",
+    0.6
+   ],
+   "dash_whoosh": [
+    "a fast whoosh of someone sprinting past camera, cartoon",
+    0.8
+   ],
+   "glass_set": [
+    "a small glass object set gently on a wooden bench, soft clink",
+    1.0
+   ],
+   "fingers": [
+    "fingertips touching cool glass, a very soft tap",
+    0.8
+   ],
+   "door_open": [
+    "a wooden door opening slowly with a soft creak and a small brass chime",
+    2.0
+   ],
+   "sticky_thud": [
+    "a shoe sole pressing into floor residue and sticking with a soft wet thunk, cartoon",
+    0.7
+   ],
+   "clock_back": [
+    "a clock ticking very fast then spinning backwards, mechanical ratchet whirr",
+    1.6
+   ],
+   "copy_click": [
+    "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+    0.5
+   ],
+   "power_down": [
+    "a whole city losing power, a deep electrical power-down whine dropping in pitch into silence",
+    2.5
+   ],
+   "string_ping": [
+    "a thin red cord twanging tight like a plucked string, a short musical ping",
+    0.6
+   ],
+   "catch": [
+    "a hand catching a ceramic mug mid-air, soft slap and thud",
+    0.5
+   ],
+   "bread_tear": [
+    "a soft bread bun being torn in half, a light tearing sound",
+    0.6
+   ],
+   "heartbeat": [
+    "a soft heartbeat thump, two warm beats, close",
+    0.8
+   ],
+   "hand_squeeze": [
+    "two hands gently clasping together, a soft warm squeeze",
+    0.8
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "car": [
+    "a small cartoon car engine puttering and driving away, short",
+    2.0
+   ],
+   "watch_click": [
+    "an antique brass pocket watch clicking open with a tiny mechanical snap and gear whirr, cartoon, close up",
+    0.7
+   ],
+   "spark_jump": [
+    "a tiny glowing blue spark zipping through the air leaving a short trail, a magical cartoon whoosh",
+    0.9
+   ],
+   "whistle_make": [
+    "a tiny silver whistle materializing out of thin air with a soft shimmering pop",
+    0.7
+   ],
+   "whistle_blow": [
+    "a referee whistle blowing one sharp loud blast, cartoon",
+    0.8
+   ],
+   "sauce_splat": [
+    "red tomato sauce splatting onto a cloth napkin, a wet cartoon splat",
+    0.6
+   ],
+   "frost_press": [
+    "a cold ice pack pressed onto skin with a soft frost shimmer and gentle press",
+    0.9
+   ],
+   "slurp": [
+    "a loud silly cartoon spaghetti slurp, exaggerated",
+    0.8
+   ],
+   "minty_brush": [
+    "a toothbrush scrubbing teeth with minty foam, a soft rhythmic scrub",
+    1.1
+   ],
+   "music": [
+    "gentle melancholic piano and soft strings, slow tempo, warm and reflective, no vocals",
+    30.0
+   ]
+  },
+  "events": [
+   [
+    "P1S1+8",
+    "title_boom",
+    0.5
+   ],
+   [
+    "P1S2+60",
+    "sparkle",
+    0.35
+   ],
+   [
+    "P1S4+40",
+    "pop",
+    0.4
+   ],
+   [
+    "P1S6+30",
+    "clink",
+    0.3
+   ],
+   [
+    "P1S8+20",
+    "school_bell",
+    0.45
+   ],
+   [
+    "P1S10+50",
+    "bulb_pop",
+    0.4
+   ],
+   [
+    "P1S12+30",
+    "sparkle",
+    0.35
+   ],
+   [
+    "P1S14+40",
+    "ding",
+    0.4
+   ],
+   [
+    "P1S17+30",
+    "whoosh_by",
+    0.4
+   ],
+   [
+    "P1S20+20",
+    "class_murmur",
+    0.3
+   ],
+   [
+    "P1S24+40",
+    "sticky_thud",
+    0.35
+   ],
+   [
+    "P1S26+30",
+    "bonk",
+    0.35
+   ],
+   [
+    "P1S28+40",
+    "clink",
+    0.35
+   ],
+   [
+    "P1S33+50",
+    "sparkle",
+    0.4
+   ],
+   [
+    "P1S36+40",
+    "pop",
+    0.4
+   ],
+   [
+    "P1S40+60",
+    "sparkle",
+    0.45
+   ],
+   [
+    "P2S1+10",
+    "title_boom",
+    0.45
+   ],
+   [
+    "P2S4+40",
+    "boing",
+    0.35
+   ],
+   [
+    "P2S6+50",
+    "catch",
+    0.35
+   ],
+   [
+    "P2S9+30",
+    "land",
+    0.4
+   ],
+   [
+    "P2S12+60",
+    "buzzer",
+    0.5
+   ],
+   [
+    "P2S15+40",
+    "car",
+    0.3
+   ],
+   [
+    "P2S20+50",
+    "room_tone",
+    0.25
+   ],
+   [
+    "P2S26+40",
+    "chime",
+    0.35
+   ],
+   [
+    "P2S30+50",
+    "sparkle",
+    0.4
+   ],
+   [
+    "P3S2+40",
+    "clink",
+    0.35
+   ],
+   [
+    "P3S6+60",
+    "sparkle",
+    0.4
+   ],
+   [
+    "P3S10+50",
+    "paste_pop",
+    0.4
+   ],
+   [
+    "P3S15+60",
+    "class_murmur",
+    0.3
+   ],
+   [
+    "P3S20+40",
+    "clink",
+    0.3
+   ],
+   [
+    "P3S25+50",
+    "gasp",
+    0.4
+   ],
+   [
+    "P4S3+40",
+    "class_murmur",
+    0.35
+   ],
+   [
+    "P4S8+50",
+    "school_bell",
+    0.4
+   ],
+   [
+    "P4S13+60",
+    "gasp",
+    0.45
+   ],
+   [
+    "P4S18+50",
+    "bonk",
+    0.4
+   ],
+   [
+    "P4S22+30",
+    "gasp",
+    0.5
+   ],
+   [
+    "P4S26+40",
+    "school_bell",
+    0.5
+   ],
+   [
+    "P5S1+8",
+    "watch_click",
+    0.6
+   ],
+   [
+    "P5S3+40",
+    "spark_jump",
+    0.55
+   ],
+   [
+    "P5S5+40",
+    "whistle_make",
+    0.5
+   ],
+   [
+    "P5S7+80",
+    "fingers",
+    0.3
+   ],
+   [
+    "P5S15+30",
+    "gasp",
+    0.5
+   ],
+   [
+    "P5S17+15",
+    "whistle_blow",
+    0.55
+   ],
+   [
+    "P5S19+25",
+    "notify",
+    0.4
+   ],
+   [
+    "P5S22+40",
+    "laugh",
+    0.3
+   ],
+   [
+    "P5S26+60",
+    "fade_shimmer",
+    0.5
+   ],
+   [
+    "P5S30+50",
+    "chime",
+    0.45
+   ],
+   [
+    "P6S1+10",
+    "room_tone",
+    0.3
+   ],
+   [
+    "P6S1+30",
+    "glass_set",
+    0.3
+   ],
+   [
+    "P6S2+25",
+    "slurp",
+    0.45
+   ],
+   [
+    "P6S3+60",
+    "sauce_splat",
+    0.5
+   ],
+   [
+    "P6S4+35",
+    "frost_press",
+    0.45
+   ],
+   [
+    "P6S6+45",
+    "minty_brush",
+    0.35
+   ],
+   [
+    "P6S9+55",
+    "trash_splat",
+    0.3
+   ],
+   [
+    "P6S13+70",
+    "hand_squeeze",
+    0.4
+   ],
+   [
+    "P6S16+40",
+    "sparkle",
+    0.4
+   ],
+   [
+    "P6S18+60",
+    "heartbeat",
+    0.4
+   ],
+   [
+    "P6S19+100",
+    "sparkle",
+    0.45
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "P1S5+0",
+    "clip": "copy_click",
+    "n": 3,
+    "every": 22,
+    "gain": [
+     0.12,
+     0.2
+    ]
+   },
+   {
+    "at": "P2S5+0",
+    "clip": "step",
+    "n": 6,
+    "every": 26,
+    "gain": [
+     0.15,
+     0.25
+    ]
+   },
+   {
+    "at": "P3S18+0",
+    "clip": "clink",
+    "n": 4,
+    "every": 30,
+    "gain": [
+     0.1,
+     0.18
+    ]
+   },
+   {
+    "at": "P4S20+0",
+    "clip": "class_murmur",
+    "n": 3,
+    "every": 40,
+    "gain": [
+     0.2,
+     0.3
+    ]
+   }
+  ],
+  "music": {
+   "clip": "music",
+   "from": "P5S25+0",
+   "until": "P6S19+110"
+  },
+  "levels": {
+   "sfx_lu": 1.2,
+   "music_lu": -11.0
+  }
+ }
+}

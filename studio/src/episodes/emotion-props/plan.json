@@ -1,0 +1,3502 @@
+{
+ "slug": "emotion-props",
+ "title": "emotion-props",
+ "fps": 30,
+ "total_s": 663.3900000000001,
+ "offsets": {
+  "1": 0.0,
+  "2": 169.59,
+  "3": 301.62,
+  "4": 404.85,
+  "5": 495.59000000000003,
+  "6": 595.5500000000001
+ },
+ "shots": [
+  {
+   "id": "P1S1",
+   "page": 1,
+   "a": 0.0,
+   "b": 0.6,
+   "a_f": 0,
+   "b_f": 18,
+   "dur": 0.6,
+   "cues": [
+    {
+     "a": 0.0,
+     "b": 0.6,
+     "text": "At this school,"
+    }
+   ]
+  },
+  {
+   "id": "P1S2",
+   "page": 1,
+   "a": 0.6,
+   "b": 5.533333333333333,
+   "a_f": 18,
+   "b_f": 166,
+   "dur": 4.933333333333334,
+   "cues": [
+    {
+     "a": 0.78,
+     "b": 5.52,
+     "text": "whatever emotion you keep bottled up for too long leaks out as a tiny,"
+    }
+   ]
+  },
+  {
+   "id": "P1S3",
+   "page": 1,
+   "a": 5.533333333333333,
+   "b": 8.733333333333333,
+   "a_f": 166,
+   "b_f": 262,
+   "dur": 3.2,
+   "cues": [
+    {
+     "a": 5.68,
+     "b": 8.72,
+     "text": "visible prop that floats beside your ear."
+    }
+   ]
+  },
+  {
+   "id": "P1S4",
+   "page": 1,
+   "a": 8.733333333333333,
+   "b": 10.833333333333334,
+   "a_f": 262,
+   "b_f": 325,
+   "dur": 2.1,
+   "cues": [
+    {
+     "a": 9.36,
+     "b": 10.82,
+     "text": "And the heavier the feeling,"
+    }
+   ]
+  },
+  {
+   "id": "P1S5",
+   "page": 1,
+   "a": 10.833333333333334,
+   "b": 12.633333333333333,
+   "a_f": 325,
+   "b_f": 379,
+   "dur": 1.8,
+   "cues": [
+    {
+     "a": 11.0,
+     "b": 12.64,
+     "text": "the louder the prop clicks."
+    }
+   ]
+  },
+  {
+   "id": "P1S6",
+   "page": 1,
+   "a": 12.633333333333333,
+   "b": 16.366666666666667,
+   "a_f": 379,
+   "b_f": 491,
+   "dur": 3.7333333333333334,
+   "cues": [
+    {
+     "a": 13.7,
+     "b": 16.36,
+     "text": "Joy looks like a glowing dandelion seed,"
+    }
+   ]
+  },
+  {
+   "id": "P1S7",
+   "page": 1,
+   "a": 16.366666666666667,
+   "b": 20.133333333333333,
+   "a_f": 491,
+   "b_f": 604,
+   "dur": 3.7666666666666666,
+   "cues": [
+    {
+     "a": 16.62,
+     "b": 20.12,
+     "text": "anger like a miniature kettle whistling under its breath,"
+    }
+   ]
+  },
+  {
+   "id": "P1S8",
+   "page": 1,
+   "a": 20.133333333333333,
+   "b": 22.766666666666666,
+   "a_f": 604,
+   "b_f": 683,
+   "dur": 2.6333333333333333,
+   "cues": [
+    {
+     "a": 20.82,
+     "b": 22.78,
+     "text": "and fear looks like a tiny,"
+    }
+   ]
+  },
+  {
+   "id": "P1S9",
+   "page": 1,
+   "a": 22.766666666666666,
+   "b": 26.933333333333334,
+   "a_f": 683,
+   "b_f": 808,
+   "dur": 4.166666666666667,
+   "cues": [
+    {
+     "a": 22.92,
+     "b": 26.92,
+     "text": "trembling glass marble that clinks every time you turn your head."
+    }
+   ]
+  },
+  {
+   "id": "P1S10",
+   "page": 1,
+   "a": 26.933333333333334,
+   "b": 30.866666666666667,
+   "a_f": 808,
+   "b_f": 926,
+   "dur": 3.933333333333333,
+   "cues": [
+    {
+     "a": 26.92,
+     "b": 30.88,
+     "text": "If you leave a feeling unspoken for a whole school day,"
+    }
+   ]
+  },
+  {
+   "id": "P1S11",
+   "page": 1,
+   "a": 30.866666666666667,
+   "b": 41.0,
+   "a_f": 926,
+   "b_f": 1230,
+   "dur": 10.133333333333333,
+   "cues": [
+    {
+     "a": 31.06,
+     "b": 41.0,
+     "text": "the prop locks onto your uniform collar like a brass badge until you either admit the truth out loud or pass it along to someone brave enough to carry it."
+    }
+   ]
+  },
+  {
+   "id": "P1S12",
+   "page": 1,
+   "a": 41.0,
+   "b": 42.63333333333333,
+   "a_f": 1230,
+   "b_f": 1279,
+   "dur": 1.6333333333333333,
+   "cues": [
+    {
+     "a": 41.5,
+     "b": 42.62,
+     "text": "By third period,"
+    }
+   ]
+  },
+  {
+   "id": "P1S13",
+   "page": 1,
+   "a": 42.63333333333333,
+   "b": 46.833333333333336,
+   "a_f": 1279,
+   "b_f": 1405,
+   "dur": 4.2,
+   "cues": [
+    {
+     "a": 42.82,
+     "b": 46.82,
+     "text": "the hallway outside the cafeteria sounds like a jewelry store in an earthquake."
+    }
+   ]
+  },
+  {
+   "id": "P1S14",
+   "page": 1,
+   "a": 46.833333333333336,
+   "b": 51.233333333333334,
+   "a_f": 1405,
+   "b_f": 1537,
+   "dur": 4.4,
+   "cues": [
+    {
+     "a": 47.78,
+     "b": 51.24,
+     "text": "Nobody is allowed to wear noise-canceling headphones during class,"
+    }
+   ]
+  },
+  {
+   "id": "P1S15",
+   "page": 1,
+   "a": 51.233333333333334,
+   "b": 56.9,
+   "a_f": 1537,
+   "b_f": 1707,
+   "dur": 5.666666666666667,
+   "cues": [
+    {
+     "a": 51.46,
+     "b": 56.9,
+     "text": "mostly because Principal Vance says pretending you can't hear your own feelings is how you end up with a bad day."
+    }
+   ]
+  },
+  {
+   "id": "P1S16",
+   "page": 1,
+   "a": 56.9,
+   "b": 60.266666666666666,
+   "a_f": 1707,
+   "b_f": 1808,
+   "dur": 3.3666666666666667,
+   "cues": [
+    {
+     "a": 56.92,
+     "b": 60.28,
+     "text": "It's like a three-inch iron anchor floating next to your ear at recess."
+    }
+   ]
+  },
+  {
+   "id": "P1S17",
+   "page": 1,
+   "a": 60.266666666666666,
+   "b": 63.6,
+   "a_f": 1808,
+   "b_f": 1908,
+   "dur": 3.3333333333333335,
+   "cues": [
+    {
+     "a": 61.58,
+     "b": 63.6,
+     "text": "My classmate Leo has a tiny,"
+    }
+   ]
+  },
+  {
+   "id": "P1S18",
+   "page": 1,
+   "a": 63.6,
+   "b": 67.36666666666666,
+   "a_f": 1908,
+   "b_f": 2021,
+   "dur": 3.7666666666666666,
+   "cues": [
+    {
+     "a": 63.72,
+     "b": 67.36,
+     "text": "blinking red bicycle taillight orbiting his left temple,"
+    }
+   ]
+  },
+  {
+   "id": "P1S19",
+   "page": 1,
+   "a": 67.36666666666666,
+   "b": 74.23333333333333,
+   "a_f": 2021,
+   "b_f": 2227,
+   "dur": 6.866666666666666,
+   "cues": [
+    {
+     "a": 67.48,
+     "b": 74.24,
+     "text": "because he has been hiding the fact that he accidentally dropped the science lab's glass beaker into the recycling bin on Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "P1S20",
+   "page": 1,
+   "a": 74.23333333333333,
+   "b": 78.16666666666667,
+   "a_f": 2227,
+   "b_f": 2345,
+   "dur": 3.933333333333333,
+   "cues": [
+    {
+     "a": 75.3,
+     "b": 76.3,
+     "text": "Every time Mr."
+    },
+    {
+     "a": 76.42,
+     "b": 78.16,
+     "text": "Chen writes a formula on the whiteboard,"
+    }
+   ]
+  },
+  {
+   "id": "P1S21",
+   "page": 1,
+   "a": 78.16666666666667,
+   "b": 80.96666666666667,
+   "a_f": 2345,
+   "b_f": 2429,
+   "dur": 2.8,
+   "cues": [
+    {
+     "a": 78.4,
+     "b": 80.22,
+     "text": "Leo's taillight blinks twice,"
+    },
+    {
+     "a": 80.46,
+     "b": 80.98,
+     "text": "blip-blip,"
+    }
+   ]
+  },
+  {
+   "id": "P1S22",
+   "page": 1,
+   "a": 80.96666666666667,
+   "b": 83.13333333333334,
+   "a_f": 2429,
+   "b_f": 2494,
+   "dur": 2.1666666666666665,
+   "cues": [
+    {
+     "a": 81.52,
+     "b": 83.12,
+     "text": "like a tiny warning sign."
+    }
+   ]
+  },
+  {
+   "id": "P1S23",
+   "page": 1,
+   "a": 83.13333333333334,
+   "b": 88.8,
+   "a_f": 2494,
+   "b_f": 2664,
+   "dur": 5.666666666666667,
+   "cues": [
+    {
+     "a": 83.86,
+     "b": 86.0,
+     "text": "Leo tries to cover it with his hair,"
+    },
+    {
+     "a": 86.04,
+     "b": 86.9,
+     "text": "which only makes it look good."
+    },
+    {
+     "a": 86.9,
+     "b": 88.8,
+     "text": "It makes the red light glow brighter through his bangs."
+    }
+   ]
+  },
+  {
+   "id": "P1S24",
+   "page": 1,
+   "a": 88.8,
+   "b": 91.76666666666667,
+   "a_f": 2664,
+   "b_f": 2753,
+   "dur": 2.966666666666667,
+   "cues": [
+    {
+     "a": 89.32,
+     "b": 90.88,
+     "text": "Even the school janitor,"
+    },
+    {
+     "a": 91.06,
+     "b": 91.44,
+     "text": "Mr."
+    },
+    {
+     "a": 91.48,
+     "b": 91.78,
+     "text": "Gable,"
+    }
+   ]
+  },
+  {
+   "id": "P1S25",
+   "page": 1,
+   "a": 91.76666666666667,
+   "b": 96.86666666666666,
+   "a_f": 2753,
+   "b_f": 2906,
+   "dur": 5.1,
+   "cues": [
+    {
+     "a": 91.94,
+     "b": 96.86,
+     "text": "has a permanent collection of floating oddities bobbing around his flannel cap."
+    }
+   ]
+  },
+  {
+   "id": "P1S26",
+   "page": 1,
+   "a": 96.86666666666666,
+   "b": 102.56666666666666,
+   "a_f": 2906,
+   "b_f": 3077,
+   "dur": 5.7,
+   "cues": [
+    {
+     "a": 97.64,
+     "b": 102.58,
+     "text": "Because he sweeps up everyone's forgotten excuses and quiet regrets after the final bell,"
+    }
+   ]
+  },
+  {
+   "id": "P1S27",
+   "page": 1,
+   "a": 102.56666666666666,
+   "b": 106.03333333333333,
+   "a_f": 3077,
+   "b_f": 3181,
+   "dur": 3.466666666666667,
+   "cues": [
+    {
+     "a": 102.78,
+     "b": 106.04,
+     "text": "a miniature brass padlock and a tiny,"
+    }
+   ]
+  },
+  {
+   "id": "P1S28",
+   "page": 1,
+   "a": 106.03333333333333,
+   "b": 109.56666666666666,
+   "a_f": 3181,
+   "b_f": 3287,
+   "dur": 3.533333333333333,
+   "cues": [
+    {
+     "a": 106.12,
+     "b": 109.56,
+     "text": "folded paper airplane drift lazily behind his left ear."
+    }
+   ]
+  },
+  {
+   "id": "P1S29",
+   "page": 1,
+   "a": 109.56666666666666,
+   "b": 115.13333333333334,
+   "a_f": 3287,
+   "b_f": 3454,
+   "dur": 5.566666666666666,
+   "cues": [
+    {
+     "a": 110.12,
+     "b": 112.48,
+     "text": "When a student drops a milk carton and panics,"
+    },
+    {
+     "a": 112.58,
+     "b": 113.1,
+     "text": "Mr."
+    },
+    {
+     "a": 113.16,
+     "b": 115.14,
+     "text": "Gable just leans on his mop and says,"
+    }
+   ]
+  },
+  {
+   "id": "P1S30",
+   "page": 1,
+   "a": 115.13333333333334,
+   "b": 116.73333333333333,
+   "a_f": 3454,
+   "b_f": 3502,
+   "dur": 1.6,
+   "cues": [
+    {
+     "a": 115.44,
+     "b": 116.44,
+     "text": "careful,"
+    },
+    {
+     "a": 116.56,
+     "b": 116.74,
+     "text": "kid."
+    }
+   ]
+  },
+  {
+   "id": "P1S31",
+   "page": 1,
+   "a": 116.73333333333333,
+   "b": 121.0,
+   "a_f": 3502,
+   "b_f": 3630,
+   "dur": 4.266666666666667,
+   "cues": [
+    {
+     "a": 116.9,
+     "b": 120.34,
+     "text": "Drop enough guilt on that linoleum and I'll need a shovel,"
+    },
+    {
+     "a": 120.46,
+     "b": 121.0,
+     "text": "not a broom."
+    }
+   ]
+  },
+  {
+   "id": "P1S32",
+   "page": 1,
+   "a": 121.0,
+   "b": 123.93333333333334,
+   "a_f": 3630,
+   "b_f": 3718,
+   "dur": 2.933333333333333,
+   "cues": [
+    {
+     "a": 121.72,
+     "b": 122.74,
+     "text": "I am 12,"
+    },
+    {
+     "a": 123.06,
+     "b": 123.94,
+     "text": "in seventh grade,"
+    }
+   ]
+  },
+  {
+   "id": "P1S33",
+   "page": 1,
+   "a": 123.93333333333334,
+   "b": 127.33333333333333,
+   "a_f": 3718,
+   "b_f": 3820,
+   "dur": 3.4,
+   "cues": [
+    {
+     "a": 124.1,
+     "b": 127.32,
+     "text": "and usually pretty good at keeping my floating props small."
+    }
+   ]
+  },
+  {
+   "id": "P1S34",
+   "page": 1,
+   "a": 127.33333333333333,
+   "b": 129.53333333333333,
+   "a_f": 3820,
+   "b_f": 3886,
+   "dur": 2.2,
+   "cues": [
+    {
+     "a": 127.78,
+     "b": 129.52,
+     "text": "If I'm nervous about a pop quiz,"
+    }
+   ]
+  },
+  {
+   "id": "P1S35",
+   "page": 1,
+   "a": 129.53333333333333,
+   "b": 133.33333333333334,
+   "a_f": 3886,
+   "b_f": 4000,
+   "dur": 3.8,
+   "cues": [
+    {
+     "a": 129.74,
+     "b": 133.32,
+     "text": "a marble no bigger than a pea taps softly against my cheek."
+    }
+   ]
+  },
+  {
+   "id": "P1S36",
+   "page": 1,
+   "a": 133.33333333333334,
+   "b": 137.53333333333333,
+   "a_f": 4000,
+   "b_f": 4126,
+   "dur": 4.2,
+   "cues": [
+    {
+     "a": 133.86,
+     "b": 137.54,
+     "text": "If I'm annoyed that my little sister drew a mustache on my history notes,"
+    }
+   ]
+  },
+  {
+   "id": "P1S37",
+   "page": 1,
+   "a": 137.53333333333333,
+   "b": 141.03333333333333,
+   "a_f": 4126,
+   "b_f": 4231,
+   "dur": 3.5,
+   "cues": [
+    {
+     "a": 137.72,
+     "b": 141.04,
+     "text": "a tiny kettle mutters like a sleepy teabag."
+    }
+   ]
+  },
+  {
+   "id": "P1S38",
+   "page": 1,
+   "a": 141.03333333333333,
+   "b": 143.3,
+   "a_f": 4231,
+   "b_f": 4299,
+   "dur": 2.2666666666666666,
+   "cues": [
+    {
+     "a": 141.42,
+     "b": 142.24,
+     "text": "Easy in,"
+    },
+    {
+     "a": 142.36,
+     "b": 143.3,
+     "text": "easy out."
+    }
+   ]
+  },
+  {
+   "id": "P1S39",
+   "page": 1,
+   "a": 143.3,
+   "b": 146.86666666666667,
+   "a_f": 4299,
+   "b_f": 4406,
+   "dur": 3.566666666666667,
+   "cues": [
+    {
+     "a": 144.1,
+     "b": 146.1,
+     "text": "Except for the last three weeks,"
+    },
+    {
+     "a": 146.24,
+     "b": 146.88,
+     "text": "there's no way I'm going to be able to get out of bed."
+    }
+   ]
+  },
+  {
+   "id": "P1S40",
+   "page": 1,
+   "a": 146.86666666666667,
+   "b": 151.16666666666666,
+   "a_f": 4406,
+   "b_f": 4535,
+   "dur": 4.3,
+   "cues": [
+    {
+     "a": 146.88,
+     "b": 151.18,
+     "text": "There has been a tiny silver pocket watch hovering right beside my right ear."
+    }
+   ]
+  },
+  {
+   "id": "P1S41",
+   "page": 1,
+   "a": 151.16666666666666,
+   "b": 153.46666666666667,
+   "a_f": 4535,
+   "b_f": 4604,
+   "dur": 2.3,
+   "cues": [
+    {
+     "a": 151.82,
+     "b": 153.46,
+     "text": "It doesn't tick loudly."
+    }
+   ]
+  },
+  {
+   "id": "P1S42",
+   "page": 1,
+   "a": 153.46666666666667,
+   "b": 157.66666666666666,
+   "a_f": 4604,
+   "b_f": 4730,
+   "dur": 4.2,
+   "cues": [
+    {
+     "a": 153.68,
+     "b": 155.1,
+     "text": "It makes a soft,"
+    },
+    {
+     "a": 155.22,
+     "b": 157.66,
+     "text": "rhythmic shh-shh sound,"
+    }
+   ]
+  },
+  {
+   "id": "P1S43",
+   "page": 1,
+   "a": 157.66666666666666,
+   "b": 160.23333333333332,
+   "a_f": 4730,
+   "b_f": 4807,
+   "dur": 2.566666666666667,
+   "cues": [
+    {
+     "a": 157.88,
+     "b": 160.24,
+     "text": "like wind brushing through dry grass."
+    }
+   ]
+  },
+  {
+   "id": "P1S44",
+   "page": 1,
+   "a": 160.23333333333332,
+   "b": 163.46666666666667,
+   "a_f": 4807,
+   "b_f": 4904,
+   "dur": 3.2333333333333334,
+   "cues": [
+    {
+     "a": 161.12,
+     "b": 163.48,
+     "text": "Every time I walk past the gym bleachers,"
+    }
+   ]
+  },
+  {
+   "id": "P1S45",
+   "page": 1,
+   "a": 163.46666666666667,
+   "b": 169.13333333333333,
+   "a_f": 4904,
+   "b_f": 5074,
+   "dur": 5.666666666666667,
+   "cues": [
+    {
+     "a": 163.56,
+     "b": 169.14,
+     "text": "the little silver watch spins three times in midair and drops an inch closer to my collar."
+    }
+   ]
+  },
+  {
+   "id": "P2S1",
+   "page": 2,
+   "a": 169.13333333333333,
+   "b": 170.93333333333334,
+   "a_f": 5074,
+   "b_f": 5128,
+   "dur": 1.8,
+   "cues": [
+    {
+     "a": 169.59,
+     "b": 170.57,
+     "text": "My older brother,"
+    },
+    {
+     "a": 170.69,
+     "b": 170.93,
+     "text": "Sam,"
+    }
+   ]
+  },
+  {
+   "id": "P2S2",
+   "page": 2,
+   "a": 170.93333333333334,
+   "b": 173.8,
+   "a_f": 5128,
+   "b_f": 5214,
+   "dur": 2.8666666666666667,
+   "cues": [
+    {
+     "a": 171.21,
+     "b": 173.81,
+     "text": "is the captain of the eighth grade basketball team."
+    }
+   ]
+  },
+  {
+   "id": "P2S3",
+   "page": 2,
+   "a": 173.8,
+   "b": 178.7,
+   "a_f": 5214,
+   "b_f": 5361,
+   "dur": 4.9,
+   "cues": [
+    {
+     "a": 174.55,
+     "b": 175.61,
+     "text": "Two months ago,"
+    },
+    {
+     "a": 175.73,
+     "b": 178.71,
+     "text": "he sprained his wrist badly during a practice game,"
+    }
+   ]
+  },
+  {
+   "id": "P2S4",
+   "page": 2,
+   "a": 178.7,
+   "b": 181.16666666666666,
+   "a_f": 5361,
+   "b_f": 5435,
+   "dur": 2.466666666666667,
+   "cues": [
+    {
+     "a": 178.87,
+     "b": 181.17000000000002,
+     "text": "right before the regional qualifiers."
+    }
+   ]
+  },
+  {
+   "id": "P2S5",
+   "page": 2,
+   "a": 181.16666666666666,
+   "b": 183.4,
+   "a_f": 5435,
+   "b_f": 5502,
+   "dur": 2.2333333333333334,
+   "cues": [
+    {
+     "a": 181.89000000000001,
+     "b": 183.41,
+     "text": "He didn't tell Coach Rivera."
+    }
+   ]
+  },
+  {
+   "id": "P2S6",
+   "page": 2,
+   "a": 183.4,
+   "b": 185.4,
+   "a_f": 5502,
+   "b_f": 5562,
+   "dur": 2.0,
+   "cues": [
+    {
+     "a": 184.03,
+     "b": 185.41,
+     "text": "He didn't even tell our parents,"
+    }
+   ]
+  },
+  {
+   "id": "P2S7",
+   "page": 2,
+   "a": 185.4,
+   "b": 191.93333333333334,
+   "a_f": 5562,
+   "b_f": 5758,
+   "dur": 6.533333333333333,
+   "cues": [
+    {
+     "a": 185.55,
+     "b": 191.93,
+     "text": "because the team was already short a guard and Sam swore his wrist would heal by tip-off."
+    }
+   ]
+  },
+  {
+   "id": "P2S8",
+   "page": 2,
+   "a": 191.93333333333334,
+   "b": 195.46666666666667,
+   "a_f": 5758,
+   "b_f": 5864,
+   "dur": 3.533333333333333,
+   "cues": [
+    {
+     "a": 192.79,
+     "b": 193.67000000000002,
+     "text": "It didn't."
+    },
+    {
+     "a": 194.31,
+     "b": 195.47,
+     "text": "On Tuesday afternoon,"
+    }
+   ]
+  },
+  {
+   "id": "P2S9",
+   "page": 2,
+   "a": 195.46666666666667,
+   "b": 199.23333333333332,
+   "a_f": 5864,
+   "b_f": 5977,
+   "dur": 3.7666666666666666,
+   "cues": [
+    {
+     "a": 195.71,
+     "b": 197.57,
+     "text": "during the final minute of the semifinal,"
+    },
+    {
+     "a": 197.57,
+     "b": 199.23000000000002,
+     "text": "Sam went up for a rebound,"
+    }
+   ]
+  },
+  {
+   "id": "P2S10",
+   "page": 2,
+   "a": 199.23333333333332,
+   "b": 204.53333333333333,
+   "a_f": 5977,
+   "b_f": 6136,
+   "dur": 5.3,
+   "cues": [
+    {
+     "a": 199.45,
+     "b": 201.53,
+     "text": "came down hard on his right hand,"
+    },
+    {
+     "a": 201.63,
+     "b": 204.55,
+     "text": "and heard a sickening little pop."
+    }
+   ]
+  },
+  {
+   "id": "P2S11",
+   "page": 2,
+   "a": 204.53333333333333,
+   "b": 209.63333333333333,
+   "a_f": 6136,
+   "b_f": 6289,
+   "dur": 5.1,
+   "cues": [
+    {
+     "a": 205.55,
+     "b": 209.63,
+     "text": "He finished the game with his jaw clenched so tight his teeth squeaked,"
+    }
+   ]
+  },
+  {
+   "id": "P2S12",
+   "page": 2,
+   "a": 209.63333333333333,
+   "b": 215.43333333333334,
+   "a_f": 6289,
+   "b_f": 6463,
+   "dur": 5.8,
+   "cues": [
+    {
+     "a": 209.67000000000002,
+     "b": 215.43,
+     "text": "and then spent the whole bus ride home staring out the window with his right hand tucked inside his varsity jacket."
+    }
+   ]
+  },
+  {
+   "id": "P2S13",
+   "page": 2,
+   "a": 215.43333333333334,
+   "b": 218.1,
+   "a_f": 6463,
+   "b_f": 6543,
+   "dur": 2.6666666666666665,
+   "cues": [
+    {
+     "a": 216.57,
+     "b": 218.09,
+     "text": "When we got home that evening,"
+    }
+   ]
+  },
+  {
+   "id": "P2S14",
+   "page": 2,
+   "a": 218.1,
+   "b": 224.96666666666667,
+   "a_f": 6543,
+   "b_f": 6749,
+   "dur": 6.866666666666666,
+   "cues": [
+    {
+     "a": 218.21,
+     "b": 224.97,
+     "text": "I noticed the silver watch next to my ear had grown from the size of a grape to the size of a walnut."
+    }
+   ]
+  },
+  {
+   "id": "P2S15",
+   "page": 2,
+   "a": 224.96666666666667,
+   "b": 229.46666666666667,
+   "a_f": 6749,
+   "b_f": 6884,
+   "dur": 4.5,
+   "cues": [
+    {
+     "a": 226.29000000000002,
+     "b": 226.81,
+     "text": "Sam?"
+    },
+    {
+     "a": 227.57,
+     "b": 228.03,
+     "text": "I asked,"
+    },
+    {
+     "a": 228.13,
+     "b": 229.45,
+     "text": "while we sat on the back steps."
+    }
+   ]
+  },
+  {
+   "id": "P2S16",
+   "page": 2,
+   "a": 229.46666666666667,
+   "b": 231.56666666666666,
+   "a_f": 6884,
+   "b_f": 6947,
+   "dur": 2.1,
+   "cues": [
+    {
+     "a": 230.05,
+     "b": 231.57,
+     "text": "The backyard was dark,"
+    }
+   ]
+  },
+  {
+   "id": "P2S17",
+   "page": 2,
+   "a": 231.56666666666666,
+   "b": 233.93333333333334,
+   "a_f": 6947,
+   "b_f": 7018,
+   "dur": 2.3666666666666667,
+   "cues": [
+    {
+     "a": 231.73000000000002,
+     "b": 233.93,
+     "text": "except for the porch light buzzing above us."
+    }
+   ]
+  },
+  {
+   "id": "P2S18",
+   "page": 2,
+   "a": 233.93333333333334,
+   "b": 235.46666666666667,
+   "a_f": 7018,
+   "b_f": 7064,
+   "dur": 1.5333333333333334,
+   "cues": [
+    {
+     "a": 234.59,
+     "b": 235.47,
+     "text": "Does it hurt?"
+    }
+   ]
+  },
+  {
+   "id": "P2S19",
+   "page": 2,
+   "a": 235.46666666666667,
+   "b": 238.93333333333334,
+   "a_f": 7064,
+   "b_f": 7168,
+   "dur": 3.466666666666667,
+   "cues": [
+    {
+     "a": 237.19,
+     "b": 237.75,
+     "text": "Nah,"
+    },
+    {
+     "a": 237.75,
+     "b": 238.95,
+     "text": "Sam said automatically,"
+    }
+   ]
+  },
+  {
+   "id": "P2S20",
+   "page": 2,
+   "a": 238.93333333333334,
+   "b": 240.93333333333334,
+   "a_f": 7168,
+   "b_f": 7228,
+   "dur": 2.0,
+   "cues": [
+    {
+     "a": 239.35000000000002,
+     "b": 240.95,
+     "text": "flexing his left fingers."
+    }
+   ]
+  },
+  {
+   "id": "P2S21",
+   "page": 2,
+   "a": 240.93333333333334,
+   "b": 244.0,
+   "a_f": 7228,
+   "b_f": 7320,
+   "dur": 3.066666666666667,
+   "cues": [
+    {
+     "a": 241.32999999999998,
+     "b": 244.01,
+     "text": "His right hand stayed hidden inside his sleeve."
+    }
+   ]
+  },
+  {
+   "id": "P2S22",
+   "page": 2,
+   "a": 244.0,
+   "b": 247.1,
+   "a_f": 7320,
+   "b_f": 7413,
+   "dur": 3.1,
+   "cues": [
+    {
+     "a": 245.91,
+     "b": 247.11,
+     "text": "Just jammed it."
+    }
+   ]
+  },
+  {
+   "id": "P2S23",
+   "page": 2,
+   "a": 247.1,
+   "b": 249.2,
+   "a_f": 7413,
+   "b_f": 7476,
+   "dur": 2.1,
+   "cues": [
+    {
+     "a": 247.43,
+     "b": 249.19,
+     "text": "Coach says ice and rest."
+    }
+   ]
+  },
+  {
+   "id": "P2S24",
+   "page": 2,
+   "a": 249.2,
+   "b": 253.66666666666666,
+   "a_f": 7476,
+   "b_f": 7610,
+   "dur": 4.466666666666667,
+   "cues": [
+    {
+     "a": 250.75,
+     "b": 252.29000000000002,
+     "text": "Coach didn't see you land,"
+    },
+    {
+     "a": 252.49,
+     "b": 253.67000000000002,
+     "text": "I say quietly."
+    }
+   ]
+  },
+  {
+   "id": "P2S25",
+   "page": 2,
+   "a": 253.66666666666666,
+   "b": 257.8,
+   "a_f": 7610,
+   "b_f": 7734,
+   "dur": 4.133333333333334,
+   "cues": [
+    {
+     "a": 255.07,
+     "b": 257.55,
+     "text": "And you haven't eaten with your right hand since then."
+    },
+    {
+     "a": 257.57,
+     "b": 257.81,
+     "text": "It's Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "P2S26",
+   "page": 2,
+   "a": 257.8,
+   "b": 261.03333333333336,
+   "a_f": 7734,
+   "b_f": 7831,
+   "dur": 3.2333333333333334,
+   "cues": [
+    {
+     "a": 259.40999999999997,
+     "b": 261.03,
+     "text": "Sam looked down at his sneakers."
+    }
+   ]
+  },
+  {
+   "id": "P2S27",
+   "page": 2,
+   "a": 261.03333333333336,
+   "b": 265.2,
+   "a_f": 7831,
+   "b_f": 7956,
+   "dur": 4.166666666666667,
+   "cues": [
+    {
+     "a": 261.85,
+     "b": 262.77,
+     "text": "For a second,"
+    },
+    {
+     "a": 262.89,
+     "b": 265.21000000000004,
+     "text": "the tough 8th grade captain disappeared,"
+    }
+   ]
+  },
+  {
+   "id": "P2S28",
+   "page": 2,
+   "a": 265.2,
+   "b": 267.53333333333336,
+   "a_f": 7956,
+   "b_f": 8026,
+   "dur": 2.3333333333333335,
+   "cues": [
+    {
+     "a": 265.97,
+     "b": 267.55,
+     "text": "leaving just my brother,"
+    }
+   ]
+  },
+  {
+   "id": "P2S29",
+   "page": 2,
+   "a": 267.53333333333336,
+   "b": 272.93333333333334,
+   "a_f": 8026,
+   "b_f": 8188,
+   "dur": 5.4,
+   "cues": [
+    {
+     "a": 268.23,
+     "b": 272.95,
+     "text": "the guy who used to let me stand on his shoes so I could reach the top shelf of the pantry."
+    }
+   ]
+  },
+  {
+   "id": "P2S30",
+   "page": 2,
+   "a": 272.93333333333334,
+   "b": 275.1,
+   "a_f": 8188,
+   "b_f": 8253,
+   "dur": 2.1666666666666665,
+   "cues": [
+    {
+     "a": 273.79,
+     "b": 275.11,
+     "text": "If I tell them it's broken,"
+    }
+   ]
+  },
+  {
+   "id": "P2S31",
+   "page": 2,
+   "a": 275.1,
+   "b": 276.9,
+   "a_f": 8253,
+   "b_f": 8307,
+   "dur": 1.8,
+   "cues": [
+    {
+     "a": 275.33,
+     "b": 276.89,
+     "text": "Sam murmured,"
+    }
+   ]
+  },
+  {
+   "id": "P2S32",
+   "page": 2,
+   "a": 276.9,
+   "b": 279.8666666666667,
+   "a_f": 8307,
+   "b_f": 8396,
+   "dur": 2.966666666666667,
+   "cues": [
+    {
+     "a": 277.58,
+     "b": 279.87,
+     "text": "so low I almost didn't hear him over the crickets."
+    }
+   ]
+  },
+  {
+   "id": "P2S33",
+   "page": 2,
+   "a": 279.8666666666667,
+   "b": 284.0,
+   "a_f": 8396,
+   "b_f": 8520,
+   "dur": 4.133333333333334,
+   "cues": [
+    {
+     "a": 281.23,
+     "b": 283.99,
+     "text": "They'll bench me for the championship on Friday."
+    }
+   ]
+  },
+  {
+   "id": "P2S34",
+   "page": 2,
+   "a": 284.0,
+   "b": 287.06666666666666,
+   "a_f": 8520,
+   "b_f": 8612,
+   "dur": 3.066666666666667,
+   "cues": [
+    {
+     "a": 284.93,
+     "b": 285.39,
+     "text": "Okay."
+    },
+    {
+     "a": 285.69,
+     "b": 287.07,
+     "text": "And if I'm on the bench,"
+    }
+   ]
+  },
+  {
+   "id": "P2S35",
+   "page": 2,
+   "a": 287.06666666666666,
+   "b": 290.1333333333333,
+   "a_f": 8612,
+   "b_f": 8704,
+   "dur": 3.066666666666667,
+   "cues": [
+    {
+     "a": 288.23,
+     "b": 290.13,
+     "text": "the whole team falls apart."
+    }
+   ]
+  },
+  {
+   "id": "P2S36",
+   "page": 2,
+   "a": 290.1333333333333,
+   "b": 293.96666666666664,
+   "a_f": 8704,
+   "b_f": 8819,
+   "dur": 3.8333333333333335,
+   "cues": [
+    {
+     "a": 292.09000000000003,
+     "b": 293.97,
+     "text": "He didn't say the rest out loud,"
+    }
+   ]
+  },
+  {
+   "id": "P2S37",
+   "page": 2,
+   "a": 293.96666666666664,
+   "b": 297.46666666666664,
+   "a_f": 8819,
+   "b_f": 8924,
+   "dur": 3.5,
+   "cues": [
+    {
+     "a": 294.81,
+     "b": 297.47,
+     "text": "though I could hear it in the way his shoulders slumped."
+    }
+   ]
+  },
+  {
+   "id": "P2S38",
+   "page": 2,
+   "a": 297.46666666666664,
+   "b": 301.06666666666666,
+   "a_f": 8924,
+   "b_f": 9032,
+   "dur": 3.6,
+   "cues": [
+    {
+     "a": 298.23,
+     "b": 299.53,
+     "text": "If I let them down,"
+    },
+    {
+     "a": 299.65,
+     "b": 301.07,
+     "text": "I'm nothing."
+    }
+   ]
+  },
+  {
+   "id": "P3S1",
+   "page": 3,
+   "a": 301.06666666666666,
+   "b": 303.1666666666667,
+   "a_f": 9032,
+   "b_f": 9095,
+   "dur": 2.1,
+   "cues": [
+    {
+     "a": 301.62,
+     "b": 303.18,
+     "text": "By Thursday afternoon at school,"
+    }
+   ]
+  },
+  {
+   "id": "P3S2",
+   "page": 3,
+   "a": 303.1666666666667,
+   "b": 312.46666666666664,
+   "a_f": 9095,
+   "b_f": 9374,
+   "dur": 9.3,
+   "cues": [
+    {
+     "a": 303.44,
+     "b": 312.48,
+     "text": "my walnut-sized silver watch had turned into a heavy antique pocket watch with a dangling chain pulling at the air beside my ear."
+    }
+   ]
+  },
+  {
+   "id": "P3S3",
+   "page": 3,
+   "a": 312.46666666666664,
+   "b": 316.56666666666666,
+   "a_f": 9374,
+   "b_f": 9497,
+   "dur": 4.1,
+   "cues": [
+    {
+     "a": 313.14,
+     "b": 316.58,
+     "text": "Every time I turned my head toward the clock on the classroom wall,"
+    }
+   ]
+  },
+  {
+   "id": "P3S4",
+   "page": 3,
+   "a": 316.56666666666666,
+   "b": 319.8333333333333,
+   "a_f": 9497,
+   "b_f": 9595,
+   "dur": 3.2666666666666666,
+   "cues": [
+    {
+     "a": 316.76,
+     "b": 319.84000000000003,
+     "text": "the chain swung and tapped against my cheek."
+    }
+   ]
+  },
+  {
+   "id": "P3S5",
+   "page": 3,
+   "a": 319.8333333333333,
+   "b": 325.56666666666666,
+   "a_f": 9595,
+   "b_f": 9767,
+   "dur": 5.733333333333333,
+   "cues": [
+    {
+     "a": 320.64,
+     "b": 322.58,
+     "text": "I wasn't the one who broke my wrist."
+    },
+    {
+     "a": 322.9,
+     "b": 323.5,
+     "text": "Yet,"
+    },
+    {
+     "a": 323.56,
+     "b": 325.58,
+     "text": "because I was carrying Sam's secret,"
+    }
+   ]
+  },
+  {
+   "id": "P3S6",
+   "page": 3,
+   "a": 325.56666666666666,
+   "b": 329.9,
+   "a_f": 9767,
+   "b_f": 9897,
+   "dur": 4.333333333333333,
+   "cues": [
+    {
+     "a": 325.76,
+     "b": 329.9,
+     "text": "and my own quiet terror that he'd get hurt worse if he played tomorrow,"
+    }
+   ]
+  },
+  {
+   "id": "P3S7",
+   "page": 3,
+   "a": 329.9,
+   "b": 333.3333333333333,
+   "a_f": 9897,
+   "b_f": 10000,
+   "dur": 3.433333333333333,
+   "cues": [
+    {
+     "a": 330.22,
+     "b": 333.32,
+     "text": "the rule had claimed my worry as its own."
+    }
+   ]
+  },
+  {
+   "id": "P3S8",
+   "page": 3,
+   "a": 333.3333333333333,
+   "b": 338.0,
+   "a_f": 10000,
+   "b_f": 10140,
+   "dur": 4.666666666666667,
+   "cues": [
+    {
+     "a": 334.1,
+     "b": 334.8,
+     "text": "At lunch,"
+    },
+    {
+     "a": 334.9,
+     "b": 338.0,
+     "text": "Sam sat at the far end of the senior eighth-grade table,"
+    }
+   ]
+  },
+  {
+   "id": "P3S9",
+   "page": 3,
+   "a": 338.0,
+   "b": 340.8333333333333,
+   "a_f": 10140,
+   "b_f": 10225,
+   "dur": 2.8333333333333335,
+   "cues": [
+    {
+     "a": 338.14,
+     "b": 340.82,
+     "text": "his right sleeve pulled down past his knuckles,"
+    }
+   ]
+  },
+  {
+   "id": "P3S10",
+   "page": 3,
+   "a": 340.8333333333333,
+   "b": 343.06666666666666,
+   "a_f": 10225,
+   "b_f": 10292,
+   "dur": 2.2333333333333334,
+   "cues": [
+    {
+     "a": 341.0,
+     "b": 343.08,
+     "text": "refusing to open his milk carton."
+    }
+   ]
+  },
+  {
+   "id": "P3S11",
+   "page": 3,
+   "a": 343.06666666666666,
+   "b": 344.56666666666666,
+   "a_f": 10292,
+   "b_f": 10337,
+   "dur": 1.5,
+   "cues": [
+    {
+     "a": 343.36,
+     "b": 344.56,
+     "text": "Across the cafeteria,"
+    }
+   ]
+  },
+  {
+   "id": "P3S12",
+   "page": 3,
+   "a": 344.56666666666666,
+   "b": 347.8333333333333,
+   "a_f": 10337,
+   "b_f": 10435,
+   "dur": 3.2666666666666666,
+   "cues": [
+    {
+     "a": 344.92,
+     "b": 347.82,
+     "text": "Coach Rivera was watching him with narrowed eyes."
+    }
+   ]
+  },
+  {
+   "id": "P3S13",
+   "page": 3,
+   "a": 347.8333333333333,
+   "b": 350.96666666666664,
+   "a_f": 10435,
+   "b_f": 10529,
+   "dur": 3.1333333333333333,
+   "cues": [
+    {
+     "a": 348.68,
+     "b": 349.74,
+     "text": "If he plays tomorrow,"
+    },
+    {
+     "a": 350.08,
+     "b": 350.98,
+     "text": "I told Maya,"
+    }
+   ]
+  },
+  {
+   "id": "P3S14",
+   "page": 3,
+   "a": 350.96666666666664,
+   "b": 355.8666666666667,
+   "a_f": 10529,
+   "b_f": 10676,
+   "dur": 4.9,
+   "cues": [
+    {
+     "a": 351.18,
+     "b": 355.88,
+     "text": "who was sitting next to me with a glowing dandelion seed bobbing happily above her lunch tray,"
+    }
+   ]
+  },
+  {
+   "id": "P3S15",
+   "page": 3,
+   "a": 355.8666666666667,
+   "b": 357.93333333333334,
+   "a_f": 10676,
+   "b_f": 10738,
+   "dur": 2.066666666666667,
+   "cues": [
+    {
+     "a": 356.04,
+     "b": 357.94,
+     "text": "he's going to shatter his wrist."
+    }
+   ]
+  },
+  {
+   "id": "P3S16",
+   "page": 3,
+   "a": 357.93333333333334,
+   "b": 360.8333333333333,
+   "a_f": 10738,
+   "b_f": 10825,
+   "dur": 2.9,
+   "cues": [
+    {
+     "a": 358.6,
+     "b": 360.82,
+     "text": "Maya poked her dandelion seed with a fry."
+    }
+   ]
+  },
+  {
+   "id": "P3S17",
+   "page": 3,
+   "a": 360.8333333333333,
+   "b": 364.23333333333335,
+   "a_f": 10825,
+   "b_f": 10927,
+   "dur": 3.4,
+   "cues": [
+    {
+     "a": 361.3,
+     "b": 362.3,
+     "text": "Then tell him."
+    },
+    {
+     "a": 362.74,
+     "b": 364.24,
+     "text": "He won't listen to me."
+    }
+   ]
+  },
+  {
+   "id": "P3S18",
+   "page": 3,
+   "a": 364.23333333333335,
+   "b": 367.03333333333336,
+   "a_f": 10927,
+   "b_f": 11011,
+   "dur": 2.8,
+   "cues": [
+    {
+     "a": 364.54,
+     "b": 367.02,
+     "text": "He thinks telling the truth is quitting."
+    }
+   ]
+  },
+  {
+   "id": "P3S19",
+   "page": 3,
+   "a": 367.03333333333336,
+   "b": 370.06666666666666,
+   "a_f": 11011,
+   "b_f": 11102,
+   "dur": 3.033333333333333,
+   "cues": [
+    {
+     "a": 367.66,
+     "b": 370.08,
+     "text": "Then stop carrying the watch for him."
+    }
+   ]
+  },
+  {
+   "id": "P3S20",
+   "page": 3,
+   "a": 370.06666666666666,
+   "b": 373.23333333333335,
+   "a_f": 11102,
+   "b_f": 11197,
+   "dur": 3.1666666666666665,
+   "cues": [
+    {
+     "a": 370.66,
+     "b": 371.86,
+     "text": "Maya said simply."
+    },
+    {
+     "a": 372.32,
+     "b": 373.22,
+     "text": "In this school,"
+    }
+   ]
+  },
+  {
+   "id": "P3S21",
+   "page": 3,
+   "a": 373.23333333333335,
+   "b": 376.8666666666667,
+   "a_f": 11197,
+   "b_f": 11306,
+   "dur": 3.6333333333333333,
+   "cues": [
+    {
+     "a": 373.38,
+     "b": 376.86,
+     "text": "the prop only stays yours as long as you keep holding the secret inside."
+    }
+   ]
+  },
+  {
+   "id": "P3S22",
+   "page": 3,
+   "a": 376.8666666666667,
+   "b": 379.56666666666666,
+   "a_f": 11306,
+   "b_f": 11387,
+   "dur": 2.7,
+   "cues": [
+    {
+     "a": 377.44,
+     "b": 378.78,
+     "text": "Say what you actually mean,"
+    },
+    {
+     "a": 378.92,
+     "b": 379.56,
+     "text": "out loud,"
+    }
+   ]
+  },
+  {
+   "id": "P3S23",
+   "page": 3,
+   "a": 379.56666666666666,
+   "b": 383.1666666666667,
+   "a_f": 11387,
+   "b_f": 11495,
+   "dur": 3.6,
+   "cues": [
+    {
+     "a": 379.78,
+     "b": 381.02,
+     "text": "not the polite version,"
+    },
+    {
+     "a": 381.22,
+     "b": 381.9,
+     "text": "the real one,"
+    },
+    {
+     "a": 382.02,
+     "b": 383.16,
+     "text": "and see what happens."
+    }
+   ]
+  },
+  {
+   "id": "P3S24",
+   "page": 3,
+   "a": 383.1666666666667,
+   "b": 386.46666666666664,
+   "a_f": 11495,
+   "b_f": 11594,
+   "dur": 3.3,
+   "cues": [
+    {
+     "a": 383.72,
+     "b": 386.46000000000004,
+     "text": "I stared down at my untouched applesauce."
+    }
+   ]
+  },
+  {
+   "id": "P3S25",
+   "page": 3,
+   "a": 386.46666666666664,
+   "b": 389.73333333333335,
+   "a_f": 11594,
+   "b_f": 11692,
+   "dur": 3.2666666666666666,
+   "cues": [
+    {
+     "a": 386.68,
+     "b": 388.38,
+     "text": "My stomach felt like it was..."
+    },
+    {
+     "a": 388.4,
+     "b": 389.74,
+     "text": "full of cold pennies."
+    }
+   ]
+  },
+  {
+   "id": "P3S26",
+   "page": 3,
+   "a": 389.73333333333335,
+   "b": 393.3333333333333,
+   "a_f": 11692,
+   "b_f": 11800,
+   "dur": 3.6,
+   "cues": [
+    {
+     "a": 390.08,
+     "b": 393.32,
+     "text": "If I spoke up in front of half the eighth grade and Coach Rivera,"
+    }
+   ]
+  },
+  {
+   "id": "P3S27",
+   "page": 3,
+   "a": 393.3333333333333,
+   "b": 395.1333333333333,
+   "a_f": 11800,
+   "b_f": 11854,
+   "dur": 1.8,
+   "cues": [
+    {
+     "a": 393.58,
+     "b": 395.12,
+     "text": "Sam would be furious."
+    }
+   ]
+  },
+  {
+   "id": "P3S28",
+   "page": 3,
+   "a": 395.1333333333333,
+   "b": 397.46666666666664,
+   "a_f": 11854,
+   "b_f": 11924,
+   "dur": 2.3333333333333335,
+   "cues": [
+    {
+     "a": 395.62,
+     "b": 397.48,
+     "text": "He might not talk to me for a month."
+    }
+   ]
+  },
+  {
+   "id": "P3S29",
+   "page": 3,
+   "a": 397.46666666666664,
+   "b": 401.06666666666666,
+   "a_f": 11924,
+   "b_f": 12032,
+   "dur": 3.6,
+   "cues": [
+    {
+     "a": 398.24,
+     "b": 398.72,
+     "text": "Worse,"
+    },
+    {
+     "a": 398.8,
+     "b": 401.08,
+     "text": "if I was wrong and his wrist was fine,"
+    }
+   ]
+  },
+  {
+   "id": "P3S30",
+   "page": 3,
+   "a": 401.06666666666666,
+   "b": 404.3,
+   "a_f": 12032,
+   "b_f": 12129,
+   "dur": 3.2333333333333334,
+   "cues": [
+    {
+     "a": 401.22,
+     "b": 404.3,
+     "text": "I'd look like a tattletale little brother making a scene."
+    }
+   ]
+  },
+  {
+   "id": "P4S1",
+   "page": 4,
+   "a": 404.3,
+   "b": 407.6,
+   "a_f": 12129,
+   "b_f": 12228,
+   "dur": 3.3,
+   "cues": [
+    {
+     "a": 404.85,
+     "b": 406.31,
+     "text": "The bell for fifth period rang,"
+    },
+    {
+     "a": 406.53000000000003,
+     "b": 407.59000000000003,
+     "text": "a sharp,"
+    }
+   ]
+  },
+  {
+   "id": "P4S2",
+   "page": 4,
+   "a": 407.6,
+   "b": 410.46666666666664,
+   "a_f": 12228,
+   "b_f": 12314,
+   "dur": 2.8666666666666667,
+   "cues": [
+    {
+     "a": 407.63,
+     "b": 410.45000000000005,
+     "text": "metallic chime that echoed off the tile walls."
+    }
+   ]
+  },
+  {
+   "id": "P4S3",
+   "page": 4,
+   "a": 410.46666666666664,
+   "b": 413.26666666666665,
+   "a_f": 12314,
+   "b_f": 12398,
+   "dur": 2.8,
+   "cues": [
+    {
+     "a": 411.39000000000004,
+     "b": 413.25,
+     "text": "Sam stood up to dump his tray,"
+    }
+   ]
+  },
+  {
+   "id": "P4S4",
+   "page": 4,
+   "a": 413.26666666666665,
+   "b": 416.0,
+   "a_f": 12398,
+   "b_f": 12480,
+   "dur": 2.7333333333333334,
+   "cues": [
+    {
+     "a": 413.45000000000005,
+     "b": 415.99,
+     "text": "his movements stiff and lopsided."
+    }
+   ]
+  },
+  {
+   "id": "P4S5",
+   "page": 4,
+   "a": 416.0,
+   "b": 421.53333333333336,
+   "a_f": 12480,
+   "b_f": 12646,
+   "dur": 5.533333333333333,
+   "cues": [
+    {
+     "a": 416.93,
+     "b": 418.61,
+     "text": "As he walked past our table,"
+    },
+    {
+     "a": 418.75,
+     "b": 421.53000000000003,
+     "text": "his right hand brushed the edge of a bench,"
+    }
+   ]
+  },
+  {
+   "id": "P4S6",
+   "page": 4,
+   "a": 421.53333333333336,
+   "b": 422.73333333333335,
+   "a_f": 12646,
+   "b_f": 12682,
+   "dur": 1.2,
+   "cues": [
+    {
+     "a": 421.65000000000003,
+     "b": 422.75,
+     "text": "and he winced."
+    }
+   ]
+  },
+  {
+   "id": "P4S7",
+   "page": 4,
+   "a": 422.73333333333335,
+   "b": 428.1333333333333,
+   "a_f": 12682,
+   "b_f": 12844,
+   "dur": 5.4,
+   "cues": [
+    {
+     "a": 423.71000000000004,
+     "b": 425.19,
+     "text": "Just a fraction of a second,"
+    },
+    {
+     "a": 425.31,
+     "b": 428.13,
+     "text": "quick enough that anyone else would have missed it."
+    }
+   ]
+  },
+  {
+   "id": "P4S8",
+   "page": 4,
+   "a": 428.1333333333333,
+   "b": 429.9,
+   "a_f": 12844,
+   "b_f": 12897,
+   "dur": 1.7666666666666666,
+   "cues": [
+    {
+     "a": 428.71000000000004,
+     "b": 429.91,
+     "text": "I didn't miss it."
+    }
+   ]
+  },
+  {
+   "id": "P4S9",
+   "page": 4,
+   "a": 429.9,
+   "b": 435.6666666666667,
+   "a_f": 12897,
+   "b_f": 13070,
+   "dur": 5.766666666666667,
+   "cues": [
+    {
+     "a": 430.49,
+     "b": 435.67,
+     "text": "And the antique pocket watch beside my ear suddenly felt like it weighed ten pounds."
+    }
+   ]
+  },
+  {
+   "id": "P4S10",
+   "page": 4,
+   "a": 435.6666666666667,
+   "b": 439.0,
+   "a_f": 13070,
+   "b_f": 13170,
+   "dur": 3.3333333333333335,
+   "cues": [
+    {
+     "a": 436.17,
+     "b": 439.01,
+     "text": "I stood up before my legs could talk me out of it."
+    }
+   ]
+  },
+  {
+   "id": "P4S11",
+   "page": 4,
+   "a": 439.0,
+   "b": 443.73333333333335,
+   "a_f": 13170,
+   "b_f": 13312,
+   "dur": 4.733333333333333,
+   "cues": [
+    {
+     "a": 439.49,
+     "b": 441.61,
+     "text": "My voice came out thinner than I wanted,"
+    },
+    {
+     "a": 441.71000000000004,
+     "b": 443.75,
+     "text": "cracking slightly on the first word,"
+    }
+   ]
+  },
+  {
+   "id": "P4S12",
+   "page": 4,
+   "a": 443.73333333333335,
+   "b": 446.3666666666667,
+   "a_f": 13312,
+   "b_f": 13391,
+   "dur": 2.6333333333333333,
+   "cues": [
+    {
+     "a": 444.25,
+     "b": 446.37,
+     "text": "but loud enough to cut through the clatter of trays."
+    }
+   ]
+  },
+  {
+   "id": "P4S13",
+   "page": 4,
+   "a": 446.3666666666667,
+   "b": 447.7,
+   "a_f": 13391,
+   "b_f": 13431,
+   "dur": 1.3333333333333333,
+   "cues": [
+    {
+     "a": 447.19000000000005,
+     "b": 447.71000000000004,
+     "text": "Sam!"
+    }
+   ]
+  },
+  {
+   "id": "P4S14",
+   "page": 4,
+   "a": 447.7,
+   "b": 450.23333333333335,
+   "a_f": 13431,
+   "b_f": 13507,
+   "dur": 2.533333333333333,
+   "cues": [
+    {
+     "a": 448.59000000000003,
+     "b": 450.23,
+     "text": "Stop pretending your wrist doesn't hurt!"
+    }
+   ]
+  },
+  {
+   "id": "P4S15",
+   "page": 4,
+   "a": 450.23333333333335,
+   "b": 452.06666666666666,
+   "a_f": 13507,
+   "b_f": 13562,
+   "dur": 1.8333333333333333,
+   "cues": [
+    {
+     "a": 450.59000000000003,
+     "b": 452.05,
+     "text": "Half the table turned around."
+    }
+   ]
+  },
+  {
+   "id": "P4S16",
+   "page": 4,
+   "a": 452.06666666666666,
+   "b": 455.5,
+   "a_f": 13562,
+   "b_f": 13665,
+   "dur": 3.433333333333333,
+   "cues": [
+    {
+     "a": 452.55,
+     "b": 454.11,
+     "text": "A few kids snickered."
+    },
+    {
+     "a": 454.69000000000005,
+     "b": 455.51,
+     "text": "Sam froze,"
+    }
+   ]
+  },
+  {
+   "id": "P4S17",
+   "page": 4,
+   "a": 455.5,
+   "b": 458.9,
+   "a_f": 13665,
+   "b_f": 13767,
+   "dur": 3.4,
+   "cues": [
+    {
+     "a": 455.83000000000004,
+     "b": 456.69000000000005,
+     "text": "his back to me,"
+    },
+    {
+     "a": 456.81,
+     "b": 458.91,
+     "text": "his shoulders stiffening like boards."
+    }
+   ]
+  },
+  {
+   "id": "P4S18",
+   "page": 4,
+   "a": 458.9,
+   "b": 462.73333333333335,
+   "a_f": 13767,
+   "b_f": 13882,
+   "dur": 3.8333333333333335,
+   "cues": [
+    {
+     "a": 459.37,
+     "b": 459.89000000000004,
+     "text": "Sam."
+    },
+    {
+     "a": 459.89000000000004,
+     "b": 460.29,
+     "text": "I took a breath,"
+    },
+    {
+     "a": 460.39000000000004,
+     "b": 462.75,
+     "text": "my heart hammering against my ribs."
+    }
+   ]
+  },
+  {
+   "id": "P4S19",
+   "page": 4,
+   "a": 462.73333333333335,
+   "b": 465.0,
+   "a_f": 13882,
+   "b_f": 13950,
+   "dur": 2.2666666666666666,
+   "cues": [
+    {
+     "a": 463.03000000000003,
+     "b": 464.99,
+     "text": "You haven't used your right hand in two days."
+    }
+   ]
+  },
+  {
+   "id": "P4S20",
+   "page": 4,
+   "a": 465.0,
+   "b": 467.7,
+   "a_f": 13950,
+   "b_f": 14031,
+   "dur": 2.7,
+   "cues": [
+    {
+     "a": 465.21000000000004,
+     "b": 466.73,
+     "text": "You're scared that if you tell Coach,"
+    },
+    {
+     "a": 466.77000000000004,
+     "b": 467.69000000000005,
+     "text": "you'll lose your spot."
+    }
+   ]
+  },
+  {
+   "id": "P4S21",
+   "page": 4,
+   "a": 467.7,
+   "b": 470.5,
+   "a_f": 14031,
+   "b_f": 14115,
+   "dur": 2.8,
+   "cues": [
+    {
+     "a": 467.99,
+     "b": 470.49,
+     "text": "And you're more scared of letting everyone down than hurting yourself."
+    }
+   ]
+  },
+  {
+   "id": "P4S22",
+   "page": 4,
+   "a": 470.5,
+   "b": 474.3333333333333,
+   "a_f": 14115,
+   "b_f": 14230,
+   "dur": 3.8333333333333335,
+   "cues": [
+    {
+     "a": 471.47,
+     "b": 474.35,
+     "text": "The cafeteria went dead quiet for three seconds."
+    }
+   ]
+  },
+  {
+   "id": "P4S23",
+   "page": 4,
+   "a": 474.3333333333333,
+   "b": 477.6,
+   "a_f": 14230,
+   "b_f": 14328,
+   "dur": 3.2666666666666666,
+   "cues": [
+    {
+     "a": 475.09000000000003,
+     "b": 477.61,
+     "text": "Coach Rivera stopped mid-stride near the double doors,"
+    }
+   ]
+  },
+  {
+   "id": "P4S24",
+   "page": 4,
+   "a": 477.6,
+   "b": 480.43333333333334,
+   "a_f": 14328,
+   "b_f": 14413,
+   "dur": 2.8333333333333335,
+   "cues": [
+    {
+     "a": 477.77000000000004,
+     "b": 480.43,
+     "text": "looking from me to Sam's stiff back."
+    }
+   ]
+  },
+  {
+   "id": "P4S25",
+   "page": 4,
+   "a": 480.43333333333334,
+   "b": 483.5,
+   "a_f": 14413,
+   "b_f": 14505,
+   "dur": 3.066666666666667,
+   "cues": [
+    {
+     "a": 481.07000000000005,
+     "b": 481.75,
+     "text": "Shut up,"
+    },
+    {
+     "a": 481.75,
+     "b": 481.91,
+     "text": "kid,"
+    },
+    {
+     "a": 482.09000000000003,
+     "b": 483.51,
+     "text": "Sam said under his breath,"
+    }
+   ]
+  },
+  {
+   "id": "P4S26",
+   "page": 4,
+   "a": 483.5,
+   "b": 485.8666666666667,
+   "a_f": 14505,
+   "b_f": 14576,
+   "dur": 2.3666666666666667,
+   "cues": [
+    {
+     "a": 483.67,
+     "b": 484.55,
+     "text": "not turning around."
+    },
+    {
+     "a": 484.95000000000005,
+     "b": 485.85,
+     "text": "Mind your business."
+    }
+   ]
+  },
+  {
+   "id": "P4S27",
+   "page": 4,
+   "a": 485.8666666666667,
+   "b": 489.26666666666665,
+   "a_f": 14576,
+   "b_f": 14678,
+   "dur": 3.4,
+   "cues": [
+    {
+     "a": 486.65000000000003,
+     "b": 487.13,
+     "text": "No,"
+    },
+    {
+     "a": 487.13,
+     "b": 487.91,
+     "text": "I said,"
+    },
+    {
+     "a": 488.01,
+     "b": 489.25,
+     "text": "my voice steadier now."
+    }
+   ]
+  },
+  {
+   "id": "P4S28",
+   "page": 4,
+   "a": 489.26666666666665,
+   "b": 492.0,
+   "a_f": 14678,
+   "b_f": 14760,
+   "dur": 2.7333333333333334,
+   "cues": [
+    {
+     "a": 489.89000000000004,
+     "b": 490.77000000000004,
+     "text": "It is my business."
+    },
+    {
+     "a": 491.19000000000005,
+     "b": 491.99,
+     "text": "You're my brother."
+    }
+   ]
+  },
+  {
+   "id": "P4S29",
+   "page": 4,
+   "a": 492.0,
+   "b": 496.3,
+   "a_f": 14760,
+   "b_f": 14889,
+   "dur": 4.3,
+   "cues": [
+    {
+     "a": 492.59000000000003,
+     "b": 494.01,
+     "text": "If you break it for real tomorrow,"
+    },
+    {
+     "a": 494.19000000000005,
+     "b": 495.03000000000003,
+     "text": "you won't play at all."
+    },
+    {
+     "a": 495.13,
+     "b": 495.57000000000005,
+     "text": "I'm sorry."
+    },
+    {
+     "a": 495.59000000000003,
+     "b": 496.29,
+     "text": "Above my ear,"
+    }
+   ]
+  },
+  {
+   "id": "P5S1",
+   "page": 5,
+   "a": 496.3,
+   "b": 499.8666666666667,
+   "a_f": 14889,
+   "b_f": 14996,
+   "dur": 3.566666666666667,
+   "cues": [
+    {
+     "a": 496.45000000000005,
+     "b": 498.77000000000004,
+     "text": "the antique pocket watch gave a sudden,"
+    },
+    {
+     "a": 498.87,
+     "b": 499.85,
+     "text": "sharp click."
+    }
+   ]
+  },
+  {
+   "id": "P5S2",
+   "page": 5,
+   "a": 499.8666666666667,
+   "b": 502.8,
+   "a_f": 14996,
+   "b_f": 15084,
+   "dur": 2.933333333333333,
+   "cues": [
+    {
+     "a": 500.31000000000006,
+     "b": 501.51000000000005,
+     "text": "Instead of shrinking,"
+    },
+    {
+     "a": 501.73,
+     "b": 502.79,
+     "text": "it snapped open,"
+    }
+   ]
+  },
+  {
+   "id": "P5S3",
+   "page": 5,
+   "a": 502.8,
+   "b": 508.0,
+   "a_f": 15084,
+   "b_f": 15240,
+   "dur": 5.2,
+   "cues": [
+    {
+     "a": 502.91,
+     "b": 508.01000000000005,
+     "text": "and a tiny glowing blue spark jumped from the gears straight across the cafeteria,"
+    }
+   ]
+  },
+  {
+   "id": "P5S4",
+   "page": 5,
+   "a": 508.0,
+   "b": 510.26666666666665,
+   "a_f": 15240,
+   "b_f": 15308,
+   "dur": 2.2666666666666666,
+   "cues": [
+    {
+     "a": 508.37,
+     "b": 510.25000000000006,
+     "text": "landing right on Sam's collar."
+    }
+   ]
+  },
+  {
+   "id": "P5S5",
+   "page": 5,
+   "a": 510.26666666666665,
+   "b": 515.3333333333334,
+   "a_f": 15308,
+   "b_f": 15460,
+   "dur": 5.066666666666666,
+   "cues": [
+    {
+     "a": 510.99,
+     "b": 515.33,
+     "text": "A miniature silver whistle materialized beside Sam's left ear."
+    }
+   ]
+  },
+  {
+   "id": "P5S6",
+   "page": 5,
+   "a": 515.3333333333334,
+   "b": 518.9666666666667,
+   "a_f": 15460,
+   "b_f": 15569,
+   "dur": 3.6333333333333333,
+   "cues": [
+    {
+     "a": 515.7900000000001,
+     "b": 516.89,
+     "text": "It didn't make a sound,"
+    },
+    {
+     "a": 516.97,
+     "b": 518.25,
+     "text": "just hovered there,"
+    },
+    {
+     "a": 518.37,
+     "b": 518.95,
+     "text": "waiting."
+    }
+   ]
+  },
+  {
+   "id": "P5S7",
+   "page": 5,
+   "a": 518.9666666666667,
+   "b": 524.0,
+   "a_f": 15569,
+   "b_f": 15720,
+   "dur": 5.033333333333333,
+   "cues": [
+    {
+     "a": 519.4100000000001,
+     "b": 521.13,
+     "text": "Sam reached up instinctively,"
+    },
+    {
+     "a": 521.21,
+     "b": 523.99,
+     "text": "his fingers brushing the empty air where the whistle floated."
+    }
+   ]
+  },
+  {
+   "id": "P5S8",
+   "page": 5,
+   "a": 524.0,
+   "b": 527.3333333333334,
+   "a_f": 15720,
+   "b_f": 15820,
+   "dur": 3.3333333333333335,
+   "cues": [
+    {
+     "a": 523.99,
+     "b": 525.49,
+     "text": "He looked at Coach Rivera,"
+    },
+    {
+     "a": 525.73,
+     "b": 526.45,
+     "text": "who had walked over,"
+    },
+    {
+     "a": 526.57,
+     "b": 527.33,
+     "text": "arms crossed,"
+    }
+   ]
+  },
+  {
+   "id": "P5S9",
+   "page": 5,
+   "a": 527.3333333333334,
+   "b": 528.8666666666667,
+   "a_f": 15820,
+   "b_f": 15866,
+   "dur": 1.5333333333333334,
+   "cues": [
+    {
+     "a": 527.63,
+     "b": 528.87,
+     "text": "his expression unreadable."
+    }
+   ]
+  },
+  {
+   "id": "P5S10",
+   "page": 5,
+   "a": 528.8666666666667,
+   "b": 531.2,
+   "a_f": 15866,
+   "b_f": 15936,
+   "dur": 2.3333333333333335,
+   "cues": [
+    {
+     "a": 529.39,
+     "b": 530.89,
+     "text": "Let me see your right hand,"
+    },
+    {
+     "a": 531.01,
+     "b": 531.19,
+     "text": "Sam,"
+    }
+   ]
+  },
+  {
+   "id": "P5S11",
+   "page": 5,
+   "a": 531.2,
+   "b": 533.1666666666666,
+   "a_f": 15936,
+   "b_f": 15995,
+   "dur": 1.9666666666666666,
+   "cues": [
+    {
+     "a": 531.4300000000001,
+     "b": 533.1500000000001,
+     "text": "Coach Rivera said gently."
+    }
+   ]
+  },
+  {
+   "id": "P5S12",
+   "page": 5,
+   "a": 533.1666666666666,
+   "b": 537.4333333333333,
+   "a_f": 15995,
+   "b_f": 16123,
+   "dur": 4.266666666666667,
+   "cues": [
+    {
+     "a": 533.89,
+     "b": 534.85,
+     "text": "Sam hesitated."
+    },
+    {
+     "a": 534.9300000000001,
+     "b": 536.03,
+     "text": "For a long moment,"
+    },
+    {
+     "a": 536.11,
+     "b": 537.4300000000001,
+     "text": "I thought he was going to walk out."
+    }
+   ]
+  },
+  {
+   "id": "P5S13",
+   "page": 5,
+   "a": 537.4333333333333,
+   "b": 539.0666666666667,
+   "a_f": 16123,
+   "b_f": 16172,
+   "dur": 1.6333333333333333,
+   "cues": [
+    {
+     "a": 537.73,
+     "b": 538.21,
+     "text": "Then,"
+    },
+    {
+     "a": 538.37,
+     "b": 539.0500000000001,
+     "text": "slowly,"
+    }
+   ]
+  },
+  {
+   "id": "P5S14",
+   "page": 5,
+   "a": 539.0666666666667,
+   "b": 541.4666666666667,
+   "a_f": 16172,
+   "b_f": 16244,
+   "dur": 2.4,
+   "cues": [
+    {
+     "a": 539.2900000000001,
+     "b": 541.45,
+     "text": "he pulled his right hand out of his jacket sleeve."
+    }
+   ]
+  },
+  {
+   "id": "P5S15",
+   "page": 5,
+   "a": 541.4666666666667,
+   "b": 544.7666666666667,
+   "a_f": 16244,
+   "b_f": 16343,
+   "dur": 3.3,
+   "cues": [
+    {
+     "a": 541.9300000000001,
+     "b": 544.77,
+     "text": "His wrist was swollen twice its normal size,"
+    }
+   ]
+  },
+  {
+   "id": "P5S16",
+   "page": 5,
+   "a": 544.7666666666667,
+   "b": 546.7333333333333,
+   "a_f": 16343,
+   "b_f": 16402,
+   "dur": 1.9666666666666666,
+   "cues": [
+    {
+     "a": 544.99,
+     "b": 546.73,
+     "text": "purple and puffy around the joint."
+    }
+   ]
+  },
+  {
+   "id": "P5S17",
+   "page": 5,
+   "a": 546.7333333333333,
+   "b": 550.0,
+   "a_f": 16402,
+   "b_f": 16500,
+   "dur": 3.2666666666666666,
+   "cues": [
+    {
+     "a": 547.1500000000001,
+     "b": 548.75,
+     "text": "Coach Rivera let out a long,"
+    },
+    {
+     "a": 548.85,
+     "b": 549.99,
+     "text": "low whistle of his own."
+    }
+   ]
+  },
+  {
+   "id": "P5S18",
+   "page": 5,
+   "a": 550.0,
+   "b": 552.6666666666666,
+   "a_f": 16500,
+   "b_f": 16580,
+   "dur": 2.6666666666666665,
+   "cues": [
+    {
+     "a": 550.33,
+     "b": 550.8100000000001,
+     "text": "Yeah,"
+    },
+    {
+     "a": 550.9100000000001,
+     "b": 552.51,
+     "text": "that's not a gym."
+    },
+    {
+     "a": 552.51,
+     "b": 552.6500000000001,
+     "text": "A gym."
+    }
+   ]
+  },
+  {
+   "id": "P5S19",
+   "page": 5,
+   "a": 552.6666666666666,
+   "b": 554.8333333333334,
+   "a_f": 16580,
+   "b_f": 16645,
+   "dur": 2.1666666666666665,
+   "cues": [
+    {
+     "a": 553.51,
+     "b": 554.2900000000001,
+     "text": "Nurse's office."
+    },
+    {
+     "a": 554.45,
+     "b": 554.83,
+     "text": "Now."
+    }
+   ]
+  },
+  {
+   "id": "P5S20",
+   "page": 5,
+   "a": 554.8333333333334,
+   "b": 558.4666666666667,
+   "a_f": 16645,
+   "b_f": 16754,
+   "dur": 3.6333333333333333,
+   "cues": [
+    {
+     "a": 556.21,
+     "b": 558.47,
+     "text": "And you're still traveling with the team tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "P5S21",
+   "page": 5,
+   "a": 558.4666666666667,
+   "b": 561.6,
+   "a_f": 16754,
+   "b_f": 16848,
+   "dur": 3.1333333333333333,
+   "cues": [
+    {
+     "a": 559.3100000000001,
+     "b": 560.4300000000001,
+     "text": "As assistant coach."
+    },
+    {
+     "a": 560.6700000000001,
+     "b": 561.61,
+     "text": "On the clipboard."
+    }
+   ]
+  },
+  {
+   "id": "P5S22",
+   "page": 5,
+   "a": 561.6,
+   "b": 564.5333333333333,
+   "a_f": 16848,
+   "b_f": 16936,
+   "dur": 2.933333333333333,
+   "cues": [
+    {
+     "a": 562.4100000000001,
+     "b": 564.53,
+     "text": "Someone has to keep the bench from losing their minds."
+    }
+   ]
+  },
+  {
+   "id": "P5S23",
+   "page": 5,
+   "a": 564.5333333333333,
+   "b": 567.8,
+   "a_f": 16936,
+   "b_f": 17034,
+   "dur": 3.2666666666666666,
+   "cues": [
+    {
+     "a": 565.61,
+     "b": 566.6700000000001,
+     "text": "Sam didn't smile."
+    },
+    {
+     "a": 566.99,
+     "b": 567.7900000000001,
+     "text": "Not quite."
+    }
+   ]
+  },
+  {
+   "id": "P5S24",
+   "page": 5,
+   "a": 567.8,
+   "b": 571.3666666666667,
+   "a_f": 17034,
+   "b_f": 17141,
+   "dur": 3.566666666666667,
+   "cues": [
+    {
+     "a": 568.3100000000001,
+     "b": 571.37,
+     "text": "But the tight knot in his jaw loosened a fraction."
+    }
+   ]
+  },
+  {
+   "id": "P5S25",
+   "page": 5,
+   "a": 571.3666666666667,
+   "b": 573.8666666666667,
+   "a_f": 17141,
+   "b_f": 17216,
+   "dur": 2.5,
+   "cues": [
+    {
+     "a": 572.03,
+     "b": 573.85,
+     "text": "As he walked toward the nurse's office,"
+    }
+   ]
+  },
+  {
+   "id": "P5S26",
+   "page": 5,
+   "a": 573.8666666666667,
+   "b": 579.0,
+   "a_f": 17216,
+   "b_f": 17370,
+   "dur": 5.133333333333334,
+   "cues": [
+    {
+     "a": 574.07,
+     "b": 578.99,
+     "text": "the little silver whistle beside his ear spun once and faded into thin air."
+    }
+   ]
+  },
+  {
+   "id": "P5S27",
+   "page": 5,
+   "a": 579.0,
+   "b": 584.8333333333334,
+   "a_f": 17370,
+   "b_f": 17545,
+   "dur": 5.833333333333333,
+   "cues": [
+    {
+     "a": 580.25,
+     "b": 581.3100000000001,
+     "text": "Beside my own ear,"
+    },
+    {
+     "a": 581.3100000000001,
+     "b": 584.83,
+     "text": "the heavy antique pocket watch didn't vanish all at once."
+    }
+   ]
+  },
+  {
+   "id": "P5S28",
+   "page": 5,
+   "a": 584.8333333333334,
+   "b": 587.7333333333333,
+   "a_f": 17545,
+   "b_f": 17632,
+   "dur": 2.9,
+   "cues": [
+    {
+     "a": 585.53,
+     "b": 587.73,
+     "text": "It shrank down to the size of a dime,"
+    }
+   ]
+  },
+  {
+   "id": "P5S29",
+   "page": 5,
+   "a": 587.7333333333333,
+   "b": 591.1,
+   "a_f": 17632,
+   "b_f": 17733,
+   "dur": 3.3666666666666667,
+   "cues": [
+    {
+     "a": 588.25,
+     "b": 591.09,
+     "text": "spun lazily and settled into a tiny,"
+    }
+   ]
+  },
+  {
+   "id": "P5S30",
+   "page": 5,
+   "a": 591.1,
+   "b": 595.0,
+   "a_f": 17733,
+   "b_f": 17850,
+   "dur": 3.9,
+   "cues": [
+    {
+     "a": 591.27,
+     "b": 594.99,
+     "text": "warm brass compass that pointed straight toward the gym doors."
+    }
+   ]
+  },
+  {
+   "id": "P6S1",
+   "page": 6,
+   "a": 595.0,
+   "b": 596.5,
+   "a_f": 17850,
+   "b_f": 17895,
+   "dur": 1.5,
+   "cues": [
+    {
+     "a": 595.5500000000001,
+     "b": 596.5100000000001,
+     "text": "That evening at dinner,"
+    }
+   ]
+  },
+  {
+   "id": "P6S2",
+   "page": 6,
+   "a": 596.5,
+   "b": 600.0333333333333,
+   "a_f": 17895,
+   "b_f": 18001,
+   "dur": 3.533333333333333,
+   "cues": [
+    {
+     "a": 596.6700000000001,
+     "b": 600.0300000000001,
+     "text": "Sam ate his spaghetti left-handed with dramatic,"
+    }
+   ]
+  },
+  {
+   "id": "P6S3",
+   "page": 6,
+   "a": 600.0333333333333,
+   "b": 604.3333333333334,
+   "a_f": 18001,
+   "b_f": 18130,
+   "dur": 4.3,
+   "cues": [
+    {
+     "a": 600.33,
+     "b": 604.35,
+     "text": "clumsy sweeps that sent marinara flying onto his napkin."
+    }
+   ]
+  },
+  {
+   "id": "P6S4",
+   "page": 6,
+   "a": 604.3333333333334,
+   "b": 608.7333333333333,
+   "a_f": 18130,
+   "b_f": 18262,
+   "dur": 4.4,
+   "cues": [
+    {
+     "a": 604.7500000000001,
+     "b": 608.73,
+     "text": "Mom and Dad hovered over him with ice packs and lecturing tones,"
+    }
+   ]
+  },
+  {
+   "id": "P6S5",
+   "page": 6,
+   "a": 608.7333333333333,
+   "b": 612.1333333333333,
+   "a_f": 18262,
+   "b_f": 18364,
+   "dur": 3.4,
+   "cues": [
+    {
+     "a": 608.97,
+     "b": 612.1300000000001,
+     "text": "while Sam accepted the sympathy with grudging grace."
+    }
+   ]
+  },
+  {
+   "id": "P6S6",
+   "page": 6,
+   "a": 612.1333333333333,
+   "b": 616.5,
+   "a_f": 18364,
+   "b_f": 18495,
+   "dur": 4.366666666666666,
+   "cues": [
+    {
+     "a": 613.23,
+     "b": 613.83,
+     "text": "Later,"
+    },
+    {
+     "a": 613.9100000000001,
+     "b": 616.5100000000001,
+     "text": "when we were brushing our teeth side-by-side in the bathroom,"
+    }
+   ]
+  },
+  {
+   "id": "P6S7",
+   "page": 6,
+   "a": 616.5,
+   "b": 620.0333333333333,
+   "a_f": 18495,
+   "b_f": 18601,
+   "dur": 3.533333333333333,
+   "cues": [
+    {
+     "a": 616.7700000000001,
+     "b": 620.0300000000001,
+     "text": "Sam leaned against the sink and looked at me in the mirror."
+    }
+   ]
+  },
+  {
+   "id": "P6S8",
+   "page": 6,
+   "a": 620.0333333333333,
+   "b": 623.2,
+   "a_f": 18601,
+   "b_f": 18696,
+   "dur": 3.1666666666666665,
+   "cues": [
+    {
+     "a": 620.69,
+     "b": 623.21,
+     "text": "You really embarrassed me in front of eighth grade,"
+    }
+   ]
+  },
+  {
+   "id": "P6S9",
+   "page": 6,
+   "a": 623.2,
+   "b": 626.1666666666666,
+   "a_f": 18696,
+   "b_f": 18785,
+   "dur": 2.966666666666667,
+   "cues": [
+    {
+     "a": 623.4900000000001,
+     "b": 624.21,
+     "text": "he muttered,"
+    },
+    {
+     "a": 624.3100000000001,
+     "b": 626.1700000000001,
+     "text": "spitting toothpaste into the basin."
+    }
+   ]
+  },
+  {
+   "id": "P6S10",
+   "page": 6,
+   "a": 626.1666666666666,
+   "b": 629.4,
+   "a_f": 18785,
+   "b_f": 18882,
+   "dur": 3.2333333333333334,
+   "cues": [
+    {
+     "a": 626.8900000000001,
+     "b": 627.57,
+     "text": "I know,"
+    },
+    {
+     "a": 627.73,
+     "b": 628.3900000000001,
+     "text": "I said,"
+    },
+    {
+     "a": 628.5100000000001,
+     "b": 629.3900000000001,
+     "text": "rinsing my brush."
+    }
+   ]
+  },
+  {
+   "id": "P6S11",
+   "page": 6,
+   "a": 629.4,
+   "b": 632.5,
+   "a_f": 18882,
+   "b_f": 18975,
+   "dur": 3.1,
+   "cues": [
+    {
+     "a": 630.0500000000001,
+     "b": 630.8700000000001,
+     "text": "Are you mad?"
+    },
+    {
+     "a": 631.7900000000001,
+     "b": 632.49,
+     "text": "A little."
+    }
+   ]
+  },
+  {
+   "id": "P6S12",
+   "page": 6,
+   "a": 632.5,
+   "b": 636.0333333333333,
+   "a_f": 18975,
+   "b_f": 19081,
+   "dur": 3.533333333333333,
+   "cues": [
+    {
+     "a": 633.1300000000001,
+     "b": 634.57,
+     "text": "Mostly mad that you were right."
+    },
+    {
+     "a": 635.21,
+     "b": 636.0300000000001,
+     "text": "He paused,"
+    }
+   ]
+  },
+  {
+   "id": "P6S13",
+   "page": 6,
+   "a": 636.0333333333333,
+   "b": 641.2666666666667,
+   "a_f": 19081,
+   "b_f": 19238,
+   "dur": 5.233333333333333,
+   "cues": [
+    {
+     "a": 636.23,
+     "b": 637.59,
+     "text": "wiping his mouth with a towel."
+    },
+    {
+     "a": 638.1500000000001,
+     "b": 638.6100000000001,
+     "text": "Hey,"
+    },
+    {
+     "a": 638.6300000000001,
+     "b": 641.2500000000001,
+     "text": "thanks for not letting me break it in half tomorrow,"
+    }
+   ]
+  },
+  {
+   "id": "P6S14",
+   "page": 6,
+   "a": 641.2666666666667,
+   "b": 643.7,
+   "a_f": 19238,
+   "b_f": 19311,
+   "dur": 2.433333333333333,
+   "cues": [
+    {
+     "a": 641.5500000000001,
+     "b": 643.71,
+     "text": "even if you did it like a loudmouth."
+    }
+   ]
+  },
+  {
+   "id": "P6S15",
+   "page": 6,
+   "a": 643.7,
+   "b": 648.3666666666667,
+   "a_f": 19311,
+   "b_f": 19451,
+   "dur": 4.666666666666667,
+   "cues": [
+    {
+     "a": 645.47,
+     "b": 645.99,
+     "text": "Anytime,"
+    },
+    {
+     "a": 645.99,
+     "b": 646.7700000000001,
+     "text": "I said."
+    },
+    {
+     "a": 647.4100000000001,
+     "b": 648.3700000000001,
+     "text": "At this school,"
+    }
+   ]
+  },
+  {
+   "id": "P6S16",
+   "page": 6,
+   "a": 648.3666666666667,
+   "b": 652.7666666666667,
+   "a_f": 19451,
+   "b_f": 19583,
+   "dur": 4.4,
+   "cues": [
+    {
+     "a": 648.5300000000001,
+     "b": 650.0100000000001,
+     "text": "whatever emotion you keep..."
+    },
+    {
+     "a": 650.0300000000001,
+     "b": 651.21,
+     "text": "bottled up for too long,"
+    },
+    {
+     "a": 651.2500000000001,
+     "b": 652.7700000000001,
+     "text": "leaks out as a tiny,"
+    }
+   ]
+  },
+  {
+   "id": "P6S17",
+   "page": 6,
+   "a": 652.7666666666667,
+   "b": 655.4333333333333,
+   "a_f": 19583,
+   "b_f": 19663,
+   "dur": 2.6666666666666665,
+   "cues": [
+    {
+     "a": 652.8700000000001,
+     "b": 655.4300000000001,
+     "text": "visible prop that floats beside your ear."
+    }
+   ]
+  },
+  {
+   "id": "P6S18",
+   "page": 6,
+   "a": 655.4333333333333,
+   "b": 658.9666666666667,
+   "a_f": 19663,
+   "b_f": 19769,
+   "dur": 3.533333333333333,
+   "cues": [
+    {
+     "a": 655.8100000000001,
+     "b": 658.97,
+     "text": "And sometimes the hardest part isn't admitting what you feel."
+    }
+   ]
+  },
+  {
+   "id": "P6S19",
+   "page": 6,
+   "a": 658.9666666666667,
+   "b": 662.9333333333333,
+   "a_f": 19769,
+   "b_f": 19888,
+   "dur": 3.966666666666667,
+   "cues": [
+    {
+     "a": 659.45,
+     "b": 662.95,
+     "text": "It's letting someone else share the weight before it pulls you under."
+    }
+   ]
+  }
+ ]
+}
