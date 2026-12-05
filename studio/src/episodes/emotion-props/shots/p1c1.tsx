@@ -59,7 +59,7 @@ export const P1S1: React.FC<ShotProps> = ({ t, len }) => {
         <Hero look={ME} pose={pose} rimId="rimR" />
         <Dust t={t} seed={3} x0={500} y0={500} w={900} h={450} n={18} o={0.4} />
       </g>
-      <TitleCard t={t} lines={['WHAT IF EVERY', 'FEELING GOT A PROP?']} y={140} size={84} accent="PROP" accentT={20} />
+      <rect x={0} y={0} width={1920} height={1080} fill="#0A0812" opacity={1 - clamp(t / 14)} pointerEvents="none" />
     </>
   );
 };

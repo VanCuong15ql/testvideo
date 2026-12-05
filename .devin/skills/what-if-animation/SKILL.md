@@ -53,6 +53,11 @@ copy it again and do not create `what-if-studio/`; every episode lives in `studi
   toward the thing the shot is focusing on. See `episodes/crush/shots/common.tsx` (`Hallway`,
   `Question5Board`, `HallForeground`) for the pattern. Scenes are the unit of parallel work — each scene file
   `shots/p{n}c{m}.tsx` exports `{mod}Shots: ShotMap`, and `shots.tsx` merges them all.
+- **Bookends are dark, not text.** No title card ("WHAT IF…") and no end-card text — the video opens on a
+  fade-from-black and closes on a fade-to-dark. Opening: in the first shot, a full-frame black rect as a
+  screen-space sibling (outside `camT`), `opacity={1 - clamp(t / 14)}`. Closing: keep the dim overlay but drop
+  the words, e.g. `<rect x={0} y={0} width={1920} height={1080} fill="#14101E" opacity={endK * 0.85} />` in the
+  final shot.
 - **Sets are shared.** A background/room built for one episode is saved into `src/engine/sets/` so later
   episodes reuse it — never left inline in a scene file.
 - **Script splitting.** If the script is too long, split it into pages (`script/<slug>/pageN.txt`) manually at

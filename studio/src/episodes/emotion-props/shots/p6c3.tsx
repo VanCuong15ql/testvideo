@@ -161,8 +161,6 @@ export const P6S19: React.FC<ShotProps> = ({ t, len }) => {
       {endK > 0 ? (
         <g opacity={endK}>
           <rect x={0} y={0} width={1920} height={1080} fill="#14101E" opacity={endK * 0.85} />
-          <text x={960} y={430} textAnchor="middle" fontSize={72} fill="#F6EFDF" fontWeight={700} fontFamily="'Segoe Print',cursive" opacity={endK}>What if feelings had weight?</text>
-          <text x={960} y={540} textAnchor="middle" fontSize={40} fill="#8A93AE" fontFamily="monospace" opacity={endK}>— emotion-props —</text>
         </g>
       ) : null}
       <FloatLabel x={960} y={240} t={t - 60} text="SHARE THE WEIGHT" color="#8FD3FF" size={56} />
