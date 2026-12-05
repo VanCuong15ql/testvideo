@@ -26,7 +26,7 @@ const mayaP = (t: number, extra: Partial<Pose> = {}, expr: Parameters<typeof fac
 });
 
 const TwoShot: React.FC<{ t: number; len: number; me: Pose; maya: Pose; id: string; camS?: number; camDX?: number }> = ({ t, len, me, maya, id, camS = 1.25, camDX = 0 }) => {
-  const cam = { cx: kf(t, [[0, 680 + camDX], [len, 660 + camDX]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS * 1.075]]) };
+  const cam = { cx: kf(t, [[0, 680 + camDX], [len, 660 + camDX]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 260} id={id} glow={0.9} />
@@ -115,7 +115,7 @@ export const P3S21: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.4 }, [[0, 'neutral'], [70, 'worried']]);
   const p2 = mayaP(t, { look: -0.5 }, [[0, 'neutral']]);
   const camS = 1.15;
-  const cam = { cx: kf(t, [[0, 800], [len, 850]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS * 1.075]]) };
+  const cam = { cx: kf(t, [[0, 800], [len, 850]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS]]) };
   const [ex, ey] = scr(cam.cx, cam.cy, cam.s * 1, M_P.x + 45, M_P.y - 200);
   // Sam ghost at right edge
   const samGX = scr(cam.cx, cam.cy, cam.s, 1500, 850);
@@ -171,7 +171,7 @@ export const P3S23: React.FC<ShotProps> = ({ t, len }) => {
   const politeK = clamp((t - 20) / 40);
   const realK = clamp((t - 55) / 40);
   return (
-    <g transform={camT(kf(t, [[0, 670], [len, 650]]), kf(t, [[0, 610], [len, 585]]), kf(t, [[0, 1.25], [len, 1.35]]))}>
+    <g transform={camT(kf(t, [[0, 670], [len, 650]]), kf(t, [[0, 610], [len, 585]]), kf(t, [[0, 1.35], [len, 1.35]]))}>
       <Cafeteria t={t + 350} id="ep323" glow={0.9} />
       <CafTable x={M_P.x + 60} y={M_P.y + 30} s={0.85} milk={false} />
       <Hero look={ME} pose={p1} rimId="rimR" />
@@ -199,7 +199,7 @@ export const P3S23: React.FC<ShotProps> = ({ t, len }) => {
 // Insert: applesauce cup, spoon stuck, untouched; ME's shadow over it.
 export const P3S24: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.5, headTilt: 10 }, [[0, 'worried']]);
-  const cam = { cx: kf(t, [[0, M_P.x + 100], [len, M_P.x + 80]]), cy: kf(t, [[0, M_P.y - 60], [len, M_P.y - 40]]), s: kf(t, [[0, 2.6], [len, 2.75]]) };
+  const cam = { cx: kf(t, [[0, M_P.x + 100], [len, M_P.x + 80]]), cy: kf(t, [[0, M_P.y - 60], [len, M_P.y - 40]]), s: kf(t, [[0, 2.75], [len, 2.75]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 400} id="ep324" glow={0.8} />
@@ -230,7 +230,7 @@ export const P3S25: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.4, headTilt: 8, armL: { a: -16, b: -20 } }, [[0, 'worried'], [60, 'worried']]);
   const p2 = mayaP(t, { look: -0.4 }, [[0, 'neutral']]);
   const camS = 1.4;
-  const cam = { cx: kf(t, [[0, 850], [len, 830]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS * 1.1]]) };
+  const cam = { cx: kf(t, [[0, 850], [len, 830]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS]]) };
   const [ex, ey] = [M_P.x + 45, M_P.y - 200];
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -265,7 +265,7 @@ export const P3S26: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.2 }, [[0, 'worried'], [80, 'shock']]);
   const p2 = mayaP(t, { look: -0.5 }, [[0, 'neutral']]);
   const camS = 0.95;
-  const cam = { cx: kf(t, [[0, 900], [len, 880]]), cy: kf(t, [[0, 620], [len, 595]]), s: kf(t, [[0, camS], [len, camS * 1.075]]) };
+  const cam = { cx: kf(t, [[0, 900], [len, 880]]), cy: kf(t, [[0, 620], [len, 595]]), s: kf(t, [[0, camS], [len, camS]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 500} id="ep326" glow={0.8} />
@@ -301,7 +301,7 @@ export const P3S27: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.4, headTilt: -6 }, [[0, 'worried'], [len, 'shock']]);
   const p2 = mayaP(t, { look: -0.5 }, [[0, 'neutral']]);
   const camS = 1.4;
-  const cam = { cx: kf(t, [[0, 750], [len, 720]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS * 1.075]]) };
+  const cam = { cx: kf(t, [[0, 750], [len, 720]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 550} id="ep327" glow={0.8} />
@@ -330,7 +330,7 @@ export const P3S28: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.4 }, [[0, 'worried']]);
   const p2 = mayaP(t, { look: -0.5 }, [[0, 'neutral']]);
   const camS = 1.2;
-  const cam = { cx: kf(t, [[0, 750], [len, 720]]), cy: kf(t, [[0, 620], [len, 595]]), s: kf(t, [[0, camS], [len, camS * 1.075]]) };
+  const cam = { cx: kf(t, [[0, 750], [len, 720]]), cy: kf(t, [[0, 620], [len, 595]]), s: kf(t, [[0, camS], [len, camS]]) };
   const fade = easeInOut(clamp((t - 30) / 40));
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -367,7 +367,7 @@ export const P3S29: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.45, headTilt: 8 }, [[0, 'worried']]);
   const p2 = mayaP(t, { look: -0.5 }, [[0, 'neutral']]);
   const camS = 1.3;
-  const cam = { cx: kf(t, [[0, 780], [len, 760]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS * 1.075]]) };
+  const cam = { cx: kf(t, [[0, 780], [len, 760]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS]]) };
   const checkK = easeOut(clamp((t - 60) / 30));
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -394,7 +394,7 @@ export const P3S30: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.3, headTilt: -6 }, [[0, 'worried'], [len, 'shock']]);
   const p2 = mayaP(t, { look: -0.5 }, [[0, 'neutral']]);
   const camS = 1.25;
-  const cam = { cx: kf(t, [[0, 780], [len, 760]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS * 1.1]]) };
+  const cam = { cx: kf(t, [[0, 780], [len, 760]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 700} id="ep330" glow={0.75} />

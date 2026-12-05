@@ -53,7 +53,7 @@ export const P1S1: React.FC<ShotProps> = ({ t, len }) => {
   const pose = meIdle(t, {}, [[0, 'neutral']]);
   return (
     <>
-      <g transform={camT(kf(t, [[0, 960], [len, 940]]), kf(t, [[0, 640], [len, 600]]), kf(t, [[0, 0.85], [len, 0.9]]))}>
+      <g transform={camT(kf(t, [[0, 960], [len, 940]]), kf(t, [[0, 640], [len, 600]]), kf(t, [[0, 0.9], [len, 0.9]]))}>
         <Hallway t={t + 11} id="ep1" clock={false} />
         <HallForeground t={t} />
         <Hero look={ME} pose={pose} rimId="rimR" />
@@ -73,7 +73,7 @@ export const P1S2: React.FC<ShotProps> = ({ t, len }) => {
   const bx = lerp(pose.x, ex, leak);
   const by = lerp(pose.y - 120, ey - 10, leak) + Math.sin(t * 0.1) * 6;
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 930]]), kf(t, [[0, 660], [len, 610]]), kf(t, [[0, 0.95], [len, 1.125]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 930]]), kf(t, [[0, 660], [len, 610]]), kf(t, [[0, 1.125], [len, 1.125]]))}>
       <Hallway t={t + 60} id="ep2" clock={false} />
       <Hero look={ME} pose={pose} rimId="rimR" />
       {/* the bottled feeling seeping out */}
@@ -99,7 +99,7 @@ export const P1S3: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAt(pose);
   const bob = Math.sin(t * 0.14) * 7;
   return (
-    <g transform={camT(kf(t, [[0, 950], [len, 920]]), kf(t, [[0, 640], [len, 590]]), kf(t, [[0, 1.5], [len, 1.7]]))}>
+    <g transform={camT(kf(t, [[0, 950], [len, 920]]), kf(t, [[0, 640], [len, 590]]), kf(t, [[0, 1.7], [len, 1.7]]))}>
       <Hallway t={t + 120} id="ep3" clock={false} glow={0.8} />
       <Hero look={ME} pose={pose} rimId="rimR" />
       <Floaty x={ex + 34} y={ey + bob} t={t} s={0.9}>
@@ -122,7 +122,7 @@ export const P1S4: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAt(pose);
   const s = 0.9 + heavy * 0.7;
   return (
-    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 630], [len, 585]]), kf(t, [[0, 1.6], [len, 1.7]]))}>
+    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 630], [len, 585]]), kf(t, [[0, 1.7], [len, 1.7]]))}>
       <Hallway t={t + 200} id="ep4" clock={false} glow={0.7} />
       <Hero look={ME} pose={pose} rimId="rimR" />
       <Floaty x={ex + 40} y={ey - heavy * 6} t={t} s={s}>
@@ -148,7 +148,7 @@ export const P1S5: React.FC<ShotProps> = ({ t, len }) => {
   const pose = meIdle(t, { x: ME_POS.x + jolt, headTilt: jolt * 0.4 } as Partial<Pose>, [[0, 'worried']]);
   const [ex, ey] = earAt(pose);
   return (
-    <g transform={camT(kf(t, [[0, 1020], [len, 1000]]), kf(t, [[0, 796], [len, 786]]), kf(t, [[0, 3.2], [len, 3.4]]))}>
+    <g transform={camT(kf(t, [[0, 1020], [len, 1000]]), kf(t, [[0, 796], [len, 786]]), kf(t, [[0, 3.4], [len, 3.4]]))}>
       <Hallway t={t + 300} id="ep5" clock={false} glow={0.6} />
       {/* ME cropped — just shoulder and jaw edge at frame left */}
       <Hero look={ME} pose={{ ...pose, x: ME_POS.x - 260, y: ME_POS.y + 60, scale: 1.5 }} rimId="rimR" />
@@ -173,7 +173,7 @@ export const P1S6: React.FC<ShotProps> = ({ t, len }) => {
   const ox = ex + 40 + Math.cos(orbit) * 26;
   const oy = ey - 6 + Math.sin(orbit) * 18;
   return (
-    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 620], [len, 575]]), kf(t, [[0, 1.5], [len, 1.625]]))}>
+    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 620], [len, 575]]), kf(t, [[0, 1.625], [len, 1.625]]))}>
       <Hallway t={t + 400} id="ep6" glow={1.3} />
       <Hero look={ME} pose={pose} rimId="rimR" />
       <Floaty x={ox} y={oy} t={t} s={1.1} ph={2}>
@@ -196,7 +196,7 @@ export const P1S7: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAt(pose);
   const rattle = Math.sin(t * 1.3) * 4;
   return (
-    <g transform={camT(kf(t, [[0, 950], [len, 915]]), kf(t, [[0, 630], [len, 580]]), kf(t, [[0, 1.55], [len, 1.7]]))}>
+    <g transform={camT(kf(t, [[0, 950], [len, 915]]), kf(t, [[0, 630], [len, 580]]), kf(t, [[0, 1.7], [len, 1.7]]))}>
       <Hallway t={t + 500} id="ep7" glow={0.85} />
       <Hero look={ME} pose={pose} rimId="rimR" />
       <Floaty x={ex + 44 + rattle} y={ey - 4} t={t} s={1.15} ph={4}>
@@ -220,7 +220,7 @@ export const P1S8: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAt(pose);
   const peek = easeOut(clamp((t - 30) / 30));
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 925]]), kf(t, [[0, 640], [len, 595]]), kf(t, [[0, 1.45], [len, 1.575]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 925]]), kf(t, [[0, 640], [len, 595]]), kf(t, [[0, 1.575], [len, 1.575]]))}>
       <Hallway t={t + 600} id="ep8" glow={0.7} />
       <Hero look={ME} pose={pose} rimId="rimR" />
       <g opacity={peek} transform={`translate(${ex + 36} ${ey - 4}) scale(${0.5 + peek * 0.6})`}>
@@ -249,7 +249,7 @@ export const P1S9: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAt(p);
   const clinkNow = clinks.some((c) => c > 0 && c < 1) ? Math.max(...clinks.map((c) => (c > 0 && c < 1 ? c : 0))) : 0;
   return (
-    <g transform={camT(kf(t, [[0, 950], [len, 915]]), kf(t, [[0, 630], [len, 585]]), kf(t, [[0, 1.5], [len, 1.625]]))}>
+    <g transform={camT(kf(t, [[0, 950], [len, 915]]), kf(t, [[0, 630], [len, 585]]), kf(t, [[0, 1.625], [len, 1.625]]))}>
       <Hallway t={t + 700} id="ep9" glow={0.75} />
       <Hero look={ME} pose={p} rimId="rimR" />
       <Floaty x={ex + 38} y={ey - 2} t={t} s={1.2} ph={6}>

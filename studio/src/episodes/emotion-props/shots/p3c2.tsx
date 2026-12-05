@@ -33,7 +33,7 @@ export const P3S8: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, {}, [[0, 'neutral']]);
   const p2 = mayaP(t, {}, [[0, 'happy']]);
   const p3 = { ...idle(SAM_T.x, SAM_T.y, SAM_T.s, { look: -0.4, armR: { a: 30, b: 60 } }), ...faceAt(t, [[0, 'tired']]) };
-  const cam = { cx: kf(t, [[0, 900], [len, 1300]]), cy: kf(t, [[0, 640], [len, 600]]), s: kf(t, [[0, 1], [len, 0.95]]) };
+  const cam = { cx: kf(t, [[0, 900], [len, 1300]]), cy: kf(t, [[0, 640], [len, 600]]), s: kf(t, [[0, 0.95], [len, 0.95]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t} id="ep308" glow={1.1} />
@@ -61,7 +61,7 @@ export const P3S8: React.FC<ShotProps> = ({ t, len }) => {
 // Close on Sam's right arm: sleeve covers hand completely; knuckles hinted.
 export const P3S9: React.FC<ShotProps> = ({ t, len }) => {
   const p3 = { ...idle(SAM_T.x, SAM_T.y, SAM_T.s * 1.8, { look: -0.5, armR: { a: 35, b: 65 }, x: SAM_T.x - 100, y: SAM_T.y + 100 }), ...faceAt(t, [[0, 'tired']]) };
-  const cam = { cx: kf(t, [[0, SAM_T.x - 120], [len, SAM_T.x - 90]]), cy: kf(t, [[0, SAM_T.y - 140], [len, SAM_T.y - 120]]), s: kf(t, [[0, 2.4], [len, 2.55]]) };
+  const cam = { cx: kf(t, [[0, SAM_T.x - 120], [len, SAM_T.x - 90]]), cy: kf(t, [[0, SAM_T.y - 140], [len, SAM_T.y - 120]]), s: kf(t, [[0, 2.55], [len, 2.55]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 30} id="ep309" glow={0.9} />
@@ -91,7 +91,7 @@ export const P3S9: React.FC<ShotProps> = ({ t, len }) => {
 export const P3S10: React.FC<ShotProps> = ({ t, len }) => {
   const reach = Math.sin(clamp((t - 20) / 40) * Math.PI);
   const p3 = { ...idle(SAM_T.x - 40, SAM_T.y + 60, SAM_T.s * 1.5, { look: -0.6, armR: { a: -20 - reach * 30, b: -50 - reach * 20 } }), ...faceAt(t, [[0, 'tired']]) };
-  const cam = { cx: kf(t, [[0, SAM_T.x - 80], [len, SAM_T.x - 60]]), cy: kf(t, [[0, SAM_T.y - 60], [len, SAM_T.y - 40]]), s: kf(t, [[0, 2.6], [len, 2.75]]) };
+  const cam = { cx: kf(t, [[0, SAM_T.x - 80], [len, SAM_T.x - 60]]), cy: kf(t, [[0, SAM_T.y - 60], [len, SAM_T.y - 40]]), s: kf(t, [[0, 2.75], [len, 2.75]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 60} id="ep310" glow={0.85} />
@@ -121,7 +121,7 @@ export const P3S10: React.FC<ShotProps> = ({ t, len }) => {
 export const P3S11: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, {}, [[0, 'neutral']]);
   const p2 = mayaP(t, {}, [[0, 'happy']]);
-  const cam = { cx: kf(t, [[0, 900], [len, 1000]]), cy: kf(t, [[0, 640], [len, 600]]), s: kf(t, [[0, 0.85], [len, 0.925]]) };
+  const cam = { cx: kf(t, [[0, 900], [len, 1000]]), cy: kf(t, [[0, 640], [len, 600]]), s: kf(t, [[0, 0.925], [len, 0.925]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 90} id="ep311" glow={1.0} />
@@ -140,7 +140,7 @@ export const P3S11: React.FC<ShotProps> = ({ t, len }) => {
 // Coach close-up; narrowed eyes (glint); gaze locked on Sam (dashed line).
 export const P3S12: React.FC<ShotProps> = ({ t, len }) => {
   const p = { ...idle(COACH_P.x, COACH_P.y, COACH_P.s * 1.4, { look: 0.5, headTilt: -3, armR: { a: -15, b: -20 } }), ...faceAt(t, [[0, 'neutral'], [60, 'shock']]) };
-  const cam = { cx: kf(t, [[0, COACH_P.x], [len, COACH_P.x - 40]]), cy: kf(t, [[0, COACH_P.y - 160], [len, COACH_P.y - 140]]), s: kf(t, [[0, 2], [len, 2.15]]) };
+  const cam = { cx: kf(t, [[0, COACH_P.x], [len, COACH_P.x - 40]]), cy: kf(t, [[0, COACH_P.y - 160], [len, COACH_P.y - 140]]), s: kf(t, [[0, 2.15], [len, 2.15]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 120} id="ep312" glow={0.8} />
@@ -166,7 +166,7 @@ export const P3S12: React.FC<ShotProps> = ({ t, len }) => {
 export const P3S13: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.6, headTilt: 6, armR: { a: -20, b: -40 } }, [[0, 'worried']]);
   const p2 = mayaP(t, { look: -0.5 }, [[0, 'neutral'], [60, 'worried']]);
-  const cam = { cx: kf(t, [[0, 700], [len, 660]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, 1.2], [len, 1.325]]) };
+  const cam = { cx: kf(t, [[0, 700], [len, 660]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, 1.325], [len, 1.325]]) };
   const [mx, my] = scr(cam.cx, cam.cy, cam.s, M_P.x, M_P.y - 250);
   return (
     <>
@@ -190,7 +190,7 @@ export const P3S13: React.FC<ShotProps> = ({ t, len }) => {
 export const P3S14: React.FC<ShotProps> = ({ t, len }) => {
   const p2 = mayaP(t, { look: 0.4, headTilt: -4 }, [[0, 'happy'], [80, 'happy']]);
   const p1 = meP(t, {}, [[0, 'neutral']]);
-  const cam = { cx: kf(t, [[0, A_P.x + 80], [len, A_P.x + 60]]), cy: kf(t, [[0, A_P.y - 140], [len, A_P.y - 120]]), s: kf(t, [[0, 1.9], [len, 2.05]]) };
+  const cam = { cx: kf(t, [[0, A_P.x + 80], [len, A_P.x + 60]]), cy: kf(t, [[0, A_P.y - 140], [len, A_P.y - 120]]), s: kf(t, [[0, 2.05], [len, 2.05]]) };
   const dx = A_P.x + 40 + Math.sin(t * 0.12) * 10;
   const dy = A_P.y - 180 + Math.cos(t * 0.15) * 8;
   return (
@@ -223,7 +223,7 @@ export const P3S14: React.FC<ShotProps> = ({ t, len }) => {
 export const P3S15: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.5, headTilt: 8 }, [[0, 'worried'], [len, 'shock']]);
   const p2 = mayaP(t, { look: -0.4 }, [[0, 'neutral']]);
-  const cam = { cx: kf(t, [[0, 700], [len, 680]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, 1.3], [len, 1.45]]) };
+  const cam = { cx: kf(t, [[0, 700], [len, 680]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, 1.45], [len, 1.45]]) };
   const [ex, ey] = [M_P.x + 40, M_P.y - 200];
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -251,7 +251,7 @@ export const P3S16: React.FC<ShotProps> = ({ t, len }) => {
   const poke = easeOut(clamp((t - 20) / 15));
   const p2 = mayaP(t, { look: 0.5, armR: { a: -30 - poke * 25, b: -50 } }, [[0, 'happy']]);
   const p1 = meP(t, {}, [[0, 'neutral']]);
-  const cam = { cx: kf(t, [[0, A_P.x + 60], [len, A_P.x + 40]]), cy: kf(t, [[0, A_P.y - 120], [len, A_P.y - 100]]), s: kf(t, [[0, 1.8], [len, 1.95]]) };
+  const cam = { cx: kf(t, [[0, A_P.x + 60], [len, A_P.x + 40]]), cy: kf(t, [[0, A_P.y - 120], [len, A_P.y - 100]]), s: kf(t, [[0, 1.95], [len, 1.95]]) };
   const dx = A_P.x + 40 + Math.sin(t * 0.12) * 10 + poke * 14;
   const dy = A_P.y - 180 + Math.cos(t * 0.15) * 8;
   return (

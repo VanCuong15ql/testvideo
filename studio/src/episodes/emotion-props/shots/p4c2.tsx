@@ -31,7 +31,7 @@ const mayaP = (t: number, extra: Partial<Pose> = {}, expr: Parameters<typeof fac
 });
 
 const Wide: React.FC<{ t: number; len: number; me: Pose; sam: Pose; maya?: Pose; id: string; camS?: number; camDY?: number }> = ({ t, len, me, sam, maya, id, camS = 0.95, camDY = 0 }) => {
-  const cam = { cx: kf(t, [[0, 1020], [len, 1010]]), cy: kf(t, [[0, 620 + camDY], [len, 590 + camDY]]), s: kf(t, [[0, camS], [len, camS * 1.05]]) };
+  const cam = { cx: kf(t, [[0, 1020], [len, 1010]]), cy: kf(t, [[0, 620 + camDY], [len, 590 + camDY]]), s: kf(t, [[0, camS], [len, camS]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 350} id={id} glow={0.85} />
@@ -116,7 +116,7 @@ export const P4S15: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, {}, [[0, 'shock'], [40, 'worried']]);
   const p2 = samP(t, {}, [[0, 'shock']]);
   return (
-    <g transform={camT(kf(t, [[0, 1000], [len, 1030]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 1], [len, 1.1]]))}>
+    <g transform={camT(kf(t, [[0, 1000], [len, 1030]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 1.1], [len, 1.1]]))}>
       <Cafeteria t={t + 400} id="ep415" glow={0.85} />
       <CafTable x={M_P.x + 60} y={M_P.y + 30} s={0.85} milk={false} />
       <CafTable x={SAM_P.x - 80} y={SAM_P.y + 30} s={0.8} milk={false} />
@@ -155,7 +155,7 @@ export const P4S16: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, {}, [[0, 'worried']]);
   const p3 = mayaP(t, {}, [[0, 'worried']]);
   return (
-    <g transform={camT(kf(t, [[0, 1020], [len, 1000]]), kf(t, [[0, 615], [len, 590]]), kf(t, [[0, 1], [len, 1.1]]))}>
+    <g transform={camT(kf(t, [[0, 1020], [len, 1000]]), kf(t, [[0, 615], [len, 590]]), kf(t, [[0, 1.1], [len, 1.1]]))}>
       <Cafeteria t={t + 430} id="ep416" glow={0.8} />
       <CafTable x={M_P.x + 60} y={M_P.y + 30} s={0.85} milk={false} />
       <CafTable x={SAM_P.x - 80} y={SAM_P.y + 30} s={0.8} milk={false} />
@@ -187,7 +187,7 @@ export const P4S16: React.FC<ShotProps> = ({ t, len }) => {
 export const P4S17: React.FC<ShotProps> = ({ t, len }) => {
   const stiff = easeInOut(clamp((t - 39) / 50));
   const p2 = { ...idle(SAM_P.x, SAM_P.y, SAM_P.s * 1.2, { back: 1, look: 0, headTilt: 4, y: SAM_P.y + 30, x: SAM_P.x - 60 }), ...faceAt(t, [[0, 'neutral'], [len, 'worried']]) };
-  const cam = { cx: kf(t, [[0, SAM_P.x - 60], [len, SAM_P.x - 100]]), cy: kf(t, [[0, SAM_P.y - 160], [len, SAM_P.y - 140]]), s: kf(t, [[0, 1.9], [len, 2.05]]) };
+  const cam = { cx: kf(t, [[0, SAM_P.x - 60], [len, SAM_P.x - 100]]), cy: kf(t, [[0, SAM_P.y - 160], [len, SAM_P.y - 140]]), s: kf(t, [[0, 2.05], [len, 2.05]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 460} id="ep417" glow={0.75} />
@@ -214,7 +214,7 @@ export const P4S18: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.6, headTilt: 2, y: M_P.y - breath * 8 }, [[0, 'worried'], [50, 'shock'], [len, 'worried']]);
   const p2 = samP(t, {}, [[0, 'tired']]);
   const camS = 1.7;
-  const cam = { cx: kf(t, [[0, 800], [len, 790]]), cy: kf(t, [[0, 610 + pound], [len, 580]]), s: kf(t, [[0, camS], [len, camS * 1.1]]) };
+  const cam = { cx: kf(t, [[0, 800], [len, 790]]), cy: kf(t, [[0, 610 + pound], [len, 580]]), s: kf(t, [[0, camS], [len, camS]]) };
   const [mx, my] = meScr(camS, 0);
   return (
     <>

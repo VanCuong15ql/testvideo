@@ -52,7 +52,7 @@ export const P4S1: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, {}, [[0, 'neutral']]);
   const p2 = samP(t, {}, [[0, 'neutral']]);
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 980]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 0.8], [len, 0.9]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 980]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 0.9], [len, 0.9]]))}>
       <Cafeteria t={t} id="ep401" glow={1.2} />
       <CafTable x={M_P.x + 60} y={M_P.y + 30} s={0.9} milk={false} />
       <CafTable x={SAM_P.x - 60} y={SAM_P.y + 20} s={0.8} milk={false} />
@@ -80,7 +80,7 @@ export const P4S2: React.FC<ShotProps> = ({ t, len }) => {
     return k;
   };
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 960]]), kf(t, [[0, 580], [len, 540]]), kf(t, [[0, 0.9], [len, 1.025]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 960]]), kf(t, [[0, 580], [len, 540]]), kf(t, [[0, 1.025], [len, 1.025]]))}>
       <Cafeteria t={t + 30} id="ep402" glow={0.9} />
       <Floaty x={960} y={300} t={t} s={1.6}>
         <BellProp s={1} t={t} ring={Math.sin(t * 0.4) * 0.5 + 0.5} />
@@ -112,7 +112,7 @@ export const P4S3: React.FC<ShotProps> = ({ t, len }) => {
   const p = samP(t, { y: SAM_P.y - standK * 40, headTilt: 4, armL: { a: -30, b: -40 } }, [[0, 'neutral'], [len, 'tired']]);
   const p1 = meP(t, {}, [[0, 'neutral']]);
   return (
-    <g transform={camT(kf(t, [[0, 1000], [len, 1050]]), kf(t, [[0, 620], [len, 580]]), kf(t, [[0, 1], [len, 1.125]]))}>
+    <g transform={camT(kf(t, [[0, 1000], [len, 1050]]), kf(t, [[0, 620], [len, 580]]), kf(t, [[0, 1.125], [len, 1.125]]))}>
       <Cafeteria t={t + 60} id="ep403" glow={0.95} />
       <CafTable x={SAM_P.x - 60} y={SAM_P.y + 20} s={0.8} milk={false} />
       <Hero look={ME} pose={p1} rimId="rimL" />
@@ -138,7 +138,7 @@ export const P4S4: React.FC<ShotProps> = ({ t, len }) => {
   const pp = { ...p, ...faceAt(t, [[0, 'tired'], [len, 'worried']]) };
   const p1 = meP(t, { look: -0.5 }, [[0, 'neutral'], [len, 'worried']]);
   return (
-    <g transform={camT(kf(t, [[0, 1100], [len, 1150]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 1], [len, 1.1]]))}>
+    <g transform={camT(kf(t, [[0, 1100], [len, 1150]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 1.1], [len, 1.1]]))}>
       <Cafeteria t={t + 90} id="ep404" glow={0.9} />
       <Hero look={ME} pose={p1} rimId="rimL" />
       <Hero look={SAM} pose={pp} rimId="rimR" />
@@ -166,7 +166,7 @@ export const P4S5: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: -0.6 }, [[0, 'neutral'], [100, 'worried']]);
   const brushK = clamp((t - 90) / 40);
   return (
-    <g transform={camT(kf(t, [[0, 1050], [len, 1080]]), kf(t, [[0, 620], [len, 595]]), kf(t, [[0, 1], [len, 1.1]]))}>
+    <g transform={camT(kf(t, [[0, 1050], [len, 1080]]), kf(t, [[0, 620], [len, 595]]), kf(t, [[0, 1.1], [len, 1.1]]))}>
       <Cafeteria t={t + 120} id="ep405" glow={0.9} />
       <Bench x={BENCH.x} y={BENCH.y} />
       <CafTable x={M_P.x + 60} y={M_P.y + 30} s={0.85} milk={false} />
@@ -190,7 +190,7 @@ export const P4S5: React.FC<ShotProps> = ({ t, len }) => {
 export const P4S6: React.FC<ShotProps> = ({ t, len }) => {
   const winceK = easeOut(clamp((t - 4) / 12));
   const p = { ...idle(SAM_P.x, SAM_P.y - 40, SAM_P.s * 1.5, { look: -0.5, headTilt: 10 + winceK * 8, x: SAM_P.x - 60, y: SAM_P.y + 80 }), ...faceAt(t, [[0, 'tired'], [10, 'shock'], [len, 'worried']]) };
-  const cam = { cx: kf(t, [[0, SAM_P.x - 80], [len, SAM_P.x - 60]]), cy: kf(t, [[0, SAM_P.y - 160], [len, SAM_P.y - 140]]), s: kf(t, [[0, 2.6], [len, 2.75]]) };
+  const cam = { cx: kf(t, [[0, SAM_P.x - 80], [len, SAM_P.x - 60]]), cy: kf(t, [[0, SAM_P.y - 160], [len, SAM_P.y - 140]]), s: kf(t, [[0, 2.75], [len, 2.75]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 150} id="ep406" glow={0.8} />
@@ -212,7 +212,7 @@ export const P4S7: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, {}, [[0, 'neutral'], [100, 'worried']]);
   const replayK = clamp((t - 29) / 60);
   return (
-    <g transform={camT(kf(t, [[0, 1050], [len, 1100]]), kf(t, [[0, 620], [len, 585]]), kf(t, [[0, 1.1], [len, 1.25]]))}>
+    <g transform={camT(kf(t, [[0, 1050], [len, 1100]]), kf(t, [[0, 620], [len, 585]]), kf(t, [[0, 1.25], [len, 1.25]]))}>
       <Cafeteria t={t + 180} id="ep407" glow={0.85} />
       <Bench x={BENCH.x} y={BENCH.y} />
       <CafTable x={M_P.x + 60} y={M_P.y + 30} s={0.85} milk={false} />
@@ -251,7 +251,7 @@ export const P4S8: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.65, headTilt: 4 }, [[0, 'neutral'], [20, 'shock'], [len, 'worried']]);
   const p2 = samP(t, { look: -0.5 }, [[0, 'tired']]);
   const camS = 1.5;
-  const cam = { cx: kf(t, [[0, 780], [len, 760]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS * 1.1]]) };
+  const cam = { cx: kf(t, [[0, 780], [len, 760]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, camS], [len, camS]]) };
   const [ex, ey] = scr(cam.cx, cam.cy, cam.s, M_P.x + 45, M_P.y - 200);
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -280,7 +280,7 @@ export const P4S9: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.5, headTilt: 12 * heavy }, [[0, 'neutral'], [100, 'worried']]);
   const p2 = samP(t, { look: -0.5 }, [[0, 'tired']]);
   const camS = 1.5;
-  const cam = { cx: kf(t, [[0, 800], [len, 780]]), cy: kf(t, [[0, 610], [len, 570]]), s: kf(t, [[0, camS], [len, camS * 1.125]]) };
+  const cam = { cx: kf(t, [[0, 800], [len, 780]]), cy: kf(t, [[0, 610], [len, 570]]), s: kf(t, [[0, camS], [len, camS]]) };
   const [ex, ey] = scr(cam.cx, cam.cy, cam.s, M_P.x + 45, M_P.y - 200);
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -317,7 +317,7 @@ export const P4S10: React.FC<ShotProps> = ({ t, len }) => {
   const pp1 = { ...p1, x: M_P.x + wobble, ...faceAt(t, [[0, 'neutral'], [50, 'worried'], [len, 'shock']]) };
   const p2 = samP(t, { look: -0.5 }, [[0, 'tired']]);
   const camS = 1.4;
-  const cam = { cx: kf(t, [[0, 800], [len, 820]]), cy: kf(t, [[0, 620], [len, 580]]), s: kf(t, [[0, camS], [len, camS * 1.1]]) };
+  const cam = { cx: kf(t, [[0, 800], [len, 820]]), cy: kf(t, [[0, 620], [len, 580]]), s: kf(t, [[0, camS], [len, camS]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 270} id="ep410" glow={0.8} />
@@ -342,7 +342,7 @@ export const P4S11: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.6, headTilt: 4 }, [[0, 'worried'], [60, 'shock'], [len, 'worried']]);
   const p2 = samP(t, { look: -0.5 }, [[0, 'tired']]);
   const camS = 1.5;
-  const cam = { cx: kf(t, [[0, 800], [len, 800]]), cy: kf(t, [[0, 615], [len, 585]]), s: kf(t, [[0, camS], [len, camS * 1.1]]) };
+  const cam = { cx: kf(t, [[0, 800], [len, 800]]), cy: kf(t, [[0, 615], [len, 585]]), s: kf(t, [[0, camS], [len, camS]]) };
   const crackK = clamp((t - 15) / 20);
   // voice wave path — thin + crack at start
   const wavePts: string[] = [];
@@ -378,7 +378,7 @@ export const P4S12: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.65, headTilt: 2 }, [[0, 'worried'], [50, 'shock']]);
   const p2 = samP(t, { look: -0.5 }, [[0, 'tired']]);
   const camS = 1.5;
-  const cam = { cx: kf(t, [[0, 800], [len, 790]]), cy: kf(t, [[0, 615], [len, 585]]), s: kf(t, [[0, camS], [len, camS * 1.1]]) };
+  const cam = { cx: kf(t, [[0, 800], [len, 790]]), cy: kf(t, [[0, 615], [len, 585]]), s: kf(t, [[0, camS], [len, camS]]) };
   const punchK = clamp((t - 15) / 40);
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>

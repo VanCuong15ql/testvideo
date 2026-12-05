@@ -21,7 +21,7 @@ export const P6S16: React.FC<ShotProps> = ({ t, len }) => {
   const bottleK = easeOut(clamp((t - 5) / 70));
   const p1 = { ...idle(860, 800, 0.85, { look: 0.4 }), ...faceAt(t, [[0, 'neutral'], [90, 'happy']]) };
   const p2 = { ...idle(1100, 800, 0.85, { look: -0.4, headTilt: 3 }), ...faceAt(t, [[0, 'neutral'], [90, 'smug']]) };
-  const cam = { cx: kf(t, [[0, 1100], [len, 1000]]), cy: kf(t, [[0, 700], [len, 620]]), s: kf(t, [[0, 1], [len, 1.175]]) };
+  const cam = { cx: kf(t, [[0, 1100], [len, 1000]]), cy: kf(t, [[0, 700], [len, 620]]), s: kf(t, [[0, 1.175], [len, 1.175]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Bathroom t={t + 1000} id="ep616" />
@@ -59,7 +59,7 @@ export const P6S17: React.FC<ShotProps> = ({ t, len }) => {
   const leakK = easeOut(clamp((t - 3) / 50));
   const p1 = { ...idle(860, 800, 0.85, { look: 0.4 }), ...faceAt(t, [[0, 'neutral'], [60, 'shock']]) };
   const p2 = { ...idle(1100, 800, 0.85, { look: -0.4 }), ...faceAt(t, [[0, 'neutral'], [60, 'worried']]) };
-  const cam = { cx: kf(t, [[0, 1100], [len, 980]]), cy: kf(t, [[0, 660], [len, 620]]), s: kf(t, [[0, 1.1], [len, 1.3]]) };
+  const cam = { cx: kf(t, [[0, 1100], [len, 980]]), cy: kf(t, [[0, 660], [len, 620]]), s: kf(t, [[0, 1.3], [len, 1.3]]) };
   const [wx1, wy1] = scr(cam.cx, cam.cy, cam.s, 900, 560);
   const [wx2, wy2] = scr(cam.cx, cam.cy, cam.s, 1140, 560);
   return (
@@ -98,7 +98,7 @@ export const P6S18: React.FC<ShotProps> = ({ t, len }) => {
   const hideK = easeInOut(clamp((t - 11) / 60));
   const p1 = { ...idle(860, 800, 0.85, { look: 0.4, headTilt: -4 }), ...faceAt(t, [[0, 'neutral'], [80, 'worried']]) };
   const p2 = { ...idle(1100, 800, 0.85, { look: -0.4, headTilt: 5 }), ...faceAt(t, [[0, 'neutral'], [80, 'tired']]) };
-  const cam = { cx: kf(t, [[0, 1040], [len, 1000]]), cy: kf(t, [[0, 660], [len, 630]]), s: kf(t, [[0, 1.5], [len, 1.65]]) };
+  const cam = { cx: kf(t, [[0, 1040], [len, 1000]]), cy: kf(t, [[0, 660], [len, 630]]), s: kf(t, [[0, 1.65], [len, 1.65]]) };
   const [hx, hy] = scr(cam.cx, cam.cy, cam.s, 980, 560);
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -127,7 +127,7 @@ export const P6S19: React.FC<ShotProps> = ({ t, len }) => {
   const endK = clamp((t - 90) / 30);
   const p1 = { ...idle(760, 800, 0.9, { look: 0.3, armR: { a: -35, b: -55 } }), ...faceAt(t, [[0, 'neutral'], [60, 'happy'], [len, 'happy']]) };
   const p2 = { ...idle(1180, 800, 0.9, { look: -0.3, armL: { a: -35, b: -55 }, headTilt: 3 }), ...faceAt(t, [[0, 'neutral'], [60, 'smug'], [len, 'smug']]) };
-  const cam = { cx: kf(t, [[0, 1080], [60, 980], [len, 960]]), cy: kf(t, [[0, 680], [60, 620], [len, 590]]), s: kf(t, [[0, 1.1], [60, 1.3], [len, 1.35]]) };
+  const cam = { cx: kf(t, [[0, 1080], [60, 980], [len, 960]]), cy: kf(t, [[0, 680], [60, 620], [len, 590]]), s: kf(t, [[0, 1.35], [len, 1.35]]) };
   const [wx, wy] = scr(cam.cx, cam.cy, cam.s, 970, 640);
   return (
     <>

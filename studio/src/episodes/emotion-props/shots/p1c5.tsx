@@ -26,7 +26,7 @@ const me = (t: number, x = POS.x, y = POS.y, extra: Partial<Pose> = {}, expr: Pa
 export const P1S32: React.FC<ShotProps> = ({ t, len }) => {
   const p = me(t, 900, 960, {}, [[0, 'neutral'], [50, 'happy']]);
   return (
-    <g transform={camT(kf(t, [[0, 900], [len, 960]]), kf(t, [[0, 620], [len, 580]]), kf(t, [[0, 0.9], [len, 1.025]]))}>
+    <g transform={camT(kf(t, [[0, 900], [len, 960]]), kf(t, [[0, 620], [len, 580]]), kf(t, [[0, 1.025], [len, 1.025]]))}>
       <Study t={t + 100} id="ep32" />
       <Desk x0={800} x1={1000} y={880} />
       <Hero look={ME} pose={p} rimId="rimR" />
@@ -49,7 +49,7 @@ export const P1S33: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAt(p);
   const minis: [number, number, number][] = [[ex + 40, ey - 10, 0], [ex + 90, ey + 20, 2], [ex + 10, ey + 40, 4]];
   return (
-    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 610], [len, 570]]), kf(t, [[0, 1.3], [len, 1.425]]))}>
+    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 610], [len, 570]]), kf(t, [[0, 1.425], [len, 1.425]]))}>
       <Study t={t + 200} id="ep33" />
       <Desk x0={860} x1={1060} y={920} />
       <Hero look={ME} pose={p} rimId="rimR" />
@@ -74,7 +74,7 @@ export const P1S34: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAt(p);
   const peek = easeOut(clamp((t - 30) / 25));
   return (
-    <g transform={camT(kf(t, [[0, 860], [len, 900]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.15], [len, 1.275]]))}>
+    <g transform={camT(kf(t, [[0, 860], [len, 900]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.275], [len, 1.275]]))}>
       <K.Classroom t={t + 300} id="ep34" time="day" />
       <Desk x0={800} x1={960} y={830} />
       {/* quiz paper on desk */}
@@ -100,7 +100,7 @@ export const P1S35: React.FC<ShotProps> = ({ t, len }) => {
   const p = me(t, 960, 1000, { look: 0.4, headTilt: -4 }, [[0, 'worried'], [60, 'oops']]);
   const [ex, ey] = earAt(p);
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 930]]), kf(t, [[0, 640], [len, 590]]), kf(t, [[0, 2.4], [len, 2.65]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 930]]), kf(t, [[0, 640], [len, 590]]), kf(t, [[0, 2.65], [len, 2.65]]))}>
       <K.Classroom t={t + 400} id="ep35" time="day" />
       <Hero look={ME} pose={{ ...p, x: 960 + dent }} rimId="rimR" />
       <Floaty x={ex + 52} y={ey + 26} t={t} s={0.75} ph={2}>
@@ -120,7 +120,7 @@ export const P1S36: React.FC<ShotProps> = ({ t, len }) => {
   const sis = { ...idle(1250, 960, 0.8, { look: -0.6, headTilt: -6 }), ...faceAt(t, [[0, 'happy'], [len, 'happy']]) };
   const [ex, ey] = earAt(p);
   return (
-    <g transform={camT(kf(t, [[0, 980], [len, 1020]]), kf(t, [[0, 610], [len, 580]]), kf(t, [[0, 1.1], [len, 1.2]]))}>
+    <g transform={camT(kf(t, [[0, 980], [len, 1020]]), kf(t, [[0, 610], [len, 580]]), kf(t, [[0, 1.2], [len, 1.2]]))}>
       <Bedroom t={t + 500} id="ep36" />
       {/* history notes with mustache */}
       <g transform="translate(880 900) rotate(-4)">
@@ -151,7 +151,7 @@ export const P1S37: React.FC<ShotProps> = ({ t, len }) => {
   const p = me(t, 960, 1000, { look: 0.35 }, [[0, 'neutral'], [60, 'tired']]);
   const [ex, ey] = earAt(p);
   return (
-    <g transform={camT(kf(t, [[0, 930], [len, 900]]), kf(t, [[0, 630], [len, 585]]), kf(t, [[0, 1.6], [len, 1.75]]))}>
+    <g transform={camT(kf(t, [[0, 930], [len, 900]]), kf(t, [[0, 630], [len, 585]]), kf(t, [[0, 1.75], [len, 1.75]]))}>
       <Bedroom t={t + 600} id="ep37" />
       <Hero look={ME} pose={p} rimId="rimR" />
       <Floaty x={ex + 42} y={ey - 2} t={t} s={1.0} ph={2}>
@@ -178,7 +178,7 @@ export const P1S38: React.FC<ShotProps> = ({ t, len }) => {
   const marbleO = 1 - outK * 0.8;
   const kettleO = clamp((t - 34) / 12) * (1 - clamp((t - 58) / 10) * 0.7);
   return (
-    <g transform={camT(kf(t, [[0, 940], [len, 920]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 1.35], [len, 1.425]]))}>
+    <g transform={camT(kf(t, [[0, 940], [len, 920]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 1.425], [len, 1.425]]))}>
       <Bedroom t={t + 700} id="ep38" />
       <Hero look={ME} pose={p} rimId="rimR" />
       <Floaty x={ex + 40} y={ey - 4 + outK * 30} t={t} s={0.55 * marbleO + 0.05} ph={0} o={marbleO}>

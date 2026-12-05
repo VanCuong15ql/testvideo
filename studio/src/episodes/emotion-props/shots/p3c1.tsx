@@ -23,7 +23,7 @@ const earR = (p: Pose): [number, number] => [p.x + p.look * 14 * p.scale + 36, p
 // ---------- P3S1: "By Thursday afternoon at school," (17–63 f) ----------
 // Clock insert: THURSDAY; classroom wide.
 export const P3S1: React.FC<ShotProps> = ({ t, len }) => (
-  <g transform={camT(kf(t, [[0, 960], [len, 955]]), kf(t, [[0, 600], [len, 590]]), kf(t, [[0, 0.85], [len, 0.925]]))}>
+  <g transform={camT(kf(t, [[0, 960], [len, 955]]), kf(t, [[0, 600], [len, 590]]), kf(t, [[0, 0.925], [len, 0.925]]))}>
     <Classroom t={t + 300} id="ep301" time="day" />
     <Hero look={ME} pose={me(t)} rimId="rimR" />
     {/* wall clock insert */}
@@ -49,7 +49,7 @@ export const P3S2: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earR(p);
   const swing = Math.sin(t * 0.13) * 12 * pull;
   return (
-    <g transform={camT(kf(t, [[0, 920], [len, 900]]), kf(t, [[0, 610], [len, 570]]), kf(t, [[0, 1.4], [len, 1.65]]))}>
+    <g transform={camT(kf(t, [[0, 920], [len, 900]]), kf(t, [[0, 610], [len, 570]]), kf(t, [[0, 1.65], [len, 1.65]]))}>
       <Classroom t={t + 400} id="ep302" time="day" />
       <Hero look={ME} pose={p} rimId="rimR" />
       <Floaty x={ex} y={ey + swing * 0.4} t={t} s={1.0} ph={1}>
@@ -80,7 +80,7 @@ export const P3S3: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earR(p);
   const whip = Math.sin(clamp((t - 70) / 40) * Math.PI) * 18;
   return (
-    <g transform={camT(kf(t, [[0, 900], [len, 940]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.5], [len, 1.65]]))}>
+    <g transform={camT(kf(t, [[0, 900], [len, 940]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.65], [len, 1.65]]))}>
       <Classroom t={t + 500} id="ep303" time="day" />
       {/* wall clock on right */}
       <g transform="translate(1450 340)">
@@ -113,7 +113,7 @@ export const P3S4: React.FC<ShotProps> = ({ t, len }) => {
   const tapX = ex + 30 + swing * 0.4;
   const tapY = ey + 40 + Math.abs(swing) * 0.2;
   return (
-    <g transform={camT(kf(t, [[0, 900], [len, 870]]), kf(t, [[0, 610], [len, 570]]), kf(t, [[0, 2.2], [len, 2.4]]))}>
+    <g transform={camT(kf(t, [[0, 900], [len, 870]]), kf(t, [[0, 610], [len, 570]]), kf(t, [[0, 2.4], [len, 2.4]]))}>
       <Classroom t={t + 600} id="ep304" time="day" />
       <Hero look={ME} pose={{ ...p, x: POS.x + flinch }} rimId="rimR" />
       {/* chain whipping across to cheek */}
@@ -133,9 +133,9 @@ export const P3S4: React.FC<ShotProps> = ({ t, len }) => {
 export const P3S5: React.FC<ShotProps> = ({ t, len }) => {
   const p = me(t, { look: 0.2 }, [[0, 'neutral'], [100, 'worried']]);
   const [ex, ey] = earR(p);
-  const cam = { cx: kf(t, [[0, 960], [len, 940]]), cy: kf(t, [[0, 610], [len, 580]]), s: kf(t, [[0, 1], [len, 1.15]]) };
+  const cam = { cx: kf(t, [[0, 960], [len, 940]]), cy: kf(t, [[0, 610], [len, 580]]), s: kf(t, [[0, 1.15], [len, 1.15]]) };
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 940]]), kf(t, [[0, 610], [len, 580]]), kf(t, [[0, 1], [len, 1.15]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 940]]), kf(t, [[0, 610], [len, 580]]), kf(t, [[0, 1.15], [len, 1.15]]))}>
       <Classroom t={t + 700} id="ep305" time="day" />
       <Hero look={ME} pose={p} rimId="rimR" />
       <Floaty x={ex} y={ey} t={t} s={0.95} ph={1}>
@@ -170,7 +170,7 @@ export const P3S6: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earR(p);
   const thinkK = easeOut(clamp((t - 40) / 50));
   return (
-    <g transform={camT(kf(t, [[0, 920], [len, 900]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.3], [len, 1.5]]))}>
+    <g transform={camT(kf(t, [[0, 920], [len, 900]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.5], [len, 1.5]]))}>
       <Classroom t={t + 800} id="ep306" time="day" />
       <Hero look={ME} pose={p} rimId="rimR" />
       <Floaty x={ex} y={ey} t={t} s={0.95} ph={1}>
@@ -207,7 +207,7 @@ export const P3S7: React.FC<ShotProps> = ({ t, len }) => {
   const p = me(t, { look: 0.4, headTilt: 8 }, [[0, 'neutral'], [70, 'shock']]);
   const [ex, ey] = earR(p);
   return (
-    <g transform={camT(kf(t, [[0, 900], [len, 860]]), kf(t, [[0, 610], [len, 560]]), kf(t, [[0, 1.6], [len, 1.85]]))}>
+    <g transform={camT(kf(t, [[0, 900], [len, 860]]), kf(t, [[0, 610], [len, 560]]), kf(t, [[0, 1.85], [len, 1.85]]))}>
       <Classroom t={t + 900} id="ep307" time="day" />
       <Hero look={ME} pose={p} rimId="rimR" />
       <Floaty x={ex} y={ey} t={t} s={1.15} ph={1}>

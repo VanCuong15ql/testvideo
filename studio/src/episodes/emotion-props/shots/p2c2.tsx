@@ -44,7 +44,7 @@ const sayAt = (t: number, cam: { cx: number; cy: number; s: number }, wx: number
 export const P2S13: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, {}, [[0, 'neutral']]);
   const p2 = samP(t, {}, [[0, 'tired']]);
-  const cam = { cx: kf(t, [[0, 960], [len, 980]]), cy: kf(t, [[0, 640], [len, 610]]), s: kf(t, [[0, 0.8], [len, 0.9]]) };
+  const cam = { cx: kf(t, [[0, 960], [len, 980]]), cy: kf(t, [[0, 640], [len, 610]]), s: kf(t, [[0, 0.9], [len, 0.9]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Backyard t={t} id="ep213" />
@@ -65,7 +65,7 @@ export const P2S14: React.FC<ShotProps> = ({ t, len }) => {
   const kind = grow < 0.5 ? 'grape' : 'walnut';
   const p = meP(t, {}, [[0, 'neutral'], [120, 'worried']]);
   const [ex, ey] = [ME_P.x + 20, ME_P.y - 200];
-  const cam = { cx: kf(t, [[0, ME_P.x], [len, ME_P.x + 40]]), cy: kf(t, [[0, ME_P.y - 160], [len, ME_P.y - 190]]), s: kf(t, [[0, 2.6], [len, 2.8]]) };
+  const cam = { cx: kf(t, [[0, ME_P.x], [len, ME_P.x + 40]]), cy: kf(t, [[0, ME_P.y - 160], [len, ME_P.y - 190]]), s: kf(t, [[0, 2.8], [len, 2.8]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Backyard t={t + 30} id="ep214" />
@@ -90,7 +90,7 @@ export const P2S14: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S15: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.55 }, [[0, 'neutral'], [60, 'worried']]);
   const p2 = samP(t, { look: -0.5 }, [[0, 'tired']]);
-  const cam = { cx: kf(t, [[0, 1020], [len, 1040]]), cy: kf(t, [[0, 640], [len, 615]]), s: kf(t, [[0, 1], [len, 1.1]]) };
+  const cam = { cx: kf(t, [[0, 1020], [len, 1040]]), cy: kf(t, [[0, 640], [len, 615]]), s: kf(t, [[0, 1.1], [len, 1.1]]) };
   const [sx, sy] = sayAt(t, cam, SAM_P.x, SAM_P.y - 260);
   return (
     <>
@@ -109,7 +109,7 @@ export const P2S15: React.FC<ShotProps> = ({ t, len }) => {
 // Wide dark yard; only porch light cone; fireflies.
 export const P2S16: React.FC<ShotProps> = ({ t, len }) => {
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 980]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 0.75], [len, 0.85]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 980]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 0.85], [len, 0.85]]))}>
       <Backyard t={t + 100} id="ep216" />
       {/* porch light cone */}
       <polygon points="1300,180 1500,180 1900,1080 900,1080" fill="#F2B95C" opacity={0.10 + Math.sin(t * 0.2) * 0.02} />
@@ -129,7 +129,7 @@ export const P2S16: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S17: React.FC<ShotProps> = ({ t, len }) => {
   const buzz = Math.sin(t * 1.1) * 2;
   return (
-    <g transform={camT(kf(t, [[0, 1400], [len, 1380]]), kf(t, [[0, 500], [len, 460]]), kf(t, [[0, 1.3], [len, 1.45]]))}>
+    <g transform={camT(kf(t, [[0, 1400], [len, 1380]]), kf(t, [[0, 500], [len, 460]]), kf(t, [[0, 1.45], [len, 1.45]]))}>
       <Backyard t={t + 150} id="ep217" />
       {/* porch fixture */}
       <g transform={`translate(1400 ${220 + buzz})`}>
@@ -156,7 +156,7 @@ export const P2S17: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S18: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.7, headTilt: 8 }, [[0, 'worried']]);
   const p2 = samP(t, {}, [[0, 'neutral']]);
-  const cam = { cx: kf(t, [[0, 1020], [len, 1040]]), cy: kf(t, [[0, 650], [len, 620]]), s: kf(t, [[0, 1.2], [len, 1.3]]) };
+  const cam = { cx: kf(t, [[0, 1020], [len, 1040]]), cy: kf(t, [[0, 650], [len, 620]]), s: kf(t, [[0, 1.3], [len, 1.3]]) };
   const [mx, my] = sayAt(t, cam, ME_P.x, ME_P.y - 240);
   return (
     <>
@@ -176,7 +176,7 @@ export const P2S18: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S19: React.FC<ShotProps> = ({ t, len }) => {
   const p2 = samP(t, { look: -0.2, armR: { a: -30, b: -50 } }, [[0, 'neutral'], [55, 'happy']]);
   const p1 = meP(t, {}, [[0, 'worried']]);
-  const cam = { cx: kf(t, [[0, 1040], [len, 1060]]), cy: kf(t, [[0, 640], [len, 615]]), s: kf(t, [[0, 1.2], [len, 1.275]]) };
+  const cam = { cx: kf(t, [[0, 1040], [len, 1060]]), cy: kf(t, [[0, 640], [len, 615]]), s: kf(t, [[0, 1.275], [len, 1.275]]) };
   const [sx, sy] = sayAt(t, cam, SAM_P.x, SAM_P.y - 270);
   return (
     <>
@@ -195,7 +195,7 @@ export const P2S19: React.FC<ShotProps> = ({ t, len }) => {
 // Close on Sam's left hand; fingers flex open/close.
 export const P2S20: React.FC<ShotProps> = ({ t, len }) => {
   const flex = Math.sin(t * 0.35) * 0.5 + 0.5;
-  const cam = { cx: kf(t, [[0, SAM_P.x - 120], [len, SAM_P.x - 100]]), cy: kf(t, [[0, SAM_P.y - 160], [len, SAM_P.y - 140]]), s: kf(t, [[0, 2.4], [len, 2.55]]) };
+  const cam = { cx: kf(t, [[0, SAM_P.x - 120], [len, SAM_P.x - 100]]), cy: kf(t, [[0, SAM_P.y - 160], [len, SAM_P.y - 140]]), s: kf(t, [[0, 2.55], [len, 2.55]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Backyard t={t + 300} id="ep220" />
@@ -215,7 +215,7 @@ export const P2S20: React.FC<ShotProps> = ({ t, len }) => {
 // ---------- P2S21: "His right hand stayed hidden inside his sleeve." (12–92 f) ----------
 // Zoom on right sleeve: lump, no fingers; zipper pull glint.
 export const P2S21: React.FC<ShotProps> = ({ t, len }) => {
-  const cam = { cx: kf(t, [[0, SAM_P.x + 140], [len, SAM_P.x + 120]]), cy: kf(t, [[0, SAM_P.y - 150], [len, SAM_P.y - 130]]), s: kf(t, [[0, 2.8], [len, 2.95]]) };
+  const cam = { cx: kf(t, [[0, SAM_P.x + 140], [len, SAM_P.x + 120]]), cy: kf(t, [[0, SAM_P.y - 150], [len, SAM_P.y - 130]]), s: kf(t, [[0, 2.95], [len, 2.95]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Backyard t={t + 350} id="ep221" />
@@ -242,7 +242,7 @@ export const P2S21: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S22: React.FC<ShotProps> = ({ t, len }) => {
   const p2 = samP(t, { look: -0.3, headTilt: 5, armL: { a: -20, b: -30 } }, [[0, 'neutral'], [60, 'smug']]);
   const p1 = meP(t, {}, [[0, 'worried']]);
-  const cam = { cx: kf(t, [[0, 1040], [len, 1050]]), cy: kf(t, [[0, 645], [len, 620]]), s: kf(t, [[0, 1.25], [len, 1.325]]) };
+  const cam = { cx: kf(t, [[0, 1040], [len, 1050]]), cy: kf(t, [[0, 645], [len, 620]]), s: kf(t, [[0, 1.325], [len, 1.325]]) };
   const [sx, sy] = sayAt(t, cam, SAM_P.x, SAM_P.y - 260);
   return (
     <>
@@ -264,7 +264,7 @@ export const P2S23: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, {}, [[0, 'neutral']]);
   const [ix, iy] = [SAM_P.x + 40, SAM_P.y - 140];
   return (
-    <g transform={camT(kf(t, [[0, 1020], [len, 1040]]), kf(t, [[0, 630], [len, 600]]), kf(t, [[0, 1.3], [len, 1.4]]))}>
+    <g transform={camT(kf(t, [[0, 1020], [len, 1040]]), kf(t, [[0, 630], [len, 600]]), kf(t, [[0, 1.4], [len, 1.4]]))}>
       <Backyard t={t + 450} id="ep223" />
       <Steps />
       <Hero look={ME} pose={p1} rimId="rimL" />
@@ -293,7 +293,7 @@ export const P2S24: React.FC<ShotProps> = ({ t, len }) => {
     { f: len, p: { look: -0.5 } },
   ]);
   const pp2 = { ...p2, ...faceAt(t, [[0, 'neutral'], [70, 'worried'], [len, 'tired']]) };
-  const cam = { cx: kf(t, [[0, 1010], [len, 1000]]), cy: kf(t, [[0, 640], [len, 610]]), s: kf(t, [[0, 1.15], [len, 1.225]]) };
+  const cam = { cx: kf(t, [[0, 1010], [len, 1000]]), cy: kf(t, [[0, 640], [len, 610]]), s: kf(t, [[0, 1.225], [len, 1.225]]) };
   const [mx, my] = sayAt(t, cam, ME_P.x, ME_P.y - 250);
   return (
     <>

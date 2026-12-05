@@ -157,6 +157,7 @@ export const Board: React.FC<{ timeline: Timeline; shots: ShotMap; grain?: boole
 export const defineEpisode = (id: string, p: EpisodeProps) => ({
   id,
   total: p.timeline.total,
+  fps: p.timeline.fps,
   shotCount: p.timeline.shots.length,
   Main: () => <Episode {...p} />,
   Board: () => <Board timeline={p.timeline} shots={p.shots} grain={p.grain} vignette={p.vignette} bg={p.bg} />,

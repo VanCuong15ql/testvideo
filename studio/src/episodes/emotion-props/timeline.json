@@ -1,1533 +1,1533 @@
 {
  "slug": "emotion-props",
  "title": "emotion-props",
- "fps": 30,
- "total": 19963,
+ "fps": 60,
+ "total": 39926,
  "segments": [
   {
    "shot": "P1S1",
    "a": 0,
-   "b": 18,
+   "b": 36,
    "t0": 0,
    "t1": 18,
    "line": "At this school,"
   },
   {
    "shot": "P1S2",
-   "a": 18,
-   "b": 166,
+   "a": 36,
+   "b": 332,
    "t0": 0,
    "t1": 148,
    "line": "whatever emotion you keep bottled up for too long leaks out as a tiny,"
   },
   {
    "shot": "P1S3",
-   "a": 166,
-   "b": 262,
+   "a": 332,
+   "b": 524,
    "t0": 0,
    "t1": 96,
    "line": "visible prop that floats beside your ear."
   },
   {
    "shot": "P1S4",
-   "a": 262,
-   "b": 325,
+   "a": 524,
+   "b": 650,
    "t0": 0,
    "t1": 63,
    "line": "And the heavier the feeling,"
   },
   {
    "shot": "P1S5",
-   "a": 325,
-   "b": 379,
+   "a": 650,
+   "b": 758,
    "t0": 0,
    "t1": 54,
    "line": "the louder the prop clicks."
   },
   {
    "shot": "P1S6",
-   "a": 379,
-   "b": 491,
+   "a": 758,
+   "b": 982,
    "t0": 0,
    "t1": 112,
    "line": "Joy looks like a glowing dandelion seed,"
   },
   {
    "shot": "P1S7",
-   "a": 491,
-   "b": 604,
+   "a": 982,
+   "b": 1208,
    "t0": 0,
    "t1": 113,
    "line": "anger like a miniature kettle whistling under its breath,"
   },
   {
    "shot": "P1S8",
-   "a": 604,
-   "b": 683,
+   "a": 1208,
+   "b": 1366,
    "t0": 0,
    "t1": 79,
    "line": "and fear looks like a tiny,"
   },
   {
    "shot": "P1S9",
-   "a": 683,
-   "b": 808,
+   "a": 1366,
+   "b": 1616,
    "t0": 0,
    "t1": 125,
    "line": "trembling glass marble that clinks every time you turn your head."
   },
   {
    "shot": "P1S10",
-   "a": 808,
-   "b": 926,
+   "a": 1616,
+   "b": 1852,
    "t0": 0,
    "t1": 118,
    "line": "If you leave a feeling unspoken for a whole school day,"
   },
   {
    "shot": "P1S11",
-   "a": 926,
-   "b": 1230,
+   "a": 1852,
+   "b": 2460,
    "t0": 0,
    "t1": 304,
    "line": "the prop locks onto your uniform collar like a brass badge until you either admit the truth out loud or pass it along to someone brave enough to carry it."
   },
   {
    "shot": "P1S12",
-   "a": 1230,
-   "b": 1279,
+   "a": 2460,
+   "b": 2558,
    "t0": 0,
    "t1": 49,
    "line": "By third period,"
   },
   {
    "shot": "P1S13",
-   "a": 1279,
-   "b": 1405,
+   "a": 2558,
+   "b": 2810,
    "t0": 0,
    "t1": 126,
    "line": "the hallway outside the cafeteria sounds like a jewelry store in an earthquake."
   },
   {
    "shot": "P1S14",
-   "a": 1405,
-   "b": 1537,
+   "a": 2810,
+   "b": 3074,
    "t0": 0,
    "t1": 132,
    "line": "Nobody is allowed to wear noise-canceling headphones during class,"
   },
   {
    "shot": "P1S15",
-   "a": 1537,
-   "b": 1707,
+   "a": 3074,
+   "b": 3414,
    "t0": 0,
    "t1": 170,
    "line": "mostly because Principal Vance says pretending you can't hear your own feelings is how you end up with a bad day."
   },
   {
    "shot": "P1S16",
-   "a": 1707,
-   "b": 1808,
+   "a": 3414,
+   "b": 3616,
    "t0": 0,
    "t1": 101,
    "line": "It's like a three-inch iron anchor floating next to your ear at recess."
   },
   {
    "shot": "P1S17",
-   "a": 1808,
-   "b": 1908,
+   "a": 3616,
+   "b": 3816,
    "t0": 0,
    "t1": 100,
    "line": "My classmate Leo has a tiny,"
   },
   {
    "shot": "P1S18",
-   "a": 1908,
-   "b": 2021,
+   "a": 3816,
+   "b": 4042,
    "t0": 0,
    "t1": 113,
    "line": "blinking red bicycle taillight orbiting his left temple,"
   },
   {
    "shot": "P1S19",
-   "a": 2021,
-   "b": 2227,
+   "a": 4042,
+   "b": 4454,
    "t0": 0,
    "t1": 206,
    "line": "because he has been hiding the fact that he accidentally dropped the science lab's glass beaker into the recycling bin on Tuesday."
   },
   {
    "shot": "P1S20",
-   "a": 2227,
-   "b": 2345,
+   "a": 4454,
+   "b": 4690,
    "t0": 0,
    "t1": 118,
    "line": "Every time Mr. / Chen writes a formula on the whiteboard,"
   },
   {
    "shot": "P1S21",
-   "a": 2345,
-   "b": 2429,
+   "a": 4690,
+   "b": 4858,
    "t0": 0,
    "t1": 84,
    "line": "Leo's taillight blinks twice, / blip-blip,"
   },
   {
    "shot": "P1S22",
-   "a": 2429,
-   "b": 2494,
+   "a": 4858,
+   "b": 4988,
    "t0": 0,
    "t1": 65,
    "line": "like a tiny warning sign."
   },
   {
    "shot": "P1S23",
-   "a": 2494,
-   "b": 2664,
+   "a": 4988,
+   "b": 5328,
    "t0": 0,
    "t1": 170,
    "line": "Leo tries to cover it with his hair, / which only makes it look good. / It makes the red light glow brighter through his bangs."
   },
   {
    "shot": "P1S24",
-   "a": 2664,
-   "b": 2753,
+   "a": 5328,
+   "b": 5506,
    "t0": 0,
    "t1": 89,
    "line": "Even the school janitor, / Mr. / Gable,"
   },
   {
    "shot": "P1S25",
-   "a": 2753,
-   "b": 2906,
+   "a": 5506,
+   "b": 5812,
    "t0": 0,
    "t1": 153,
    "line": "has a permanent collection of floating oddities bobbing around his flannel cap."
   },
   {
    "shot": "P1S26",
-   "a": 2906,
-   "b": 3077,
+   "a": 5812,
+   "b": 6154,
    "t0": 0,
    "t1": 171,
    "line": "Because he sweeps up everyone's forgotten excuses and quiet regrets after the final bell,"
   },
   {
    "shot": "P1S27",
-   "a": 3077,
-   "b": 3181,
+   "a": 6154,
+   "b": 6362,
    "t0": 0,
    "t1": 104,
    "line": "a miniature brass padlock and a tiny,"
   },
   {
    "shot": "P1S28",
-   "a": 3181,
-   "b": 3287,
+   "a": 6362,
+   "b": 6574,
    "t0": 0,
    "t1": 106,
    "line": "folded paper airplane drift lazily behind his left ear."
   },
   {
    "shot": "P1S29",
-   "a": 3287,
-   "b": 3454,
+   "a": 6574,
+   "b": 6908,
    "t0": 0,
    "t1": 167,
    "line": "When a student drops a milk carton and panics, / Mr. / Gable just leans on his mop and says,"
   },
   {
    "shot": "P1S30",
-   "a": 3454,
-   "b": 3502,
+   "a": 6908,
+   "b": 7004,
    "t0": 0,
    "t1": 48,
    "line": "careful, / kid."
   },
   {
    "shot": "P1S31",
-   "a": 3502,
-   "b": 3630,
+   "a": 7004,
+   "b": 7260,
    "t0": 0,
    "t1": 128,
    "line": "Drop enough guilt on that linoleum and I'll need a shovel, / not a broom."
   },
   {
    "shot": "P1S32",
-   "a": 3630,
-   "b": 3718,
+   "a": 7260,
+   "b": 7436,
    "t0": 0,
    "t1": 88,
    "line": "I am 12, / in seventh grade,"
   },
   {
    "shot": "P1S33",
-   "a": 3718,
-   "b": 3820,
+   "a": 7436,
+   "b": 7640,
    "t0": 0,
    "t1": 102,
    "line": "and usually pretty good at keeping my floating props small."
   },
   {
    "shot": "P1S34",
-   "a": 3820,
-   "b": 3886,
+   "a": 7640,
+   "b": 7772,
    "t0": 0,
    "t1": 66,
    "line": "If I'm nervous about a pop quiz,"
   },
   {
    "shot": "P1S35",
-   "a": 3886,
-   "b": 4000,
+   "a": 7772,
+   "b": 8000,
    "t0": 0,
    "t1": 114,
    "line": "a marble no bigger than a pea taps softly against my cheek."
   },
   {
    "shot": "P1S36",
-   "a": 4000,
-   "b": 4126,
+   "a": 8000,
+   "b": 8252,
    "t0": 0,
    "t1": 126,
    "line": "If I'm annoyed that my little sister drew a mustache on my history notes,"
   },
   {
    "shot": "P1S37",
-   "a": 4126,
-   "b": 4231,
+   "a": 8252,
+   "b": 8462,
    "t0": 0,
    "t1": 105,
    "line": "a tiny kettle mutters like a sleepy teabag."
   },
   {
    "shot": "P1S38",
-   "a": 4231,
-   "b": 4299,
+   "a": 8462,
+   "b": 8598,
    "t0": 0,
    "t1": 68,
    "line": "Easy in, / easy out."
   },
   {
    "shot": "P1S39",
-   "a": 4299,
-   "b": 4406,
+   "a": 8598,
+   "b": 8812,
    "t0": 0,
    "t1": 107,
    "line": "Except for the last three weeks, / there's no way I'm going to be able to get out of bed."
   },
   {
    "shot": "P1S40",
-   "a": 4406,
-   "b": 4535,
+   "a": 8812,
+   "b": 9070,
    "t0": 0,
    "t1": 129,
    "line": "There has been a tiny silver pocket watch hovering right beside my right ear."
   },
   {
    "shot": "P1S41",
-   "a": 4535,
-   "b": 4604,
+   "a": 9070,
+   "b": 9208,
    "t0": 0,
    "t1": 69,
    "line": "It doesn't tick loudly."
   },
   {
    "shot": "P1S42",
-   "a": 4604,
-   "b": 4730,
+   "a": 9208,
+   "b": 9460,
    "t0": 0,
    "t1": 126,
    "line": "It makes a soft, / rhythmic shh-shh sound,"
   },
   {
    "shot": "P1S43",
-   "a": 4730,
-   "b": 4807,
+   "a": 9460,
+   "b": 9614,
    "t0": 0,
    "t1": 77,
    "line": "like wind brushing through dry grass."
   },
   {
    "shot": "P1S44",
-   "a": 4807,
-   "b": 4904,
+   "a": 9614,
+   "b": 9808,
    "t0": 0,
    "t1": 97,
    "line": "Every time I walk past the gym bleachers,"
   },
   {
    "shot": "P1S45",
-   "a": 4904,
-   "b": 5074,
+   "a": 9808,
+   "b": 10148,
    "t0": 0,
    "t1": 170,
    "line": "the little silver watch spins three times in midair and drops an inch closer to my collar."
   },
   {
    "shot": "P2S1",
-   "a": 5074,
-   "b": 5128,
+   "a": 10148,
+   "b": 10256,
    "t0": 0,
    "t1": 54,
    "line": "My older brother, / Sam,"
   },
   {
    "shot": "P2S2",
-   "a": 5128,
-   "b": 5214,
+   "a": 10256,
+   "b": 10428,
    "t0": 0,
    "t1": 86,
    "line": "is the captain of the eighth grade basketball team."
   },
   {
    "shot": "P2S3",
-   "a": 5214,
-   "b": 5361,
+   "a": 10428,
+   "b": 10722,
    "t0": 0,
    "t1": 147,
    "line": "Two months ago, / he sprained his wrist badly during a practice game,"
   },
   {
    "shot": "P2S4",
-   "a": 5361,
-   "b": 5435,
+   "a": 10722,
+   "b": 10870,
    "t0": 0,
    "t1": 74,
    "line": "right before the regional qualifiers."
   },
   {
    "shot": "P2S5",
-   "a": 5435,
-   "b": 5502,
+   "a": 10870,
+   "b": 11004,
    "t0": 0,
    "t1": 67,
    "line": "He didn't tell Coach Rivera."
   },
   {
    "shot": "P2S6",
-   "a": 5502,
-   "b": 5562,
+   "a": 11004,
+   "b": 11124,
    "t0": 0,
    "t1": 60,
    "line": "He didn't even tell our parents,"
   },
   {
    "shot": "P2S7",
-   "a": 5562,
-   "b": 5758,
+   "a": 11124,
+   "b": 11516,
    "t0": 0,
    "t1": 196,
    "line": "because the team was already short a guard and Sam swore his wrist would heal by tip-off."
   },
   {
    "shot": "P2S8",
-   "a": 5758,
-   "b": 5864,
+   "a": 11516,
+   "b": 11728,
    "t0": 0,
    "t1": 106,
    "line": "It didn't. / On Tuesday afternoon,"
   },
   {
    "shot": "P2S9",
-   "a": 5864,
-   "b": 5977,
+   "a": 11728,
+   "b": 11954,
    "t0": 0,
    "t1": 113,
    "line": "during the final minute of the semifinal, / Sam went up for a rebound,"
   },
   {
    "shot": "P2S10",
-   "a": 5977,
-   "b": 6136,
+   "a": 11954,
+   "b": 12272,
    "t0": 0,
    "t1": 159,
    "line": "came down hard on his right hand, / and heard a sickening little pop."
   },
   {
    "shot": "P2S11",
-   "a": 6136,
-   "b": 6289,
+   "a": 12272,
+   "b": 12578,
    "t0": 0,
    "t1": 153,
    "line": "He finished the game with his jaw clenched so tight his teeth squeaked,"
   },
   {
    "shot": "P2S12",
-   "a": 6289,
-   "b": 6463,
+   "a": 12578,
+   "b": 12926,
    "t0": 0,
    "t1": 174,
    "line": "and then spent the whole bus ride home staring out the window with his right hand tucked inside his varsity jacket."
   },
   {
    "shot": "P2S13",
-   "a": 6463,
-   "b": 6543,
+   "a": 12926,
+   "b": 13086,
    "t0": 0,
    "t1": 80,
    "line": "When we got home that evening,"
   },
   {
    "shot": "P2S14",
-   "a": 6543,
-   "b": 6749,
+   "a": 13086,
+   "b": 13498,
    "t0": 0,
    "t1": 206,
    "line": "I noticed the silver watch next to my ear had grown from the size of a grape to the size of a walnut."
   },
   {
    "shot": "P2S15",
-   "a": 6749,
-   "b": 6884,
+   "a": 13498,
+   "b": 13768,
    "t0": 0,
    "t1": 135,
    "line": "Sam? / I asked, / while we sat on the back steps."
   },
   {
    "shot": "P2S16",
-   "a": 6884,
-   "b": 6947,
+   "a": 13768,
+   "b": 13894,
    "t0": 0,
    "t1": 63,
    "line": "The backyard was dark,"
   },
   {
    "shot": "P2S17",
-   "a": 6947,
-   "b": 7018,
+   "a": 13894,
+   "b": 14036,
    "t0": 0,
    "t1": 71,
    "line": "except for the porch light buzzing above us."
   },
   {
    "shot": "P2S18",
-   "a": 7018,
-   "b": 7064,
+   "a": 14036,
+   "b": 14128,
    "t0": 0,
    "t1": 46,
    "line": "Does it hurt?"
   },
   {
    "shot": "P2S19",
-   "a": 7064,
-   "b": 7168,
+   "a": 14128,
+   "b": 14336,
    "t0": 0,
    "t1": 104,
    "line": "Nah, / Sam said automatically,"
   },
   {
    "shot": "P2S20",
-   "a": 7168,
-   "b": 7228,
+   "a": 14336,
+   "b": 14456,
    "t0": 0,
    "t1": 60,
    "line": "flexing his left fingers."
   },
   {
    "shot": "P2S21",
-   "a": 7228,
-   "b": 7320,
+   "a": 14456,
+   "b": 14640,
    "t0": 0,
    "t1": 92,
    "line": "His right hand stayed hidden inside his sleeve."
   },
   {
    "shot": "P2S22",
-   "a": 7320,
-   "b": 7413,
+   "a": 14640,
+   "b": 14826,
    "t0": 0,
    "t1": 93,
    "line": "Just jammed it."
   },
   {
    "shot": "P2S23",
-   "a": 7413,
-   "b": 7476,
+   "a": 14826,
+   "b": 14952,
    "t0": 0,
    "t1": 63,
    "line": "Coach says ice and rest."
   },
   {
    "shot": "P2S24",
-   "a": 7476,
-   "b": 7610,
+   "a": 14952,
+   "b": 15220,
    "t0": 0,
    "t1": 134,
    "line": "Coach didn't see you land, / I say quietly."
   },
   {
    "shot": "P2S25",
-   "a": 7610,
-   "b": 7734,
+   "a": 15220,
+   "b": 15468,
    "t0": 0,
    "t1": 124,
    "line": "And you haven't eaten with your right hand since then. / It's Tuesday."
   },
   {
    "shot": "P2S26",
-   "a": 7734,
-   "b": 7831,
+   "a": 15468,
+   "b": 15662,
    "t0": 0,
    "t1": 97,
    "line": "Sam looked down at his sneakers."
   },
   {
    "shot": "P2S27",
-   "a": 7831,
-   "b": 7956,
+   "a": 15662,
+   "b": 15912,
    "t0": 0,
    "t1": 125,
    "line": "For a second, / the tough 8th grade captain disappeared,"
   },
   {
    "shot": "P2S28",
-   "a": 7956,
-   "b": 8026,
+   "a": 15912,
+   "b": 16052,
    "t0": 0,
    "t1": 70,
    "line": "leaving just my brother,"
   },
   {
    "shot": "P2S29",
-   "a": 8026,
-   "b": 8188,
+   "a": 16052,
+   "b": 16376,
    "t0": 0,
    "t1": 162,
    "line": "the guy who used to let me stand on his shoes so I could reach the top shelf of the pantry."
   },
   {
    "shot": "P2S30",
-   "a": 8188,
-   "b": 8253,
+   "a": 16376,
+   "b": 16506,
    "t0": 0,
    "t1": 65,
    "line": "If I tell them it's broken,"
   },
   {
    "shot": "P2S31",
-   "a": 8253,
-   "b": 8307,
+   "a": 16506,
+   "b": 16614,
    "t0": 0,
    "t1": 54,
    "line": "Sam murmured,"
   },
   {
    "shot": "P2S32",
-   "a": 8307,
-   "b": 8396,
+   "a": 16614,
+   "b": 16792,
    "t0": 0,
    "t1": 89,
    "line": "so low I almost didn't hear him over the crickets."
   },
   {
    "shot": "P2S33",
-   "a": 8396,
-   "b": 8520,
+   "a": 16792,
+   "b": 17040,
    "t0": 0,
    "t1": 124,
    "line": "They'll bench me for the championship on Friday."
   },
   {
    "shot": "P2S34",
-   "a": 8520,
-   "b": 8612,
+   "a": 17040,
+   "b": 17224,
    "t0": 0,
    "t1": 92,
    "line": "Okay. / And if I'm on the bench,"
   },
   {
    "shot": "P2S35",
-   "a": 8612,
-   "b": 8704,
+   "a": 17224,
+   "b": 17408,
    "t0": 0,
    "t1": 92,
    "line": "the whole team falls apart."
   },
   {
    "shot": "P2S36",
-   "a": 8704,
-   "b": 8819,
+   "a": 17408,
+   "b": 17638,
    "t0": 0,
    "t1": 115,
    "line": "He didn't say the rest out loud,"
   },
   {
    "shot": "P2S37",
-   "a": 8819,
-   "b": 8924,
+   "a": 17638,
+   "b": 17848,
    "t0": 0,
    "t1": 105,
    "line": "though I could hear it in the way his shoulders slumped."
   },
   {
    "shot": "P2S38",
-   "a": 8924,
-   "b": 9032,
+   "a": 17848,
+   "b": 18064,
    "t0": 0,
    "t1": 108,
    "line": "If I let them down, / I'm nothing."
   },
   {
    "shot": "P3S1",
-   "a": 9032,
-   "b": 9095,
+   "a": 18064,
+   "b": 18190,
    "t0": 0,
    "t1": 63,
    "line": "By Thursday afternoon at school,"
   },
   {
    "shot": "P3S2",
-   "a": 9095,
-   "b": 9374,
+   "a": 18190,
+   "b": 18748,
    "t0": 0,
    "t1": 279,
    "line": "my walnut-sized silver watch had turned into a heavy antique pocket watch with a dangling chain pulling at the air beside my ear."
   },
   {
    "shot": "P3S3",
-   "a": 9374,
-   "b": 9497,
+   "a": 18748,
+   "b": 18994,
    "t0": 0,
    "t1": 123,
    "line": "Every time I turned my head toward the clock on the classroom wall,"
   },
   {
    "shot": "P3S4",
-   "a": 9497,
-   "b": 9595,
+   "a": 18994,
+   "b": 19190,
    "t0": 0,
    "t1": 98,
    "line": "the chain swung and tapped against my cheek."
   },
   {
    "shot": "P3S5",
-   "a": 9595,
-   "b": 9767,
+   "a": 19190,
+   "b": 19534,
    "t0": 0,
    "t1": 172,
    "line": "I wasn't the one who broke my wrist. / Yet, / because I was carrying Sam's secret,"
   },
   {
    "shot": "P3S6",
-   "a": 9767,
-   "b": 9897,
+   "a": 19534,
+   "b": 19794,
    "t0": 0,
    "t1": 130,
    "line": "and my own quiet terror that he'd get hurt worse if he played tomorrow,"
   },
   {
    "shot": "P3S7",
-   "a": 9897,
-   "b": 10000,
+   "a": 19794,
+   "b": 20000,
    "t0": 0,
    "t1": 103,
    "line": "the rule had claimed my worry as its own."
   },
   {
    "shot": "P3S8",
-   "a": 10000,
-   "b": 10140,
+   "a": 20000,
+   "b": 20280,
    "t0": 0,
    "t1": 140,
    "line": "At lunch, / Sam sat at the far end of the senior eighth-grade table,"
   },
   {
    "shot": "P3S9",
-   "a": 10140,
-   "b": 10225,
+   "a": 20280,
+   "b": 20450,
    "t0": 0,
    "t1": 85,
    "line": "his right sleeve pulled down past his knuckles,"
   },
   {
    "shot": "P3S10",
-   "a": 10225,
-   "b": 10292,
+   "a": 20450,
+   "b": 20584,
    "t0": 0,
    "t1": 67,
    "line": "refusing to open his milk carton."
   },
   {
    "shot": "P3S11",
-   "a": 10292,
-   "b": 10337,
+   "a": 20584,
+   "b": 20674,
    "t0": 0,
    "t1": 45,
    "line": "Across the cafeteria,"
   },
   {
    "shot": "P3S12",
-   "a": 10337,
-   "b": 10435,
+   "a": 20674,
+   "b": 20870,
    "t0": 0,
    "t1": 98,
    "line": "Coach Rivera was watching him with narrowed eyes."
   },
   {
    "shot": "P3S13",
-   "a": 10435,
-   "b": 10529,
+   "a": 20870,
+   "b": 21058,
    "t0": 0,
    "t1": 94,
    "line": "If he plays tomorrow, / I told Maya,"
   },
   {
    "shot": "P3S14",
-   "a": 10529,
-   "b": 10676,
+   "a": 21058,
+   "b": 21352,
    "t0": 0,
    "t1": 147,
    "line": "who was sitting next to me with a glowing dandelion seed bobbing happily above her lunch tray,"
   },
   {
    "shot": "P3S15",
-   "a": 10676,
-   "b": 10738,
+   "a": 21352,
+   "b": 21476,
    "t0": 0,
    "t1": 62,
    "line": "he's going to shatter his wrist."
   },
   {
    "shot": "P3S16",
-   "a": 10738,
-   "b": 10825,
+   "a": 21476,
+   "b": 21650,
    "t0": 0,
    "t1": 87,
    "line": "Maya poked her dandelion seed with a fry."
   },
   {
    "shot": "P3S17",
-   "a": 10825,
-   "b": 10927,
+   "a": 21650,
+   "b": 21854,
    "t0": 0,
    "t1": 102,
    "line": "Then tell him. / He won't listen to me."
   },
   {
    "shot": "P3S18",
-   "a": 10927,
-   "b": 11011,
+   "a": 21854,
+   "b": 22022,
    "t0": 0,
    "t1": 84,
    "line": "He thinks telling the truth is quitting."
   },
   {
    "shot": "P3S19",
-   "a": 11011,
-   "b": 11102,
+   "a": 22022,
+   "b": 22204,
    "t0": 0,
    "t1": 91,
    "line": "Then stop carrying the watch for him."
   },
   {
    "shot": "P3S20",
-   "a": 11102,
-   "b": 11197,
+   "a": 22204,
+   "b": 22394,
    "t0": 0,
    "t1": 95,
    "line": "Maya said simply. / In this school,"
   },
   {
    "shot": "P3S21",
-   "a": 11197,
-   "b": 11306,
+   "a": 22394,
+   "b": 22612,
    "t0": 0,
    "t1": 109,
    "line": "the prop only stays yours as long as you keep holding the secret inside."
   },
   {
    "shot": "P3S22",
-   "a": 11306,
-   "b": 11387,
+   "a": 22612,
+   "b": 22774,
    "t0": 0,
    "t1": 81,
    "line": "Say what you actually mean, / out loud,"
   },
   {
    "shot": "P3S23",
-   "a": 11387,
-   "b": 11495,
+   "a": 22774,
+   "b": 22990,
    "t0": 0,
    "t1": 108,
    "line": "not the polite version, / the real one, / and see what happens."
   },
   {
    "shot": "P3S24",
-   "a": 11495,
-   "b": 11594,
+   "a": 22990,
+   "b": 23188,
    "t0": 0,
    "t1": 99,
    "line": "I stared down at my untouched applesauce."
   },
   {
    "shot": "P3S25",
-   "a": 11594,
-   "b": 11692,
+   "a": 23188,
+   "b": 23384,
    "t0": 0,
    "t1": 98,
    "line": "My stomach felt like it was... / full of cold pennies."
   },
   {
    "shot": "P3S26",
-   "a": 11692,
-   "b": 11800,
+   "a": 23384,
+   "b": 23600,
    "t0": 0,
    "t1": 108,
    "line": "If I spoke up in front of half the eighth grade and Coach Rivera,"
   },
   {
    "shot": "P3S27",
-   "a": 11800,
-   "b": 11854,
+   "a": 23600,
+   "b": 23708,
    "t0": 0,
    "t1": 54,
    "line": "Sam would be furious."
   },
   {
    "shot": "P3S28",
-   "a": 11854,
-   "b": 11924,
+   "a": 23708,
+   "b": 23848,
    "t0": 0,
    "t1": 70,
    "line": "He might not talk to me for a month."
   },
   {
    "shot": "P3S29",
-   "a": 11924,
-   "b": 12032,
+   "a": 23848,
+   "b": 24064,
    "t0": 0,
    "t1": 108,
    "line": "Worse, / if I was wrong and his wrist was fine,"
   },
   {
    "shot": "P3S30",
-   "a": 12032,
-   "b": 12129,
+   "a": 24064,
+   "b": 24258,
    "t0": 0,
    "t1": 97,
    "line": "I'd look like a tattletale little brother making a scene."
   },
   {
    "shot": "P4S1",
-   "a": 12129,
-   "b": 12228,
+   "a": 24258,
+   "b": 24456,
    "t0": 0,
    "t1": 99,
    "line": "The bell for fifth period rang, / a sharp,"
   },
   {
    "shot": "P4S2",
-   "a": 12228,
-   "b": 12314,
+   "a": 24456,
+   "b": 24628,
    "t0": 0,
    "t1": 86,
    "line": "metallic chime that echoed off the tile walls."
   },
   {
    "shot": "P4S3",
-   "a": 12314,
-   "b": 12398,
+   "a": 24628,
+   "b": 24796,
    "t0": 0,
    "t1": 84,
    "line": "Sam stood up to dump his tray,"
   },
   {
    "shot": "P4S4",
-   "a": 12398,
-   "b": 12480,
+   "a": 24796,
+   "b": 24960,
    "t0": 0,
    "t1": 82,
    "line": "his movements stiff and lopsided."
   },
   {
    "shot": "P4S5",
-   "a": 12480,
-   "b": 12646,
+   "a": 24960,
+   "b": 25292,
    "t0": 0,
    "t1": 166,
    "line": "As he walked past our table, / his right hand brushed the edge of a bench,"
   },
   {
    "shot": "P4S6",
-   "a": 12646,
-   "b": 12682,
+   "a": 25292,
+   "b": 25364,
    "t0": 0,
    "t1": 36,
    "line": "and he winced."
   },
   {
    "shot": "P4S7",
-   "a": 12682,
-   "b": 12844,
+   "a": 25364,
+   "b": 25688,
    "t0": 0,
    "t1": 162,
    "line": "Just a fraction of a second, / quick enough that anyone else would have missed it."
   },
   {
    "shot": "P4S8",
-   "a": 12844,
-   "b": 12897,
+   "a": 25688,
+   "b": 25794,
    "t0": 0,
    "t1": 53,
    "line": "I didn't miss it."
   },
   {
    "shot": "P4S9",
-   "a": 12897,
-   "b": 13070,
+   "a": 25794,
+   "b": 26140,
    "t0": 0,
    "t1": 173,
    "line": "And the antique pocket watch beside my ear suddenly felt like it weighed ten pounds."
   },
   {
    "shot": "P4S10",
-   "a": 13070,
-   "b": 13170,
+   "a": 26140,
+   "b": 26340,
    "t0": 0,
    "t1": 100,
    "line": "I stood up before my legs could talk me out of it."
   },
   {
    "shot": "P4S11",
-   "a": 13170,
-   "b": 13312,
+   "a": 26340,
+   "b": 26624,
    "t0": 0,
    "t1": 142,
    "line": "My voice came out thinner than I wanted, / cracking slightly on the first word,"
   },
   {
    "shot": "P4S12",
-   "a": 13312,
-   "b": 13391,
+   "a": 26624,
+   "b": 26782,
    "t0": 0,
    "t1": 79,
    "line": "but loud enough to cut through the clatter of trays."
   },
   {
    "shot": "P4S13",
-   "a": 13391,
-   "b": 13431,
+   "a": 26782,
+   "b": 26862,
    "t0": 0,
    "t1": 40,
    "line": "Sam!"
   },
   {
    "shot": "P4S14",
-   "a": 13431,
-   "b": 13507,
+   "a": 26862,
+   "b": 27014,
    "t0": 0,
    "t1": 76,
    "line": "Stop pretending your wrist doesn't hurt!"
   },
   {
    "shot": "P4S15",
-   "a": 13507,
-   "b": 13562,
+   "a": 27014,
+   "b": 27124,
    "t0": 0,
    "t1": 55,
    "line": "Half the table turned around."
   },
   {
    "shot": "P4S16",
-   "a": 13562,
-   "b": 13665,
+   "a": 27124,
+   "b": 27330,
    "t0": 0,
    "t1": 103,
    "line": "A few kids snickered. / Sam froze,"
   },
   {
    "shot": "P4S17",
-   "a": 13665,
-   "b": 13767,
+   "a": 27330,
+   "b": 27534,
    "t0": 0,
    "t1": 102,
    "line": "his back to me, / his shoulders stiffening like boards."
   },
   {
    "shot": "P4S18",
-   "a": 13767,
-   "b": 13882,
+   "a": 27534,
+   "b": 27764,
    "t0": 0,
    "t1": 115,
    "line": "Sam. / I took a breath, / my heart hammering against my ribs."
   },
   {
    "shot": "P4S19",
-   "a": 13882,
-   "b": 13950,
+   "a": 27764,
+   "b": 27900,
    "t0": 0,
    "t1": 68,
    "line": "You haven't used your right hand in two days."
   },
   {
    "shot": "P4S20",
-   "a": 13950,
-   "b": 14031,
+   "a": 27900,
+   "b": 28062,
    "t0": 0,
    "t1": 81,
    "line": "You're scared that if you tell Coach, / you'll lose your spot."
   },
   {
    "shot": "P4S21",
-   "a": 14031,
-   "b": 14115,
+   "a": 28062,
+   "b": 28230,
    "t0": 0,
    "t1": 84,
    "line": "And you're more scared of letting everyone down than hurting yourself."
   },
   {
    "shot": "P4S22",
-   "a": 14115,
-   "b": 14230,
+   "a": 28230,
+   "b": 28460,
    "t0": 0,
    "t1": 115,
    "line": "The cafeteria went dead quiet for three seconds."
   },
   {
    "shot": "P4S23",
-   "a": 14230,
-   "b": 14328,
+   "a": 28460,
+   "b": 28656,
    "t0": 0,
    "t1": 98,
    "line": "Coach Rivera stopped mid-stride near the double doors,"
   },
   {
    "shot": "P4S24",
-   "a": 14328,
-   "b": 14413,
+   "a": 28656,
+   "b": 28826,
    "t0": 0,
    "t1": 85,
    "line": "looking from me to Sam's stiff back."
   },
   {
    "shot": "P4S25",
-   "a": 14413,
-   "b": 14505,
+   "a": 28826,
+   "b": 29010,
    "t0": 0,
    "t1": 92,
    "line": "Shut up, / kid, / Sam said under his breath,"
   },
   {
    "shot": "P4S26",
-   "a": 14505,
-   "b": 14576,
+   "a": 29010,
+   "b": 29152,
    "t0": 0,
    "t1": 71,
    "line": "not turning around. / Mind your business."
   },
   {
    "shot": "P4S27",
-   "a": 14576,
-   "b": 14678,
+   "a": 29152,
+   "b": 29356,
    "t0": 0,
    "t1": 102,
    "line": "No, / I said, / my voice steadier now."
   },
   {
    "shot": "P4S28",
-   "a": 14678,
-   "b": 14760,
+   "a": 29356,
+   "b": 29520,
    "t0": 0,
    "t1": 82,
    "line": "It is my business. / You're my brother."
   },
   {
    "shot": "P4S29",
-   "a": 14760,
-   "b": 14889,
+   "a": 29520,
+   "b": 29778,
    "t0": 0,
    "t1": 129,
    "line": "If you break it for real tomorrow, / you won't play at all. / I'm sorry. / Above my ear,"
   },
   {
    "shot": "P5S1",
-   "a": 14889,
-   "b": 14996,
+   "a": 29778,
+   "b": 29992,
    "t0": 0,
    "t1": 107,
    "line": "the antique pocket watch gave a sudden, / sharp click."
   },
   {
    "shot": "P5S2",
-   "a": 14996,
-   "b": 15084,
+   "a": 29992,
+   "b": 30168,
    "t0": 0,
    "t1": 88,
    "line": "Instead of shrinking, / it snapped open,"
   },
   {
    "shot": "P5S3",
-   "a": 15084,
-   "b": 15240,
+   "a": 30168,
+   "b": 30480,
    "t0": 0,
    "t1": 156,
    "line": "and a tiny glowing blue spark jumped from the gears straight across the cafeteria,"
   },
   {
    "shot": "P5S4",
-   "a": 15240,
-   "b": 15308,
+   "a": 30480,
+   "b": 30616,
    "t0": 0,
    "t1": 68,
    "line": "landing right on Sam's collar."
   },
   {
    "shot": "P5S5",
-   "a": 15308,
-   "b": 15460,
+   "a": 30616,
+   "b": 30920,
    "t0": 0,
    "t1": 152,
    "line": "A miniature silver whistle materialized beside Sam's left ear."
   },
   {
    "shot": "P5S6",
-   "a": 15460,
-   "b": 15569,
+   "a": 30920,
+   "b": 31138,
    "t0": 0,
    "t1": 109,
    "line": "It didn't make a sound, / just hovered there, / waiting."
   },
   {
    "shot": "P5S7",
-   "a": 15569,
-   "b": 15720,
+   "a": 31138,
+   "b": 31440,
    "t0": 0,
    "t1": 151,
    "line": "Sam reached up instinctively, / his fingers brushing the empty air where the whistle floated."
   },
   {
    "shot": "P5S8",
-   "a": 15720,
-   "b": 15820,
+   "a": 31440,
+   "b": 31640,
    "t0": 0,
    "t1": 100,
    "line": "He looked at Coach Rivera, / who had walked over, / arms crossed,"
   },
   {
    "shot": "P5S9",
-   "a": 15820,
-   "b": 15866,
+   "a": 31640,
+   "b": 31732,
    "t0": 0,
    "t1": 46,
    "line": "his expression unreadable."
   },
   {
    "shot": "P5S10",
-   "a": 15866,
-   "b": 15936,
+   "a": 31732,
+   "b": 31872,
    "t0": 0,
    "t1": 70,
    "line": "Let me see your right hand, / Sam,"
   },
   {
    "shot": "P5S11",
-   "a": 15936,
-   "b": 15995,
+   "a": 31872,
+   "b": 31990,
    "t0": 0,
    "t1": 59,
    "line": "Coach Rivera said gently."
   },
   {
    "shot": "P5S12",
-   "a": 15995,
-   "b": 16123,
+   "a": 31990,
+   "b": 32246,
    "t0": 0,
    "t1": 128,
    "line": "Sam hesitated. / For a long moment, / I thought he was going to walk out."
   },
   {
    "shot": "P5S13",
-   "a": 16123,
-   "b": 16172,
+   "a": 32246,
+   "b": 32344,
    "t0": 0,
    "t1": 49,
    "line": "Then, / slowly,"
   },
   {
    "shot": "P5S14",
-   "a": 16172,
-   "b": 16244,
+   "a": 32344,
+   "b": 32488,
    "t0": 0,
    "t1": 72,
    "line": "he pulled his right hand out of his jacket sleeve."
   },
   {
    "shot": "P5S15",
-   "a": 16244,
-   "b": 16343,
+   "a": 32488,
+   "b": 32686,
    "t0": 0,
    "t1": 99,
    "line": "His wrist was swollen twice its normal size,"
   },
   {
    "shot": "P5S16",
-   "a": 16343,
-   "b": 16402,
+   "a": 32686,
+   "b": 32804,
    "t0": 0,
    "t1": 59,
    "line": "purple and puffy around the joint."
   },
   {
    "shot": "P5S17",
-   "a": 16402,
-   "b": 16500,
+   "a": 32804,
+   "b": 33000,
    "t0": 0,
    "t1": 98,
    "line": "Coach Rivera let out a long, / low whistle of his own."
   },
   {
    "shot": "P5S18",
-   "a": 16500,
-   "b": 16580,
+   "a": 33000,
+   "b": 33160,
    "t0": 0,
    "t1": 80,
    "line": "Yeah, / that's not a gym. / A gym."
   },
   {
    "shot": "P5S19",
-   "a": 16580,
-   "b": 16645,
+   "a": 33160,
+   "b": 33290,
    "t0": 0,
    "t1": 65,
    "line": "Nurse's office. / Now."
   },
   {
    "shot": "P5S20",
-   "a": 16645,
-   "b": 16754,
+   "a": 33290,
+   "b": 33508,
    "t0": 0,
    "t1": 109,
    "line": "And you're still traveling with the team tomorrow."
   },
   {
    "shot": "P5S21",
-   "a": 16754,
-   "b": 16848,
+   "a": 33508,
+   "b": 33696,
    "t0": 0,
    "t1": 94,
    "line": "As assistant coach. / On the clipboard."
   },
   {
    "shot": "P5S22",
-   "a": 16848,
-   "b": 16936,
+   "a": 33696,
+   "b": 33872,
    "t0": 0,
    "t1": 88,
    "line": "Someone has to keep the bench from losing their minds."
   },
   {
    "shot": "P5S23",
-   "a": 16936,
-   "b": 17034,
+   "a": 33872,
+   "b": 34068,
    "t0": 0,
    "t1": 98,
    "line": "Sam didn't smile. / Not quite."
   },
   {
    "shot": "P5S24",
-   "a": 17034,
-   "b": 17141,
+   "a": 34068,
+   "b": 34282,
    "t0": 0,
    "t1": 107,
    "line": "But the tight knot in his jaw loosened a fraction."
   },
   {
    "shot": "P5S25",
-   "a": 17141,
-   "b": 17216,
+   "a": 34282,
+   "b": 34432,
    "t0": 0,
    "t1": 75,
    "line": "As he walked toward the nurse's office,"
   },
   {
    "shot": "P5S26",
-   "a": 17216,
-   "b": 17370,
+   "a": 34432,
+   "b": 34740,
    "t0": 0,
    "t1": 154,
    "line": "the little silver whistle beside his ear spun once and faded into thin air."
   },
   {
    "shot": "P5S27",
-   "a": 17370,
-   "b": 17545,
+   "a": 34740,
+   "b": 35090,
    "t0": 0,
    "t1": 175,
    "line": "Beside my own ear, / the heavy antique pocket watch didn't vanish all at once."
   },
   {
    "shot": "P5S28",
-   "a": 17545,
-   "b": 17632,
+   "a": 35090,
+   "b": 35264,
    "t0": 0,
    "t1": 87,
    "line": "It shrank down to the size of a dime,"
   },
   {
    "shot": "P5S29",
-   "a": 17632,
-   "b": 17733,
+   "a": 35264,
+   "b": 35466,
    "t0": 0,
    "t1": 101,
    "line": "spun lazily and settled into a tiny,"
   },
   {
    "shot": "P5S30",
-   "a": 17733,
-   "b": 17850,
+   "a": 35466,
+   "b": 35700,
    "t0": 0,
    "t1": 117,
    "line": "warm brass compass that pointed straight toward the gym doors."
   },
   {
    "shot": "P6S1",
-   "a": 17850,
-   "b": 17895,
+   "a": 35700,
+   "b": 35790,
    "t0": 0,
    "t1": 45,
    "line": "That evening at dinner,"
   },
   {
    "shot": "P6S2",
-   "a": 17895,
-   "b": 18001,
+   "a": 35790,
+   "b": 36002,
    "t0": 0,
    "t1": 106,
    "line": "Sam ate his spaghetti left-handed with dramatic,"
   },
   {
    "shot": "P6S3",
-   "a": 18001,
-   "b": 18130,
+   "a": 36002,
+   "b": 36260,
    "t0": 0,
    "t1": 129,
    "line": "clumsy sweeps that sent marinara flying onto his napkin."
   },
   {
    "shot": "P6S4",
-   "a": 18130,
-   "b": 18262,
+   "a": 36260,
+   "b": 36524,
    "t0": 0,
    "t1": 132,
    "line": "Mom and Dad hovered over him with ice packs and lecturing tones,"
   },
   {
    "shot": "P6S5",
-   "a": 18262,
-   "b": 18364,
+   "a": 36524,
+   "b": 36728,
    "t0": 0,
    "t1": 102,
    "line": "while Sam accepted the sympathy with grudging grace."
   },
   {
    "shot": "P6S6",
-   "a": 18364,
-   "b": 18495,
+   "a": 36728,
+   "b": 36990,
    "t0": 0,
    "t1": 131,
    "line": "Later, / when we were brushing our teeth side-by-side in the bathroom,"
   },
   {
    "shot": "P6S7",
-   "a": 18495,
-   "b": 18601,
+   "a": 36990,
+   "b": 37202,
    "t0": 0,
    "t1": 106,
    "line": "Sam leaned against the sink and looked at me in the mirror."
   },
   {
    "shot": "P6S8",
-   "a": 18601,
-   "b": 18696,
+   "a": 37202,
+   "b": 37392,
    "t0": 0,
    "t1": 95,
    "line": "You really embarrassed me in front of eighth grade,"
   },
   {
    "shot": "P6S9",
-   "a": 18696,
-   "b": 18785,
+   "a": 37392,
+   "b": 37570,
    "t0": 0,
    "t1": 89,
    "line": "he muttered, / spitting toothpaste into the basin."
   },
   {
    "shot": "P6S10",
-   "a": 18785,
-   "b": 18882,
+   "a": 37570,
+   "b": 37764,
    "t0": 0,
    "t1": 97,
    "line": "I know, / I said, / rinsing my brush."
   },
   {
    "shot": "P6S11",
-   "a": 18882,
-   "b": 18975,
+   "a": 37764,
+   "b": 37950,
    "t0": 0,
    "t1": 93,
    "line": "Are you mad? / A little."
   },
   {
    "shot": "P6S12",
-   "a": 18975,
-   "b": 19081,
+   "a": 37950,
+   "b": 38162,
    "t0": 0,
    "t1": 106,
    "line": "Mostly mad that you were right. / He paused,"
   },
   {
    "shot": "P6S13",
-   "a": 19081,
-   "b": 19238,
+   "a": 38162,
+   "b": 38476,
    "t0": 0,
    "t1": 157,
    "line": "wiping his mouth with a towel. / Hey, / thanks for not letting me break it in half tomorrow,"
   },
   {
    "shot": "P6S14",
-   "a": 19238,
-   "b": 19311,
+   "a": 38476,
+   "b": 38622,
    "t0": 0,
    "t1": 73,
    "line": "even if you did it like a loudmouth."
   },
   {
    "shot": "P6S15",
-   "a": 19311,
-   "b": 19451,
+   "a": 38622,
+   "b": 38902,
    "t0": 0,
    "t1": 140,
    "line": "Anytime, / I said. / At this school,"
   },
   {
    "shot": "P6S16",
-   "a": 19451,
-   "b": 19583,
+   "a": 38902,
+   "b": 39166,
    "t0": 0,
    "t1": 132,
    "line": "whatever emotion you keep... / bottled up for too long, / leaks out as a tiny,"
   },
   {
    "shot": "P6S17",
-   "a": 19583,
-   "b": 19663,
+   "a": 39166,
+   "b": 39326,
    "t0": 0,
    "t1": 80,
    "line": "visible prop that floats beside your ear."
   },
   {
    "shot": "P6S18",
-   "a": 19663,
-   "b": 19769,
+   "a": 39326,
+   "b": 39538,
    "t0": 0,
    "t1": 106,
    "line": "And sometimes the hardest part isn't admitting what you feel."
   },
   {
    "shot": "P6S19",
-   "a": 19769,
-   "b": 19888,
+   "a": 39538,
+   "b": 39776,
    "t0": 0,
    "t1": 119,
    "line": "It's letting someone else share the weight before it pulls you under."
@@ -1548,7 +1548,7 @@
    "size": "story",
    "key": 18,
    "len": 148,
-   "first": 18,
+   "first": 36,
    "line": "whatever emotion you keep bottled up for too long leaks out as a tiny,",
    "note": "whatever emotion you keep bottled up for too long leaks out as a tiny,"
   },
@@ -1557,7 +1557,7 @@
    "size": "story",
    "key": 69,
    "len": 96,
-   "first": 166,
+   "first": 332,
    "line": "visible prop that floats beside your ear.",
    "note": "visible prop that floats beside your ear."
   },
@@ -1566,7 +1566,7 @@
    "size": "story",
    "key": 68,
    "len": 63,
-   "first": 262,
+   "first": 524,
    "line": "And the heavier the feeling,",
    "note": "And the heavier the feeling,"
   },
@@ -1575,7 +1575,7 @@
    "size": "story",
    "key": 34,
    "len": 54,
-   "first": 325,
+   "first": 650,
    "line": "the louder the prop clicks.",
    "note": "the louder the prop clicks."
   },
@@ -1584,7 +1584,7 @@
    "size": "story",
    "key": 88,
    "len": 112,
-   "first": 379,
+   "first": 758,
    "line": "Joy looks like a glowing dandelion seed,",
    "note": "Joy looks like a glowing dandelion seed,"
   },
@@ -1593,7 +1593,7 @@
    "size": "story",
    "key": 6,
    "len": 113,
-   "first": 491,
+   "first": 982,
    "line": "anger like a miniature kettle whistling under its breath,",
    "note": "anger like a miniature kettle whistling under its breath,"
   },
@@ -1602,7 +1602,7 @@
    "size": "story",
    "key": 22,
    "len": 79,
-   "first": 604,
+   "first": 1208,
    "line": "and fear looks like a tiny,",
    "note": "and fear looks like a tiny,"
   },
@@ -1611,7 +1611,7 @@
    "size": "story",
    "key": 4,
    "len": 125,
-   "first": 683,
+   "first": 1366,
    "line": "trembling glass marble that clinks every time you turn your head.",
    "note": "trembling glass marble that clinks every time you turn your head."
   },
@@ -1620,7 +1620,7 @@
    "size": "story",
    "key": 32,
    "len": 118,
-   "first": 808,
+   "first": 1616,
    "line": "If you leave a feeling unspoken for a whole school day,",
    "note": "If you leave a feeling unspoken for a whole school day,"
   },
@@ -1629,7 +1629,7 @@
    "size": "story",
    "key": 53,
    "len": 304,
-   "first": 926,
+   "first": 1852,
    "line": "the prop locks onto your uniform collar like a brass badge until you either admit the truth out loud or pass it along to someone brave enough to carry it.",
    "note": "the prop locks onto your uniform collar like a brass badge until you either admit the truth out loud or pass it along to someone brave enough to carry it."
   },
@@ -1638,7 +1638,7 @@
    "size": "story",
    "key": 66,
    "len": 49,
-   "first": 1230,
+   "first": 2460,
    "line": "By third period,",
    "note": "By third period,"
   },
@@ -1647,7 +1647,7 @@
    "size": "story",
    "key": 18,
    "len": 126,
-   "first": 1279,
+   "first": 2558,
    "line": "the hallway outside the cafeteria sounds like a jewelry store in an earthquake.",
    "note": "the hallway outside the cafeteria sounds like a jewelry store in an earthquake."
   },
@@ -1656,7 +1656,7 @@
    "size": "story",
    "key": 47,
    "len": 132,
-   "first": 1405,
+   "first": 2810,
    "line": "Nobody is allowed to wear noise-canceling headphones during class,",
    "note": "Nobody is allowed to wear noise-canceling headphones during class,"
   },
@@ -1665,7 +1665,7 @@
    "size": "story",
    "key": 82,
    "len": 170,
-   "first": 1537,
+   "first": 3074,
    "line": "mostly because Principal Vance says pretending you can't hear your own feelings is how you end up with a bad day.",
    "note": "mostly because Principal Vance says pretending you can't hear your own feelings is how you end up with a bad day."
   },
@@ -1674,7 +1674,7 @@
    "size": "story",
    "key": 58,
    "len": 101,
-   "first": 1707,
+   "first": 3414,
    "line": "It's like a three-inch iron anchor floating next to your ear at recess.",
    "note": "It's like a three-inch iron anchor floating next to your ear at recess."
   },
@@ -1683,7 +1683,7 @@
    "size": "story",
    "key": 62,
    "len": 100,
-   "first": 1808,
+   "first": 3616,
    "line": "My classmate Leo has a tiny,",
    "note": "My classmate Leo has a tiny,"
   },
@@ -1692,7 +1692,7 @@
    "size": "story",
    "key": 65,
    "len": 113,
-   "first": 1908,
+   "first": 3816,
    "line": "blinking red bicycle taillight orbiting his left temple,",
    "note": "blinking red bicycle taillight orbiting his left temple,"
   },
@@ -1701,7 +1701,7 @@
    "size": "story",
    "key": 81,
    "len": 206,
-   "first": 2021,
+   "first": 4042,
    "line": "because he has been hiding the fact that he accidentally dropped the science lab's glass beaker into the recycling bin on Tuesday.",
    "note": "because he has been hiding the fact that he accidentally dropped the science lab's glass beaker into the recycling bin on Tuesday."
   },
@@ -1710,7 +1710,7 @@
    "size": "story",
    "key": 93,
    "len": 118,
-   "first": 2227,
+   "first": 4454,
    "line": "Every time Mr. Chen writes a formula on the whiteboard,",
    "note": "Every time Mr. Chen writes a formula on the whiteboard,"
   },
@@ -1719,7 +1719,7 @@
    "size": "story",
    "key": 17,
    "len": 84,
-   "first": 2345,
+   "first": 4690,
    "line": "Leo's taillight blinks twice, blip-blip,",
    "note": "Leo's taillight blinks twice, blip-blip,"
   },
@@ -1728,7 +1728,7 @@
    "size": "story",
    "key": 4,
    "len": 65,
-   "first": 2429,
+   "first": 4858,
    "line": "like a tiny warning sign.",
    "note": "like a tiny warning sign."
   },
@@ -1737,7 +1737,7 @@
    "size": "story",
    "key": 69,
    "len": 170,
-   "first": 2494,
+   "first": 4988,
    "line": "Leo tries to cover it with his hair, which only makes it look good. It makes the red light glow brighter through his bangs.",
    "note": "Leo tries to cover it with his hair, which only makes it look good. It makes the red light glow brighter through his bangs."
   },
@@ -1746,7 +1746,7 @@
    "size": "story",
    "key": 45,
    "len": 89,
-   "first": 2664,
+   "first": 5328,
    "line": "Even the school janitor, Mr. Gable,",
    "note": "Even the school janitor, Mr. Gable,"
   },
@@ -1755,7 +1755,7 @@
    "size": "story",
    "key": 37,
    "len": 153,
-   "first": 2753,
+   "first": 5506,
    "line": "has a permanent collection of floating oddities bobbing around his flannel cap.",
    "note": "has a permanent collection of floating oddities bobbing around his flannel cap."
   },
@@ -1764,7 +1764,7 @@
    "size": "story",
    "key": 93,
    "len": 171,
-   "first": 2906,
+   "first": 5812,
    "line": "Because he sweeps up everyone's forgotten excuses and quiet regrets after the final bell,",
    "note": "Because he sweeps up everyone's forgotten excuses and quiet regrets after the final bell,"
   },
@@ -1773,7 +1773,7 @@
    "size": "story",
    "key": 70,
    "len": 104,
-   "first": 3077,
+   "first": 6154,
    "line": "a miniature brass padlock and a tiny,",
    "note": "a miniature brass padlock and a tiny,"
   },
@@ -1782,7 +1782,7 @@
    "size": "story",
    "key": 77,
    "len": 106,
-   "first": 3181,
+   "first": 6362,
    "line": "folded paper airplane drift lazily behind his left ear.",
    "note": "folded paper airplane drift lazily behind his left ear."
   },
@@ -1791,7 +1791,7 @@
    "size": "story",
    "key": 86,
    "len": 167,
-   "first": 3287,
+   "first": 6574,
    "line": "When a student drops a milk carton and panics, Mr. Gable just leans on his mop and says,",
    "note": "When a student drops a milk carton and panics, Mr. Gable just leans on his mop and says,"
   },
@@ -1800,7 +1800,7 @@
    "size": "story",
    "key": 59,
    "len": 48,
-   "first": 3454,
+   "first": 6908,
    "line": "careful, kid.",
    "note": "careful, kid."
   },
@@ -1809,7 +1809,7 @@
    "size": "story",
    "key": 10,
    "len": 128,
-   "first": 3502,
+   "first": 7004,
    "line": "Drop enough guilt on that linoleum and I'll need a shovel, not a broom.",
    "note": "Drop enough guilt on that linoleum and I'll need a shovel, not a broom."
   },
@@ -1818,7 +1818,7 @@
    "size": "story",
    "key": 41,
    "len": 88,
-   "first": 3630,
+   "first": 7260,
    "line": "I am 12, in seventh grade,",
    "note": "I am 12, in seventh grade,"
   },
@@ -1827,7 +1827,7 @@
    "size": "story",
    "key": 32,
    "len": 102,
-   "first": 3718,
+   "first": 7436,
    "line": "and usually pretty good at keeping my floating props small.",
    "note": "and usually pretty good at keeping my floating props small."
   },
@@ -1836,7 +1836,7 @@
    "size": "story",
    "key": 37,
    "len": 66,
-   "first": 3820,
+   "first": 7640,
    "line": "If I'm nervous about a pop quiz,",
    "note": "If I'm nervous about a pop quiz,"
   },
@@ -1845,7 +1845,7 @@
    "size": "story",
    "key": 6,
    "len": 114,
-   "first": 3886,
+   "first": 7772,
    "line": "a marble no bigger than a pea taps softly against my cheek.",
    "note": "a marble no bigger than a pea taps softly against my cheek."
   },
@@ -1854,7 +1854,7 @@
    "size": "story",
    "key": 23,
    "len": 126,
-   "first": 4000,
+   "first": 8000,
    "line": "If I'm annoyed that my little sister drew a mustache on my history notes,",
    "note": "If I'm annoyed that my little sister drew a mustache on my history notes,"
   },
@@ -1863,7 +1863,7 @@
    "size": "story",
    "key": 52,
    "len": 105,
-   "first": 4126,
+   "first": 8252,
    "line": "a tiny kettle mutters like a sleepy teabag.",
    "note": "a tiny kettle mutters like a sleepy teabag."
   },
@@ -1872,7 +1872,7 @@
    "size": "story",
    "key": 60,
    "len": 68,
-   "first": 4231,
+   "first": 8462,
    "line": "Easy in, easy out.",
    "note": "Easy in, easy out."
   },
@@ -1881,7 +1881,7 @@
    "size": "story",
    "key": 31,
    "len": 107,
-   "first": 4299,
+   "first": 8598,
    "line": "Except for the last three weeks, there's no way I'm going to be able to get out of bed.",
    "note": "Except for the last three weeks, there's no way I'm going to be able to get out of bed."
   },
@@ -1890,7 +1890,7 @@
    "size": "story",
    "key": 41,
    "len": 129,
-   "first": 4406,
+   "first": 8812,
    "line": "There has been a tiny silver pocket watch hovering right beside my right ear.",
    "note": "There has been a tiny silver pocket watch hovering right beside my right ear."
   },
@@ -1899,7 +1899,7 @@
    "size": "story",
    "key": 73,
    "len": 69,
-   "first": 4535,
+   "first": 9070,
    "line": "It doesn't tick loudly.",
    "note": "It doesn't tick loudly."
   },
@@ -1908,7 +1908,7 @@
    "size": "story",
    "key": 45,
    "len": 126,
-   "first": 4604,
+   "first": 9208,
    "line": "It makes a soft, rhythmic shh-shh sound,",
    "note": "It makes a soft, rhythmic shh-shh sound,"
   },
@@ -1917,7 +1917,7 @@
    "size": "story",
    "key": 74,
    "len": 77,
-   "first": 4730,
+   "first": 9460,
    "line": "like wind brushing through dry grass.",
    "note": "like wind brushing through dry grass."
   },
@@ -1926,7 +1926,7 @@
    "size": "story",
    "key": 54,
    "len": 97,
-   "first": 4807,
+   "first": 9614,
    "line": "Every time I walk past the gym bleachers,",
    "note": "Every time I walk past the gym bleachers,"
   },
@@ -1935,7 +1935,7 @@
    "size": "story",
    "key": 54,
    "len": 170,
-   "first": 4904,
+   "first": 9808,
    "line": "the little silver watch spins three times in midair and drops an inch closer to my collar.",
    "note": "the little silver watch spins three times in midair and drops an inch closer to my collar."
   },
@@ -1944,7 +1944,7 @@
    "size": "story",
    "key": 30,
    "len": 54,
-   "first": 5074,
+   "first": 10148,
    "line": "My older brother, Sam,",
    "note": "My older brother, Sam,"
   },
@@ -1953,7 +1953,7 @@
    "size": "story",
    "key": 84,
    "len": 86,
-   "first": 5128,
+   "first": 10256,
    "line": "is the captain of the eighth grade basketball team.",
    "note": "is the captain of the eighth grade basketball team."
   },
@@ -1962,7 +1962,7 @@
    "size": "story",
    "key": 73,
    "len": 147,
-   "first": 5214,
+   "first": 10428,
    "line": "Two months ago, he sprained his wrist badly during a practice game,",
    "note": "Two months ago, he sprained his wrist badly during a practice game,"
   },
@@ -1971,7 +1971,7 @@
    "size": "story",
    "key": 26,
    "len": 74,
-   "first": 5361,
+   "first": 10722,
    "line": "right before the regional qualifiers.",
    "note": "right before the regional qualifiers."
   },
@@ -1980,7 +1980,7 @@
    "size": "story",
    "key": 3,
    "len": 67,
-   "first": 5435,
+   "first": 10870,
    "line": "He didn't tell Coach Rivera.",
    "note": "He didn't tell Coach Rivera."
   },
@@ -1989,7 +1989,7 @@
    "size": "story",
    "key": 70,
    "len": 60,
-   "first": 5502,
+   "first": 11004,
    "line": "He didn't even tell our parents,",
    "note": "He didn't even tell our parents,"
   },
@@ -1998,7 +1998,7 @@
    "size": "story",
    "key": 33,
    "len": 196,
-   "first": 5562,
+   "first": 11124,
    "line": "because the team was already short a guard and Sam swore his wrist would heal by tip-off.",
    "note": "because the team was already short a guard and Sam swore his wrist would heal by tip-off."
   },
@@ -2007,7 +2007,7 @@
    "size": "story",
    "key": 35,
    "len": 106,
-   "first": 5758,
+   "first": 11516,
    "line": "It didn't. On Tuesday afternoon,",
    "note": "It didn't. On Tuesday afternoon,"
   },
@@ -2016,7 +2016,7 @@
    "size": "story",
    "key": 44,
    "len": 113,
-   "first": 5864,
+   "first": 11728,
    "line": "during the final minute of the semifinal, Sam went up for a rebound,",
    "note": "during the final minute of the semifinal, Sam went up for a rebound,"
   },
@@ -2025,7 +2025,7 @@
    "size": "story",
    "key": 60,
    "len": 159,
-   "first": 5977,
+   "first": 11954,
    "line": "came down hard on his right hand, and heard a sickening little pop.",
    "note": "came down hard on his right hand, and heard a sickening little pop."
   },
@@ -2034,7 +2034,7 @@
    "size": "story",
    "key": 25,
    "len": 153,
-   "first": 6136,
+   "first": 12272,
    "line": "He finished the game with his jaw clenched so tight his teeth squeaked,",
    "note": "He finished the game with his jaw clenched so tight his teeth squeaked,"
   },
@@ -2043,7 +2043,7 @@
    "size": "story",
    "key": 81,
    "len": 174,
-   "first": 6289,
+   "first": 12578,
    "line": "and then spent the whole bus ride home staring out the window with his right hand tucked inside his varsity jacket.",
    "note": "and then spent the whole bus ride home staring out the window with his right hand tucked inside his varsity jacket."
   },
@@ -2052,7 +2052,7 @@
    "size": "story",
    "key": 61,
    "len": 80,
-   "first": 6463,
+   "first": 12926,
    "line": "When we got home that evening,",
    "note": "When we got home that evening,"
   },
@@ -2061,7 +2061,7 @@
    "size": "story",
    "key": 44,
    "len": 206,
-   "first": 6543,
+   "first": 13086,
    "line": "I noticed the silver watch next to my ear had grown from the size of a grape to the size of a walnut.",
    "note": "I noticed the silver watch next to my ear had grown from the size of a grape to the size of a walnut."
   },
@@ -2070,7 +2070,7 @@
    "size": "story",
    "key": 56,
    "len": 135,
-   "first": 6749,
+   "first": 13498,
    "line": "Sam? I asked, while we sat on the back steps.",
    "note": "Sam? I asked, while we sat on the back steps."
   },
@@ -2079,7 +2079,7 @@
    "size": "story",
    "key": 94,
    "len": 63,
-   "first": 6884,
+   "first": 13768,
    "line": "The backyard was dark,",
    "note": "The backyard was dark,"
   },
@@ -2088,7 +2088,7 @@
    "size": "story",
    "key": 60,
    "len": 71,
-   "first": 6947,
+   "first": 13894,
    "line": "except for the porch light buzzing above us.",
    "note": "except for the porch light buzzing above us."
   },
@@ -2097,7 +2097,7 @@
    "size": "story",
    "key": 34,
    "len": 46,
-   "first": 7018,
+   "first": 14036,
    "line": "Does it hurt?",
    "note": "Does it hurt?"
   },
@@ -2106,7 +2106,7 @@
    "size": "story",
    "key": 80,
    "len": 104,
-   "first": 7064,
+   "first": 14128,
    "line": "Nah, Sam said automatically,",
    "note": "Nah, Sam said automatically,"
   },
@@ -2115,7 +2115,7 @@
    "size": "story",
    "key": 87,
    "len": 60,
-   "first": 7168,
+   "first": 14336,
    "line": "flexing his left fingers.",
    "note": "flexing his left fingers."
   },
@@ -2124,7 +2124,7 @@
    "size": "story",
    "key": 50,
    "len": 92,
-   "first": 7228,
+   "first": 14456,
    "line": "His right hand stayed hidden inside his sleeve.",
    "note": "His right hand stayed hidden inside his sleeve."
   },
@@ -2133,7 +2133,7 @@
    "size": "story",
    "key": 45,
    "len": 93,
-   "first": 7320,
+   "first": 14640,
    "line": "Just jammed it.",
    "note": "Just jammed it."
   },
@@ -2142,7 +2142,7 @@
    "size": "story",
    "key": 41,
    "len": 63,
-   "first": 7413,
+   "first": 14826,
    "line": "Coach says ice and rest.",
    "note": "Coach says ice and rest."
   },
@@ -2151,7 +2151,7 @@
    "size": "story",
    "key": 7,
    "len": 134,
-   "first": 7476,
+   "first": 14952,
    "line": "Coach didn't see you land, I say quietly.",
    "note": "Coach didn't see you land, I say quietly."
   },
@@ -2160,7 +2160,7 @@
    "size": "story",
    "key": 44,
    "len": 124,
-   "first": 7610,
+   "first": 15220,
    "line": "And you haven't eaten with your right hand since then. It's Tuesday.",
    "note": "And you haven't eaten with your right hand since then. It's Tuesday."
   },
@@ -2169,7 +2169,7 @@
    "size": "story",
    "key": 71,
    "len": 97,
-   "first": 7734,
+   "first": 15468,
    "line": "Sam looked down at his sneakers.",
    "note": "Sam looked down at his sneakers."
   },
@@ -2178,7 +2178,7 @@
    "size": "story",
    "key": 71,
    "len": 125,
-   "first": 7831,
+   "first": 15662,
    "line": "For a second, the tough 8th grade captain disappeared,",
    "note": "For a second, the tough 8th grade captain disappeared,"
   },
@@ -2187,7 +2187,7 @@
    "size": "story",
    "key": 2,
    "len": 70,
-   "first": 7956,
+   "first": 15912,
    "line": "leaving just my brother,",
    "note": "leaving just my brother,"
   },
@@ -2196,7 +2196,7 @@
    "size": "story",
    "key": 72,
    "len": 162,
-   "first": 8026,
+   "first": 16052,
    "line": "the guy who used to let me stand on his shoes so I could reach the top shelf of the pantry.",
    "note": "the guy who used to let me stand on his shoes so I could reach the top shelf of the pantry."
   },
@@ -2205,7 +2205,7 @@
    "size": "story",
    "key": 40,
    "len": 65,
-   "first": 8188,
+   "first": 16376,
    "line": "If I tell them it's broken,",
    "note": "If I tell them it's broken,"
   },
@@ -2214,7 +2214,7 @@
    "size": "story",
    "key": 8,
    "len": 54,
-   "first": 8253,
+   "first": 16506,
    "line": "Sam murmured,",
    "note": "Sam murmured,"
   },
@@ -2223,7 +2223,7 @@
    "size": "story",
    "key": 62,
    "len": 89,
-   "first": 8307,
+   "first": 16614,
    "line": "so low I almost didn't hear him over the crickets.",
    "note": "so low I almost didn't hear him over the crickets."
   },
@@ -2232,7 +2232,7 @@
    "size": "story",
    "key": 54,
    "len": 124,
-   "first": 8396,
+   "first": 16792,
    "line": "They'll bench me for the championship on Friday.",
    "note": "They'll bench me for the championship on Friday."
   },
@@ -2241,7 +2241,7 @@
    "size": "story",
    "key": 81,
    "len": 92,
-   "first": 8520,
+   "first": 17040,
    "line": "Okay. And if I'm on the bench,",
    "note": "Okay. And if I'm on the bench,"
   },
@@ -2250,7 +2250,7 @@
    "size": "story",
    "key": 76,
    "len": 92,
-   "first": 8612,
+   "first": 17224,
    "line": "the whole team falls apart.",
    "note": "the whole team falls apart."
   },
@@ -2259,7 +2259,7 @@
    "size": "story",
    "key": 71,
    "len": 115,
-   "first": 8704,
+   "first": 17408,
    "line": "He didn't say the rest out loud,",
    "note": "He didn't say the rest out loud,"
   },
@@ -2268,7 +2268,7 @@
    "size": "story",
    "key": 89,
    "len": 105,
-   "first": 8819,
+   "first": 17638,
    "line": "though I could hear it in the way his shoulders slumped.",
    "note": "though I could hear it in the way his shoulders slumped."
   },
@@ -2277,7 +2277,7 @@
    "size": "story",
    "key": 0,
    "len": 108,
-   "first": 8924,
+   "first": 17848,
    "line": "If I let them down, I'm nothing.",
    "note": "If I let them down, I'm nothing."
   },
@@ -2286,7 +2286,7 @@
    "size": "story",
    "key": 11,
    "len": 63,
-   "first": 9032,
+   "first": 18064,
    "line": "By Thursday afternoon at school,",
    "note": "By Thursday afternoon at school,"
   },
@@ -2295,7 +2295,7 @@
    "size": "story",
    "key": 74,
    "len": 279,
-   "first": 9095,
+   "first": 18190,
    "line": "my walnut-sized silver watch had turned into a heavy antique pocket watch with a dangling chain pulling at the air beside my ear.",
    "note": "my walnut-sized silver watch had turned into a heavy antique pocket watch with a dangling chain pulling at the air beside my ear."
   },
@@ -2304,7 +2304,7 @@
    "size": "story",
    "key": 62,
    "len": 123,
-   "first": 9374,
+   "first": 18748,
    "line": "Every time I turned my head toward the clock on the classroom wall,",
    "note": "Every time I turned my head toward the clock on the classroom wall,"
   },
@@ -2313,7 +2313,7 @@
    "size": "story",
    "key": 88,
    "len": 98,
-   "first": 9497,
+   "first": 18994,
    "line": "the chain swung and tapped against my cheek.",
    "note": "the chain swung and tapped against my cheek."
   },
@@ -2322,7 +2322,7 @@
    "size": "story",
    "key": 89,
    "len": 172,
-   "first": 9595,
+   "first": 19190,
    "line": "I wasn't the one who broke my wrist. Yet, because I was carrying Sam's secret,",
    "note": "I wasn't the one who broke my wrist. Yet, because I was carrying Sam's secret,"
   },
@@ -2331,7 +2331,7 @@
    "size": "story",
    "key": 67,
    "len": 130,
-   "first": 9767,
+   "first": 19534,
    "line": "and my own quiet terror that he'd get hurt worse if he played tomorrow,",
    "note": "and my own quiet terror that he'd get hurt worse if he played tomorrow,"
   },
@@ -2340,7 +2340,7 @@
    "size": "story",
    "key": 3,
    "len": 103,
-   "first": 9897,
+   "first": 19794,
    "line": "the rule had claimed my worry as its own.",
    "note": "the rule had claimed my worry as its own."
   },
@@ -2349,7 +2349,7 @@
    "size": "story",
    "key": 9,
    "len": 140,
-   "first": 10000,
+   "first": 20000,
    "line": "At lunch, Sam sat at the far end of the senior eighth-grade table,",
    "note": "At lunch, Sam sat at the far end of the senior eighth-grade table,"
   },
@@ -2358,7 +2358,7 @@
    "size": "story",
    "key": 52,
    "len": 85,
-   "first": 10140,
+   "first": 20280,
    "line": "his right sleeve pulled down past his knuckles,",
    "note": "his right sleeve pulled down past his knuckles,"
   },
@@ -2367,7 +2367,7 @@
    "size": "story",
    "key": 40,
    "len": 67,
-   "first": 10225,
+   "first": 20450,
    "line": "refusing to open his milk carton.",
    "note": "refusing to open his milk carton."
   },
@@ -2376,7 +2376,7 @@
    "size": "story",
    "key": 10,
    "len": 45,
-   "first": 10292,
+   "first": 20584,
    "line": "Across the cafeteria,",
    "note": "Across the cafeteria,"
   },
@@ -2385,7 +2385,7 @@
    "size": "story",
    "key": 55,
    "len": 98,
-   "first": 10337,
+   "first": 20674,
    "line": "Coach Rivera was watching him with narrowed eyes.",
    "note": "Coach Rivera was watching him with narrowed eyes."
   },
@@ -2394,7 +2394,7 @@
    "size": "story",
    "key": 56,
    "len": 94,
-   "first": 10435,
+   "first": 20870,
    "line": "If he plays tomorrow, I told Maya,",
    "note": "If he plays tomorrow, I told Maya,"
   },
@@ -2403,7 +2403,7 @@
    "size": "story",
    "key": 53,
    "len": 147,
-   "first": 10529,
+   "first": 21058,
    "line": "who was sitting next to me with a glowing dandelion seed bobbing happily above her lunch tray,",
    "note": "who was sitting next to me with a glowing dandelion seed bobbing happily above her lunch tray,"
   },
@@ -2412,7 +2412,7 @@
    "size": "story",
    "key": 6,
    "len": 62,
-   "first": 10676,
+   "first": 21352,
    "line": "he's going to shatter his wrist.",
    "note": "he's going to shatter his wrist."
   },
@@ -2421,7 +2421,7 @@
    "size": "story",
    "key": 68,
    "len": 87,
-   "first": 10738,
+   "first": 21476,
    "line": "Maya poked her dandelion seed with a fry.",
    "note": "Maya poked her dandelion seed with a fry."
   },
@@ -2430,7 +2430,7 @@
    "size": "story",
    "key": 58,
    "len": 102,
-   "first": 10825,
+   "first": 21650,
    "line": "Then tell him. He won't listen to me.",
    "note": "Then tell him. He won't listen to me."
   },
@@ -2439,7 +2439,7 @@
    "size": "story",
    "key": 63,
    "len": 84,
-   "first": 10927,
+   "first": 21854,
    "line": "He thinks telling the truth is quitting.",
    "note": "He thinks telling the truth is quitting."
   },
@@ -2448,7 +2448,7 @@
    "size": "story",
    "key": 50,
    "len": 91,
-   "first": 11011,
+   "first": 22022,
    "line": "Then stop carrying the watch for him.",
    "note": "Then stop carrying the watch for him."
   },
@@ -2457,7 +2457,7 @@
    "size": "story",
    "key": 44,
    "len": 95,
-   "first": 11102,
+   "first": 22204,
    "line": "Maya said simply. In this school,",
    "note": "Maya said simply. In this school,"
   },
@@ -2466,7 +2466,7 @@
    "size": "story",
    "key": 42,
    "len": 109,
-   "first": 11197,
+   "first": 22394,
    "line": "the prop only stays yours as long as you keep holding the secret inside.",
    "note": "the prop only stays yours as long as you keep holding the secret inside."
   },
@@ -2475,7 +2475,7 @@
    "size": "story",
    "key": 54,
    "len": 81,
-   "first": 11306,
+   "first": 22612,
    "line": "Say what you actually mean, out loud,",
    "note": "Say what you actually mean, out loud,"
   },
@@ -2484,7 +2484,7 @@
    "size": "story",
    "key": 38,
    "len": 108,
-   "first": 11387,
+   "first": 22774,
    "line": "not the polite version, the real one, and see what happens.",
    "note": "not the polite version, the real one, and see what happens."
   },
@@ -2493,7 +2493,7 @@
    "size": "story",
    "key": 49,
    "len": 99,
-   "first": 11495,
+   "first": 22990,
    "line": "I stared down at my untouched applesauce.",
    "note": "I stared down at my untouched applesauce."
   },
@@ -2502,7 +2502,7 @@
    "size": "story",
    "key": 51,
    "len": 98,
-   "first": 11594,
+   "first": 23188,
    "line": "My stomach felt like it was... full of cold pennies.",
    "note": "My stomach felt like it was... full of cold pennies."
   },
@@ -2511,7 +2511,7 @@
    "size": "story",
    "key": 52,
    "len": 108,
-   "first": 11692,
+   "first": 23384,
    "line": "If I spoke up in front of half the eighth grade and Coach Rivera,",
    "note": "If I spoke up in front of half the eighth grade and Coach Rivera,"
   },
@@ -2520,7 +2520,7 @@
    "size": "story",
    "key": 63,
    "len": 54,
-   "first": 11800,
+   "first": 23600,
    "line": "Sam would be furious.",
    "note": "Sam would be furious."
   },
@@ -2529,7 +2529,7 @@
    "size": "story",
    "key": 20,
    "len": 70,
-   "first": 11854,
+   "first": 23708,
    "line": "He might not talk to me for a month.",
    "note": "He might not talk to me for a month."
   },
@@ -2538,7 +2538,7 @@
    "size": "story",
    "key": 90,
    "len": 108,
-   "first": 11924,
+   "first": 23848,
    "line": "Worse, if I was wrong and his wrist was fine,",
    "note": "Worse, if I was wrong and his wrist was fine,"
   },
@@ -2547,7 +2547,7 @@
    "size": "story",
    "key": 4,
    "len": 97,
-   "first": 12032,
+   "first": 24064,
    "line": "I'd look like a tattletale little brother making a scene.",
    "note": "I'd look like a tattletale little brother making a scene."
   },
@@ -2556,7 +2556,7 @@
    "size": "story",
    "key": 4,
    "len": 99,
-   "first": 12129,
+   "first": 24258,
    "line": "The bell for fifth period rang, a sharp,",
    "note": "The bell for fifth period rang, a sharp,"
   },
@@ -2565,7 +2565,7 @@
    "size": "story",
    "key": 6,
    "len": 86,
-   "first": 12228,
+   "first": 24456,
    "line": "metallic chime that echoed off the tile walls.",
    "note": "metallic chime that echoed off the tile walls."
   },
@@ -2574,7 +2574,7 @@
    "size": "story",
    "key": 92,
    "len": 84,
-   "first": 12314,
+   "first": 24628,
    "line": "Sam stood up to dump his tray,",
    "note": "Sam stood up to dump his tray,"
   },
@@ -2583,7 +2583,7 @@
    "size": "story",
    "key": 79,
    "len": 82,
-   "first": 12398,
+   "first": 24796,
    "line": "his movements stiff and lopsided.",
    "note": "his movements stiff and lopsided."
   },
@@ -2592,7 +2592,7 @@
    "size": "story",
    "key": 64,
    "len": 166,
-   "first": 12480,
+   "first": 24960,
    "line": "As he walked past our table, his right hand brushed the edge of a bench,",
    "note": "As he walked past our table, his right hand brushed the edge of a bench,"
   },
@@ -2601,7 +2601,7 @@
    "size": "story",
    "key": 36,
    "len": 36,
-   "first": 12646,
+   "first": 25292,
    "line": "and he winced.",
    "note": "and he winced."
   },
@@ -2610,7 +2610,7 @@
    "size": "story",
    "key": 72,
    "len": 162,
-   "first": 12682,
+   "first": 25364,
    "line": "Just a fraction of a second, quick enough that anyone else would have missed it.",
    "note": "Just a fraction of a second, quick enough that anyone else would have missed it."
   },
@@ -2619,7 +2619,7 @@
    "size": "story",
    "key": 40,
    "len": 53,
-   "first": 12844,
+   "first": 25688,
    "line": "I didn't miss it.",
    "note": "I didn't miss it."
   },
@@ -2628,7 +2628,7 @@
    "size": "story",
    "key": 93,
    "len": 173,
-   "first": 12897,
+   "first": 25794,
    "line": "And the antique pocket watch beside my ear suddenly felt like it weighed ten pounds.",
    "note": "And the antique pocket watch beside my ear suddenly felt like it weighed ten pounds."
   },
@@ -2637,7 +2637,7 @@
    "size": "story",
    "key": 72,
    "len": 100,
-   "first": 13070,
+   "first": 26140,
    "line": "I stood up before my legs could talk me out of it.",
    "note": "I stood up before my legs could talk me out of it."
   },
@@ -2646,7 +2646,7 @@
    "size": "story",
    "key": 75,
    "len": 142,
-   "first": 13170,
+   "first": 26340,
    "line": "My voice came out thinner than I wanted, cracking slightly on the first word,",
    "note": "My voice came out thinner than I wanted, cracking slightly on the first word,"
   },
@@ -2655,7 +2655,7 @@
    "size": "story",
    "key": 23,
    "len": 79,
-   "first": 13312,
+   "first": 26624,
    "line": "but loud enough to cut through the clatter of trays.",
    "note": "but loud enough to cut through the clatter of trays."
   },
@@ -2664,7 +2664,7 @@
    "size": "story",
    "key": 5,
    "len": 40,
-   "first": 13391,
+   "first": 26782,
    "line": "Sam!",
    "note": "Sam!"
   },
@@ -2673,7 +2673,7 @@
    "size": "story",
    "key": 45,
    "len": 76,
-   "first": 13431,
+   "first": 26862,
    "line": "Stop pretending your wrist doesn't hurt!",
    "note": "Stop pretending your wrist doesn't hurt!"
   },
@@ -2682,7 +2682,7 @@
    "size": "story",
    "key": 24,
    "len": 55,
-   "first": 13507,
+   "first": 27014,
    "line": "Half the table turned around.",
    "note": "Half the table turned around."
   },
@@ -2691,7 +2691,7 @@
    "size": "story",
    "key": 79,
    "len": 103,
-   "first": 13562,
+   "first": 27124,
    "line": "A few kids snickered. Sam froze,",
    "note": "A few kids snickered. Sam froze,"
   },
@@ -2700,7 +2700,7 @@
    "size": "story",
    "key": 85,
    "len": 102,
-   "first": 13665,
+   "first": 27330,
    "line": "his back to me, his shoulders stiffening like boards.",
    "note": "his back to me, his shoulders stiffening like boards."
   },
@@ -2709,7 +2709,7 @@
    "size": "story",
    "key": 90,
    "len": 115,
-   "first": 13767,
+   "first": 27534,
    "line": "Sam. I took a breath, my heart hammering against my ribs.",
    "note": "Sam. I took a breath, my heart hammering against my ribs."
   },
@@ -2718,7 +2718,7 @@
    "size": "story",
    "key": 11,
    "len": 68,
-   "first": 13882,
+   "first": 27764,
    "line": "You haven't used your right hand in two days.",
    "note": "You haven't used your right hand in two days."
   },
@@ -2727,7 +2727,7 @@
    "size": "story",
    "key": 79,
    "len": 81,
-   "first": 13950,
+   "first": 27900,
    "line": "You're scared that if you tell Coach, you'll lose your spot.",
    "note": "You're scared that if you tell Coach, you'll lose your spot."
   },
@@ -2736,7 +2736,7 @@
    "size": "story",
    "key": 63,
    "len": 84,
-   "first": 14031,
+   "first": 28062,
    "line": "And you're more scared of letting everyone down than hurting yourself.",
    "note": "And you're more scared of letting everyone down than hurting yourself."
   },
@@ -2745,7 +2745,7 @@
    "size": "story",
    "key": 50,
    "len": 115,
-   "first": 14115,
+   "first": 28230,
    "line": "The cafeteria went dead quiet for three seconds.",
    "note": "The cafeteria went dead quiet for three seconds."
   },
@@ -2754,7 +2754,7 @@
    "size": "story",
    "key": 68,
    "len": 98,
-   "first": 14230,
+   "first": 28460,
    "line": "Coach Rivera stopped mid-stride near the double doors,",
    "note": "Coach Rivera stopped mid-stride near the double doors,"
   },
@@ -2763,7 +2763,7 @@
    "size": "story",
    "key": 69,
    "len": 85,
-   "first": 14328,
+   "first": 28656,
    "line": "looking from me to Sam's stiff back.",
    "note": "looking from me to Sam's stiff back."
   },
@@ -2772,7 +2772,7 @@
    "size": "story",
    "key": 57,
    "len": 92,
-   "first": 14413,
+   "first": 28826,
    "line": "Shut up, kid, Sam said under his breath,",
    "note": "Shut up, kid, Sam said under his breath,"
   },
@@ -2781,7 +2781,7 @@
    "size": "story",
    "key": 52,
    "len": 71,
-   "first": 14505,
+   "first": 29010,
    "line": "not turning around. Mind your business.",
    "note": "not turning around. Mind your business."
   },
@@ -2790,7 +2790,7 @@
    "size": "story",
    "key": 26,
    "len": 102,
-   "first": 14576,
+   "first": 29152,
    "line": "No, I said, my voice steadier now.",
    "note": "No, I said, my voice steadier now."
   },
@@ -2799,7 +2799,7 @@
    "size": "story",
    "key": 31,
    "len": 82,
-   "first": 14678,
+   "first": 29356,
    "line": "It is my business. You're my brother.",
    "note": "It is my business. You're my brother."
   },
@@ -2808,7 +2808,7 @@
    "size": "story",
    "key": 16,
    "len": 129,
-   "first": 14760,
+   "first": 29520,
    "line": "If you break it for real tomorrow, you won't play at all. I'm sorry. Above my ear,",
    "note": "If you break it for real tomorrow, you won't play at all. I'm sorry. Above my ear,"
   },
@@ -2817,7 +2817,7 @@
    "size": "story",
    "key": 48,
    "len": 107,
-   "first": 14889,
+   "first": 29778,
    "line": "the antique pocket watch gave a sudden, sharp click.",
    "note": "the antique pocket watch gave a sudden, sharp click."
   },
@@ -2826,7 +2826,7 @@
    "size": "story",
    "key": 58,
    "len": 88,
-   "first": 14996,
+   "first": 29992,
    "line": "Instead of shrinking, it snapped open,",
    "note": "Instead of shrinking, it snapped open,"
   },
@@ -2835,7 +2835,7 @@
    "size": "story",
    "key": 49,
    "len": 156,
-   "first": 15084,
+   "first": 30168,
    "line": "and a tiny glowing blue spark jumped from the gears straight across the cafeteria,",
    "note": "and a tiny glowing blue spark jumped from the gears straight across the cafeteria,"
   },
@@ -2844,7 +2844,7 @@
    "size": "story",
    "key": 11,
    "len": 68,
-   "first": 15240,
+   "first": 30480,
    "line": "landing right on Sam's collar.",
    "note": "landing right on Sam's collar."
   },
@@ -2853,7 +2853,7 @@
    "size": "story",
    "key": 79,
    "len": 152,
-   "first": 15308,
+   "first": 30616,
    "line": "A miniature silver whistle materialized beside Sam's left ear.",
    "note": "A miniature silver whistle materialized beside Sam's left ear."
   },
@@ -2862,7 +2862,7 @@
    "size": "story",
    "key": 37,
    "len": 109,
-   "first": 15460,
+   "first": 30920,
    "line": "It didn't make a sound, just hovered there, waiting.",
    "note": "It didn't make a sound, just hovered there, waiting."
   },
@@ -2871,7 +2871,7 @@
    "size": "story",
    "key": 49,
    "len": 151,
-   "first": 15569,
+   "first": 31138,
    "line": "Sam reached up instinctively, his fingers brushing the empty air where the whistle floated.",
    "note": "Sam reached up instinctively, his fingers brushing the empty air where the whistle floated."
   },
@@ -2880,7 +2880,7 @@
    "size": "story",
    "key": 6,
    "len": 100,
-   "first": 15720,
+   "first": 31440,
    "line": "He looked at Coach Rivera, who had walked over, arms crossed,",
    "note": "He looked at Coach Rivera, who had walked over, arms crossed,"
   },
@@ -2889,7 +2889,7 @@
    "size": "story",
    "key": 9,
    "len": 46,
-   "first": 15820,
+   "first": 31640,
    "line": "his expression unreadable.",
    "note": "his expression unreadable."
   },
@@ -2898,7 +2898,7 @@
    "size": "story",
    "key": 55,
    "len": 70,
-   "first": 15866,
+   "first": 31732,
    "line": "Let me see your right hand, Sam,",
    "note": "Let me see your right hand, Sam,"
   },
@@ -2907,7 +2907,7 @@
    "size": "story",
    "key": 28,
    "len": 59,
-   "first": 15936,
+   "first": 31872,
    "line": "Coach Rivera said gently.",
    "note": "Coach Rivera said gently."
   },
@@ -2916,7 +2916,7 @@
    "size": "story",
    "key": 87,
    "len": 128,
-   "first": 15995,
+   "first": 31990,
    "line": "Sam hesitated. For a long moment, I thought he was going to walk out.",
    "note": "Sam hesitated. For a long moment, I thought he was going to walk out."
   },
@@ -2925,7 +2925,7 @@
    "size": "story",
    "key": 21,
    "len": 49,
-   "first": 16123,
+   "first": 32246,
    "line": "Then, slowly,",
    "note": "Then, slowly,"
   },
@@ -2934,7 +2934,7 @@
    "size": "story",
    "key": 70,
    "len": 72,
-   "first": 16172,
+   "first": 32344,
    "line": "he pulled his right hand out of his jacket sleeve.",
    "note": "he pulled his right hand out of his jacket sleeve."
   },
@@ -2943,7 +2943,7 @@
    "size": "story",
    "key": 45,
    "len": 99,
-   "first": 16244,
+   "first": 32488,
    "line": "His wrist was swollen twice its normal size,",
    "note": "His wrist was swollen twice its normal size,"
   },
@@ -2952,7 +2952,7 @@
    "size": "story",
    "key": 47,
    "len": 59,
-   "first": 16343,
+   "first": 32686,
    "line": "purple and puffy around the joint.",
    "note": "purple and puffy around the joint."
   },
@@ -2961,7 +2961,7 @@
    "size": "story",
    "key": 9,
    "len": 98,
-   "first": 16402,
+   "first": 32804,
    "line": "Coach Rivera let out a long, low whistle of his own.",
    "note": "Coach Rivera let out a long, low whistle of his own."
   },
@@ -2970,7 +2970,7 @@
    "size": "story",
    "key": 10,
    "len": 80,
-   "first": 16500,
+   "first": 33000,
    "line": "Yeah, that's not a gym. A gym.",
    "note": "Yeah, that's not a gym. A gym."
   },
@@ -2979,7 +2979,7 @@
    "size": "story",
    "key": 90,
    "len": 65,
-   "first": 16580,
+   "first": 33160,
    "line": "Nurse's office. Now.",
    "note": "Nurse's office. Now."
   },
@@ -2988,7 +2988,7 @@
    "size": "story",
    "key": 58,
    "len": 109,
-   "first": 16645,
+   "first": 33290,
    "line": "And you're still traveling with the team tomorrow.",
    "note": "And you're still traveling with the team tomorrow."
   },
@@ -2997,7 +2997,7 @@
    "size": "story",
    "key": 70,
    "len": 94,
-   "first": 16754,
+   "first": 33508,
    "line": "As assistant coach. On the clipboard.",
    "note": "As assistant coach. On the clipboard."
   },
@@ -3006,7 +3006,7 @@
    "size": "story",
    "key": 67,
    "len": 88,
-   "first": 16848,
+   "first": 33696,
    "line": "Someone has to keep the bench from losing their minds.",
    "note": "Someone has to keep the bench from losing their minds."
   },
@@ -3015,7 +3015,7 @@
    "size": "story",
    "key": 58,
    "len": 98,
-   "first": 16936,
+   "first": 33872,
    "line": "Sam didn't smile. Not quite.",
    "note": "Sam didn't smile. Not quite."
   },
@@ -3024,7 +3024,7 @@
    "size": "story",
    "key": 59,
    "len": 107,
-   "first": 17034,
+   "first": 34068,
    "line": "But the tight knot in his jaw loosened a fraction.",
    "note": "But the tight knot in his jaw loosened a fraction."
   },
@@ -3033,7 +3033,7 @@
    "size": "story",
    "key": 69,
    "len": 75,
-   "first": 17141,
+   "first": 34282,
    "line": "As he walked toward the nurse's office,",
    "note": "As he walked toward the nurse's office,"
   },
@@ -3042,7 +3042,7 @@
    "size": "story",
    "key": 47,
    "len": 154,
-   "first": 17216,
+   "first": 34432,
    "line": "the little silver whistle beside his ear spun once and faded into thin air.",
    "note": "the little silver whistle beside his ear spun once and faded into thin air."
   },
@@ -3051,7 +3051,7 @@
    "size": "story",
    "key": 7,
    "len": 175,
-   "first": 17370,
+   "first": 34740,
    "line": "Beside my own ear, the heavy antique pocket watch didn't vanish all at once.",
    "note": "Beside my own ear, the heavy antique pocket watch didn't vanish all at once."
   },
@@ -3060,7 +3060,7 @@
    "size": "story",
    "key": 85,
    "len": 87,
-   "first": 17545,
+   "first": 35090,
    "line": "It shrank down to the size of a dime,",
    "note": "It shrank down to the size of a dime,"
   },
@@ -3069,7 +3069,7 @@
    "size": "story",
    "key": 75,
    "len": 101,
-   "first": 17632,
+   "first": 35264,
    "line": "spun lazily and settled into a tiny,",
    "note": "spun lazily and settled into a tiny,"
   },
@@ -3078,7 +3078,7 @@
    "size": "story",
    "key": 79,
    "len": 117,
-   "first": 17733,
+   "first": 35466,
    "line": "warm brass compass that pointed straight toward the gym doors.",
    "note": "warm brass compass that pointed straight toward the gym doors."
   },
@@ -3087,7 +3087,7 @@
    "size": "story",
    "key": 2,
    "len": 45,
-   "first": 17850,
+   "first": 35700,
    "line": "That evening at dinner,",
    "note": "That evening at dinner,"
   },
@@ -3096,7 +3096,7 @@
    "size": "story",
    "key": 47,
    "len": 106,
-   "first": 17895,
+   "first": 35790,
    "line": "Sam ate his spaghetti left-handed with dramatic,",
    "note": "Sam ate his spaghetti left-handed with dramatic,"
   },
@@ -3105,7 +3105,7 @@
    "size": "story",
    "key": 56,
    "len": 129,
-   "first": 18001,
+   "first": 36002,
    "line": "clumsy sweeps that sent marinara flying onto his napkin.",
    "note": "clumsy sweeps that sent marinara flying onto his napkin."
   },
@@ -3114,7 +3114,7 @@
    "size": "story",
    "key": 88,
    "len": 132,
-   "first": 18130,
+   "first": 36260,
    "line": "Mom and Dad hovered over him with ice packs and lecturing tones,",
    "note": "Mom and Dad hovered over him with ice packs and lecturing tones,"
   },
@@ -3123,7 +3123,7 @@
    "size": "story",
    "key": 26,
    "len": 102,
-   "first": 18262,
+   "first": 36524,
    "line": "while Sam accepted the sympathy with grudging grace.",
    "note": "while Sam accepted the sympathy with grudging grace."
   },
@@ -3132,7 +3132,7 @@
    "size": "story",
    "key": 31,
    "len": 131,
-   "first": 18364,
+   "first": 36728,
    "line": "Later, when we were brushing our teeth side-by-side in the bathroom,",
    "note": "Later, when we were brushing our teeth side-by-side in the bathroom,"
   },
@@ -3141,7 +3141,7 @@
    "size": "story",
    "key": 65,
    "len": 106,
-   "first": 18495,
+   "first": 36990,
    "line": "Sam leaned against the sink and looked at me in the mirror.",
    "note": "Sam leaned against the sink and looked at me in the mirror."
   },
@@ -3150,7 +3150,7 @@
    "size": "story",
    "key": 74,
    "len": 95,
-   "first": 18601,
+   "first": 37202,
    "line": "You really embarrassed me in front of eighth grade,",
    "note": "You really embarrassed me in front of eighth grade,"
   },
@@ -3159,7 +3159,7 @@
    "size": "story",
    "key": 72,
    "len": 89,
-   "first": 18696,
+   "first": 37392,
    "line": "he muttered, spitting toothpaste into the basin.",
    "note": "he muttered, spitting toothpaste into the basin."
   },
@@ -3168,7 +3168,7 @@
    "size": "story",
    "key": 64,
    "len": 97,
-   "first": 18785,
+   "first": 37570,
    "line": "I know, I said, rinsing my brush.",
    "note": "I know, I said, rinsing my brush."
   },
@@ -3177,7 +3177,7 @@
    "size": "story",
    "key": 64,
    "len": 93,
-   "first": 18882,
+   "first": 37764,
    "line": "Are you mad? A little.",
    "note": "Are you mad? A little."
   },
@@ -3186,7 +3186,7 @@
    "size": "story",
    "key": 60,
    "len": 106,
-   "first": 18975,
+   "first": 37950,
    "line": "Mostly mad that you were right. He paused,",
    "note": "Mostly mad that you were right. He paused,"
   },
@@ -3195,7 +3195,7 @@
    "size": "story",
    "key": 69,
    "len": 157,
-   "first": 19081,
+   "first": 38162,
    "line": "wiping his mouth with a towel. Hey, thanks for not letting me break it in half tomorrow,",
    "note": "wiping his mouth with a towel. Hey, thanks for not letting me break it in half tomorrow,"
   },
@@ -3204,7 +3204,7 @@
    "size": "story",
    "key": 32,
    "len": 73,
-   "first": 19238,
+   "first": 38476,
    "line": "even if you did it like a loudmouth.",
    "note": "even if you did it like a loudmouth."
   },
@@ -3213,7 +3213,7 @@
    "size": "story",
    "key": 8,
    "len": 140,
-   "first": 19311,
+   "first": 38622,
    "line": "Anytime, I said. At this school,",
    "note": "Anytime, I said. At this school,"
   },
@@ -3222,7 +3222,7 @@
    "size": "story",
    "key": 51,
    "len": 132,
-   "first": 19451,
+   "first": 38902,
    "line": "whatever emotion you keep... bottled up for too long, leaks out as a tiny,",
    "note": "whatever emotion you keep... bottled up for too long, leaks out as a tiny,"
   },
@@ -3231,7 +3231,7 @@
    "size": "story",
    "key": 86,
    "len": 80,
-   "first": 19583,
+   "first": 39166,
    "line": "visible prop that floats beside your ear.",
    "note": "visible prop that floats beside your ear."
   },
@@ -3240,7 +3240,7 @@
    "size": "story",
    "key": 69,
    "len": 106,
-   "first": 19663,
+   "first": 39326,
    "line": "And sometimes the hardest part isn't admitting what you feel.",
    "note": "And sometimes the hardest part isn't admitting what you feel."
   },
@@ -3249,7 +3249,7 @@
    "size": "story",
    "key": 78,
    "len": 119,
-   "first": 19769,
+   "first": 39538,
    "line": "It's letting someone else share the weight before it pulls you under.",
    "note": "It's letting someone else share the weight before it pulls you under."
   }
