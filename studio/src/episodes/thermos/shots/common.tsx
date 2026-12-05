@@ -47,6 +47,15 @@ import {
   ShotFrame,
   Sparkle,
   UI,
+  joints,
+  Say,
+  ChatScreen,
+  ChatMsg,
+  IconTag,
+  IC,
+  handWorld,
+  SHOULDER,
+  SHOULDER_BUST_X,
 } from '../../../engine';
 
 // Shared kit for the thermos story. "You" is the student (Pip); best friend Khải is Mo;
@@ -62,53 +71,6 @@ export const PAPER = '#F6EFDF';
 export const idle = (x: number, y: number, s: number, extra: Partial<Pose> = {}): Pose => ({
   ...basePose, x, y, scale: s, ...extra,
 });
-
-// ---------- speech bubbles: quoted lines get a hand-drawn comic bubble ----------
-/** Comic speech bubble in screen space (1920x1080). Render as a SIBLING after the shot's
- *  camT group. x,y = bubble centre, tx,ty = tail tip on the speaker's head (screen px),
- *  at/until = shot-clock frames, t = current shot clock. */
-export const Say: React.FC<{
-  x: number; y: number; tx: number; ty: number;
-  text: string; at: number; until: number; t: number;
-  maxW?: number; fs?: number;
-}> = ({ x, y, tx, ty, text, at, until, t, maxW = 520, fs = 44 }) => {
-  if (t < at - 2 || t > until + 2) return null;
-  const pin = spring(t - at, { damping: 11, stiffness: 170 });
-  const pout = clamp((until - t) / 8);
-  const sc = Math.max(0.01, pin * (0.72 + 0.28 * pout));
-  const o = clamp(pin * 2.5) * pout;
-  const cw = fs * 0.52;
-  const per = Math.max(8, Math.floor(maxW / cw));
-  const lines: string[] = [];
-  let cur = '';
-  for (const w of text.split(/\s+/)) {
-    if (cur && (cur + ' ' + w).length > per) { lines.push(cur); cur = w; } else { cur = cur ? cur + ' ' + w : w; }
-  }
-  if (cur) lines.push(cur);
-  const w = Math.max(...lines.map((l) => l.length)) * cw + fs * 1.15;
-  const h = lines.length * fs * 1.26 + fs * 1.0;
-  const wob = t - at > 14 ? Math.sin((t - at) * 0.16) * 1.3 + Math.sin((t - at) * 0.061) * 0.7 : 0;
-  const down = ty > y;
-  const ey = down ? h / 2 : -h / 2;
-  const lx = clamp(tx - x, -w * 0.3, w * 0.3);
-  const tipx = tx - x;
-  const tipy = ty - y - (down ? 8 : -8);
-  const bw = fs * 0.62;
-  const tail = `M ${lx - bw} ${ey} L ${tipx} ${tipy} L ${lx + bw} ${ey} Q ${lx} ${ey + (down ? fs * 0.34 : -fs * 0.34)} ${lx - bw} ${ey} Z`;
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${wob}) scale(${sc})`} opacity={o}>
-      <path d={tail} fill={PAPER} stroke={INK} strokeWidth={4.5} strokeLinejoin="round" />
-      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={fs * 0.55} fill={PAPER} stroke={INK} strokeWidth={5} />
-      <rect x={-w / 2 + 3} y={-h / 2 + 2} width={w - 6} height={h - 4} rx={fs * 0.5} fill="none" stroke={INK} strokeWidth={1.6} opacity={0.25} />
-      {lines.map((l, i) => (
-        <text key={i} x={0} y={-h / 2 + fs * 0.98 + i * fs * 1.26} textAnchor="middle"
-          fontFamily="'Segoe Print','Comic Sans MS',cursive" fontSize={fs} fontWeight={700} fill={INK}>
-          {l}
-        </text>
-      ))}
-    </g>
-  );
-};
 
 // ---------- the thermos: the story's hero prop ----------
 export type ThermosKind = 'you' | 'minh';
@@ -158,6 +120,18 @@ export const Thermos: React.FC<{ x: number; y: number; s?: number; rot?: number;
   );
 };
 
+/** Thermos gripped in a hand: drawn at the wrist joint, tilted with the forearm. */
+export const HeldThermos: React.FC<{ pose: Pose; side?: 'L' | 'R'; kind?: ThermosKind; hipX?: number; bust?: boolean; s?: number; t?: number; steam?: number; dy?: number }> = ({
+  pose, side = 'R', kind = 'you', hipX, bust, s = 0.6, t = 0, steam, dy = 10,
+}) => {
+  const h = handWorld(pose, side, hipX, bust ? SHOULDER_BUST_X : SHOULDER.x);
+  return (
+    <g transform={`translate(${h.x} ${h.y + dy}) rotate(${h.a * 0.45})`}>
+      <Thermos x={0} y={0} s={s} kind={kind} t={t} steam={steam} />
+    </g>
+  );
+};
+
 // ---------- classroom blocking (pages 1-2) ----------
 // "You" sits front-left by the window; Khải sits beside; Minh Anh sits across the room.
 export const CLS_YOU = { x: 640, y: 830, s: 1.0 };
@@ -165,10 +139,11 @@ export const CLS_KHANH = { x: 880, y: 812, s: 0.94 };
 export const CLS_MINH_NEAR = { x: 1120, y: 790, s: 0.9 };
 export const CLS_MINH_FAR = { x: 1330, y: 742, s: 0.78 };
 
-/** Classroom stack: engine set + optional chalk board + foreground silhouettes. */
-export const Cls: React.FC<{ t: number; id?: string; board?: React.ReactNode; fg?: boolean }> = ({ t, id = 'th', board, fg = true }) => (
+/** Classroom stack: engine set + optional chalk board + foreground silhouettes.
+ *  `time` = time of day for the windows/light ('morning' for this story's pages 1-2). */
+export const Cls: React.FC<{ t: number; id?: string; board?: React.ReactNode; fg?: boolean; time?: 'dusk' | 'morning' | 'day' | 'night' }> = ({ t, id = 'th', board, fg = true, time = 'morning' }) => (
   <>
-    <Classroom t={t + 400} id={id} board={board} />
+    <Classroom t={t + 400} id={id} board={board} time={time} />
     {fg ? <ClsForeground t={t} /> : null}
   </>
 );
@@ -189,43 +164,11 @@ export const ClsForeground: React.FC<{ t: number }> = ({ t }) => (
   </g>
 );
 
-// ---------- page 3: phone chat UI ----------
-export type ChatMsg = { from: 'me' | 'minh'; text: string; at: number; typing?: number };
-/** A chat screen drawn in world space: header + message bubbles that pop in at `at` frames. */
-export const ChatScreen: React.FC<{ x: number; y: number; w?: number; msgs: ChatMsg[]; t: number; name?: string }> = ({ x, y, w = 460, msgs, t, name = 'Minh Anh' }) => {
-  const h = 90 + msgs.length * 86 + 30;
-  return (
-    <g transform={`translate(${x} ${y})`}>
-      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={26} fill="#1B1830" stroke="#3A3358" strokeWidth={4} />
-      <rect x={-w / 2} y={-h / 2} width={w} height={58} rx={26} fill="#262146" />
-      <rect x={-w / 2} y={-h / 2 + 30} width={w} height={28} fill="#262146" />
-      <circle cx={-w / 2 + 34} cy={-h / 2 + 29} r={17} fill="#F7A8C4" stroke="#FFF1B8" strokeWidth={3} />
-      <text x={-w / 2 + 62} y={-h / 2 + 37} fontFamily="'Segoe Print',cursive" fontSize={26} fill="#F6EFDF" fontWeight={700}>{name}</text>
-      <text x={w / 2 - 30} y={-h / 2 + 37} textAnchor="end" fontFamily="'Segoe Print',cursive" fontSize={20} fill="#8B84A8">online</text>
-      {msgs.map((m, i) => {
-        const my = -h / 2 + 58 + i * 86 + 34;
-        const on = spring(t - m.at, { damping: 14, stiffness: 200 });
-        if (t < m.at - 2) return null;
-        const mine = m.from === 'me';
-        const bw = Math.min(w - 90, Math.max(120, m.text.length * 15 + 36));
-        const bx = mine ? w / 2 - 26 - bw : -w / 2 + 26;
-        const dots = m.typing && t < m.at + m.typing ? '...' : '';
-        return (
-          <g key={i} transform={`translate(${bx + bw / 2} ${my}) scale(${Math.max(0.01, on)})`} opacity={clamp(on * 2)}>
-            <rect x={-bw / 2} y={-26} width={bw} height={52} rx={18} fill={mine ? '#4E6E9E' : '#342D55'} stroke={mine ? '#6E8EC0' : '#4A4270'} strokeWidth={3} />
-            <text x={mine ? bw / 2 - 20 : -bw / 2 + 20} y={6} textAnchor={mine ? 'end' : 'start'} fontFamily="'Segoe Print',cursive" fontSize={23} fill="#F6EFDF" fontWeight={600}>
-              {m.text}{dots}
-            </text>
-          </g>
-        );
-      })}
-    </g>
-  );
-};
-
 export {
   ShotProps, ShotMap, Pose, poseAt, faceAt, kf, clamp, lerp, easeInOut, easeOut, easeIn, backOut,
   shake, rnd, settle, spring, camT, LOOKS, Hero, Actor, walkPose, Classroom, CLS, Kid, KIDS,
   SchoolDesk, Bedroom, BEDROOM, bedTop, bedSit, BedDuvet, LAMP, WINDOW, Phone, TitleCard, Tag, Toast, FloatLabel,
   LightVeil, DrawOn, Glow, Dust, Foreground, ShotFrame, Sparkle, UI,
+  Say, ChatScreen, IconTag, IC, handWorld,
 };
+export type { ChatMsg };

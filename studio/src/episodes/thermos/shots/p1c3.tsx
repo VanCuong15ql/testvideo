@@ -37,15 +37,13 @@ export const P1S17: React.FC<ShotProps> = ({ t, len }) => {
       </g>
       {/* cold aura creeping from the thermos toward her */}
       <Glow x={MA_DESK.x + 30} y={MA_DESK.y - 60} r={140} kind="cool" o={0.3 * clamp((t - 6) / 14)} />
-      <g transform={`translate(${MA.x} ${MA.y - 30 + jolt * 8}) scale(${MA.s})`}>
-        <K.Hero look={MINH} pose={{ ...ma, y: ma.y + jolt * 10, ...faceAt(t, [[0, 'neutral'], [10, 'shock'], [len * 0.5, 'worried'], [len, 'worried']]) }} rimId="rimL" shadow={0.4} />
-      </g>
+      <K.Hero look={MINH} pose={{ ...ma, y: ma.y - 30 + jolt * 10, ...faceAt(t, [[0, 'neutral'], [10, 'shock'], [len * 0.5, 'worried'], [len, 'worried']]) }} rimId="rimL" shadow={0.4} />
       {/* cold puffs around her face */}
       {[0, 1, 2].map((i) => {
         const pt = (t * 1.1 + i * 18) % 54;
         return <circle key={i} cx={MA.x - 60 + i * 55 + pt * 0.7} cy={MA.y - 220 - pt * 0.9} r={9 + pt * 0.25} fill="#BFE8FF" opacity={clamp(1 - pt / 54) * 0.6} />;
       })}
-      <FloatTag3 t={t} at={12} text="RÙNG MÌNH!" x={MA.x - 150} y={MA.y - 330} color="#BFE8FF" />
+      <K.IconTag t={t - 12} x={MA.x - 150} y={MA.y - 330} icon={K.IC.snow} color="#BFE8FF" />
     </g>
   );
 };
@@ -62,9 +60,7 @@ export const P1S18: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 1180], [len, 1165]]), 575, kf(t, [[0, 1.7], [len, 1.85]]))}>
       <Cls t={t} />
-      <g transform={`translate(${MA.x} ${MA.y}) scale(${MA.s})`}>
-        <K.Hero look={MINH} pose={{ ...ma, ...faceAt(t, [[0, 'shock'], [len * 0.4, 'worried'], [len, 'worried']]) }} rimId="rimL" shadow={0.4} />
-      </g>
+      <K.Hero look={MINH} pose={{ ...ma, ...faceAt(t, [[0, 'shock'], [len * 0.4, 'worried'], [len, 'worried']]) }} rimId="rimL" shadow={0.4} />
       {/* shiver marks */}
       {[0, 1, 2].map((i) => (
         <g key={i} transform={`translate(${MA.x + 90 + i * 26} ${MA.y - 260 + i * 30})`} opacity={0.7}>
@@ -90,13 +86,11 @@ export const P1S19: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 1150], [len, 1080]]), kf(t, [[0, 570], [len, 600]]), kf(t, [[0, 1.5], [len, 1.7]]))}>
       <Cls t={t} />
-      <g transform={`translate(${MA.x} ${MA.y}) scale(${MA.s})`}>
-        <K.Hero look={MINH} pose={{ ...ma, ...faceAt(t, [[0, 'worried'], [len * 0.5, 'shock'], [len, 'shock']]) }} rimId="rimL" shadow={0.4} />
-      </g>
+      <K.Hero look={MINH} pose={{ ...ma, ...faceAt(t, [[0, 'worried'], [len * 0.5, 'shock'], [len, 'shock']]) }} rimId="rimL" shadow={0.4} />
       {/* sight line */}
       <line x1={eyeX} y1={eyeY} x2={lerp(eyeX, 480, snap)} y2={lerp(eyeY, 830, snap)} stroke="#FFE9B0" strokeWidth={4} strokeDasharray="12 10" opacity={0.8 * snap} />
       <circle cx={eyeX} cy={eyeY} r={10 * snap} fill="none" stroke="#FFE9B0" strokeWidth={4} opacity={snap} />
-      <FloatTag3 t={t} at={12} text="NHÌN BẠN!" x={MA.x - 180} y={MA.y - 340} color="#FFE9B0" />
+      <K.IconTag t={t - 12} x={MA.x - 180} y={MA.y - 340} icon={K.IC.eye} color="#FFE9B0" />
     </g>
   );
 };

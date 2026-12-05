@@ -27,9 +27,7 @@ export const P3S10: React.FC<ShotProps> = ({ t, len }) => {
       <Bedroom t={t + 750} veil={0.55} />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.45} />
       {/* YOU in bed, tense, phone in hand */}
-      <g transform={`translate(${BED_YOU.x - 220} ${BED_YOU.y + 30}) scale(${BED_YOU.s * 0.85})`}>
-        <K.Hero look={YOU} pose={idle(BED_YOU.x - 220, BED_YOU.y + 30, BED_YOU.s * 0.85, { yaw: 0.6, look: 0.7, back: 0.3, ...faceAt(t, [[0, 'tired'], [len * 0.3, 'worried'], [len, 'shock']]) })} rimId="rimR" shadow={0.3} />
-      </g>
+      <K.Hero look={YOU} pose={idle(BED_YOU.x - 220, BED_YOU.y + 30, BED_YOU.s * 0.85, { yaw: 0.6, look: 0.7, back: 0.3, ...faceAt(t, [[0, 'tired'], [len * 0.3, 'worried'], [len, 'shock']]) })} rimId="rimR" shadow={0.3} />
       {/* countdown numerals */}
       {[3, 2, 1].map((n, i) => {
         const at = len * (0.3 + i * 0.2);
@@ -43,7 +41,7 @@ export const P3S10: React.FC<ShotProps> = ({ t, len }) => {
         );
       })}
       <g transform="translate(1180 540) scale(1.3)">
-        <ChatScreen x={0} y={0} w={460} t={t} msgs={msgs} />
+        <ChatScreen x={0} y={0} w={460} t={t} msgs={msgs}  live={3} />
       </g>
       {/* anticipation glow on YOU's chest — the "link" waiting to fire */}
       <Glow x={BED_YOU.x - 220} y={BED_YOU.y - 40} r={120} kind="warm" o={0.25 * clamp((t - len * 0.7) / 10)} />
@@ -60,13 +58,11 @@ export const P3S11: React.FC<ShotProps> = ({ t, len }) => {
       <Bedroom t={t + 800} veil={0.5} />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.4} />
       {/* YOU sitting up in bed, holding breath, phone on chest */}
-      <g transform={`translate(${BED_YOU.x - 260} ${BED_YOU.y + 20}) scale(${BED_YOU.s * 0.9})`}>
-        <K.Hero look={YOU} pose={idle(BED_YOU.x - 260, BED_YOU.y + 20, BED_YOU.s * 0.9, {
-          yaw: 0.5, look: 0.6, back: 0.3,
-          ...faceAt(t, [[0, 'worried'], [len * 0.4, 'shock'], [len, 'worried']]),
-          headTilt: 8 * hold,
-        })} rimId="rimR" shadow={0.3} />
-      </g>
+      <K.Hero look={YOU} pose={idle(BED_YOU.x - 260, BED_YOU.y + 20, BED_YOU.s * 0.9, {
+        yaw: 0.5, look: 0.6, back: 0.3,
+        ...faceAt(t, [[0, 'worried'], [len * 0.4, 'shock'], [len, 'worried']]),
+        headTilt: 8 * hold,
+      })} rimId="rimR" shadow={0.3} />
       {/* phone on his chest */}
       <g transform={`translate(${BED_YOU.x - 260} ${BED_YOU.y - 60}) rotate(8)`}>
         <Phone x={0} y={0} w={110} on={0.7} caller="MINH ANH" f={t} />
@@ -153,9 +149,7 @@ export const P3S13: React.FC<ShotProps> = ({ t, len }) => {
     <g transform={camT(960, 540, 1)}>
       <Bedroom t={t + 900} veil={0.55} />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.45} />
-      <g transform={`translate(${BED_YOU.x - 220} ${BED_YOU.y + 30}) scale(${BED_YOU.s * 0.9})`}>
-        <K.Hero look={YOU} pose={you} rimId="rimR" shadow={0.3} />
-      </g>
+      <K.Hero look={YOU} pose={you} rimId="rimR" shadow={0.3} />
       {/* typing dots on 'me' side before send */}
       {type > 0 && type < 0.9 ? (
         <g transform="translate(1420 700)" opacity={type}>
@@ -166,9 +160,9 @@ export const P3S13: React.FC<ShotProps> = ({ t, len }) => {
         </g>
       ) : null}
       <g transform="translate(960 540) scale(1.35)">
-        <ChatScreen x={0} y={0} w={520} t={t} msgs={msgs} />
+        <ChatScreen x={0} y={0} w={520} t={t} msgs={msgs}  live={1} />
       </g>
-      <Tag x={960} y={180} t={t + len * 0.4} text="cau mày!" w={170} />
+      <K.IconTag t={t + len * 0.4} x={960} y={180} icon={K.IC.frown} r={56} />
     </g>
   );
 };
@@ -193,7 +187,7 @@ export const P3S14: React.FC<ShotProps> = ({ t, len }) => {
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.45} />
       {/* zoom on the new message */}
       <g transform="translate(960 540) scale(1.45)">
-        <ChatScreen x={0} y={0} w={540} t={t} msgs={msgs} />
+        <ChatScreen x={0} y={0} w={540} t={t} msgs={msgs}  live={1} />
       </g>
       {/* smirk emoji reaction */}
       {t > len * 0.7 ? (
@@ -231,7 +225,7 @@ export const P3S15: React.FC<ShotProps> = ({ t, len }) => {
       <Bedroom t={t + 1000} veil={0.5} />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.45} />
       <g transform="translate(960 540) scale(1.4)">
-        <ChatScreen x={0} y={0} w={540} t={t} msgs={msgs} />
+        <ChatScreen x={0} y={0} w={540} t={t} msgs={msgs}  live={1} />
       </g>
       {/* smug emoji */}
       {t > len * 0.78 ? (
@@ -247,7 +241,7 @@ export const P3S15: React.FC<ShotProps> = ({ t, len }) => {
       ) : null}
       {/* screen flash on reply */}
       {flash > 0 ? <rect x={0} y={0} width={1920} height={1080} fill="#BFE8FF" opacity={flash * 0.12} /> : null}
-      <Tag x={960} y={180} t={t + len * 0.7} text="cười đắt thắng!" w={260} />
+      <K.IconTag t={t + len * 0.7} x={960} y={180} icon={K.IC.cool} r={64} />
     </g>
   );
 };
@@ -279,13 +273,11 @@ export const P3S16: React.FC<ShotProps> = ({ t, len }) => {
     <g transform={camT(960, 540, 1)}>
       <Bedroom t={t + 1050} veil={0.5} />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.45} />
-      <g transform={`translate(${BED_YOU.x - 220} ${BED_YOU.y + 30}) scale(${BED_YOU.s * 0.9})`}>
-        <K.Hero look={YOU} pose={you} rimId="rimR" shadow={0.3} />
-      </g>
+      <K.Hero look={YOU} pose={you} rimId="rimR" shadow={0.3} />
       {/* pale wash on his face */}
       <ellipse cx={BED_YOU.x - 220} cy={BED_YOU.y - 160} rx={60} ry={50} fill="#BFE8FF" opacity={pale * 0.15} />
       <g transform="translate(960 540) scale(1.4)">
-        <ChatScreen x={0} y={0} w={560} t={t} msgs={msgs} />
+        <ChatScreen x={0} y={0} w={560} t={t} msgs={msgs}  live={2} />
       </g>
       <FloatDread t={t} at={len * 0.75} text="hả?!" x={BED_YOU.x - 100} y={BED_YOU.y - 320} />
     </g>
@@ -327,19 +319,26 @@ export const P3S17: React.FC<ShotProps> = ({ t, len }) => {
       <Bedroom t={t + 1100} lamp={1} clock="23:47" />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.35} />
       {/* Minh Anh sitting on bed, holding YOUR grey thermos + cocoa mug */}
-      <g transform={`translate(960 ${lerp(700, 640, reveal)}) scale(${1.15 * reveal + 0.01})`} opacity={reveal}>
-        <K.Hero look={MINH} pose={idle(960, 720, 1.1, {
+      {(() => {
+        const minhPose = idle(960, lerp(790, 720, reveal), lerp(0.45, 1.1, reveal), {
           yaw: -0.3, look: -0.4, back: 0.2,
           ...faceAt(t, [[0, 'smug'], [len, 'smug']]),
           armR: { a: 65, b: -45 },
-        })} rimId="rimL" shadow={0.4} />
-      </g>
-      {/* YOUR grey thermos in her hands — the twist prop */}
-      {reveal > 0.4 ? (
-        <g transform={`translate(${960 + 60} ${560 - reveal * 40}) scale(${0.9}) rotate(${-8 + Math.sin(t * 0.1) * 2})`} opacity={reveal}>
-          <Thermos x={0} y={0} kind="you" t={t} />
-        </g>
-      ) : null}
+        });
+        return (
+          <>
+            <g opacity={reveal}>
+              <K.Hero look={MINH} pose={minhPose} rimId="rimL" shadow={0.4} />
+            </g>
+            {/* YOUR grey thermos gripped in her raised hand — the twist prop */}
+            {reveal > 0.4 ? (
+              <g opacity={reveal}>
+                <K.HeldThermos pose={minhPose} side="R" kind="you" hipX={18} bust s={0.55} t={t} />
+              </g>
+            ) : null}
+          </>
+        );
+      })()}
       {/* cocoa mug beside her */}
       {reveal > 0.5 ? (
         <g transform={`translate(${960 - 140} ${640}) scale(0.8)`} opacity={reveal}>
@@ -350,7 +349,7 @@ export const P3S17: React.FC<ShotProps> = ({ t, len }) => {
       ) : null}
       {/* chat overlay small at corner */}
       <g transform="translate(1560 850) scale(0.8)" opacity={0.9}>
-        <ChatScreen x={0} y={0} w={380} t={t} msgs={msgs.slice(-3)} name="Minh Anh" />
+        <ChatScreen x={0} y={0} w={380} t={t} msgs={msgs.slice(-3)} name="Minh Anh"  live={1} />
       </g>
       <FloatTwist t={t} at={len * 0.5} text="TWIST!" x={960} y={200} />
     </g>
@@ -398,9 +397,7 @@ export const P3S18: React.FC<ShotProps> = ({ t, len }) => {
       <Bedroom t={t + 1200} lamp={0.8} clock="23:59" />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.4} />
       {/* YOU slumped in bed, phone dimmed */}
-      <g transform={`translate(${BED_YOU.x - 220} ${BED_YOU.y + 30 + defeat * 20}) scale(${BED_YOU.s * 0.9})`}>
-        <K.Hero look={YOU} pose={you} rimId="rimR" shadow={0.3} />
-      </g>
+      <K.Hero look={YOU} pose={{ ...you, y: you.y + defeat * 20 }} rimId="rimR" shadow={0.3} />
       {/* his thermos on the nightstand — safe, guarded */}
       <g transform={`translate(${BED_YOU.x + 160} ${BED_YOU.y - 120}) scale(0.6)`}>
         <Thermos x={0} y={0} kind="you" t={t} />
@@ -410,7 +407,7 @@ export const P3S18: React.FC<ShotProps> = ({ t, len }) => {
       </g>
       {/* chat small */}
       <g transform="translate(1500 880) scale(0.75)" opacity={0.85}>
-        <ChatScreen x={0} y={0} w={400} t={t} msgs={msgs.slice(-4)} name="Minh Anh" />
+        <ChatScreen x={0} y={0} w={400} t={t} msgs={msgs.slice(-4)} name="Minh Anh"  live={1} />
       </g>
       {/* final "goodnight" banner */}
       {t > len * 0.9 ? (

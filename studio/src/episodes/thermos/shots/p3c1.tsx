@@ -30,7 +30,7 @@ export const P3S1: React.FC<ShotProps> = ({ t, len }) => {
         <ellipse cx={0} cy={0} rx={46} ry={26} fill={K.PAPER} stroke={K.INK} strokeWidth={4} />
         <circle cx={lerp(-14, 14, (Math.sin(t * 0.25) + 1) / 2)} cy={0} r={9} fill={K.INK} />
       </g>
-      <Tag x={PIP.x - 160} y={PIP.y - 330} t={t + 10} text="cẩn thận!" w={170} />
+      <K.IconTag t={t + 10} x={PIP.x - 160} y={PIP.y - 330} icon={K.IC.warn} r={52} />
     </g>
   );
 };
@@ -63,7 +63,7 @@ export const P3S2: React.FC<ShotProps> = ({ t, len }) => {
         {/* her green thermos gone — empty spot */}
         <circle cx={30} cy={-50} r={30} fill="none" stroke={K.PAPER} strokeWidth={3} strokeDasharray="8 8" opacity={0.6} />
       </g>
-      <Tag x={PIP.x - 170} y={PIP.y - 340} t={t + 12} text="nước lọc thôi!" w={200} />
+      <K.IconTag t={t + 12} x={PIP.x - 170} y={PIP.y - 340} icon={K.IC.drop} r={52} />
     </g>
   );
 };
@@ -149,7 +149,7 @@ export const P3S6: React.FC<ShotProps> = ({ t, len }) => {
       <Bedroom t={t + 550} veil={0.6} />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.5} />
       <g transform="translate(960 540) scale(1.5)">
-        <ChatScreen x={0} y={0} w={520} t={t} msgs={msgs} />
+        <ChatScreen x={0} y={0} w={520} t={t} msgs={msgs} live={1} />
       </g>
       {/* cocoa cup icon */}
       {t > len * 0.5 ? (
@@ -177,12 +177,10 @@ export const P3S7: React.FC<ShotProps> = ({ t, len }) => {
       <Bedroom t={t + 600} veil={0.6} />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.5} />
       {/* YOU in bed, phone glow on face */}
-      <g transform={`translate(${BED_YOU.x - 200} ${BED_YOU.y + 40}) scale(${BED_YOU.s * 0.9})`}>
-        <K.Hero look={YOU} pose={idle(BED_YOU.x - 200, BED_YOU.y + 40, BED_YOU.s * 0.9, { yaw: 0.6, look: 0.7, back: 0.3, ...faceAt(t, [[0, 'tired'], [len * 0.5, 'happy'], [len, 'happy']]) })} rimId="rimR" shadow={0.3} />
-      </g>
+      <K.Hero look={YOU} pose={idle(BED_YOU.x - 200, BED_YOU.y + 40, BED_YOU.s * 0.9, { yaw: 0.6, look: 0.7, back: 0.3, ...faceAt(t, [[0, 'tired'], [len * 0.5, 'happy'], [len, 'happy']]) })} rimId="rimR" shadow={0.3} />
       <Glow x={BED_YOU.x - 120} y={BED_YOU.y - 60} r={140} kind="cool" o={0.25} />
       <g transform="translate(1050 540) scale(1.35)">
-        <ChatScreen x={0} y={0} w={480} t={t} msgs={msgs} />
+        <ChatScreen x={0} y={0} w={480} t={t} msgs={msgs} live={1} />
       </g>
     </g>
   );
@@ -203,7 +201,7 @@ export const P3S8: React.FC<ShotProps> = ({ t, len }) => {
       <Bedroom t={t + 650} veil={0.6} />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.5} />
       <g transform="translate(960 540) scale(1.4)">
-        <ChatScreen x={0} y={0} w={500} t={t} msgs={msgs} />
+        <ChatScreen x={0} y={0} w={500} t={t} msgs={msgs} live={2} />
       </g>
       {/* flask icon for "thử nghiệm khoa học" */}
       {t > len * 0.5 ? (
@@ -235,7 +233,7 @@ export const P3S9: React.FC<ShotProps> = ({ t, len }) => {
       <Bedroom t={t + 700} veil={0.5} />
       <rect x={0} y={0} width={1920} height={1080} fill="#0E0A1C" opacity={0.45} />
       <g transform="translate(960 540) scale(1.35)">
-        <ChatScreen x={0} y={0} w={500} t={t} msgs={msgs} />
+        <ChatScreen x={0} y={0} w={500} t={t} msgs={msgs} live={0} />
       </g>
       {/* screen relight pulse */}
       {relight > 0 ? (

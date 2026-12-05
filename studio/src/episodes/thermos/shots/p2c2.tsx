@@ -118,7 +118,7 @@ export const P2S13: React.FC<ShotProps> = ({ t, len }) => {
       <K.Hero look={YOU} pose={idle(PIP.x, PIP.y, PIP.s, { yaw: 0.5, look: 0.5, ...faceAt(t, [[0, 'neutral'], [len, 'worried']]) })} rimId="rimR" shadow={0.5} />
       <K.Hero look={MINH} pose={idle(MA.x, MA.y, MA.s, { yaw: -0.35, look: -0.5 })} rimId="rimL" shadow={0.4} />
       <K.Hero look={KHANH} pose={{ ...kh, x: lerp(KH.x + 300, KH.x, slide), ...faceAt(t, [[0, 'smug'], [len, 'smug']]) }} rimId="rimL" shadow={0.4} />
-      <Tag x={KH.x + 140} y={KH.y - 300} t={t + 8} text="chen vào!" w={170} />
+      <K.IconTag t={t + 8} x={KH.x + 140} y={KH.y - 300} icon={K.IC.cut} r={48} />
     </g>
   );
 };

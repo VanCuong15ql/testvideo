@@ -53,9 +53,7 @@ export const P1S10: React.FC<ShotProps> = ({ t, len }) => {
       <K.Hero look={YOU} pose={you} rimId="rimR" shadow={0.5} />
       <K.Hero look={KHANH} pose={{ ...kh, ...faceAt(t, [[0, 'smug'], [len, 'happy']]) }} rimId="rimL" shadow={0.4} />
       {/* distant Minh Anh silhouette holding a grey thermos */}
-      <g transform={`translate(${MA_FAR.x} ${MA_FAR.y - 190 * MA_FAR.s}) scale(${MA_FAR.s})`}>
-        <K.Hero look={MINH} pose={idle(MA_FAR.x, MA_FAR.y, MA_FAR.s, { yaw: -0.3, look: -0.4 })} rimId="rimL" shadow={0.3} />
-      </g>
+      <K.Hero look={MINH} pose={idle(MA_FAR.x, MA_FAR.y, MA_FAR.s, { yaw: -0.3, look: -0.4 })} rimId="rimL" shadow={0.3} />
       <g transform={`translate(${MA_FAR.x + 30 * MA_FAR.s} ${MA_FAR.y - 120 * MA_FAR.s}) scale(${0.5 * MA_FAR.s})`}>
         <Thermos x={0} y={0} kind="you" t={t} />
       </g>
@@ -115,7 +113,7 @@ export const P1S12: React.FC<ShotProps> = ({ t, len }) => {
           <path d="M 0 20 C -30 -10 -10 -40 0 -22 C 10 -40 30 -10 0 20 Z" fill="#F28C9A" stroke={K.INK} strokeWidth={4} />
         </g>
       ) : null}
-      <FloatTag2 t={t} at={len * 0.35} text="THẦM THÍCH ♥" x={MA_NEAR.x - 160} y={MA_NEAR.y - 330} />
+      <K.IconTag t={t - len * 0.35} x={MA_NEAR.x - 160} y={MA_NEAR.y - 330} icon={K.IC.heart} color="#FF7A9E" />
     </g>
   );
 };

@@ -234,7 +234,7 @@ export const P2S36: React.FC<ShotProps> = ({ t, len }) => {
           ))}
         </g>
       ) : null}
-      <Tag x={KH.x + 160} y={KH.y - 300} t={t + 8} text="vỗ vai!" w={160} />
+      <K.IconTag t={t + 8} x={KH.x + 160} y={KH.y - 300} icon={K.IC.thumb} r={48} />
     </g>
   );
 };

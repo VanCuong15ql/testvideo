@@ -94,12 +94,12 @@ export const P1S4: React.FC<ShotProps> = ({ t, len }) => {
     <g transform={camT(kf(t, [[0, 980], [len, 950]]), kf(t, [[0, 590], [len, 575]]), kf(t, [[0, 1.0], [len, 1.12]]))}>
       <Cls t={t} />
       {/* his desk */}
-      <SchoolDeskWrap x={PIP.x} y={PIP.y + 60} />
       <g transform={`translate(0 ${-heave})`}>
         <K.Hero look={YOU} pose={{ ...pose, x }} rimId="rimR" shadow={0.5} />
       </g>
+      <SchoolDeskWrap x={PIP.x} y={PIP.y + 60} />
       {/* thermos in hand lowering to desk */}
-      <g transform={`translate(${x + 60 + slide * -10} ${lerp(560, 760, slide)}) rotate(${lerp(-30, 8, slide)}) scale(0.75)`}>
+      <g transform={`translate(${x + 60 + slide * -10} ${lerp(560, 830, slide)}) rotate(${lerp(-30, 8, slide)}) scale(0.75)`}>
         <Thermos x={0} y={0} kind="minh" t={t} />
       </g>
       {/* breath puffs */}
@@ -122,7 +122,7 @@ const SchoolDeskWrap: React.FC<{ x: number; y: number }> = ({ x, y }) => (
 // P1S5: "đặt phịch chiếc bình lên bàn" — thermos SLAMS down, papers jump, dust puff
 export const P1S5: React.FC<ShotProps> = ({ t, len }) => {
   const slam = clamp((t - 4) / 8);
-  const y = lerp(560, 712, easeIn(slam));
+  const y = lerp(560, 830, easeIn(slam));
   const impact = t > 12 ? Math.exp(-(t - 12) / 10) : 0;
   const pose = idle(PIP.x, PIP.y, PIP.s, {
     yaw: 0.4, look: 0.3,
@@ -132,15 +132,15 @@ export const P1S5: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 960], [len, 955]]), kf(t, [[0, 585], [len, 575]]), kf(t, [[0, 1.5], [len * 0.4, 1.62], [len, 1.55]]))}>
       <Cls t={t} />
-      <SchoolDeskWrap x={PIP.x} y={PIP.y + 60} />
       {(() => { const sh = shake(t, 12, 10, 5 * impact); return <K.Hero look={YOU} pose={{ ...pose, x: pose.x + sh.x, y: pose.y + sh.y }} rimId="rimR" shadow={0.5} />; })()}
+      <SchoolDeskWrap x={PIP.x} y={PIP.y + 60} />
       {/* the thermos falls and lands */}
       <g transform={`translate(${PIP.x + 62} ${y}) rotate(${lerp(-14, 4, slam)}) scale(0.75)`}>
         <Thermos x={0} y={0} kind="minh" t={t} />
       </g>
       {/* impact star + paper jump */}
       {impact > 0.05 ? (
-        <g opacity={impact} transform={`translate(${PIP.x + 62} 690)`}>
+        <g opacity={impact} transform={`translate(${PIP.x + 62} 800)`}>
           {[0, 1, 2, 3, 4, 5].map((i) => {
             const a = (i / 6) * Math.PI * 2 + 0.4;
             return <line key={i} x1={Math.cos(a) * 30} y1={Math.sin(a) * 30} x2={Math.cos(a) * (55 + 40 * (1 - impact))} y2={Math.sin(a) * (55 + 40 * (1 - impact))} stroke="#FFE9B0" strokeWidth={6} strokeLinecap="round" />;
@@ -148,7 +148,7 @@ export const P1S5: React.FC<ShotProps> = ({ t, len }) => {
         </g>
       ) : null}
       {/* notebook jumping */}
-      <g transform={`translate(${PIP.x - 60} ${688 - impact * 26}) rotate(${-8 - impact * 14})`}>
+      <g transform={`translate(${PIP.x - 60} ${800 - impact * 26}) rotate(${-8 - impact * 14})`}>
         <rect x={-46} y={-20} width={92} height={40} rx={5} fill="#3E5A8C" stroke={K.INK} strokeWidth={3.5} />
         <rect x={-40} y={-15} width={80} height={30} rx={3} fill={K.PAPER} stroke={K.INK} strokeWidth={2} />
       </g>

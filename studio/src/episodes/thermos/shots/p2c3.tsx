@@ -53,7 +53,7 @@ export const P2S19: React.FC<ShotProps> = ({ t, len }) => {
           <path d="M 0 -10 L 3 -3 L 10 0 L 3 3 L 0 10 L -3 3 L -10 0 L -3 -3 Z" fill="#FFF6C8" />
         </g>
       ) : null}
-      <Tag x={MA.x - 120} y={MA.y - 320} t={t + len * 0.5} text="tinh nghịch!" w={180} />
+      <K.IconTag t={t + len * 0.5} x={MA.x - 120} y={MA.y - 320} icon={K.IC.spark} r={52} />
     </g>
   );
 };
@@ -243,9 +243,7 @@ export const P2S26: React.FC<ShotProps> = ({ t, len }) => {
     <g transform={camT(kf(t, [[0, 1020], [len, 1000]]), kf(t, [[0, 570], [len, 555]]), kf(t, [[0, 1.4], [len, 1.6]]))}>
       <Cls t={t} />
       <K.Hero look={YOU} pose={{ ...you, headTilt: you.headTilt + laugh * 0.3 }} rimId="rimR" shadow={0.5} />
-      <g transform={`translate(${MA.x + laugh} ${MA.y}) scale(${MA.s})`}>
-        <K.Hero look={MINH} pose={{ ...ma, ...faceAt(t, [[0, 'happy'], [len, 'happy']]) }} rimId="rimL" shadow={0.4} />
-      </g>
+      <K.Hero look={MINH} pose={{ ...ma, x: ma.x + laugh, ...faceAt(t, [[0, 'happy'], [len, 'happy']]) }} rimId="rimL" shadow={0.4} />
       {/* laugh sparkles */}
       {[0, 1, 2, 3].map((i) => (
         <g key={i} transform={`translate(${MA.x - 60 + i * 45} ${MA.y - 300 - (i % 2) * 30 + Math.sin(t * 0.2 + i) * 10}) scale(${0.5 + 0.3 * Math.sin(t * 0.3 + i * 1.5)})`} opacity={0.8}>
@@ -253,8 +251,8 @@ export const P2S26: React.FC<ShotProps> = ({ t, len }) => {
         </g>
       ))}
       {/* Khải in background, forgotten */}
-      <g transform={`translate(${KH.x} ${KH.y}) scale(${KH.s * 0.85})`} opacity={0.6}>
-        <K.Hero look={KHANH} pose={idle(KH.x, KH.y, KH.s, { yaw: -0.5, look: -0.8, ...faceAt(t, [[0, 'oops'], [len, 'oops']]) })} rimId="rimL" shadow={0.3} />
+      <g opacity={0.6}>
+        <K.Hero look={KHANH} pose={idle(KH.x, KH.y, KH.s * 0.85, { yaw: -0.5, look: -0.8, ...faceAt(t, [[0, 'oops'], [len, 'oops']]) })} rimId="rimL" shadow={0.3} />
       </g>
     </g>
   );

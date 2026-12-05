@@ -60,7 +60,7 @@ export const P2S2: React.FC<ShotProps> = ({ t, len }) => {
       {sparkle > 0 ? [0, 1].map((i) => (
         <path key={i} d={`M ${MA_NEAR.x - 30 + i * 34} ${MA_NEAR.y - 180} l 6 -10 l 6 10 l -6 4 Z`} fill="#FFF6C8" opacity={sparkle * (0.5 + 0.5 * Math.sin(t * 0.3 + i * 2))} transform={`scale(${MA_NEAR.s}) translate(${-(MA_NEAR.x - 30 + i * 34) * (1 - MA_NEAR.s)} ${-(MA_NEAR.y - 180) * (1 - MA_NEAR.s)})`} />
       )) : null}
-      <Tag x={MA_NEAR.x - 120} y={MA_NEAR.y - 320} t={t + 10} text="tò mò!" w={150} />
+      <K.IconTag t={t + 10} x={MA_NEAR.x - 120} y={MA_NEAR.y - 320} icon={K.IC.search} r={48} />
     </g>
   );
 };
@@ -158,9 +158,7 @@ export const P2S7: React.FC<ShotProps> = ({ t, len }) => {
     <g transform={camT(kf(t, [[0, 980], [len, 960]]), kf(t, [[0, 575], [len, 565]]), kf(t, [[0, 1.25], [len, 1.4]]))}>
       <Cls t={t} />
       <K.Hero look={YOU} pose={idle(PIP.x, PIP.y, PIP.s, { yaw: 0.5, look: 0.5, ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) })} rimId="rimR" shadow={0.5} />
-      <g transform={`translate(${MA_NEAR.x + shiver} ${MA_NEAR.y}) scale(${MA_NEAR.s})`}>
-        <K.Hero look={MINH} pose={{ ...ma, ...faceAt(t, [[0, 'neutral'], [len * 0.4, 'worried'], [len, 'neutral']]) }} rimId="rimL" shadow={0.4} />
-      </g>
+      <K.Hero look={MINH} pose={{ ...ma, x: ma.x + shiver, ...faceAt(t, [[0, 'neutral'], [len * 0.4, 'worried'], [len, 'neutral']]) }} rimId="rimL" shadow={0.4} />
       {/* YOUR grey thermos on the desk between them */}
       <g transform={`translate(${(PIP.x + MA_NEAR.x) / 2 + 40} ${deskY - 60}) scale(0.7)`}>
         <Thermos x={0} y={0} kind="you" t={t} />

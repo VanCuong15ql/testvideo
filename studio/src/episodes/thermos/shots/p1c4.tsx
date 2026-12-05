@@ -147,17 +147,15 @@ export const P1S25: React.FC<ShotProps> = ({ t, len }) => {
   const gulp = clamp((t - 8) / 12);
   const pose = idle(PIP.x, PIP.y, PIP.s, {
     yaw: 0.4, look: 0.4, headTilt: -4,
-    armR: { a: 60, b: -40 },
+    armR: { a: lerp(30, 78, gulp), b: lerp(-8, -52, gulp) },
     ...faceAt(t, [[0, 'shock'], [len * 0.5, 'happy'], [len, 'smug']]),
   });
-  const thX = PIP.x + 55, thY = lerp(PIP.y - 60, PIP.y - 170, Math.sin(gulp * Math.PI));
+  const heroPose = { ...pose, y: PIP.y - Math.sin(gulp * Math.PI) * 8 };
   return (
     <g transform={camT(kf(t, [[0, 960], [len, 950]]), kf(t, [[0, 575], [len, 565]]), kf(t, [[0, 1.45], [len, 1.55]]))}>
       <Cls t={t} />
-      <K.Hero look={YOU} pose={{ ...pose, y: PIP.y - Math.sin(gulp * Math.PI) * 8 }} rimId="rimR" shadow={0.5} />
-      <g transform={`translate(${thX} ${thY}) rotate(${-10 + gulp * 18}) scale(0.78)`}>
-        <Thermos x={0} y={0} kind="minh" t={t} />
-      </g>
+      <K.Hero look={YOU} pose={heroPose} rimId="rimR" shadow={0.5} />
+      <K.HeldThermos pose={heroPose} side="R" kind="minh" s={0.55} t={t} dy={16} />
       {/* gulp bubbles */}
       {gulp > 0.3 && gulp < 1 ? [0, 1].map((i) => (
         <circle key={i} cx={PIP.x + 70 + i * 30} cy={PIP.y - 220 - i * 40 - gulp * 50} r={14 - i * 4} fill={K.PAPER} stroke={K.INK} strokeWidth={3} opacity={Math.sin(gulp * Math.PI)} />
@@ -180,15 +178,11 @@ export const P1S26: React.FC<ShotProps> = ({ t, len }) => {
     { f: len, p: { look: 0.6 } },
   ]);
   return (
-    <g transform={camT(kf(t, [[0, 990], [len, 980]]), kf(t, [[0, 580], [len, 570]]), kf(t, [[0, 1.3], [len, 1.4]]))}>
+    <g transform={camT(kf(t, [[0, KH.x], [len, KH.x - 10]]), kf(t, [[0, KH.y - 160], [len, KH.y - 170]]), kf(t, [[0, 1.55], [len, 1.7]]))}>
       <Cls t={t} />
       <K.Hero look={KHANH} pose={{ ...kh, ...faceAt(t, [[0, 'smug'], [len * 0.4, 'neutral'], [len, 'worried']]) }} rimId="rimL" shadow={0.4} />
-      {/* YOU small in frame, still smug */}
-      <g transform={`translate(${PIP.x} ${PIP.y}) scale(${PIP.s * 0.8})`} opacity={0.9}>
-        <K.Hero look={YOU} pose={idle(PIP.x, PIP.y, PIP.s, { yaw: 0.5, look: 0.5, ...faceAt(t, [[0, 'smug'], [len, 'smug']]) })} rimId="rimR" shadow={0.4} />
-      </g>
       {/* suspicion ticks */}
-      <Tag x={KH.x - 160} y={KH.y - 300} t={t + 10} text="hửm?" w={140} />
+      <K.IconTag t={t + 10} x={KH.x - 160} y={KH.y - 300} icon={K.IC.ask} r={48} />
     </g>
   );
 };

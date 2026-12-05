@@ -1421,10 +1421,10 @@
  "fx": [],
  "audio": {
   "voice": "thermos/voice.wav",
-  "voiceVol": 0.6355,
+  "voiceVol": 0.8,
   "sfx": "thermos/sfx.wav",
-  "sfxVol": 0.8,
+  "sfxVol": 0.7728,
   "music": "thermos/music.wav",
-  "musicVol": 0.1812
+  "musicVol": 0.2281
  }
 }
