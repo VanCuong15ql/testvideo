@@ -1,0 +1,761 @@
+{
+ "id": "Stepback",
+ "slug": "stepback",
+ "title": [
+  "Stepback"
+ ],
+ "tail": 2.5,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "P1S1",
+   "size": "story",
+   "note": "never take a step backward."
+  },
+  {
+   "id": "P1S2",
+   "size": "story",
+   "note": "This school has one rule,"
+  },
+  {
+   "id": "P1S3",
+   "size": "story",
+   "note": "never take a single step backward."
+  },
+  {
+   "id": "P1S4",
+   "size": "story",
+   "note": "I was three feet from the front gate at 2.58 p.m."
+  },
+  {
+   "id": "P1S5",
+   "size": "story",
+   "note": "when a stray basketball bounced straight toward my face."
+  },
+  {
+   "id": "P1S6",
+   "size": "story",
+   "note": "I didn't think, I flinched."
+  },
+  {
+   "id": "P1S7",
+   "size": "story",
+   "note": "My left heel slid six inches behind my right."
+  },
+  {
+   "id": "P1S8",
+   "size": "story",
+   "note": "Snap."
+  },
+  {
+   "id": "P1S9",
+   "size": "story",
+   "note": "The afternoon sun vanished."
+  },
+  {
+   "id": "P1S10",
+   "size": "story",
+   "note": "The hallway disappeared. And suddenly,"
+  },
+  {
+   "id": "P1S11",
+   "size": "story",
+   "note": "I was standing outside the front gate at 7 a.m."
+  },
+  {
+   "id": "P1S12",
+   "size": "story",
+   "note": "holding the exact same lukewarm iced coffee."
+  },
+  {
+   "id": "P1S13",
+   "size": "story",
+   "note": "No, no, no. I groaned, checking my watch."
+  },
+  {
+   "id": "P1S14",
+   "size": "story",
+   "note": "I was right there."
+  },
+  {
+   "id": "P1S15",
+   "size": "story",
+   "note": "Welcome to Northbridge High."
+  },
+  {
+   "id": "P1S16",
+   "size": "story",
+   "note": "You can chew gum in class."
+  },
+  {
+   "id": "P1S17",
+   "size": "story",
+   "note": "You can sleep through history."
+  },
+  {
+   "id": "P1S18",
+   "size": "story",
+   "note": "You can even wear pajama pants to an assembly."
+  },
+  {
+   "id": "P1S19",
+   "size": "story",
+   "note": "The principal doesn't care about any of that because at Northbridge,"
+  },
+  {
+   "id": "P1S20",
+   "size": "story",
+   "note": "there is only one way and only one rule and it's built right into the floorboards."
+  },
+  {
+   "id": "P1S21",
+   "size": "story",
+   "note": "Take a full step backward on campus and your entire day rewinds to 7 a.m."
+  },
+  {
+   "id": "P1S22",
+   "size": "story",
+   "note": "You keep your memories, your aching feet,"
+  },
+  {
+   "id": "P1S23",
+   "size": "story",
+   "note": "and every ounce of your regret."
+  },
+  {
+   "id": "P1S24",
+   "size": "story",
+   "note": "Everyone else, they reset completely."
+  },
+  {
+   "id": "P1S25",
+   "size": "story",
+   "note": "That's why our hallways look like a weird synchronized dance."
+  },
+  {
+   "id": "P1S26",
+   "size": "story",
+   "note": "If you drop a pencil behind you, you don't back up to grab it. You walk forward in a wide,"
+  },
+  {
+   "id": "P1S27",
+   "size": "story",
+   "note": "dramatic circle like a malfunctioning Roomba."
+  },
+  {
+   "id": "P1S28",
+   "size": "story",
+   "note": "My best friend Sam calls it the loop tax."
+  },
+  {
+   "id": "P1S29",
+   "size": "story",
+   "note": "You looped again, didn't you? Sam asked,"
+  },
+  {
+   "id": "P1S30",
+   "size": "story",
+   "note": "catching up to me by the lockers at 7.15 a.m."
+  },
+  {
+   "id": "P1S31",
+   "size": "story",
+   "note": "He pointed at my slightly crushed coffee cup."
+  },
+  {
+   "id": "P1S32",
+   "size": "story",
+   "note": "You only squeeze the lid like that when you're mad at time."
+  },
+  {
+   "id": "P1S33",
+   "size": "story",
+   "note": "I had the speech nailed, Sam,"
+  },
+  {
+   "id": "P1S34",
+   "size": "story",
+   "note": "I said, rubbing my temples."
+  },
+  {
+   "id": "P1S35",
+   "size": "story",
+   "note": "Maya actually laughed at my opening joke."
+  },
+  {
+   "id": "P1S36",
+   "size": "story",
+   "note": "The whole gym clapped."
+  },
+  {
+   "id": "P1S37",
+   "size": "story",
+   "note": "And then I stepped back from a rogue basketball at 2.50 a.m."
+  },
+  {
+   "id": "P1S38",
+   "size": "story",
+   "note": "Sam zipped his backpack,"
+  },
+  {
+   "id": "P1S39",
+   "size": "story",
+   "note": "looking unusually quiet."
+  },
+  {
+   "id": "P1S40",
+   "size": "story",
+   "note": "Right, well, maybe don't worry about making it perfect this time."
+  },
+  {
+   "id": "P1S41",
+   "size": "story",
+   "note": "Just get through the day, okay?"
+  },
+  {
+   "id": "P1S42",
+   "size": "story",
+   "note": "Are you kidding? This is student council finals,"
+  },
+  {
+   "id": "P1S43",
+   "size": "story",
+   "note": "I said, already power walking toward English class."
+  },
+  {
+   "id": "P1S44",
+   "size": "story",
+   "note": "I'm not settling for okay. Normally, I love the rule."
+  },
+  {
+   "id": "P2S1",
+   "size": "story",
+   "note": "It's basically a built-in cheat code."
+  },
+  {
+   "id": "P2S2",
+   "size": "story",
+   "note": "At 9 a.m., Mr. Davis surprised us with a pop quiz."
+  },
+  {
+   "id": "P2S3",
+   "size": "story",
+   "note": "I bombed question four,"
+  },
+  {
+   "id": "P2S4",
+   "size": "story",
+   "note": "walked behind my desk, and took one crisp step backward."
+  },
+  {
+   "id": "P2S5",
+   "size": "story",
+   "note": "Snap! 7 a.m."
+  },
+  {
+   "id": "P2S6",
+   "size": "story",
+   "note": "By 9.05 a.m., I turned in 100%. At 11.30 a.m.,"
+  },
+  {
+   "id": "P2S7",
+   "size": "story",
+   "note": "a senior bumped my elbow and dumped spaghetti down my white hoodie."
+  },
+  {
+   "id": "P2S8",
+   "size": "story",
+   "note": "One step back. Snap! This time,"
+  },
+  {
+   "id": "P2S9",
+   "size": "story",
+   "note": "I wore a dark jacket and sidestepped him like a ninja."
+  },
+  {
+   "id": "P2S10",
+   "size": "story",
+   "note": "By noon, I felt untouchable."
+  },
+  {
+   "id": "P2S11",
+   "size": "story",
+   "note": "So when I stepped onto the gym stage at 1.15 p.m. for my student council speech,"
+  },
+  {
+   "id": "P2S12",
+   "size": "story",
+   "note": "I had one goal."
+  },
+  {
+   "id": "P2S13",
+   "size": "story",
+   "note": "Make Maya smile."
+  },
+  {
+   "id": "P2S14",
+   "size": "story",
+   "note": "I delivered the first line. No laugh."
+  },
+  {
+   "id": "P2S15",
+   "size": "story",
+   "note": "Just polite coughing."
+  },
+  {
+   "id": "P2S16",
+   "size": "story",
+   "note": "My foot hovered an inch behind me, ready to reset,"
+  },
+  {
+   "id": "P2S17",
+   "size": "story",
+   "note": "when I caught Sam waving frantically from the bleachers. He was pointing at his watch,"
+  },
+  {
+   "id": "P2S18",
+   "size": "story",
+   "note": "mouthing something I couldn't hear. Sorry, buddy. I muttered and stepped backward."
+  },
+  {
+   "id": "P2S19",
+   "size": "story",
+   "note": "Snap! 7 a.m."
+  },
+  {
+   "id": "P2S20",
+   "size": "story",
+   "note": "I ran the morning again. Faster, sharper,"
+  },
+  {
+   "id": "P2S21",
+   "size": "story",
+   "note": "better posture. Snap!"
+  },
+  {
+   "id": "P2S22",
+   "size": "story",
+   "note": "7 a.m. I changed the joke."
+  },
+  {
+   "id": "P2S23",
+   "size": "story",
+   "note": "Snap! 7 a.m."
+  },
+  {
+   "id": "P2S24",
+   "size": "story",
+   "note": "By my sixth loop, my legs felt like lead,"
+  },
+  {
+   "id": "P2S25",
+   "size": "story",
+   "note": "and my brain was buzzing like an old microwave."
+  },
+  {
+   "id": "P2S26",
+   "size": "story",
+   "note": "I didn't know what to do. I barely said two words to Sam at lunch because I was too busy rehearsing in the mirror."
+  },
+  {
+   "id": "P3S1",
+   "size": "story",
+   "note": "At 1.15 p.m., I finally nailed it. The gym roared."
+  },
+  {
+   "id": "P3S2",
+   "size": "story",
+   "note": "Maya gave me a genuine two-thumbs-up grin from the front row."
+  },
+  {
+   "id": "P3S3",
+   "size": "story",
+   "note": "I walked out of those double doors at 2.50 p.m., feeling like the king of Northbridge High."
+  },
+  {
+   "id": "P3S4",
+   "size": "story",
+   "note": "And that's when I saw Sam."
+  },
+  {
+   "id": "P3S5",
+   "size": "story",
+   "note": "He wasn't by the lockers."
+  },
+  {
+   "id": "P3S6",
+   "size": "story",
+   "note": "He was out by the curb,"
+  },
+  {
+   "id": "P3S7",
+   "size": "story",
+   "note": "loading a beat-up blue suitcase into the trunk of his mom's station wagon."
+  },
+  {
+   "id": "P3S8",
+   "size": "story",
+   "note": "My stomach dropped."
+  },
+  {
+   "id": "P3S9",
+   "size": "story",
+   "note": "\"'Sam?' I yelled, sprinting across the lawn."
+  },
+  {
+   "id": "P3S10",
+   "size": "story",
+   "note": "\"'What are you doing?'"
+  },
+  {
+   "id": "P3S11",
+   "size": "story",
+   "note": "Sam closed the trunk gently."
+  },
+  {
+   "id": "P3S12",
+   "size": "story",
+   "note": "His eyes were red."
+  },
+  {
+   "id": "P3S13",
+   "size": "story",
+   "note": "\"'My dad's transfer went through yesterday,' he said softly."
+  },
+  {
+   "id": "P3S14",
+   "size": "story",
+   "note": "\"'Our flight's at five."
+  },
+  {
+   "id": "P3S15",
+   "size": "story",
+   "note": "I tried to tell you at lunch, Leo, but you were memorizing note cards."
+  },
+  {
+   "id": "P3S16",
+   "size": "story",
+   "note": "And then during your speech, I tried to wave you down."
+  },
+  {
+   "id": "P3S17",
+   "size": "story",
+   "note": "Wait, you're leaving right now?' I took a step toward him, panicked."
+  },
+  {
+   "id": "P3S18",
+   "size": "story",
+   "note": "We didn't even hang out."
+  },
+  {
+   "id": "P3S19",
+   "size": "story",
+   "note": "I didn't even get to say goodbye."
+  },
+  {
+   "id": "P3S20",
+   "size": "story",
+   "note": "Yeah, well, Sam forced a small smile,"
+  },
+  {
+   "id": "P3S21",
+   "size": "story",
+   "note": "climbing into the passenger seat."
+  },
+  {
+   "id": "P3S22",
+   "size": "story",
+   "note": "I guess you ran out of loops."
+  },
+  {
+   "id": "P3S23",
+   "size": "story",
+   "note": "The car door clicked shut."
+  },
+  {
+   "id": "P3S24",
+   "size": "story",
+   "note": "The engine hummed."
+  },
+  {
+   "id": "P3S25",
+   "size": "story",
+   "note": "I stood frozen on the sidewalk."
+  },
+  {
+   "id": "P3S26",
+   "size": "story",
+   "note": "For the first time all day,"
+  },
+  {
+   "id": "P3S27",
+   "size": "story",
+   "note": "I didn't care about the speech."
+  },
+  {
+   "id": "P3S28",
+   "size": "story",
+   "note": "I didn't care about Maya's thumbs-up, or the pop quiz, or the spotless jacket."
+  },
+  {
+   "id": "P3S29",
+   "size": "story",
+   "note": "I just needed my more. I looked at my morning bag."
+  },
+  {
+   "id": "P3S30",
+   "size": "story",
+   "note": "I stared down at my sneakers."
+  },
+  {
+   "id": "P3S31",
+   "size": "story",
+   "note": "If I stepped backward right now, I'd lose the perfect speech."
+  },
+  {
+   "id": "P3S32",
+   "size": "story",
+   "note": "I'd lose the applause. I'd have to sit through Mr."
+  },
+  {
+   "id": "P3S33",
+   "size": "story",
+   "note": "Davis's quiz all over again on tired legs."
+  },
+  {
+   "id": "P3S34",
+   "size": "story",
+   "note": "The station wagon's blinker clicked on."
+  },
+  {
+   "id": "P3S35",
+   "size": "story",
+   "note": "I didn't hesitate."
+  },
+  {
+   "id": "P3S36",
+   "size": "story",
+   "note": "I took one giant step backward."
+  },
+  {
+   "id": "P4S1",
+   "size": "story",
+   "note": "Snap. 7am, front gate."
+  },
+  {
+   "id": "P4S2",
+   "size": "story",
+   "note": "Lukewarm coffee."
+  },
+  {
+   "id": "P4S3",
+   "size": "story",
+   "note": "My legs burned and my head pounded, but I didn't care."
+  },
+  {
+   "id": "P4S4",
+   "size": "story",
+   "note": "When Sam walked up to my locker at 7.15am,"
+  },
+  {
+   "id": "P4S5",
+   "size": "story",
+   "note": "looking at his shoes,"
+  },
+  {
+   "id": "P4S6",
+   "size": "story",
+   "note": "I didn't talk about my speech."
+  },
+  {
+   "id": "P4S7",
+   "size": "story",
+   "note": "Hey, I said, tossing my coffee in the trash."
+  },
+  {
+   "id": "P4S8",
+   "size": "story",
+   "note": "Want to skip first period and get pancakes?"
+  },
+  {
+   "id": "P4S9",
+   "size": "story",
+   "note": "Sam blinked. Wait, what about the pop quiz?"
+  },
+  {
+   "id": "P4S10",
+   "size": "story",
+   "note": "What about Maya? Forget the quiz,"
+  },
+  {
+   "id": "P4S11",
+   "size": "story",
+   "note": "I said, slinging an arm over his shoulders."
+  },
+  {
+   "id": "P4S12",
+   "size": "story",
+   "note": "And I can bomb a speech in front of Maya anytime."
+  },
+  {
+   "id": "P4S13",
+   "size": "story",
+   "note": "Come on. I failed Mr. Davis's quiz,"
+  },
+  {
+   "id": "P4S14",
+   "size": "story",
+   "note": "on purpose, just to hand it in fast."
+  },
+  {
+   "id": "P4S15",
+   "size": "story",
+   "note": "At lunch, I didn't touch a single note card."
+  },
+  {
+   "id": "P4S16",
+   "size": "story",
+   "note": "Sam and I sat on the bleachers,"
+  },
+  {
+   "id": "P4S17",
+   "size": "story",
+   "note": "splitting greasy fries while he told me how terrified he was about starting over in a new city."
+  },
+  {
+   "id": "P4S18",
+   "size": "story",
+   "note": "When 1.15pm rolled around, I walked onto that stage,"
+  },
+  {
+   "id": "P4S19",
+   "size": "story",
+   "note": "forgot half my lines,"
+  },
+  {
+   "id": "P4S20",
+   "size": "story",
+   "note": "tripped over the microphone cord,"
+  },
+  {
+   "id": "P4S21",
+   "size": "story",
+   "note": "and ended with a solid 10 seconds of awkward silence."
+  },
+  {
+   "id": "P4S22",
+   "size": "story",
+   "note": "My heel twitched."
+  },
+  {
+   "id": "P4S23",
+   "size": "story",
+   "note": "One step back would fix it all."
+  },
+  {
+   "id": "P4S24",
+   "size": "story",
+   "note": "I planted both feet firmly into the floorboards, bowed like an idiot,"
+  },
+  {
+   "id": "P4S25",
+   "size": "story",
+   "note": "and walked straight off the stage."
+  },
+  {
+   "id": "P4S26",
+   "size": "story",
+   "note": "At 2.55pm,"
+  },
+  {
+   "id": "P4S27",
+   "size": "story",
+   "note": "I stood by the curb with Sam. No applause,"
+  },
+  {
+   "id": "P4S28",
+   "size": "story",
+   "note": "a massive zero on my history quiz, and a mustard stain on my sleeve."
+  },
+  {
+   "id": "P4S29",
+   "size": "story",
+   "note": "Sam tossed his blue suitcase into the trunk and looked at me."
+  },
+  {
+   "id": "P4S30",
+   "size": "story",
+   "note": "He really tanked that speech, man."
+  },
+  {
+   "id": "P4S31",
+   "size": "story",
+   "note": "Yeah. I smiled,"
+  },
+  {
+   "id": "P4S32",
+   "size": "story",
+   "note": "leaning against the fender."
+  },
+  {
+   "id": "P4S33",
+   "size": "story",
+   "note": "Best day I've had all year."
+  },
+  {
+   "id": "P4S34",
+   "size": "story",
+   "note": "Sam laughed a real loud laugh and pulled me into a quick hug before getting into the car."
+  },
+  {
+   "id": "P4S35",
+   "size": "story",
+   "note": "As the station wagon pulled away,"
+  },
+  {
+   "id": "P4S36",
+   "size": "story",
+   "note": "I stood at the edge of the sidewalk,"
+  },
+  {
+   "id": "P4S37",
+   "size": "story",
+   "note": "watching it turn the corner."
+  },
+  {
+   "id": "P4S38",
+   "size": "story",
+   "note": "I didn't take a single step back."
+  },
+  {
+   "id": "P4S39",
+   "size": "story",
+   "note": "Because some days aren't meant to be fixed."
+  },
+  {
+   "id": "P4S40",
+   "size": "story",
+   "note": "They're just meant to be lived."
+  },
+  {
+   "id": "P4S41",
+   "size": "story",
+   "note": "Now, tell me."
+  },
+  {
+   "id": "P4S42",
+   "size": "story",
+   "note": "If you had one rewind at your school,"
+  },
+  {
+   "id": "P4S43",
+   "size": "story",
+   "note": "would you use it to ace a test,"
+  },
+  {
+   "id": "P4S44",
+   "size": "story",
+   "note": "or to fix a moment you didn't realize mattered?"
+  }
+ ]
+}

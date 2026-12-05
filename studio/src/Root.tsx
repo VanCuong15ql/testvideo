@@ -6,6 +6,7 @@ import { EPISODES } from './episodes';
 import { CastSheet } from './CastSheet';
 import { NinaTurns } from './NinaTurns';
 import { CastWalk } from './CastWalk';
+import { Cls2 } from './Cls2';
 
 // Every episode gets two compositions: <Id> (the film) and <Id>Board (one frame per shot, at its key frame, for the
 // storyboard). Cast renders the cast sheet.
@@ -24,6 +25,7 @@ export const Root: React.FC = () => {
       <Composition id="Cast" component={CastSheet} durationInFrames={1} {...common} />
       <Composition id="NinaTurns" component={NinaTurns} durationInFrames={1} {...common} />
       <Composition id="CastWalk" component={CastWalk} durationInFrames={1} {...common} />
+      <Composition id="Cls2" component={Cls2} durationInFrames={1} {...common} />
     </>
   );
 };

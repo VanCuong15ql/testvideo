@@ -8,5 +8,6 @@ import { drawings } from './drawings';
 import { redString } from './red-string';
 import { thermos } from './thermos';
 import { rules } from './rules';
+import { stepback } from './stepback';
 
-export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules];
+export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback];

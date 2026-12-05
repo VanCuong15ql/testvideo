@@ -1,0 +1,45 @@
+{
+ "language": "en",
+ "voices": {"male": "Narrator/Charon", "female": "Emma/Leda"},
+ "female": [],
+ "note": "you -> Leo (nam chính, narrator), sam -> Sam (best friend), other -> biệt danh 'Loop Tax' + câu hỏi kết nói thẳng với khán giả. Tất cả hội thoại đều nam → cùng giọng Charon, phân biệt bằng style.",
+ "quotes": [
+  "you","you","other","sam","sam","you","you","sam","you","you",
+  "you",
+  "you","you","sam","sam","you","you","sam","sam",
+  "you","you","sam","you","you","sam","you","you"
+ ],
+ "base_styles": {
+  "sam": "young male best friend, casual, natural",
+  "you": "young male narrator, casual, expressive"
+ },
+ "styles": {
+  "0": "panicked, groaning",
+  "1": "panicked, dismayed",
+  "2": "dry, quoting a nickname",
+  "3": "knowing, teasing",
+  "4": "amused, observant",
+  "5": "confident, animated",
+  "6": "excited, talking fast",
+  "7": "quiet, hesitant, letting him down",
+  "8": "indignant, defiant",
+  "9": "determined, emphatic",
+  "10": "muttered, regretful, quiet",
+  "11": "panicked shout",
+  "12": "panicked, loud",
+  "13": "soft, pained",
+  "14": "quiet, wounded, explaining",
+  "15": "shocked, panicked",
+  "16": "desperate, pleading",
+  "17": "forced smile, quiet",
+  "18": "bittersweet, gentle, sad",
+  "19": "casual, warm, impulsive",
+  "20": "eager, hopeful",
+  "21": "surprised, confused",
+  "22": "easygoing, dismissive",
+  "23": "joking, warm, impulsive",
+  "24": "teasing, affectionate",
+  "25": "warm, genuine",
+  "26": "sincere, smiling"
+ }
+}

@@ -12,6 +12,7 @@ export * from './episode';
 export * from './sets/study';
 export * from './sets/stairwell';
 export * from './sets/classroom';
+export * from './sets/classroom2';
 export * from './sets/rooftop';
 export * from './sets/kitchen';
 export * from './sets/schematic';
