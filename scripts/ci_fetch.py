@@ -17,6 +17,7 @@ import json
 import shutil
 import subprocess
 import sys
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -92,17 +93,41 @@ def find_aria2():
     return str(links) if links.exists() else None
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def signed_url(tok, repo, art_id):
+    """Resolve the artifact zip endpoint to its Azure signed URL.
+
+    The signed URL authorizes itself — sending the GitHub Bearer token to it
+    makes Azure return 401 (aria2/curl forward headers across redirects).
+    """
+    req = urllib.request.Request(
+        f"{API}/repos/{repo}/actions/artifacts/{art_id}/zip",
+        headers={"Authorization": f"Bearer {tok}",
+                 "Accept": "application/vnd.github+json"})
+    opener = urllib.request.build_opener(_NoRedirect)
+    try:
+        opener.open(req)
+    except urllib.error.HTTPError as e:
+        loc = e.headers.get("Location")
+        if loc:
+            return loc
+        raise
+    sys.exit("artifact zip endpoint did not redirect")
+
+
 def download(tok, repo, art_id, size_mb, dest_zip):
-    url = f"{API}/repos/{repo}/actions/artifacts/{art_id}/zip"
+    url = signed_url(tok, repo, art_id)
     aria = find_aria2()
     if aria:
         cmd = [aria, "-x", "16", "-s", "16", "-k", "1M", "--file-allocation=none",
                "--summary-interval=10", "--console-log-level=warn",
-               "--header", f"Authorization: Bearer {tok}",
                "--dir", str(dest_zip.parent), "--out", dest_zip.name, url]
     else:
-        cmd = ["curl", "-sL", "-H", f"Authorization: Bearer {tok}",
-               "-o", str(dest_zip), url]
+        cmd = ["curl", "-sL", "-o", str(dest_zip), url]
     print(f"downloading {size_mb} MB via {'aria2c x16' if aria else 'curl'} ...")
     r = subprocess.run(cmd)
     if r.returncode != 0 or not dest_zip.exists():

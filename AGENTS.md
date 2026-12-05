@@ -30,6 +30,7 @@ python ../scripts/sfx.py <slug> --dry             # list clips, show what's cach
 python ../scripts/master.py <slug>                # local render + loudnorm to -14 LUFS
 python ../scripts/master.py <slug> --skip-render  # loudnorm/copy an already-rendered <slug>-raw.mp4
 python ../scripts/ci_fetch.py <slug>              # download latest CI video artifact (aria2 x16, curl fallback)
+python ../scripts/ci_wait.py <slug>               # poll until the HEAD render finishes, then auto-fetch it
 ```
 
 ## Conventions
