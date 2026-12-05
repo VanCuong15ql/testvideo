@@ -29,7 +29,7 @@ const samP = (t: number, extra: Partial<Pose> = {}, expr: Parameters<typeof face
 });
 
 const TwoShot: React.FC<{ t: number; len: number; me: Pose; sam: Pose; id: string; camS?: number; camDX?: number; camDY?: number }> = ({ t, len, me, sam, id, camS = 1.0, camDX = 0, camDY = 0 }) => {
-  const cam = { cx: kf(t, [[0, 1000 + camDX], [len, 990 + camDX]]), cy: kf(t, [[0, 620 + camDY], [len, 590 + camDY]]), s: kf(t, [[0, camS], [len, camS * 1.1]]) };
+  const cam = { cx: kf(t, [[0, 1000 + camDX], [len, 990 + camDX]]), cy: kf(t, [[0, 620 + camDY], [len, 590 + camDY]]), s: kf(t, [[0, camS], [len, camS * 1.05]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 500} id={id} glow={0.8} />
@@ -54,7 +54,7 @@ export const P4S22: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = meP(t, { look: 0.65 }, [[0, 'shock'], [80, 'worried']]);
   const p2 = samP(t, {}, [[0, 'shock'], [60, 'tired']]);
   const p3 = { ...idle(A_P2.x, A_P2.y, A_P2.s, { look: 0.6 }), ...faceAt(t, [[0, 'shock']]) };
-  const cam = { cx: kf(t, [[0, 1000], [len, 1000]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, 0.9], [len, 1.0]]) };
+  const cam = { cx: kf(t, [[0, 1000], [len, 1000]]), cy: kf(t, [[0, 620], [len, 590]]), s: kf(t, [[0, 0.9], [len, 0.95]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 530} id="ep422" glow={0.9 - quietK * 0.4} />
@@ -81,7 +81,7 @@ export const P4S22: React.FC<ShotProps> = ({ t, len }) => {
 export const P4S23: React.FC<ShotProps> = ({ t, len }) => {
   const stopK = easeOut(clamp((t - 23) / 30));
   const p = { ...walkPose(kf(t, [[0, 1900], [30, 1620], [len, 1620]]), t * 0.12, 900, 1.0, { look: -0.6, ...faceAt(t, [[0, 'neutral'], [60, 'shock']]) }, -1), ...{ x: kf(t, [[0, 1900], [30, 1620], [len, 1620]]) } };
-  const cam = { cx: kf(t, [[0, 1500], [len, 1450]]), cy: kf(t, [[0, 600], [len, 570]]), s: kf(t, [[0, 1.0], [len, 1.3]]) };
+  const cam = { cx: kf(t, [[0, 1500], [len, 1450]]), cy: kf(t, [[0, 600], [len, 570]]), s: kf(t, [[0, 1], [len, 1.15]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 560} id="ep423" glow={0.8} />
@@ -116,7 +116,7 @@ export const P4S23: React.FC<ShotProps> = ({ t, len }) => {
 // Coach's gaze pans ME→Sam; two gaze lines.
 export const P4S24: React.FC<ShotProps> = ({ t, len }) => {
   const gazeK = easeInOut(clamp((t - 5) / 50));
-  const cam = { cx: kf(t, [[0, 1300], [len, 1250]]), cy: kf(t, [[0, 590], [len, 560]]), s: kf(t, [[0, 1.1], [len, 1.4]]) };
+  const cam = { cx: kf(t, [[0, 1300], [len, 1250]]), cy: kf(t, [[0, 590], [len, 560]]), s: kf(t, [[0, 1.1], [len, 1.25]]) };
   const [gx1, gy1] = scr(cam.cx, cam.cy, cam.s, COACH_P.x - 60, COACH_P.y - 200);
   const [mx1, my1] = scr(cam.cx, cam.cy, cam.s, M_P.x, M_P.y - 240);
   const [sx1, sy1] = scr(cam.cx, cam.cy, cam.s, SAM_P.x, SAM_P.y - 200);

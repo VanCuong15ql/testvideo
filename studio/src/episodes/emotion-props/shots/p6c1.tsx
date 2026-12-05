@@ -29,7 +29,7 @@ const P = (x: number, y: number, s: number, look: number, extra: Partial<Pose> =
 });
 
 const DinnerShot: React.FC<{ t: number; len: number; me: Pose; sam: Pose; mom?: Pose; dad?: Pose; id: string; camS?: number; camDX?: number; camDY?: number }> = ({ t, len, me, sam, mom, dad, id, camS = 1.0, camDX = 0, camDY = 0 }) => {
-  const cam = { cx: kf(t, [[0, 1050 + camDX], [len, 1030 + camDX]]), cy: kf(t, [[0, 700 + camDY], [len, 660 + camDY]]), s: kf(t, [[0, camS], [len, camS * 1.06]]) };
+  const cam = { cx: kf(t, [[0, 1050 + camDX], [len, 1030 + camDX]]), cy: kf(t, [[0, 700 + camDY], [len, 660 + camDY]]), s: kf(t, [[0, camS], [len, camS * 1.03]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Dining t={t + 300} id={id} />
@@ -43,7 +43,7 @@ const DinnerShot: React.FC<{ t: number; len: number; me: Pose; sam: Pose; mom?: 
 };
 
 const BathShot: React.FC<{ t: number; len: number; me: Pose; sam: Pose; id: string; camS?: number; camDX?: number; camDY?: number }> = ({ t, len, me, sam, id, camS = 1.0, camDX = 0, camDY = 0 }) => {
-  const cam = { cx: kf(t, [[0, 980 + camDX], [len, 970 + camDX]]), cy: kf(t, [[0, 640 + camDY], [len, 610 + camDY]]), s: kf(t, [[0, camS], [len, camS * 1.08]]) };
+  const cam = { cx: kf(t, [[0, 980 + camDX], [len, 970 + camDX]]), cy: kf(t, [[0, 640 + camDY], [len, 610 + camDY]]), s: kf(t, [[0, camS], [len, camS * 1.04]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Bathroom t={t + 400} id={id} />
@@ -65,7 +65,7 @@ export const P6S1: React.FC<ShotProps> = ({ t, len }) => {
   const p2 = { ...idle(SAM_D.x, SAM_D.y, SAM_D.s, { look: -0.4 }), ...faceAt(t, [[0, 'neutral']]) };
   const p3 = { ...idle(MOM_D.x, MOM_D.y, MOM_D.s, { look: -0.3 }), ...faceAt(t, [[0, 'neutral'], [30, 'happy']]) };
   const p4 = { ...idle(DAD_D.x, DAD_D.y, DAD_D.s, { look: -0.6 }), ...faceAt(t, [[0, 'neutral']]) };
-  const cam = { cx: kf(t, [[0, 1100], [len, 1060]]), cy: kf(t, [[0, 720], [len, 680]]), s: kf(t, [[0, 0.9], [len, 1.0]]) };
+  const cam = { cx: kf(t, [[0, 1100], [len, 1060]]), cy: kf(t, [[0, 720], [len, 680]]), s: kf(t, [[0, 0.9], [len, 0.95]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Dining t={t + 500} id="ep601" />
@@ -91,7 +91,7 @@ export const P6S2: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = { ...idle(ME_D.x, ME_D.y, ME_D.s, { look: 0.4 }), ...faceAt(t, [[0, 'shock'], [80, 'worried']]) };
   const p3 = { ...idle(MOM_D.x, MOM_D.y, MOM_D.s, { look: -0.3 }), ...faceAt(t, [[0, 'neutral'], [50, 'worried']]) };
   const p4 = { ...idle(DAD_D.x, DAD_D.y, DAD_D.s, { look: -0.6 }), ...faceAt(t, [[0, 'neutral']]) };
-  const cam = { cx: kf(t, [[0, 960], [len, 940]]), cy: kf(t, [[0, 700], [len, 660]]), s: kf(t, [[0, 1.2], [len, 1.45]]) };
+  const cam = { cx: kf(t, [[0, 960], [len, 940]]), cy: kf(t, [[0, 700], [len, 660]]), s: kf(t, [[0, 1.2], [len, 1.325]]) };
   const [bx, by] = scr(cam.cx, cam.cy, cam.s, SAM_D.x - 60, SAM_D.y - 160);
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -130,7 +130,7 @@ export const P6S3: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = { ...idle(ME_D.x, ME_D.y, ME_D.s, { look: 0.4 }), ...faceAt(t, [[0, 'shock'], [90, 'worried']]) };
   const p3 = { ...idle(MOM_D.x, MOM_D.y, MOM_D.s, { look: -0.3 }), ...faceAt(t, [[0, 'worried']]) };
   const p4 = { ...idle(DAD_D.x, DAD_D.y, DAD_D.s, { look: -0.6 }), ...faceAt(t, [[0, 'neutral']]) };
-  const cam = { cx: kf(t, [[0, 900], [len, 920]]), cy: kf(t, [[0, 680], [len, 650]]), s: kf(t, [[0, 1.5], [len, 1.8]]) };
+  const cam = { cx: kf(t, [[0, 900], [len, 920]]), cy: kf(t, [[0, 680], [len, 650]]), s: kf(t, [[0, 1.5], [len, 1.65]]) };
   const [nx, ny] = scr(cam.cx, cam.cy, cam.s, SAM_D.x - 30, SAM_D.y + 60);
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -174,7 +174,7 @@ export const P6S4: React.FC<ShotProps> = ({ t, len }) => {
   const p3 = { ...idle(MOM_D.x - leanK * 40, MOM_D.y + leanK * 20, MOM_D.s, { look: -0.5, armR: { a: -50, b: -60 } }), ...faceAt(t, [[0, 'neutral'], [60, 'happy']]) };
   const p4 = { ...idle(DAD_D.x - leanK * 50, DAD_D.y + leanK * 25, DAD_D.s, { look: -0.7, armL: { a: -50, b: -60 } }), ...faceAt(t, [[0, 'neutral'], [60, 'neutral']]) };
   const p1 = { ...idle(ME_D.x, ME_D.y, ME_D.s, { look: 0.3 }), ...faceAt(t, [[0, 'worried']]) };
-  const cam = { cx: kf(t, [[0, 1080], [len, 1050]]), cy: kf(t, [[0, 700], [len, 660]]), s: kf(t, [[0, 1.1], [len, 1.4]]) };
+  const cam = { cx: kf(t, [[0, 1080], [len, 1050]]), cy: kf(t, [[0, 700], [len, 660]]), s: kf(t, [[0, 1.1], [len, 1.25]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Dining t={t + 700} id="ep604" />
@@ -218,7 +218,7 @@ export const P6S5: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = { ...idle(ME_D.x, ME_D.y, ME_D.s, { look: 0.4 }), ...faceAt(t, [[0, 'neutral'], [70, 'smug']]) };
   const p3 = { ...idle(MOM_D.x, MOM_D.y, MOM_D.s, { look: -0.3 }), ...faceAt(t, [[0, 'happy']]) };
   const p4 = { ...idle(DAD_D.x, DAD_D.y, DAD_D.s, { look: -0.6 }), ...faceAt(t, [[0, 'neutral']]) };
-  const cam = { cx: kf(t, [[0, 950], [len, 930]]), cy: kf(t, [[0, 700], [len, 670]]), s: kf(t, [[0, 1.35], [len, 1.6]]) };
+  const cam = { cx: kf(t, [[0, 950], [len, 930]]), cy: kf(t, [[0, 700], [len, 670]]), s: kf(t, [[0, 1.35], [len, 1.475]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Dining t={t + 760} id="ep605" />
@@ -240,7 +240,7 @@ export const P6S5: React.FC<ShotProps> = ({ t, len }) => {
 export const P6S6: React.FC<ShotProps> = ({ t, len }) => {
   const p1 = { ...idle(ME_B.x, ME_B.y, ME_B.s, { look: 0.5, armR: { a: -80, b: -40 } }), ...faceAt(t, [[0, 'neutral'], [60, 'happy']]) };
   const p2 = { ...idle(SAM_B.x, SAM_B.y, SAM_B.s, { look: -0.5, armL: { a: -80, b: -40 } }), ...faceAt(t, [[0, 'neutral']]) };
-  const cam = { cx: kf(t, [[0, 1080], [len, 1000]]), cy: kf(t, [[0, 660], [len, 620]]), s: kf(t, [[0, 1.0], [len, 1.3]]) };
+  const cam = { cx: kf(t, [[0, 1080], [len, 1000]]), cy: kf(t, [[0, 660], [len, 620]]), s: kf(t, [[0, 1], [len, 1.15]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Bathroom t={t + 800} id="ep606" />
@@ -274,7 +274,7 @@ export const P6S7: React.FC<ShotProps> = ({ t, len }) => {
   const leanK = easeInOut(clamp((t - 8) / 50));
   const p2 = { ...idle(SAM_B.x + leanK * 20, SAM_B.y + leanK * 10, SAM_B.s, { look: -0.7, headTilt: -10, armL: { a: -90, b: -30 } }), ...faceAt(t, [[0, 'neutral'], [60, 'tired']]) };
   const p1 = { ...idle(ME_B.x, ME_B.y, ME_B.s, { look: 0.6 }), ...faceAt(t, [[0, 'neutral']]) };
-  const cam = { cx: kf(t, [[0, 1000], [len, 1020]]), cy: kf(t, [[0, 640], [len, 620]]), s: kf(t, [[0, 1.3], [len, 1.6]]) };
+  const cam = { cx: kf(t, [[0, 1000], [len, 1020]]), cy: kf(t, [[0, 640], [len, 620]]), s: kf(t, [[0, 1.3], [len, 1.45]]) };
   const [mx, my] = scr(cam.cx, cam.cy, cam.s, SAM_B.x - 40, SAM_B.y - 300);
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>

@@ -33,7 +33,7 @@ export const P1S39: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   const pp = { ...p, ...faceAt(t, [[0, 'tired'], [70, 'worried']]) };
   return (
-    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 610], [len, 580]]), kf(t, [[0, 0.95], [len, 1.2]]))}>
+    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 610], [len, 580]]), kf(t, [[0, 0.95], [len, 1.075]]))}>
       <Bedroom t={t} id="ep39" clock="07:00" lamp={0.7} />
       {/* blanket pooled at his feet */}
       <ellipse cx={POS.x} cy={POS.y + 60} rx={160} ry={36} fill="#4A5A8A" stroke={INK} strokeWidth={4} opacity={0.95} />
@@ -57,7 +57,7 @@ export const P1S40: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAtR(p);
   const appear = easeOut(clamp((t - 15) / 40));
   return (
-    <g transform={camT(kf(t, [[0, 930], [len, 895]]), kf(t, [[0, 620], [len, 575]]), kf(t, [[0, 1.4], [len, 1.9]]))}>
+    <g transform={camT(kf(t, [[0, 930], [len, 895]]), kf(t, [[0, 620], [len, 575]]), kf(t, [[0, 1.4], [len, 1.65]]))}>
       <Bedroom t={t + 50} id="ep40" lamp={0.6} />
       <Hero look={ME} pose={p} rimId="rimR" />
       <g opacity={appear}>
@@ -79,7 +79,7 @@ export const P1S41: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAtR(p);
   const creep = easeInOut(clamp((t - 10) / 50));
   return (
-    <g transform={camT(kf(t, [[0, ex - 40], [len, ex - 30]]), kf(t, [[0, ey - 20], [len, ey - 30]]), kf(t, [[0, 4.0], [len, 4.4]]))}>
+    <g transform={camT(kf(t, [[0, ex - 40], [len, ex - 30]]), kf(t, [[0, ey - 20], [len, ey - 30]]), kf(t, [[0, 4], [len, 4.2]]))}>
       <Bedroom t={t + 100} id="ep41" lamp={0.4} />
       <g transform={`translate(${ex - (960 - POS.x) * 0} ${ey})`}>
         {/* watch face macro */}
@@ -108,7 +108,7 @@ export const P1S42: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAtR(p);
   const breath = 0.5 + 0.5 * Math.sin(t * 0.18);
   return (
-    <g transform={camT(kf(t, [[0, 930], [len, 900]]), kf(t, [[0, 620], [len, 580]]), kf(t, [[0, 1.5], [len, 1.8]]))}>
+    <g transform={camT(kf(t, [[0, 930], [len, 900]]), kf(t, [[0, 620], [len, 580]]), kf(t, [[0, 1.5], [len, 1.65]]))}>
       <Bedroom t={t + 150} id="ep42" lamp={0.6} />
       <Hero look={ME} pose={p} rimId="rimR" />
       <Floaty x={ex} y={ey + Math.sin(t * 0.12) * 6} t={t} s={0.9} ph={1}>
@@ -140,7 +140,7 @@ export const P1S43: React.FC<ShotProps> = ({ t, len }) => {
   const p = me(t, {}, [[0, 'tired'], [50, 'neutral']]);
   const [ex, ey] = earAtR(p);
   return (
-    <g transform={camT(kf(t, [[0, 920], [len, 880]]), kf(t, [[0, 640], [len, 600]]), kf(t, [[0, 1.3], [len, 1.6]]))}>
+    <g transform={camT(kf(t, [[0, 920], [len, 880]]), kf(t, [[0, 640], [len, 600]]), kf(t, [[0, 1.3], [len, 1.45]]))}>
       <Bedroom t={t + 200} id="ep43" lamp={0.5} />
       {/* dry grass strip along the bottom (out-of-place on purpose: "grass" metaphor) */}
       <g>
@@ -171,7 +171,7 @@ export const P1S44: React.FC<ShotProps> = ({ t, len }) => {
   const pp = p;
   const [ex, ey] = earAtR(pp);
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 980]]), kf(t, [[0, 640], [len, 610]]), kf(t, [[0, 1.0], [len, 1.2]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 980]]), kf(t, [[0, 640], [len, 610]]), kf(t, [[0, 1], [len, 1.1]]))}>
       <Gym t={t + 250} id="ep44" />
       {/* bleachers silhouette left */}
       <g transform="translate(300 700)">
@@ -211,7 +211,7 @@ export const P1S45: React.FC<ShotProps> = ({ t, len }) => {
   const wx = ex - dropK * 60;
   const wy = ey + 30 + dropK * 90; // drops an inch closer to collar (down toward chest)
   return (
-    <g transform={camT(kf(t, [[0, 930], [len, 890]]), kf(t, [[0, 620], [len, 570]]), kf(t, [[0, 1.5], [len, 2.0]]))}>
+    <g transform={camT(kf(t, [[0, 930], [len, 890]]), kf(t, [[0, 620], [len, 570]]), kf(t, [[0, 1.5], [len, 1.75]]))}>
       <Gym t={t + 300} id="ep45" />
       <Hero look={ME} pose={{ ...pp, x: POS.x + flinch }} rimId="rimR" />
       <Floaty x={wx} y={wy} t={t} s={1.05} ph={1}>

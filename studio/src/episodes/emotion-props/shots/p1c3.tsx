@@ -53,7 +53,7 @@ export const P1S17: React.FC<ShotProps> = ({ t, len }) => {
   const p = leo(t, {}, [[0, 'neutral'], [60, 'oops']]);
   const [tx, ty] = taillightPos(t, 0);
   return (
-    <g transform={camT(kf(t, [[0, 800], [len, 1010]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 1.0], [len, 1.35]]))}>
+    <g transform={camT(kf(t, [[0, 800], [len, 1010]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 1], [len, 1.175]]))}>
       <Classroom t={t + 600} id="ep17" time="day" />
       <Hero look={LEO} pose={p} rimId="rimR" />
       <Floaty x={tx} y={ty} t={t} s={0.8}>
@@ -73,7 +73,7 @@ export const P1S18: React.FC<ShotProps> = ({ t, len }) => {
   const blink = Math.sin(t * 0.55) > 0.2 ? 1 : 0.25;
   const [sx, sy] = [960 + (1080 - 960) * 1.6, 540 + (830 - 590) * 1.6];
   return (
-    <g transform={camT(kf(t, [[0, 1020], [len, 1000]]), kf(t, [[0, 570], [len, 550]]), kf(t, [[0, 2.2], [len, 2.5]]))}>
+    <g transform={camT(kf(t, [[0, 1020], [len, 1000]]), kf(t, [[0, 570], [len, 550]]), kf(t, [[0, 2.2], [len, 2.35]]))}>
       <Classroom t={t + 700} id="ep18" time="day" />
       <Hero look={LEO} pose={p} rimId="rimR" />
       {/* orbit path dotted */}
@@ -97,7 +97,7 @@ export const P1S19: React.FC<ShotProps> = ({ t, len }) => {
   const [tx, ty] = taillightPos(t, 0);
   const slip = easeInOut(clamp((t - 80) / 40));
   return (
-    <g transform={camT(kf(t, [[0, 900], [len * 0.55, 700], [len, 1000]]), kf(t, [[0, 600], [len * 0.55, 620], [len, 560]]), kf(t, [[0, 1.2], [len * 0.55, 1.5], [len, 2.4]]))}>
+    <g transform={camT(kf(t, [[0, 900], [len * 0.55, 700], [len, 1000]]), kf(t, [[0, 600], [len * 0.55, 620], [len, 560]]), kf(t, [[0, 1.2], [len * 0.55, 1.35], [len, 1.8]]))}>
       <Classroom t={t + 800} id="ep19" time="day" />
       <Hero look={LEO} pose={p} rimId="rimR" />
       <Floaty x={tx} y={ty} t={t} s={0.9}>
@@ -137,7 +137,7 @@ export const P1S20: React.FC<ShotProps> = ({ t, len }) => {
   const [tx, ty] = taillightPos(t, 0);
   const writeK = clamp(t / 80);
   return (
-    <g transform={camT(kf(t, [[0, 700], [len, 760]]), kf(t, [[0, 610], [len, 585]]), kf(t, [[0, 1.1], [len, 1.25]]))}>
+    <g transform={camT(kf(t, [[0, 700], [len, 760]]), kf(t, [[0, 610], [len, 585]]), kf(t, [[0, 1.1], [len, 1.175]]))}>
       <Classroom t={t + 900} id="ep20" time="day" board={<FormulaBoard t={t} />} />
       {/* Mr. Chen — teacher at the board */}
       <Hero look={K.COACH} pose={pt} rimId="rimR" />
@@ -163,7 +163,7 @@ export const P1S21: React.FC<ShotProps> = ({ t, len }) => {
   const p = leo(t, { look: -0.55 }, [[0, 'worried']]);
   const [tx, ty] = taillightPos(t, 0);
   return (
-    <g transform={camT(kf(t, [[0, 940], [len, 960]]), kf(t, [[0, 500], [len, 520]]), kf(t, [[0, 3.0], [len, 3.2]]))}>
+    <g transform={camT(kf(t, [[0, 940], [len, 960]]), kf(t, [[0, 500], [len, 520]]), kf(t, [[0, 3], [len, 3.1]]))}>
       <Classroom t={t + 1000} id="ep21" time="day" />
       {/* just Leo's head edge + taillight */}
       <Hero look={LEO} pose={{ ...p, x: 1080 - 160, y: 830 + 140, scale: 1.5 }} rimId="rimR" />
@@ -186,7 +186,7 @@ export const P1S22: React.FC<ShotProps> = ({ t, len }) => {
   const p = leo(t, { look: -0.6, headTilt: 6 }, [[0, 'worried'], [40, 'shock']]);
   const [tx, ty] = taillightPos(t, 0);
   return (
-    <g transform={camT(kf(t, [[0, 980], [len, 1020]]), kf(t, [[0, 530], [len, 560]]), kf(t, [[0, 2.4], [len, 2.7]]))}>
+    <g transform={camT(kf(t, [[0, 980], [len, 1020]]), kf(t, [[0, 530], [len, 560]]), kf(t, [[0, 2.4], [len, 2.55]]))}>
       <Classroom t={t + 1100} id="ep22" time="day" />
       <Hero look={LEO} pose={p} rimId="rimR" />
       <Floaty x={tx} y={ty} t={t} s={1.0}>
@@ -217,7 +217,7 @@ export const P1S23: React.FC<ShotProps> = ({ t, len }) => {
   const pp = { ...p, ...faceAt(t, [[0, 'worried'], [80, 'oops'], [140, 'worried']]) };
   const [tx, ty] = taillightPos(t, coverK);
   return (
-    <g transform={camT(kf(t, [[0, 990], [len, 1010]]), kf(t, [[0, 520], [len, 540]]), kf(t, [[0, 2.3], [len, 2.6]]))}>
+    <g transform={camT(kf(t, [[0, 990], [len, 1010]]), kf(t, [[0, 520], [len, 540]]), kf(t, [[0, 2.3], [len, 2.45]]))}>
       <Classroom t={t + 1200} id="ep23" time="day" />
       <Hero look={LEO} pose={pp} rimId="rimR" />
       <Floaty x={tx} y={ty} t={t} s={0.85}>

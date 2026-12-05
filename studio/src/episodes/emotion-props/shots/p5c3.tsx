@@ -32,7 +32,7 @@ const coachP = (t: number, extra: Partial<Pose> = {}, expr: Parameters<typeof fa
 });
 
 const Shot3: React.FC<{ t: number; len: number; me?: Pose; sam: Pose; coach?: Pose; id: string; camS?: number; camDX?: number; camDY?: number }> = ({ t, len, me, sam, coach, id, camS = 1.05, camDX = 0, camDY = 0 }) => {
-  const cam = { cx: kf(t, [[0, 1120 + camDX], [len, 1100 + camDX]]), cy: kf(t, [[0, 610 + camDY], [len, 580 + camDY]]), s: kf(t, [[0, camS], [len, camS * 1.08]]) };
+  const cam = { cx: kf(t, [[0, 1120 + camDX], [len, 1100 + camDX]]), cy: kf(t, [[0, 610 + camDY], [len, 580 + camDY]]), s: kf(t, [[0, camS], [len, camS * 1.04]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 700} id={id} glow={0.7} />
@@ -50,7 +50,7 @@ const Shot3: React.FC<{ t: number; len: number; me?: Pose; sam: Pose; coach?: Po
 export const P5S23: React.FC<ShotProps> = ({ t, len }) => {
   const twitchK = Math.sin(clamp((t - 32) / 20) * Math.PI);
   const p2 = samP(t, { look: -0.3, headTilt: 5 }, [[0, 'neutral'], [60, 'worried']]);
-  const cam = { cx: kf(t, [[0, SAM_P.x - 60], [len, SAM_P.x - 40]]), cy: kf(t, [[0, SAM_P.y - 140], [len, SAM_P.y - 110]]), s: kf(t, [[0, 2.2], [len, 2.5]]) };
+  const cam = { cx: kf(t, [[0, SAM_P.x - 60], [len, SAM_P.x - 40]]), cy: kf(t, [[0, SAM_P.y - 140], [len, SAM_P.y - 110]]), s: kf(t, [[0, 2.2], [len, 2.35]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 900} id="ep523" glow={0.7} />
@@ -104,7 +104,7 @@ export const P5S25: React.FC<ShotProps> = ({ t, len }) => {
   const coachX = lerp(COACH_P.x, 1780, wk);
   const p2 = { ...walkPose(samX, t * 0.12, 1010, SAM_P.s * 0.95, { ...faceAt(t, [[0, 'worried'], [60, 'neutral']]) }, 1), ...faceAt(t, [[0, 'worried'], [60, 'neutral']]) };
   const p3 = { ...walkPose(coachX, t * 0.12, 1010, COACH_P.s, { ...faceAt(t, [[0, 'neutral']]) }, 1), ...faceAt(t, [[0, 'neutral']]) };
-  const cam = { cx: kf(t, [[0, 1200], [len, 1450]]), cy: kf(t, [[0, 620], [len, 600]]), s: kf(t, [[0, 1.1], [len, 1.3]]) };
+  const cam = { cx: kf(t, [[0, 1200], [len, 1450]]), cy: kf(t, [[0, 620], [len, 600]]), s: kf(t, [[0, 1.1], [len, 1.2]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
       <Cafeteria t={t + 1000} id="ep525" glow={0.65} />
@@ -139,7 +139,7 @@ export const P5S26: React.FC<ShotProps> = ({ t, len }) => {
   const fadeK = clamp((t - 80) / 74);
   const p2 = samP(t, { look: -0.4 }, [[0, 'neutral'], [100, 'worried']]);
   const p3 = coachP(t, {}, [[0, 'neutral']]);
-  const cam = { cx: kf(t, [[0, 1250], [len, 1200]]), cy: kf(t, [[0, 600], [len, 570]]), s: kf(t, [[0, 1.4], [len, 1.7]]) };
+  const cam = { cx: kf(t, [[0, 1250], [len, 1200]]), cy: kf(t, [[0, 600], [len, 570]]), s: kf(t, [[0, 1.4], [len, 1.55]]) };
   const [wx, wy] = [1680 - 50, SAM_P.y - 230];
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -170,7 +170,7 @@ export const P5S26: React.FC<ShotProps> = ({ t, len }) => {
 export const P5S27: React.FC<ShotProps> = ({ t, len }) => {
   const lingerK = clamp((t - 38) / 60);
   const p1 = meP(t, { look: 0.5 }, [[0, 'worried'], [100, 'shock']]);
-  const cam = { cx: kf(t, [[0, M_P.x + 60], [len, M_P.x + 40]]), cy: kf(t, [[0, M_P.y - 140], [len, M_P.y - 110]]), s: kf(t, [[0, 2.2], [len, 2.6]]) };
+  const cam = { cx: kf(t, [[0, M_P.x + 60], [len, M_P.x + 40]]), cy: kf(t, [[0, M_P.y - 140], [len, M_P.y - 110]]), s: kf(t, [[0, 2.2], [len, 2.4]]) };
   const [wx, wy] = [M_P.x + 45, M_P.y - 210];
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -194,7 +194,7 @@ export const P5S27: React.FC<ShotProps> = ({ t, len }) => {
 export const P5S28: React.FC<ShotProps> = ({ t, len }) => {
   const shrinkK = easeInOut(clamp((t - 21) / 60));
   const p1 = meP(t, { look: 0.5 }, [[0, 'shock'], [80, 'worried']]);
-  const cam = { cx: kf(t, [[0, M_P.x + 60], [len, M_P.x + 50]]), cy: kf(t, [[0, M_P.y - 140], [len, M_P.y - 120]]), s: kf(t, [[0, 2.4], [len, 2.8]]) };
+  const cam = { cx: kf(t, [[0, M_P.x + 60], [len, M_P.x + 50]]), cy: kf(t, [[0, M_P.y - 140], [len, M_P.y - 120]]), s: kf(t, [[0, 2.4], [len, 2.6]]) };
   const [wx, wy] = [M_P.x + 45, M_P.y - 210];
   const sc = lerp(1.3, 0.28, shrinkK);
   return (
@@ -224,7 +224,7 @@ export const P5S29: React.FC<ShotProps> = ({ t, len }) => {
   const spinK = clamp((t - 15) / 50);
   const settleK = clamp((t - 60) / 41);
   const p1 = meP(t, { look: 0.5 }, [[0, 'worried'], [80, 'shock']]);
-  const cam = { cx: kf(t, [[0, M_P.x + 60], [len, M_P.x + 45]]), cy: kf(t, [[0, M_P.y - 140], [len, M_P.y - 120]]), s: kf(t, [[0, 2.6], [len, 3.0]]) };
+  const cam = { cx: kf(t, [[0, M_P.x + 60], [len, M_P.x + 45]]), cy: kf(t, [[0, M_P.y - 140], [len, M_P.y - 120]]), s: kf(t, [[0, 2.6], [len, 2.8]]) };
   const [wx, wy] = [M_P.x + 45, M_P.y - 210];
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>
@@ -249,7 +249,7 @@ export const P5S29: React.FC<ShotProps> = ({ t, len }) => {
 export const P5S30: React.FC<ShotProps> = ({ t, len }) => {
   const settleK = easeOut(clamp((t - 5) / 50));
   const p1 = meP(t, { look: 0.5 }, [[0, 'shock'], [len, 'worried']]);
-  const cam = { cx: kf(t, [[0, M_P.x + 60], [60, 1000], [len, 1020]]), cy: kf(t, [[0, M_P.y - 140], [60, 580], [len, 560]]), s: kf(t, [[0, 3.0], [60, 1.3], [len, 1.5]]) };
+  const cam = { cx: kf(t, [[0, M_P.x + 60], [60, 1000], [len, 1020]]), cy: kf(t, [[0, M_P.y - 140], [60, 580], [len, 560]]), s: kf(t, [[0, 3], [60, 2.15], [len, 2.25]]) };
   const [wx, wy] = [M_P.x + 45, M_P.y - 210];
   // gym doors world pos
   const [gx, gy] = scr(cam.cx, cam.cy, cam.s, 1700, 480);

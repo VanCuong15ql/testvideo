@@ -1498,7 +1498,7 @@
    "until": "P6S19+110"
   },
   "levels": {
-   "sfx_lu": 1.2,
+   "sfx_lu": -3.0,
    "music_lu": -11.0
   }
  }

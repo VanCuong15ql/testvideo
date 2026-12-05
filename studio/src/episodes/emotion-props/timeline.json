@@ -3257,10 +3257,10 @@
  "fx": [],
  "audio": {
   "voice": "emotion-props/voice.wav",
-  "voiceVol": 0.7213,
+  "voiceVol": 0.8,
   "sfx": "emotion-props/sfx.wav",
-  "sfxVol": 0.8,
+  "sfxVol": 0.5471,
   "music": "emotion-props/music.wav",
-  "musicVol": 0.2501
+  "musicVol": 0.2774
  }
 }

@@ -45,7 +45,7 @@ const Hoop: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) =
 export const P2S1: React.FC<ShotProps> = ({ t, len }) => {
   const p = sam(t, S.x, S.y, { look: 0.2 }, [[0, 'neutral'], [len, 'smug']]);
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 980]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 0.85], [len, 1.05]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 980]]), kf(t, [[0, 620], [len, 590]]), kf(t, [[0, 0.85], [len, 0.95]]))}>
       <Gym t={t} id="ep201" />
       <Hoop x={1600} y={980} s={0.9} />
       <Hero look={SAM} pose={p} rimId="rimR" />
@@ -60,7 +60,7 @@ export const P2S1: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S2: React.FC<ShotProps> = ({ t, len }) => {
   const p = sam(t, S.x, S.y, { armR: { a: -120, b: -20 }, headTilt: -4 }, [[0, 'neutral'], [40, 'happy'], [len, 'smug']]);
   return (
-    <g transform={camT(kf(t, [[0, 980], [len, 950]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.1], [len, 1.35]]))}>
+    <g transform={camT(kf(t, [[0, 980], [len, 950]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.1], [len, 1.225]]))}>
       <Gym t={t + 50} id="ep202" />
       <Hoop x={1620} y={980} s={0.85} />
       {/* teammate silhouettes */}
@@ -101,7 +101,7 @@ export const P2S3: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   const pp = { ...p, ...faceAt(t, [[0, 'neutral'], [95, 'shock'], [len, 'worried']]) };
   return (
-    <g transform={camT(kf(t, [[0, 900], [len, 960]]), kf(t, [[0, 590], [len, 580]]), kf(t, [[0, 1.15], [len, 1.45]]))}>
+    <g transform={camT(kf(t, [[0, 900], [len, 960]]), kf(t, [[0, 590], [len, 580]]), kf(t, [[0, 1.15], [len, 1.3]]))}>
       <Gym t={t + 100} id="ep203" />
       <Hero look={SAM} pose={pp} rimId="rimR" />
       {/* impact starburst at wrist */}
@@ -126,7 +126,7 @@ export const P2S3: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S4: React.FC<ShotProps> = ({ t, len }) => {
   const flip = easeInOut(clamp((t - 30) / 30));
   return (
-    <g transform={camT(960, 580, kf(t, [[0, 1.0], [len, 1.2]]))}>
+    <g transform={camT(960, 580, kf(t, [[0, 1], [len, 1.1]]))}>
       <Gym t={t + 200} id="ep204" />
       {/* calendar card */}
       <g transform={`translate(960 ${500 + Math.sin(t * 0.08) * 5})`}>
@@ -150,7 +150,7 @@ export const P2S5: React.FC<ShotProps> = ({ t, len }) => {
   const coach = { ...idle(1250, 950, 1.0, { look: -0.5, armR: { a: -30, b: -40 } }), ...faceAt(t, [[0, 'neutral'], [30, 'happy']]) };
   const p = sam(t, 800, 960, { look: 0.5, yaw: 0.3, headTilt: 8 }, [[0, 'worried'], [40, 'worried']]);
   return (
-    <g transform={camT(kf(t, [[0, 1000], [len, 1030]]), kf(t, [[0, 610], [len, 580]]), kf(t, [[0, 1.05], [len, 1.3]]))}>
+    <g transform={camT(kf(t, [[0, 1000], [len, 1030]]), kf(t, [[0, 610], [len, 580]]), kf(t, [[0, 1.05], [len, 1.175]]))}>
       <Gym t={t + 300} id="ep205" />
       <Hero look={COACH} pose={coach} rimId="rimR" />
       <Hero look={SAM} pose={p} rimId="rimL" />
@@ -170,7 +170,7 @@ export const P2S5: React.FC<ShotProps> = ({ t, len }) => {
 // House silhouette; two parent silhouettes; Sam's figure small inside.
 export const P2S6: React.FC<ShotProps> = ({ t, len }) => {
   return (
-    <g transform={camT(960, 600, kf(t, [[0, 0.9], [len, 1.15]]))}>
+    <g transform={camT(960, 600, kf(t, [[0, 0.9], [len, 1.025]]))}>
       {/* night house */}
       <rect x={560} y={420} width={800} height={420} fill="#2A2450" stroke={INK} strokeWidth={6} />
       <polygon points="520,420 960,280 1400,420" fill="#3A3468" stroke={INK} strokeWidth={6} />
@@ -198,7 +198,7 @@ export const P2S6: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S7: React.FC<ShotProps> = ({ t, len }) => {
   const p = sam(t, 1000, 980, { armR: { a: -90, b: -30 }, headTilt: 6 }, [[0, 'worried'], [120, 'worried']]);
   return (
-    <g transform={camT(kf(t, [[0, 950], [len, 1000]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.0], [len, 1.3]]))}>
+    <g transform={camT(kf(t, [[0, 950], [len, 1000]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1], [len, 1.15]]))}>
       <Gym t={t + 400} id="ep207" />
       <Hoop x={1650} y={980} s={0.8} />
       {/* huddle of teammates */}
@@ -222,7 +222,7 @@ export const P2S7: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S8: React.FC<ShotProps> = ({ t, len }) => {
   const crossK = easeInOut(clamp((t - 26) / 30));
   return (
-    <g transform={camT(960, 580, kf(t, [[0, 1.0], [len, 1.2]]))}>
+    <g transform={camT(960, 580, kf(t, [[0, 1], [len, 1.1]]))}>
       <Gym t={t + 500} id="ep208" />
       {/* scoreboard */}
       <g transform="translate(960 430)">
@@ -250,7 +250,7 @@ export const P2S9: React.FC<ShotProps> = ({ t, len }) => {
   const bx = kf(t, [[0, 1500], [60, 1200], [len, 900]]);
   const by = kf(t, [[0, 700], [60, 500], [len, 700]]);
   return (
-    <g transform={camT(kf(t, [[0, 980], [len, 930]]), kf(t, [[0, 590], [len, 560]]), kf(t, [[0, 1.05], [len, 1.35]]))}>
+    <g transform={camT(kf(t, [[0, 980], [len, 930]]), kf(t, [[0, 590], [len, 560]]), kf(t, [[0, 1.05], [len, 1.2]]))}>
       <Gym t={t + 600} id="ep209" />
       <Hoop x={1650} y={980} s={0.8} />
       {/* defenders */}
@@ -278,7 +278,7 @@ export const P2S10: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   const pp = { ...p, ...faceAt(t, [[0, 'neutral'], [55, 'shock'], [90, 'worried']]) };
   return (
-    <g transform={camT(kf(t, [[0, 980], [len, 960]]), kf(t, [[0, 600], [len, 575]]), kf(t, [[0, 1.2], [len, 1.55]]))}>
+    <g transform={camT(kf(t, [[0, 980], [len, 960]]), kf(t, [[0, 600], [len, 575]]), kf(t, [[0, 1.2], [len, 1.375]]))}>
       <Gym t={t + 700} id="ep210" />
       <Hero look={SAM} pose={pp} rimId="rimR" />
       {/* the POP */}
@@ -311,7 +311,7 @@ export const P2S11: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   const pp = { ...p, ...faceAt(t, [[0, 'worried'], [80, 'shock'], [len, 'tired']]) };
   return (
-    <g transform={camT(kf(t, [[0, 940], [len, 960]]), kf(t, [[0, 700], [len, 720]]), kf(t, [[0, 2.6], [len, 2.9]]))}>
+    <g transform={camT(kf(t, [[0, 940], [len, 960]]), kf(t, [[0, 700], [len, 720]]), kf(t, [[0, 2.6], [len, 2.75]]))}>
       <Gym t={t + 800} id="ep211" />
       <Hero look={SAM} pose={{ ...pp, scale: S.s * 1.6, x: 940, y: 960 + 80 }} rimId="rimR" />
       {/* clenched jaw lines */}
@@ -334,7 +334,7 @@ export const P2S11: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S12: React.FC<ShotProps> = ({ t, len }) => {
   const p = sam(t, 800, 900, { look: 0.6, headTilt: 10, yaw: 0.25, armR: { a: 30, b: 60 } }, [[0, 'tired'], [100, 'worried']]);
   return (
-    <g transform={camT(kf(t, [[0, 800], [len, 860]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.0], [len, 1.2]]))}>
+    <g transform={camT(kf(t, [[0, 800], [len, 860]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1], [len, 1.1]]))}>
       {/* bus interior */}
       <rect x={-400} y={-400} width={2800} height={1900} fill="#1E1834" />
       <rect x={0} y={300} width={1920} height={60} fill="#2A2450" />

@@ -51,7 +51,7 @@ export const P1S10: React.FC<ShotProps> = ({ t, len }) => {
   const [ex, ey] = earAt(p);
   const grow = easeOut(clamp((t - 30) / 60));
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 940]]), kf(t, [[0, 620], [len, 580]]), kf(t, [[0, 1.2], [len, 1.45]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 940]]), kf(t, [[0, 620], [len, 580]]), kf(t, [[0, 1.2], [len, 1.325]]))}>
       <Hallway t={t} id="ep10" clock={false} />
       {/* fast clock insert top-right */}
       <g transform="translate(1620 300) scale(1.6)">
@@ -89,7 +89,7 @@ export const P1S11: React.FC<ShotProps> = ({ t, len }) => {
   const bx = lerp(ex + 40, collar[0], dock);
   const by = lerp(ey - 10, collar[1], dock) - Math.sin(dock * Math.PI) * 60;
   return (
-    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 610], [len, 570]]), kf(t, [[0, 1.35], [len, 1.6]]))}>
+    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 610], [len, 570]]), kf(t, [[0, 1.35], [len, 1.475]]))}>
       <Hallway t={t + 40} id="ep11" clock={false} glow={0.9} />
       <Hero look={ME} pose={p} rimId="rimR" />
       {/* badge flying / docked */}
@@ -108,7 +108,7 @@ export const P1S11: React.FC<ShotProps> = ({ t, len }) => {
 // ---------- P1S12: "By third period," (15–49 f) ----------
 // Whip to Classroom; clock on wall reads ~10:??; kids settle.
 export const P1S12: React.FC<ShotProps> = ({ t, len }) => (
-  <g transform={camT(kf(t, [[0, 960], [len, 955]]), kf(t, [[0, 600], [len, 595]]), kf(t, [[0, 0.9], [len, 1.05]]))}>
+  <g transform={camT(kf(t, [[0, 960], [len, 955]]), kf(t, [[0, 600], [len, 595]]), kf(t, [[0, 0.9], [len, 0.975]]))}>
     <K.Classroom t={t} time="day" />
     <K.Hero look={ME} pose={idle(820, 900, 0.9, { look: 0.3 })} rimId="rimR" />
     <K.Hero look={K.LEO} pose={idle(1150, 905, 0.9, { look: -0.4 })} rimId="rimB" />
@@ -121,7 +121,7 @@ export const P1S12: React.FC<ShotProps> = ({ t, len }) => (
 export const P1S13: React.FC<ShotProps> = ({ t, len }) => {
   const shx = Math.sin(t * 2.3) * 5;
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 950]]), kf(t, [[0, 640], [len, 620]]), kf(t, [[0, 1.0], [len, 1.1]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 950]]), kf(t, [[0, 640], [len, 620]]), kf(t, [[0, 1], [len, 1.05]]))}>
       <Hallway t={t + 80} id="ep13" clock={false} door="cafeteria" glow={1.1} />
       <CrowdKid x={kf(t, [[0, 700], [len, 760]])} y={1000} s={1.0} tint="#8FD3FF" prop="marble" t={t} ph={0} />
       <CrowdKid x={kf(t, [[0, 1150], [len, 1080]])} y={990} s={0.95} tint="#F2B95C" prop="kettle" t={t} ph={2} />
@@ -144,7 +144,7 @@ export const P1S14: React.FC<ShotProps> = ({ t, len }) => {
   const p = { ...pose, ...faceAt(t, [[0, 'worried'], [80, 'neutral']]) };
   const tap = easeOut(clamp((t - 70) / 20));
   return (
-    <g transform={camT(kf(t, [[0, 960], [len, 930]]), kf(t, [[0, 620], [len, 585]]), kf(t, [[0, 1.3], [len, 1.55]]))}>
+    <g transform={camT(kf(t, [[0, 960], [len, 930]]), kf(t, [[0, 620], [len, 585]]), kf(t, [[0, 1.3], [len, 1.425]]))}>
       <Hallway t={t + 120} id="ep14" clock={false} glow={0.85} />
       <Hero look={MAYA} pose={p} rimId="rimR" />
       {/* headphones prop floating at ear */}
@@ -171,11 +171,11 @@ export const P1S14: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S15: React.FC<ShotProps> = ({ t, len }) => {
   const pose = idle(1420, 990, 1.15, { look: -0.5 });
   const p = { ...pose, ...faceAt(t, [[0, 'neutral'], [90, 'happy']]) };
-  const cam = { cx: kf(t, [[0, 1180], [len, 1150]]), cy: kf(t, [[0, 600], [len, 570]]), s: kf(t, [[0, 1.15], [len, 1.4]]) };
+  const cam = { cx: kf(t, [[0, 1180], [len, 1150]]), cy: kf(t, [[0, 600], [len, 570]]), s: kf(t, [[0, 1.15], [len, 1.275]]) };
   const [hx, hy] = scr(cam.cx, cam.cy, cam.s, 1420, 800);
   return (
     <>
-      <g transform={camT(kf(t, [[0, 1180], [len, 1150]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.15], [len, 1.4]]))}>
+      <g transform={camT(kf(t, [[0, 1180], [len, 1150]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.15], [len, 1.275]]))}>
         <Hallway t={t + 200} id="ep15" clock={false} glow={0.8} />
         <Hero look={COACH} pose={p} rimId="rimR" />
         {/* Vance's own massive prop — a wobbling badge */}
@@ -203,7 +203,7 @@ export const P1S16: React.FC<ShotProps> = ({ t, len }) => {
   const p = { ...pose, ...faceAt(t, [[0, 'neutral'], [45, 'tired'], [80, 'worried']]) };
   const [ex, ey] = earAt(p);
   return (
-    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 625], [len, 580]]), kf(t, [[0, 1.4], [len, 1.65]]))}>
+    <g transform={camT(kf(t, [[0, 940], [len, 900]]), kf(t, [[0, 625], [len, 580]]), kf(t, [[0, 1.4], [len, 1.525]]))}>
       <Hallway t={t + 300} id="ep16" clock={false} glow={0.7} />
       <Hero look={ME} pose={p} rimId="rimR" />
       <Floaty x={ex + 44} y={ey + 6 * heavy} t={t} s={1.0} ph={3}>

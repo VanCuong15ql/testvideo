@@ -38,7 +38,7 @@ export const P1S24: React.FC<ShotProps> = ({ t, len }) => {
   const p = gable(t, { armL: { a: 18, b: -14 } }, [[0, 'neutral'], [60, 'smug']]);
   const [px, py] = [G.x - 60, G.y - 300];
   return (
-    <g transform={camT(kf(t, [[0, 1000], [len, 1060]]), kf(t, [[0, 640], [len, 600]]), kf(t, [[0, 1.0], [len, 1.3]]))}>
+    <g transform={camT(kf(t, [[0, 1000], [len, 1060]]), kf(t, [[0, 640], [len, 600]]), kf(t, [[0, 1], [len, 1.15]]))}>
       <Hallway t={t + 1400} id="ep24" clock={false} glow={0.8} />
       {/* supply closet */}
       <g transform={`translate(${G.x + 190} ${G.y - 60})`}>
@@ -69,7 +69,7 @@ export const P1S25: React.FC<ShotProps> = ({ t, len }) => {
     [G.x - 120, G.y - 330, 0], [G.x + 110, G.y - 360, 2.1], [G.x + 40, G.y - 420, 4.2],
   ];
   return (
-    <g transform={camT(kf(t, [[0, 1050], [len, 1100]]), kf(t, [[0, 610], [len, 570]]), kf(t, [[0, 0.95], [len, 1.2]]))}>
+    <g transform={camT(kf(t, [[0, 1050], [len, 1100]]), kf(t, [[0, 610], [len, 570]]), kf(t, [[0, 0.95], [len, 1.075]]))}>
       <Hallway t={t + 1500} id="ep25" clock={false} glow={0.75} />
       <Mop x={G.x + 60} y={G.y + 40} t={t} />
       <Hero look={GABLE} pose={p} rimId="rimR" />
@@ -96,7 +96,7 @@ export const P1S26: React.FC<ShotProps> = ({ t, len }) => {
   const [px, py] = [G.x - 60, G.y - 300];
   const sweep = Math.sin(t * 0.22) * 10;
   return (
-    <g transform={camT(kf(t, [[0, 1020], [len, 990]]), kf(t, [[0, 630], [len, 585]]), kf(t, [[0, 1.05], [len, 1.35]]))}>
+    <g transform={camT(kf(t, [[0, 1020], [len, 990]]), kf(t, [[0, 630], [len, 585]]), kf(t, [[0, 1.05], [len, 1.2]]))}>
       <Hallway t={t + 1600} id="ep26" clock={false} glow={1.4} />
       {/* warm shaft from window */}
       <polygon points="1560,380 1780,345 2100,1080 1300,1080" fill="#F2B95C" opacity={0.12} />
@@ -128,7 +128,7 @@ export const P1S26: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S27: React.FC<ShotProps> = ({ t, len }) => {
   const shut = easeOut(clamp((t - 50) / 15));
   return (
-    <g transform={camT(kf(t, [[0, 1040], [len, 1080]]), kf(t, [[0, 660], [len, 680]]), kf(t, [[0, 3.0], [len, 3.3]]))}>
+    <g transform={camT(kf(t, [[0, 1040], [len, 1080]]), kf(t, [[0, 660], [len, 680]]), kf(t, [[0, 3], [len, 3.15]]))}>
       <Hallway t={t + 1700} id="ep27" clock={false} glow={0.7} />
       {/* Gable's cap edge bottom of frame */}
       <ellipse cx={1180} cy={990 - 60} rx={120} ry={40} fill="#7A4A2A" stroke={INK} strokeWidth={5} />
@@ -149,7 +149,7 @@ export const P1S28: React.FC<ShotProps> = ({ t, len }) => {
   const a = t * 0.05;
   const px = G.x - 110 + Math.cos(a) * 30, py = G.y - 320 + Math.sin(a * 1.6) * 22;
   return (
-    <g transform={camT(kf(t, [[0, 1060], [len, 1100]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.3], [len, 1.5]]))}>
+    <g transform={camT(kf(t, [[0, 1060], [len, 1100]]), kf(t, [[0, 600], [len, 570]]), kf(t, [[0, 1.3], [len, 1.4]]))}>
       <Hallway t={t + 1800} id="ep28" clock={false} glow={0.75} />
       <Mop x={G.x + 60} y={G.y + 40} t={t} />
       <Hero look={GABLE} pose={p} rimId="rimR" />
@@ -170,11 +170,11 @@ export const P1S29: React.FC<ShotProps> = ({ t, len }) => {
   const p = gable(t, {}, [[0, 'neutral'], [100, 'smug']]);
   const kidY = 1030;
   const [cx, cy] = [620 + 30 * dropK, lerp(700, 980, dropK * dropK)];
-  const cam = { cx: kf(t, [[0, 900], [len, 920]]), cy: kf(t, [[0, 620], [len, 600]]), s: kf(t, [[0, 1.1], [len, 1.25]]) };
+  const cam = { cx: kf(t, [[0, 900], [len, 920]]), cy: kf(t, [[0, 620], [len, 600]]), s: kf(t, [[0, 1.1], [len, 1.175]]) };
   const [gx, gy] = scr(cam.cx, cam.cy, cam.s, G.x, G.y - 260);
   return (
     <>
-      <g transform={camT(kf(t, [[0, 900], [len, 920]]), kf(t, [[0, 620], [len, 600]]), kf(t, [[0, 1.1], [len, 1.25]]))}>
+      <g transform={camT(kf(t, [[0, 900], [len, 920]]), kf(t, [[0, 620], [len, 600]]), kf(t, [[0, 1.1], [len, 1.175]]))}>
         <Hallway t={t + 1900} id="ep29" clock={false} door="shut" glow={0.85} />
         <Mop x={G.x + 60} y={G.y + 40} t={t} />
         <Hero look={GABLE} pose={p} rimId="rimR" />
@@ -208,11 +208,11 @@ export const P1S30: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(760, 1030, 0.95, { look: 0.5, headTilt: -12 }) },
     { f: len, p: { look: 0.55, headTilt: -10 } },
   ]);
-  const cam = { cx: kf(t, [[0, 960], [len, 970]]), cy: kf(t, [[0, 640], [len, 615]]), s: kf(t, [[0, 1.35], [len, 1.5]]) };
+  const cam = { cx: kf(t, [[0, 960], [len, 970]]), cy: kf(t, [[0, 640], [len, 615]]), s: kf(t, [[0, 1.35], [len, 1.425]]) };
   const [gx, gy] = scr(cam.cx, cam.cy, cam.s, G.x, G.y - 280);
   return (
     <>
-      <g transform={camT(kf(t, [[0, 960], [len, 970]]), kf(t, [[0, 640], [len, 615]]), kf(t, [[0, 1.35], [len, 1.5]]))}>
+      <g transform={camT(kf(t, [[0, 960], [len, 970]]), kf(t, [[0, 640], [len, 615]]), kf(t, [[0, 1.35], [len, 1.425]]))}>
         <Hallway t={t + 2000} id="ep30" clock={false} glow={0.8} />
         <Mop x={G.x + 60} y={G.y + 40} t={t} />
         <Hero look={GABLE} pose={p} rimId="rimR" />
@@ -233,7 +233,7 @@ export const P1S31: React.FC<ShotProps> = ({ t, len }) => {
   const shovelK = easeOut(clamp((t - 70) / 20));
   const clang = t > 70 && t < 95;
   return (
-    <g transform={camT(kf(t, [[0, 1000], [len, 960]]), kf(t, [[0, 630], [len, 590]]), kf(t, [[0, 1.2], [len, 1.5]]))}>
+    <g transform={camT(kf(t, [[0, 1000], [len, 960]]), kf(t, [[0, 630], [len, 590]]), kf(t, [[0, 1.2], [len, 1.35]]))}>
       <Hallway t={t + 2100} id="ep31" clock={false} glow={0.75} />
       <Mop x={G.x + 60} y={G.y + 40} t={t} />
       <Hero look={GABLE} pose={p} rimId="rimR" />
