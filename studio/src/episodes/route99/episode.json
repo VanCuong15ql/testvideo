@@ -1,0 +1,1737 @@
+{
+ "id": "Route99",
+ "slug": "route99",
+ "title": [
+  "Route99"
+ ],
+ "tail": 2.5,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "P1S1",
+   "size": "story",
+   "note": "2 giờ 16 phút, nằm 18 giây sáng."
+  },
+  {
+   "id": "P1S2",
+   "size": "story",
+   "note": "Bên ngoài tấm kính cường lực dày 3 lớp của trạm xăng xa lộ 99."
+  },
+  {
+   "id": "P1S3",
+   "size": "story",
+   "note": "Cơn bão tuyết tháng chạp đang gào thét như muốn xé toạt màn đêm sa mạc Nevada."
+  },
+  {
+   "id": "P1S4",
+   "size": "story",
+   "note": "Nhưng thứ khiến Caleb đông cứng tại chỗ không phải là cây lạnh âm 15 độ ngoài kia."
+  },
+  {
+   "id": "P1S5",
+   "size": "story",
+   "note": "Đó là chiếc xe tải màu đen không biển số vừa dừng lại ngay tại trụ bơm số 4."
+  },
+  {
+   "id": "P1S6",
+   "size": "story",
+   "note": "Hai luồng đèn pha trắng xóa của nó rọi thẳng vào quầy thu ngân,"
+  },
+  {
+   "id": "P1S7",
+   "size": "story",
+   "note": "nhụm trắng cả căn phòng chật hẹp."
+  },
+  {
+   "id": "P1S8",
+   "size": "story",
+   "note": "Không một cánh cửa xe nào mở ra, không một bóng người bước xuống."
+  },
+  {
+   "id": "P1S9",
+   "size": "story",
+   "note": "Và rồi,"
+  },
+  {
+   "id": "P1S10",
+   "size": "story",
+   "note": "một bàn tay bê bớt máu đập mạnh lên lớp kính trước mặt Caleb."
+  },
+  {
+   "id": "P1S11",
+   "size": "story",
+   "note": "4 tiếng trước,"
+  },
+  {
+   "id": "P1S12",
+   "size": "story",
+   "note": "Caleb vẫn còn tin rằng công việc trực đêm hẹo lánh này chỉ là một cách dễ dàng để kiếm tiền trang trại nờ nần."
+  },
+  {
+   "id": "P1S13",
+   "size": "story",
+   "note": "Cậu đã không biết rằng cuốn sổ quy tắc đặt ngay dưới tay mình đã bị ai đó cố tình sửa lại để biến cậu thành bữa ăn tiếp theo."
+  },
+  {
+   "id": "P1S14",
+   "size": "story",
+   "note": "10 giờ tối."
+  },
+  {
+   "id": "P1S15",
+   "size": "story",
+   "note": "Tuyết bắt đầu rơi dày đặc trên giãi nhựa đường hung hút của Sao Lộ 99."
+  },
+  {
+   "id": "P1S16",
+   "size": "story",
+   "note": "Con đường nổi tiếng là nơi hẹo lánh và đáng sợ nhất tiểu bang."
+  },
+  {
+   "id": "P1S17",
+   "size": "story",
+   "note": "Nơi hàng chục dặm đường không khó lấy một móng đen hay cột sóng điện thoại."
+  },
+  {
+   "id": "P1S18",
+   "size": "story",
+   "note": "Trạm xăng số 99 nằm trơ trội giữa vùng đất hoang vu ấy như một chiếc hột diêm phát sáng."
+  },
+  {
+   "id": "P1S19",
+   "size": "story",
+   "note": "Bên trong,"
+  },
+  {
+   "id": "P1S20",
+   "size": "story",
+   "note": "mùi cà phê cháy khét hòa lẫn với mùi dầu máy và gỗ mục cụ kỵ."
+  },
+  {
+   "id": "P1S21",
+   "size": "story",
+   "note": "Arthur, người quản lý trạm xăng, với gương mặt hóc hát,"
+  },
+  {
+   "id": "P1S22",
+   "size": "story",
+   "note": "làn da tái nhợt và đôi mắt đẹp. Thầm quần như người đã mất ngủ suốt nhiều tháng."
+  },
+  {
+   "id": "P1S23",
+   "size": "story",
+   "note": "Vội và khóa chiếc áo măng tô dày cột."
+  },
+  {
+   "id": "P1S24",
+   "size": "story",
+   "note": "Ông ta không nhìn thẳng vào mắt Caleb,"
+  },
+  {
+   "id": "P1S25",
+   "size": "story",
+   "note": "chỉ đẩy về phía cầu chùm chìa khóa đồng nặng triểu và một cuốn sổ bì da sờn rách."
+  },
+  {
+   "id": "P1S26",
+   "size": "story",
+   "note": "Cứ làm theo đúng từng chữ trong sổ."
+  },
+  {
+   "id": "P1S27",
+   "size": "story",
+   "note": "Đừng sáng tạo. Đừng tò mò."
+  },
+  {
+   "id": "P1S28",
+   "size": "story",
+   "note": "Đừng làm anh hùng."
+  },
+  {
+   "id": "P1S29",
+   "size": "story",
+   "note": "Và dù có nghe thấy bất cứ thứ gì ngoài kia, tuyệt đối đừng mở cửa sau nửa đêm."
+  },
+  {
+   "id": "P1S30",
+   "size": "story",
+   "note": "Cánh cửa kính khép lại."
+  },
+  {
+   "id": "P1S31",
+   "size": "story",
+   "note": "Chiếc xe bán tải kỵ xét của Arthur. Arthur lao vút vào mạng đêm trắng xóa."
+  },
+  {
+   "id": "P1S32",
+   "size": "story",
+   "note": "Để lại Caleb một mình giữa khối hộp bê tông sáng ánh đèn nê ông đỏ rực."
+  },
+  {
+   "id": "P2S1",
+   "size": "story",
+   "note": "Caleb thở dài, ngồi phịch xuống chiếc ghế xoay sau quầy thu ngân."
+  },
+  {
+   "id": "P2S2",
+   "size": "story",
+   "note": "Ở tuổi 28,"
+  },
+  {
+   "id": "P2S3",
+   "size": "story",
+   "note": "gương mặt cậu mang vẻ mệt mỏi của một người vừa đi qua biến cố lớn."
+  },
+  {
+   "id": "P2S4",
+   "size": "story",
+   "note": "Từng là điều phó diên của Tổng đài khẩn cấp 911 suốt 3 năm tại thành phố,"
+  },
+  {
+   "id": "P2S5",
+   "size": "story",
+   "note": "Caleb đã quá quen với những ca trực đêm cô độc và những tiếng hét qua đường dây điện thoại."
+  },
+  {
+   "id": "P2S6",
+   "size": "story",
+   "note": "Cậu nghỉ việc cách đây đúng 2 tuần, sau một cuộc gọi định mệnh lúc nửa đêm."
+  },
+  {
+   "id": "P2S7",
+   "size": "story",
+   "note": "Cuộc gọi mà cậu đã không thể giữ máy đủ lâu để cứu một cô gái trẻ tên Maya khỏi kẻ độc nhập."
+  },
+  {
+   "id": "P2S8",
+   "size": "story",
+   "note": "Tiếng gào khóc cuối cùng của cô ấy trước khi đường dây bị cắt,"
+  },
+  {
+   "id": "P2S9",
+   "size": "story",
+   "note": "giận ám mạnh giấc ngủ của cậu mỗi đêm."
+  },
+  {
+   "id": "P2S10",
+   "size": "story",
+   "note": "Cậu bỏ phố lên dùng sa mạc này chỉ để tìm sự yên tĩnh."
+  },
+  {
+   "id": "P2S11",
+   "size": "story",
+   "note": "Để giết thời gian, Caleb kéo cuốn sổ bìa da lại gần."
+  },
+  {
+   "id": "P2S12",
+   "size": "story",
+   "note": "Trang đầu tiên được giết bằng nét mực xanh gọn gàng,"
+  },
+  {
+   "id": "P2S13",
+   "size": "story",
+   "note": "bên trên ghi dòng giữ in qua ngay ngắn,"
+  },
+  {
+   "id": "P2S14",
+   "size": "story",
+   "note": "quy tắc cả đêm. Trạm xăng 99."
+  },
+  {
+   "id": "P2S15",
+   "size": "story",
+   "note": "Caleb tò mò đọc lướt qua từng giọng."
+  },
+  {
+   "id": "P2S16",
+   "size": "story",
+   "note": "Ban đầu cậu bật cười khẩy,"
+  },
+  {
+   "id": "P2S17",
+   "size": "story",
+   "note": "nghĩ đây là trò đùa kinh điển mà nhân viên cũ dùng để hù dọa lính mới."
+  },
+  {
+   "id": "P2S18",
+   "size": "story",
+   "note": "Quy tắc số 1."
+  },
+  {
+   "id": "P2S19",
+   "size": "story",
+   "note": "Luôn giữ bản hiệu đèn neon chữ OPEN bên ngoài sáng cho đến 2 giờ sáng."
+  },
+  {
+   "id": "P2S20",
+   "size": "story",
+   "note": "Không tắt sớm hơn, cũng không tắt muộn hơn."
+  },
+  {
+   "id": "P2S21",
+   "size": "story",
+   "note": "Quy tắc số 2."
+  },
+  {
+   "id": "P2S22",
+   "size": "story",
+   "note": "Nếu có khách bước vào mua đúng 3 chai nước suối và thanh toán bằng tiền xu cũ,"
+  },
+  {
+   "id": "P2S23",
+   "size": "story",
+   "note": "hãy nhận tiền, đừng mỉm cười lịch sự và tuyệt đối không nhìn vào mặt họ."
+  },
+  {
+   "id": "P2S24",
+   "size": "story",
+   "note": "Quy tắc số 3."
+  },
+  {
+   "id": "P2S25",
+   "size": "story",
+   "note": "Nếu nghe thấy tiếng gõ từ cánh cửa nhà kho phía sau, hãy gõ trả lại đúng 2 nhịp."
+  },
+  {
+   "id": "P2S26",
+   "size": "story",
+   "note": "Nếu tiếng gõ vẫn tiếp tục, hãy tắt đèn hành lang và quay lại quậy."
+  },
+  {
+   "id": "P2S27",
+   "size": "story",
+   "note": "Quy tắc số 4."
+  },
+  {
+   "id": "P2S28",
+   "size": "story",
+   "note": "Đúng 2 giờ 17 sáng, một chiếc xe tải màu đen sẽ dừng ở trụ bơm số 4."
+  },
+  {
+   "id": "P2S29",
+   "size": "story",
+   "note": "Nếu thấy 4 người cầu củ bên ngoài, hãy lập tức mở hé cửa sau để thông gió,"
+  },
+  {
+   "id": "P2S30",
+   "size": "story",
+   "note": "và kiểm tra hộp cầu giao điện."
+  },
+  {
+   "id": "P2S31",
+   "size": "story",
+   "note": "Quy tắc số 5."
+  },
+  {
+   "id": "P2S32",
+   "size": "story",
+   "note": "Không bao giờ trả lời bất kỳ cuộc gọi nào từ điện thoại bàn sau 1 giờ sáng."
+  },
+  {
+   "id": "P2S33",
+   "size": "story",
+   "note": "Caleb nhíu mây ở điều thứ 4."
+  },
+  {
+   "id": "P2S34",
+   "size": "story",
+   "note": "Mở cửa sau giữa cơn bão tuyết lúc nửa đêm."
+  },
+  {
+   "id": "P2S35",
+   "size": "story",
+   "note": "Nghe thật phi lý."
+  },
+  {
+   "id": "P2S36",
+   "size": "story",
+   "note": "Nhưng trước khi cậu kịp suy nghĩ thêm, chuông cửa phía trước lại reo lên."
+  },
+  {
+   "id": "P3S1",
+   "size": "story",
+   "note": "11 giờ 45 phút đêm,"
+  },
+  {
+   "id": "P3S2",
+   "size": "story",
+   "note": "một người đàn ông cao lớn mặc chiếc áo mưa màu vàng sẫm bước vào."
+  },
+  {
+   "id": "P3S3",
+   "size": "story",
+   "note": "Mũ áo trùng kín khuôn mặt, khiến Caleb chỉ thấy phần cầm nhợt nhạt."
+  },
+  {
+   "id": "P3S4",
+   "size": "story",
+   "note": "Ông ta không nói một lời, tiến thẳng đến tủ lạnh,"
+  },
+  {
+   "id": "P3S5",
+   "size": "story",
+   "note": "lấy ra đúng ba che nước suối,"
+  },
+  {
+   "id": "P3S6",
+   "size": "story",
+   "note": "đặt lên quầy một đồng su bạc sáng loáng, rồi lặng lẽ quay lưng bước ra ngoài."
+  },
+  {
+   "id": "P3S7",
+   "size": "story",
+   "note": "Caleb cầm đồng su lên so dưới ánh đèn bạc, mặc đồng su khắc năm 1964,"
+  },
+  {
+   "id": "P3S8",
+   "size": "story",
+   "note": "lạnh buốt như vừa lấy ra từ ngăn đá."
+  },
+  {
+   "id": "P3S9",
+   "size": "story",
+   "note": "Cậu ngước nhìn ra ngoài cửa kính."
+  },
+  {
+   "id": "P3S10",
+   "size": "story",
+   "note": "Trên lớp tuyết dày trắng xóa vừa vụ kính sân trạm xăng,"
+  },
+  {
+   "id": "P3S11",
+   "size": "story",
+   "note": "không hề có lấy một dấu chân nào,"
+  },
+  {
+   "id": "P3S12",
+   "size": "story",
+   "note": "không có vợt bánh xe, không có bóng dán chiếc áo mưa vàng."
+  },
+  {
+   "id": "P3S13",
+   "size": "story",
+   "note": "Như thế, người đàn ông đó vừa bước qua cánh cửa và tan biến hoàn toàn vào hư không."
+  },
+  {
+   "id": "P3S14",
+   "size": "story",
+   "note": "Ngay khoảnh khắc đó,"
+  },
+  {
+   "id": "P3S15",
+   "size": "story",
+   "note": "chiếc điện thoại bàn màu đen trên quầy phát ra một tiếng tạch, khổ khóc."
+  },
+  {
+   "id": "P3S16",
+   "size": "story",
+   "note": "Màn hình dĩ động của Caleb mất sạch cột sóng."
+  },
+  {
+   "id": "P3S17",
+   "size": "story",
+   "note": "Bão tuyết đã cắt đứt mọi liên lạc với thế giới bên ngoài."
+  },
+  {
+   "id": "P3S18",
+   "size": "story",
+   "note": "Chò đùa đã kết thúc."
+  },
+  {
+   "id": "P3S19",
+   "size": "story",
+   "note": "Cuốn sổ này là thật."
+  },
+  {
+   "id": "P3S20",
+   "size": "story",
+   "note": "Hai tiếng tiếp theo trôi qua trong sự căng thẳng, nghẹt thở."
+  },
+  {
+   "id": "P3S21",
+   "size": "story",
+   "note": "Caleb không còn dám rời mắt khỏi chiếc đồng hồ treo tường."
+  },
+  {
+   "id": "P3S22",
+   "size": "story",
+   "note": "Cậu tuận thủ nghiêm ngặt một quy tắc được ghi trong sổ."
+  },
+  {
+   "id": "P3S23",
+   "size": "story",
+   "note": "Lúc 1 giờ 05 phút sáng, khi đang ngồi thu mình sau quầy,"
+  },
+  {
+   "id": "P3S24",
+   "size": "story",
+   "note": "một tiếng gõ trầm đục vang lên từ cánh cửa nhà kho phía sau."
+  },
+  {
+   "id": "P3S25",
+   "size": "story",
+   "note": "Tim Caleb nhảy lên tầng cổ họng."
+  },
+  {
+   "id": "P3S26",
+   "size": "story",
+   "note": "Cậu rung rảy bước tới hành lãng tối ôm."
+  },
+  {
+   "id": "P3S27",
+   "size": "story",
+   "note": "Giờ tay gõ trả lại cánh cửa gỗ đúng hai nhịp."
+  },
+  {
+   "id": "P3S28",
+   "size": "story",
+   "note": "Sự im lặng lập tức bao trùm."
+  },
+  {
+   "id": "P3S29",
+   "size": "story",
+   "note": "Tiếng động bên kia cánh cửa biến mất hoàn toàn."
+  },
+  {
+   "id": "P3S30",
+   "size": "story",
+   "note": "Niềm tin của Caleb và cuốn sổ trở nên tuyệt đối."
+  },
+  {
+   "id": "P3S31",
+   "size": "story",
+   "note": "Trong các không gian biệt lập,"
+  },
+  {
+   "id": "P3S32",
+   "size": "story",
+   "note": "cậu có cuốn sổ bị da đó như tấm khiên duy nhất bảo vệ mạng sống mình."
+  },
+  {
+   "id": "P4S1",
+   "size": "story",
+   "note": "Đến 1 giờ 50 phút,"
+  },
+  {
+   "id": "P4S2",
+   "size": "story",
+   "note": "bóng đèn huỳnh quang phía trên quầy thu ngân đột ngột chấp tắt liên hội rồi phụt hẳn."
+  },
+  {
+   "id": "P4S3",
+   "size": "story",
+   "note": "Cần phải thay cậu chỉ dự phòng trước móc 2 giờ sáng."
+  },
+  {
+   "id": "P4S4",
+   "size": "story",
+   "note": "Caleb bật đèn pin điện thoại, cúi xuống lục lọi ngăn tủ chú đồ nghề dưới găm quầy."
+  },
+  {
+   "id": "P4S5",
+   "size": "story",
+   "note": "Trong lúc đưa tay sâu vào góc tối phía sau học tủ,"
+  },
+  {
+   "id": "P4S6",
+   "size": "story",
+   "note": "đầu ngón tay Caleb chạm phải một vật gì đó sột soạt."
+  },
+  {
+   "id": "P4S7",
+   "size": "story",
+   "note": "Đó là một mảnh giấy bị vo trọn, nhét chặt vào khe hở giữa vách gỗ và tường bê tông."
+  },
+  {
+   "id": "P4S8",
+   "size": "story",
+   "note": "Tò mò, Caleb lôi nó ra và vuốt phẳng dưới ánh đèn pin."
+  },
+  {
+   "id": "P4S9",
+   "size": "story",
+   "note": "Đó là một trang giấy bị xé rách nhạm nhở,"
+  },
+  {
+   "id": "P4S10",
+   "size": "story",
+   "note": "phần mép giấy khớp hoàn hảo với vết trách ở gáy cuốn sổ quy tắc đặt trên bàn."
+  },
+  {
+   "id": "P4S11",
+   "size": "story",
+   "note": "Caleb chiếu thẳng luồn sáng trắng của đèn pin vào trang giấy cũ,"
+  },
+  {
+   "id": "P4S12",
+   "size": "story",
+   "note": "rồi đưa mắt đối chiếu với cuốn sổ trên quầy."
+  },
+  {
+   "id": "P4S13",
+   "size": "story",
+   "note": "Máu trong người cậu như đông cứng lại."
+  },
+  {
+   "id": "P4S14",
+   "size": "story",
+   "note": "Dưới ánh sáng gắt của đèn pin,"
+  },
+  {
+   "id": "P4S15",
+   "size": "story",
+   "note": "nét mật ở quy tắc số 1 và quy tắc số 4 trong cuốn sổ."
+  },
+  {
+   "id": "P4S16",
+   "size": "story",
+   "note": "Có độ bóng khác hẳn những dòng chữ còn lại."
+  },
+  {
+   "id": "P4S17",
+   "size": "story",
+   "note": "Ai đó đã dùng hóa chất tẩy đi chữ gốc,"
+  },
+  {
+   "id": "P4S18",
+   "size": "story",
+   "note": "rồi tỉ mỉ bắt trước nét chữ của tác giả để viết đè lên những chỉ dẫn hoàn toàn trái ngược."
+  },
+  {
+   "id": "P4S19",
+   "size": "story",
+   "note": "Trên mảnh giấy gốc bị xé giấu dưới gầm bàn,"
+  },
+  {
+   "id": "P4S20",
+   "size": "story",
+   "note": "quy tắc số 4 thật sự viết rằng Lúc 2 giờ 17 sáng,"
+  },
+  {
+   "id": "P4S21",
+   "size": "story",
+   "note": "khi chiếc xe tải màu đen dừng ở trụ bơm số 4,"
+  },
+  {
+   "id": "P4S22",
+   "size": "story",
+   "note": "tuyệt đối không được mở bất kỳ cánh cửa nào. Hay tắt toàn bộ đèn bản hiệu,"
+  },
+  {
+   "id": "P4S23",
+   "size": "story",
+   "note": "kéo rem và nín thở trong bóng tối suốt 12 phút."
+  },
+  {
+   "id": "P4S24",
+   "size": "story",
+   "note": "Chúng không thể vào nếu không được mời."
+  },
+  {
+   "id": "P4S25",
+   "size": "story",
+   "note": "Caleb lạnh toát sóng lưng."
+  },
+  {
+   "id": "P4S26",
+   "size": "story",
+   "note": "Kẻ tiền nhiệm, hoặc chính Arthur,"
+  },
+  {
+   "id": "P4S27",
+   "size": "story",
+   "note": "đã cố tình sửa lại cuốn sổ."
+  },
+  {
+   "id": "P4S28",
+   "size": "story",
+   "note": "Nếu lúc 2 giờ 17 sáng, cậu làm theo dòng chữ giả mạo,"
+  },
+  {
+   "id": "P4S29",
+   "size": "story",
+   "note": "mở hé cánh cửa sau để thông gió."
+  },
+  {
+   "id": "P4S30",
+   "size": "story",
+   "note": "Rành giới bảo vệ của trạm xăng sẽ bị phá vỡ ngay lập tức."
+  },
+  {
+   "id": "P4S31",
+   "size": "story",
+   "note": "Kẻ sửa sổ không ngủ. Cậu không muốn bảo vệ Caleb."
+  },
+  {
+   "id": "P4S32",
+   "size": "story",
+   "note": "Hắn đang dẫn dụ cậu tự tay mở cửa cho thứ ngoài kia, bước vào."
+  },
+  {
+   "id": "P4S33",
+   "size": "story",
+   "note": "Đồng hồ điểm đúng 2 giờ sáng."
+  },
+  {
+   "id": "P4S34",
+   "size": "story",
+   "note": "Caleb lao vội đến bảng điều khiển,"
+  },
+  {
+   "id": "P4S35",
+   "size": "story",
+   "note": "gạt cầu dao tắt ngắm bảng hiệu đèn neon chữ OPEN bên ngoài."
+  },
+  {
+   "id": "P4S36",
+   "size": "story",
+   "note": "Trạm xăng chìm vào thứ ánh sáng mờ ảo hắt ra từ chiếc đèn bảng nhỏ."
+  },
+  {
+   "id": "P4S37",
+   "size": "story",
+   "note": "Cậu kiểm tra lại toàn bộ chốt cửa trước và cửa sau."
+  },
+  {
+   "id": "P4S38",
+   "size": "story",
+   "note": "Đảm bảo tất cả đều đã khóa trái, rồi lùi sát vào góc tường sau quầy thu ngân."
+  },
+  {
+   "id": "P4S39",
+   "size": "story",
+   "note": "17 phút nữa. Hai giờ mười bảy phút."
+  },
+  {
+   "id": "P5S1",
+   "size": "story",
+   "note": "Không gian bên ngoài, bỗng nhiên tỉnh lặng đến rợn người."
+  },
+  {
+   "id": "P5S2",
+   "size": "story",
+   "note": "Cơn bão tuyết gào thét suốt bốn tiếng qua,"
+  },
+  {
+   "id": "P5S3",
+   "size": "story",
+   "note": "bỗng dưng biến mất như bị một bàn tay vô hình bóp nghẹt."
+  },
+  {
+   "id": "P5S4",
+   "size": "story",
+   "note": "Từ trong mạng đêm dày đặc trên xa lộ, hai luồng đèn pha trắng xóa xuyên thủng màng sương."
+  },
+  {
+   "id": "P5S5",
+   "size": "story",
+   "note": "Chiếc xe tải màu đen khổng lồ lặng lẽ trường tới,"
+  },
+  {
+   "id": "P5S6",
+   "size": "story",
+   "note": "dừng lại ngay tại trụ bơm số bốn."
+  },
+  {
+   "id": "P5S7",
+   "size": "story",
+   "note": "Không có tiếng động cơ gầm rũ, không có tiếng lốp xe nghiến trên mặt tuyết."
+  },
+  {
+   "id": "P5S8",
+   "size": "story",
+   "note": "Caleb nín thở, thu mình xuống dưới tầm nhìn của cửa kính."
+  },
+  {
+   "id": "P5S9",
+   "size": "story",
+   "note": "Làm ơn, mở cửa cho thô giới."
+  },
+  {
+   "id": "P5S10",
+   "size": "story",
+   "note": "Nó đang đuổi theo tôi. Làm ơn."
+  },
+  {
+   "id": "P5S11",
+   "size": "story",
+   "note": "Caleb giật bắn người. Giọng nói đó,"
+  },
+  {
+   "id": "P5S12",
+   "size": "story",
+   "note": "cậu nhận ra giọng nói đó."
+  },
+  {
+   "id": "P5S13",
+   "size": "story",
+   "note": "Caleb nhô đầu lên, nhìn qua khai hở của giá hàng."
+  },
+  {
+   "id": "P5S14",
+   "size": "story",
+   "note": "Áp sát vào lều kính cương lực là một cô gái trẻ mặc chiếc áo khoác len màu đỏ."
+  },
+  {
+   "id": "P5S15",
+   "size": "story",
+   "note": "Máy tóc rối bời và khuôn mặt lấm lem máu cùng nước mắt."
+  },
+  {
+   "id": "P5S16",
+   "size": "story",
+   "note": "Làm may già,"
+  },
+  {
+   "id": "P5S17",
+   "size": "story",
+   "note": "cô gái trong cuộc gọi 911 cuối cùng của cậu hai tuần trước."
+  },
+  {
+   "id": "P5S18",
+   "size": "story",
+   "note": "Caleb, em biết anh ở trong đó."
+  },
+  {
+   "id": "P5S19",
+   "size": "story",
+   "note": "Đừng bỏ mặt em lần nữa."
+  },
+  {
+   "id": "P5S20",
+   "size": "story",
+   "note": "Anh đã hứa là sẽ giữ máy cho đến khi cảnh sát tới mà."
+  },
+  {
+   "id": "P5S21",
+   "size": "story",
+   "note": "Làm ơn mở cửa đi, ngoài này lạnh quá."
+  },
+  {
+   "id": "P5S22",
+   "size": "story",
+   "note": "Trái tim Caleb thất lại."
+  },
+  {
+   "id": "P5S23",
+   "size": "story",
+   "note": "Cảm giác tội lỗi gặm nhắm cậu suốt nửa tháng qua bỗng trỗi dậy như một cơn sóng thân."
+  },
+  {
+   "id": "P5S24",
+   "size": "story",
+   "note": "Nhấn chìm mọi lý trí. Mọi lý trí. Mọi dị tiết đều khớp một cách hoàn hảo."
+  },
+  {
+   "id": "P5S25",
+   "size": "story",
+   "note": "Chiếc áo khoác len màu đỏ, vết sẹo nhỏ trên tráng,"
+  },
+  {
+   "id": "P5S26",
+   "size": "story",
+   "note": "giọng nói rung rảy,"
+  },
+  {
+   "id": "P5S27",
+   "size": "story",
+   "note": "và cả lời hứa cuối cùng qua điện thoại mà chỉ duy nhất cậu và may già mới biết."
+  },
+  {
+   "id": "P5S28",
+   "size": "story",
+   "note": "Không thể nào."
+  },
+  {
+   "id": "P5S29",
+   "size": "story",
+   "note": "Caleb thị thầm."
+  },
+  {
+   "id": "P5S30",
+   "size": "story",
+   "note": "Nước mắt trào ra khỏi khóe mắt."
+  },
+  {
+   "id": "P5S31",
+   "size": "story",
+   "note": "Ngón tay Caleb rung rảy đưa về phía nút bấm màu xanh mở chốt cửa tự động trên bàn."
+  },
+  {
+   "id": "P5S32",
+   "size": "story",
+   "note": "Chỉ một cú nhấn nhẹ thôi."
+  },
+  {
+   "id": "P5S33",
+   "size": "story",
+   "note": "Cậu có thể chuột lại lỗi lầm lớn nhất đợi."
+  },
+  {
+   "id": "P5S34",
+   "size": "story",
+   "note": "Cậu có thể chuột lại lỗi lầm lớn nhất đợi. Nhưng ngay trước khi đầu ngón tay chạm vào nút bấm,"
+  },
+  {
+   "id": "P6S1",
+   "size": "story",
+   "note": "bản năng của một điều phối viên tổng đại khẩn cấp suốt 3 năm đã giữ cậu lại."
+  },
+  {
+   "id": "P6S2",
+   "size": "story",
+   "note": "Trong phòng trực 911,"
+  },
+  {
+   "id": "P6S3",
+   "size": "story",
+   "note": "Caleb từng được huấn luyện để lắng nghe những chi tiết nhỏ nhất đằng sau tiếng hét của nạn nhân."
+  },
+  {
+   "id": "P6S4",
+   "size": "story",
+   "note": "Và lúc này, giữa cơn hoảng loạn tột độ,"
+  },
+  {
+   "id": "P6S5",
+   "size": "story",
+   "note": "cậu nhận ra hai điều phi lý đến rợn người."
+  },
+  {
+   "id": "P6S6",
+   "size": "story",
+   "note": "Thứ nhất,"
+  },
+  {
+   "id": "P6S7",
+   "size": "story",
+   "note": "tiếng khóc nức nở của cô gái bên ngoài đang lặp lại theo một chu kỳ chính xác đến từng phần nghìn giây."
+  },
+  {
+   "id": "P6S8",
+   "size": "story",
+   "note": "Một tiếng nức, hai tiếng thở gấp, rồi một tiếng thét,"
+  },
+  {
+   "id": "P6S9",
+   "size": "story",
+   "note": "giống hệt một đoạn băng ghi âm bị tua đi tua lại."
+  },
+  {
+   "id": "P6S10",
+   "size": "story",
+   "note": "Và thứ hai,"
+  },
+  {
+   "id": "P6S11",
+   "size": "story",
+   "note": "ngoài trời đang âm 15 độ,"
+  },
+  {
+   "id": "P6S12",
+   "size": "story",
+   "note": "nhưng trước đôi môi đang gào thét của ma gia áp sát mặt kính,"
+  },
+  {
+   "id": "P6S13",
+   "size": "story",
+   "note": "không hề có lấy một làng khói trắng nào tỏa ra."
+  },
+  {
+   "id": "P6S14",
+   "size": "story",
+   "note": "Thứ đứng bên ngoài không hề thở,"
+  },
+  {
+   "id": "P6S15",
+   "size": "story",
+   "note": "nó không có thân nhiệt."
+  },
+  {
+   "id": "P6S16",
+   "size": "story",
+   "note": "Nó chỉ đang đào bới ký ức sâu kính nhất trong đầu Caleb,"
+  },
+  {
+   "id": "P6S17",
+   "size": "story",
+   "note": "nặng ra hình hài của nỗi ân hận lớn nhất đời. Hãy chờ cậu,"
+  },
+  {
+   "id": "P6S18",
+   "size": "story",
+   "note": "để lừa cậu từ tay mở cửa."
+  },
+  {
+   "id": "P6S19",
+   "size": "story",
+   "note": "Caleb rụt tay lại,"
+  },
+  {
+   "id": "P6S20",
+   "size": "story",
+   "note": "dứt khoát gạt sắp cậu giao tổng."
+  },
+  {
+   "id": "P6S21",
+   "size": "story",
+   "note": "Toàn bộ ánh sáng trong trạm xăng tắt ngấm."
+  },
+  {
+   "id": "P6S22",
+   "size": "story",
+   "note": "Cậu ngồi thụt xuống sàn, bích chặt miệng và mũi,"
+  },
+  {
+   "id": "P6S23",
+   "size": "story",
+   "note": "ép mình vào góc tối đắt quánh sau quầy thủ ngân."
+  },
+  {
+   "id": "P6S24",
+   "size": "story",
+   "note": "Bên ngoài lấp kính, tiếng khóc của ma gia đột ngột ngừng bật."
+  },
+  {
+   "id": "P6S25",
+   "size": "story",
+   "note": "Gương mặt của cô gái từ từ biến dạng."
+  },
+  {
+   "id": "P6S26",
+   "size": "story",
+   "note": "Đôi mắt mở trừng trắng dạ. và nụ cười kéo dài tới mang tay,"
+  },
+  {
+   "id": "P6S27",
+   "size": "story",
+   "note": "áp chặt vào tấm kính lạnh buốt."
+  },
+  {
+   "id": "P6S28",
+   "size": "story",
+   "note": "Một giọng nói trầm đục, mẻo mó vàng lên xuyên của lớp thường bê tông."
+  },
+  {
+   "id": "P6S29",
+   "size": "story",
+   "note": "Lần sau,"
+  },
+  {
+   "id": "P6S30",
+   "size": "story",
+   "note": "mày sẽ không còn sổ tay đâu, Caleb."
+  },
+  {
+   "id": "P6S31",
+   "size": "story",
+   "note": "12 phút trôi qua, dài như cả thế kỷ."
+  },
+  {
+   "id": "P6S32",
+   "size": "story",
+   "note": "Caleb nhắm nghiền mắt, đếm từng nhịp tim của chính mình trong bỗng tối."
+  },
+  {
+   "id": "P7S1",
+   "size": "story",
+   "note": "2 giờ 29 phút sáng,"
+  },
+  {
+   "id": "P7S2",
+   "size": "story",
+   "note": "tiếng động cơ hạng nặng gầm lên một tiếng cuối cùng,"
+  },
+  {
+   "id": "P7S3",
+   "size": "story",
+   "note": "rồi tan biến vào hư không."
+  },
+  {
+   "id": "P7S4",
+   "size": "story",
+   "note": "Ánh bình minh nhợt nhạt bắt đầu hát qua những cồm tuyết trắng xóa dọc xa lộ 99."
+  },
+  {
+   "id": "P7S5",
+   "size": "story",
+   "note": "7 giờ sáng,"
+  },
+  {
+   "id": "P7S6",
+   "size": "story",
+   "note": "một chiếc xe tuần tra của cảnh sát bang thắp vào sân trạm xăng."
+  },
+  {
+   "id": "P7S7",
+   "size": "story",
+   "note": "Hai viên cảnh sát bước vào trong."
+  },
+  {
+   "id": "P7S8",
+   "size": "story",
+   "note": "Ngạc nhiên khi thấy trạm xăng tối om và Khaled đang ngồi bệt dưới sàn với tanh sắt nắm chặt trên tay."
+  },
+  {
+   "id": "P7S9",
+   "size": "story",
+   "note": "Sau khi nghe Khaled kể lại toàn bộ xử việc về cơn bão tuyết,"
+  },
+  {
+   "id": "P7S10",
+   "size": "story",
+   "note": "chiếc xe tải đen và những quy tắc trong sổ,"
+  },
+  {
+   "id": "P7S11",
+   "size": "story",
+   "note": "viên cảnh sát trưởng chỉ thở dài, lắc đầu,"
+  },
+  {
+   "id": "P7S12",
+   "size": "story",
+   "note": "thông cảm cho một nhân viên mới bị căng thẳng thần kinh do làm ca đêm một mình giữa sa mạc."
+  },
+  {
+   "id": "P7S13",
+   "size": "story",
+   "note": "Cậu nên về nghỉ ngơi đi, anh bạn trẻ."
+  },
+  {
+   "id": "P7S14",
+   "size": "story",
+   "note": "Làm ca đêm ở tuyến đường này dễ khiến đầu óc tưởng tượng ra đủ thứ lắm."
+  },
+  {
+   "id": "P7S15",
+   "size": "story",
+   "note": "À, nhân tiện, cậu nói ai là người đã giao ca cho cậu tối qua?"
+  },
+  {
+   "id": "P7S16",
+   "size": "story",
+   "note": "À, thưa..."
+  },
+  {
+   "id": "P7S17",
+   "size": "story",
+   "note": "Arthur Pendleton,"
+  },
+  {
+   "id": "P7S18",
+   "size": "story",
+   "note": "ông ấy là quản lý ở đây."
+  },
+  {
+   "id": "P7S19",
+   "size": "story",
+   "note": "Viên cảnh sát khừng lại,"
+  },
+  {
+   "id": "P7S20",
+   "size": "story",
+   "note": "nụ cười trên môi ông ta, vụt tắt."
+  },
+  {
+   "id": "P7S21",
+   "size": "story",
+   "note": "Ông nhìn Khaled bằng ánh mắt kỳ lạ."
+  },
+  {
+   "id": "P7S22",
+   "size": "story",
+   "note": "Cậu chắc chứ?"
+  },
+  {
+   "id": "P7S23",
+   "size": "story",
+   "note": "Arthur Pendleton đã mất tích khi đang trực ca đêm tại chính trạm xăng này."
+  },
+  {
+   "id": "P7S24",
+   "size": "story",
+   "note": "Vào đúng ba năm trước,"
+  },
+  {
+   "id": "P7S25",
+   "size": "story",
+   "note": "hồ sơ vụ án vẫn còn nằm trên bàn làm việc của tôi."
+  },
+  {
+   "id": "P7S26",
+   "size": "story",
+   "note": "Khaled chết lặng."
+  },
+  {
+   "id": "P7S27",
+   "size": "story",
+   "note": "Cậu từ từ cúi xuống nhìn tờ hợp đồng lao động."
+  },
+  {
+   "id": "P7S28",
+   "size": "story",
+   "note": "Mà người đàn ông tối qua đã ký tên trước khi rời đi."
+  },
+  {
+   "id": "P7S29",
+   "size": "story",
+   "note": "Dưới một người bàn giao, dòng chữ kiến ngoạch ngoạc hiện lên rõ mồm một."
+  },
+  {
+   "id": "P7S30",
+   "size": "story",
+   "note": "Nét mực xanh hơi bóng lên như ánh nắng sớm."
+  },
+  {
+   "id": "P7S31",
+   "size": "story",
+   "note": "Mang đường nét y hệt những dòng quy tắc giả màu đã được viết đè trong cuốn sổ."
+  },
+  {
+   "id": "P7S32",
+   "size": "story",
+   "note": "Arthur không hề biến mất."
+  },
+  {
+   "id": "P7S33",
+   "size": "story",
+   "note": "Ba năm trước, ông ta đã nhận ra quy luật của trạm xăng này."
+  },
+  {
+   "id": "P7S34",
+   "size": "story",
+   "note": "Và suốt ba năm qua,"
+  },
+  {
+   "id": "P7S35",
+   "size": "story",
+   "note": "ông ta chỉ tìm cách đưa những nhân viên mới đến đây."
+  },
+  {
+   "id": "P7S36",
+   "size": "story",
+   "note": "Để làm người thế mạng."
+  },
+  {
+   "id": "P7S37",
+   "size": "story",
+   "note": "Và trên trang đầu tiên của cuốn sổ quy tắc đặt cạnh máy tính tiện."
+  },
+  {
+   "id": "P7S38",
+   "size": "story",
+   "note": "Dòng chữ ghi tên người gác trạm hiện tại vừa tự động mờ đi."
+  },
+  {
+   "id": "P7S39",
+   "size": "story",
+   "note": "Để lộ ra cái tên mới bằng nét mực đỏ sẫm."
+  },
+  {
+   "id": "P7S40",
+   "size": "story",
+   "note": "Khaled Vance"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "blizzard_wind": [
+    "a fierce blizzard howling over a remote desert gas station at night, heavy wind-driven snow, eerie howling gusts, no voices",
+    10.0
+   ],
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "engine_idle": [
+    "a heavy black diesel pickup truck engine idling low and steady, deep mechanical rumble, no music",
+    4.0
+   ],
+   "door_chime": [
+    "a small gas station shop door bell chiming twice, a clear bright ding-dong, short",
+    1.5
+   ],
+   "knock": [
+    "two fists knocking on a hollow metal stockroom door, two dull knocks with a slight echo",
+    1.2
+   ],
+   "dark_drone": [
+    "dark ambient horror drone, low sustained cello and sub bass pulse, ominous slow dread, no percussion, no vocals",
+    20.0
+   ],
+   "fingers": [
+    "fingertips touching cool glass, a very soft tap",
+    0.8
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "body_jolt": [
+    "a tired body jolting upright in a chair, a cartoon creak and bonk",
+    0.6
+   ],
+   "phone_off": [
+    "a smartphone screen powering off with a small quiet click",
+    0.6
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "page_rustle": [
+    "old book pages rustling as they turn, a paper whisper",
+    1.2
+   ],
+   "glass_set": [
+    "a small glass object set gently on a wooden bench, soft clink",
+    1.0
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "lamp_off": [
+    "a small desk lamp switching off with a soft click, the room going quiet",
+    1.5
+   ],
+   "bulb_pop": [
+    "a small light bulb popping out, a tiny glass tink and fizz",
+    0.5
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "power_down": [
+    "a whole city losing power, a deep electrical power-down whine dropping in pitch into silence",
+    2.5
+   ],
+   "watch_click": [
+    "an antique brass pocket watch clicking open with a tiny mechanical snap and gear whirr, cartoon, close up",
+    0.7
+   ],
+   "whoosh_by": [
+    "a fast object zipping past close by through the air, a short cartoon whoosh",
+    0.7
+   ],
+   "car": [
+    "a small cartoon car engine puttering and driving away, short",
+    2.0
+   ],
+   "door_open": [
+    "a wooden door opening slowly with a soft creak and a small brass chime",
+    2.0
+   ],
+   "rewind": [
+    "a VHS tape rewinding fast, high whirring tape squeal with mechanical hum",
+    1.6
+   ],
+   "rewind_start": [
+    "a quick reverse swoosh, like a sound being sucked backwards",
+    0.7
+   ],
+   "clock_back": [
+    "a clock ticking very fast then spinning backwards, mechanical ratchet whirr",
+    1.6
+   ],
+   "heartbeat": [
+    "a soft heartbeat thump, two warm beats, close",
+    0.8
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "pencil": [
+    "a pencil scribbling quickly on paper, sketching lines, short",
+    1.2
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ]
+  },
+  "events": [
+   [
+    "P1S1+10",
+    "blizzard_wind",
+    0.06,
+    "onset",
+    "P5S3"
+   ],
+   [
+    "P1S20+10",
+    "room_tone",
+    0.05,
+    "onset",
+    "P7S1"
+   ],
+   [
+    "P1S5+25",
+    "engine_idle",
+    0.08
+   ],
+   [
+    "P4S4+20",
+    "sparkle",
+    0.15
+   ],
+   [
+    "P1S10+15",
+    "fingers",
+    0.3
+   ],
+   [
+    "P1S10+55",
+    "heartbeat",
+    0.2
+   ],
+   [
+    "P1S31+10",
+    "whoosh_by",
+    0.18
+   ],
+   [
+    "P2S11+20",
+    "page_rustle",
+    0.25
+   ],
+   [
+    "P2S36+15",
+    "door_chime",
+    0.3
+   ],
+   [
+    "P3S2+15",
+    "door_chime",
+    0.3
+   ],
+   [
+    "P3S5+30",
+    "glass_set",
+    0.3
+   ],
+   [
+    "P3S6+40",
+    "clink",
+    0.35
+   ],
+   [
+    "P3S15+10",
+    "phone_off",
+    0.35
+   ],
+   [
+    "P3S16+10",
+    "glitch",
+    0.15
+   ],
+   [
+    "P3S18+10",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P3S24+20",
+    "knock",
+    0.3
+   ],
+   [
+    "P3S26+30",
+    "step",
+    0.15
+   ],
+   [
+    "P3S27+30",
+    "knock",
+    0.3
+   ],
+   [
+    "P3S31+20",
+    "lamp_off",
+    0.3
+   ],
+   [
+    "P4S2+10",
+    "lamp_off",
+    0.3
+   ],
+   [
+    "P4S2+50",
+    "bulb_pop",
+    0.3
+   ],
+   [
+    "P4S8+20",
+    "page_rustle",
+    0.25
+   ],
+   [
+    "P4S10+20",
+    "page_rustle",
+    0.25
+   ],
+   [
+    "P4S13+10",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P4S22+15",
+    "engine_idle",
+    0.08
+   ],
+   [
+    "P4S33+15",
+    "watch_click",
+    0.3
+   ],
+   [
+    "P4S35+10",
+    "switch_off",
+    0.2
+   ],
+   [
+    "P4S35+25",
+    "power_down",
+    0.12
+   ],
+   [
+    "P4S37+20",
+    "watch_click",
+    0.3
+   ],
+   [
+    "P4S38+20",
+    "watch_click",
+    0.3
+   ],
+   [
+    "P5S4+25",
+    "whoosh_by",
+    0.18
+   ],
+   [
+    "P5S5+30",
+    "engine_idle",
+    0.08
+   ],
+   [
+    "P5S9+25",
+    "fingers",
+    0.3
+   ],
+   [
+    "P5S11+5",
+    "body_jolt",
+    0.25
+   ],
+   [
+    "P5S14+20",
+    "gasp",
+    0.2
+   ],
+   [
+    "P5S21+20",
+    "gasp",
+    0.2
+   ],
+   [
+    "P5S31+30",
+    "fingers",
+    0.3
+   ],
+   [
+    "P5S34+125",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P6S5+10",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P6S8+10",
+    "rewind_start",
+    0.18
+   ],
+   [
+    "P6S8+25",
+    "rewind",
+    0.2
+   ],
+   [
+    "P6S18+20",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P6S20+10",
+    "power_down",
+    0.12
+   ],
+   [
+    "P6S26+20",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P6S26+45",
+    "glitch",
+    0.15
+   ],
+   [
+    "P6S28+20",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P6S30+20",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P6S31+10",
+    "clock_back",
+    0.2
+   ],
+   [
+    "P7S3+25",
+    "whoosh_by",
+    0.18
+   ],
+   [
+    "P7S4+15",
+    "roof_wind",
+    0.1
+   ],
+   [
+    "P7S6+15",
+    "car",
+    0.2
+   ],
+   [
+    "P7S7+25",
+    "door_open",
+    0.3
+   ],
+   [
+    "P7S17+10",
+    "glitch",
+    0.15
+   ],
+   [
+    "P7S19+20",
+    "glitch",
+    0.15
+   ],
+   [
+    "P7S23+20",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P7S28+20",
+    "page_rustle",
+    0.25
+   ],
+   [
+    "P7S30+20",
+    "sparkle",
+    0.2
+   ],
+   [
+    "P7S31+20",
+    "pencil",
+    0.3
+   ],
+   [
+    "P7S36+20",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P7S38+20",
+    "pencil",
+    0.3
+   ],
+   [
+    "P7S39+30",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P7S40+100",
+    "power_down",
+    0.12
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "P3S26+10",
+    "clip": "step",
+    "n": 6,
+    "every": 18,
+    "gain": [
+     0.05,
+     0.084
+    ],
+    "pitch": [
+     0.9,
+     1.1
+    ]
+   },
+   {
+    "at": "P6S32+20",
+    "clip": "heartbeat",
+    "n": 10,
+    "every": 42,
+    "gain": [
+     0.05,
+     0.126
+    ],
+    "pitch": [
+     0.95,
+     1.05
+    ]
+   },
+   {
+    "at": "P4S20+10",
+    "clip": "page_rustle",
+    "n": 3,
+    "every": 40,
+    "gain": [
+     0.063,
+     0.105
+    ]
+   }
+  ],
+  "music": {
+   "clip": "dark_drone",
+   "from": "P3S18+10",
+   "until": "P7S37"
+  },
+  "levels": {
+   "sfx_lu": -3.0,
+   "music_lu": -12.0
+  }
+ }
+}

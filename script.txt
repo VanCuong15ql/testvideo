@@ -1,89 +1,385 @@
-At this school, whatever emotion you keep bottled up for too long leaks out as a tiny, visible prop that floats beside your ear—and the heavier the feeling, the louder the prop clicks. Joy looks like a glowing dandelion seed, anger like a miniature kettle whistling under its breath, and fear looks like a tiny, trembling glass marble that clinks every time you turn your head. If you leave a feeling unspoken for a whole school day, the prop locks onto your uniform collar like a brass badge until you either admit the truth out loud or pass it along to someone brave enough to carry it.
+HỒ SƠ SẢN XUẤT & KỊCH BẢN HOÀN CHỈNH: XA LỘ 99 – NHỮNG QUY TẮC ĐÃ BỊ SỬA ĐỔI
+PHẦN 1: GỢI Ý BỐI CẢNH & KHÔNG GIAN (ART DIRECTION)
+Tổng thể ngoại cảnh (Trạm xăng số 99):
 
-By third period, the hallway outside the cafeteria sounds like a jewelry store in an earthquake. Nobody is allowed to wear noise-canceling headphones during class, mostly because Principal Vance says pretending you can't hear your own feelings is how you end up with a three-inch iron anchor floating next to your ear at recess.
+Kiến trúc: Một trạm xăng cũ kỹ kiểu Mỹ thập niên 1980, tường gạch sơn trắng đã bong tróc nhiều mảng, mái tôn gỉ sét. Nằm trơ trọi giữa sa mạc Nevada mênh mông tuyết phủ, xung quanh không có bất kỳ công trình hay cây cối nào trong bán kính hàng chục dặm.
 
-My classmate Leo has a tiny, blinking red bicycle taillight orbiting his left temple because he has been hiding the fact that he accidentally dropped the science lab's glass beaker into the recycling bin on Tuesday. Every time Mr. Chen writes a formula on the whiteboard, Leo's taillight blinks twice—blip-blip—like a tiny warning sign. Leo tries to cover it with his hair, which only makes the red light glow brighter through his bangs.
+Ánh sáng chủ đạo: Tương phản mạnh giữa sắc đỏ rực ma mị của biển hiệu đèn neon chữ "OPEN" (đã hỏng mất chữ E nên nhấp nháy thành "OP N"), ánh sáng xanh lục lạnh lẽo từ đèn huỳnh quang bên trong cửa hàng tiện lợi, và màu trắng xanh u ám của tuyết đêm.
 
-Even the school janitor, Mr. Gable, has a permanent collection of floating oddities bobbing around his flannel cap. Because he sweeps up everyone's forgotten excuses and quiet regrets after the final bell, a miniature brass padlock and a tiny, folded paper airplane drift lazily behind his left ear. When a student drops a milk carton and panics, Mr. Gable just leans on his mop and says, "Careful, kid. Drop enough guilt on that linoleum and I'll need a shovel, not a broom."
+Nội thất cửa hàng tiện lợi (Bên trong trạm xăng):
 
-I am twelve, in seventh grade, and usually pretty good at keeping my floating props small. If I'm nervous about a pop quiz, a marble no bigger than a pea taps softly against my cheek. If I'm annoyed that my little sister drew a mustache on my history notes, a tiny kettle mutters like a sleepy tea bag. Easy in, easy out.
+Quầy thu ngân: Đặt ở góc nhìn thẳng ra cửa kính mặt tiền và 4 trụ bơm xăng. Trên bàn là máy tính tiền cơ học cũ, chiếc điện thoại bàn màu đen có dây xoắn, máy pha cà phê thủy tinh nhỏ giọt và cuốn sổ bìa da nâu sờn rách.
 
-Except for the last three weeks, there has been a tiny, silver pocket watch hovering right beside my right ear.
+Khu vực kệ hàng & Hành lang kho: Các dãy kệ hàng thấp lè tè chất đầy đồ hộp và nước uống, tạo nhiều góc khuất để nhân vật ẩn nấp. Phía sau quầy là hành lang hẹp dẫn tới cánh cửa gỗ màu xám của nhà kho — nơi luôn chìm trong bóng tối mịt mùng.
 
-It doesn't tick loudly. It makes a soft, rhythmic shhh-shhh sound, like wind brushing through dry grass. Every time I walk past the gym bleachers, the little silver watch spins three times in midair and drops an inch closer to my collar.
+Trụ bơm số 4 & Chiếc xe tải đen:
 
-My older brother, Sam, is the captain of the eighth-grade basketball team. Two months ago, he sprained his wrist badly during a practice game, right before the regional qualifiers. He didn't tell Coach Rivera. He didn't even tell our parents, because the team was already short a guard and Sam swore his wrist would "heal by tip-off." It didn't. On Tuesday afternoon, during the final minute of the semi-final, Sam went up for a rebound, came down hard on his right hand, and heard a sickening little pop. He finished the game with his jaw clenched so tight his teeth squeaked, and then spent the whole bus ride home staring out the window with his right hand tucked inside his varsity jacket.
+Nằm ở rìa ngoài cùng của trạm xăng, nơi ánh đèn mái hiên hắt tới yếu ớt nhất. Chiếc xe tải đầu kéo đời cũ sơn đen nhám, kính chắn gió tối màu hoàn toàn không nhìn thấu vào bên trong, không biển số, đèn pha tỏa ra luồng sáng trắng gắt cắt ngang màn tuyết rơi dày.
 
-When we got home that evening, I noticed the silver watch next to my ear had grown from the size of a grape to the size of a walnut.
+PHẦN 2: GỢI Ý TẠO HÌNH NHÂN VẬT (CHARACTER DESIGN)
+Caleb Vance (Nhân vật chính – 28 tuổi):
 
-"Sam?" I asked while we sat on the back steps. The backyard was dark except for the porch light buzzing above us. "Does it hurt?"
+Ngoại hình: Dáng người gầy, hơi cao, khuôn mặt góc cạnh nhưng lộ rõ vẻ mệt mỏi với quầng thâm dưới mắt (dấu ấn của chứng mất ngủ sau biến cố nghề nghiệp). Tóc nâu sẫm hơi rối.
 
-"Nah," Sam said automatically, flexing his left fingers. His right hand stayed hidden inside his sleeve. "Just jammed it. Coach says ice and rest."
+Trang phục: Áo sơ mi flannel kẻ caro tối màu mặc bên ngoài áo thun xám, khoác thêm chiếc áo ghi-lê đồng phục nhân viên trạm xăng màu xanh navy cũ kỹ có gắn bảng tên bằng nhựa.
 
-"Coach didn't see you land," I said quietly. "And you haven't eaten with your right hand since Tuesday."
+Thần thái: Ánh mắt nhạy bén, cảnh giác cao độ của một cựu điều phối viên 911 nhưng luôn ẩn chứa nét u uất, dằn vặt.
 
-Sam looked down at his sneakers. For a second, the tough eighth-grade captain disappeared, leaving just my brother—the guy who used to let me stand on his shoes so I could reach the top shelf of the pantry. "If I tell them it's broken," Sam murmured, so low I almost didn't hear him over the crickets, "they'll bench me for the championship on Friday. And if I'm on the bench, the whole team falls apart."
+Arthur Pendelton (Người tiền nhiệm bí ẩn – Ngoài 50 tuổi):
 
-He didn't say the rest out loud, though I could hear it in the way his shoulders slumped: If I let them down, I'm nothing.
+Ngoại hình: Thân hình gầy gò, hốc hác, làn da tái nhợt như người thiếu ánh nắng lâu ngày, râu ria lởm chởm bạc trắng.
 
-By Thursday afternoon at school, my walnut-sized silver watch had turned into a heavy, antique pocket watch with a dangling chain, pulling at the air beside my ear. Every time I turned my head toward the clock on the classroom wall, the chain swung and tapped against my cheek. I wasn't the one who broke my wrist, yet because I was carrying Sam's secret—and my own quiet terror that he'd get hurt worse if he played tomorrow—the rule had claimed my worry as its own.
+Trang phục: Áo khoác măng tô kaki dày sụ bám đầy tuyết, đội mũ lưỡi trai sụp xuống che nửa khuôn mặt.
 
-At lunch, Sam sat at the far end of the senior-eighth-grade table, his right sleeve pulled down past his knuckles, refusing to open his milk carton. Across the cafeteria, Coach Rivera was watching him with narrowed eyes.
+Thần thái: Lấm lét, vội vã, không bao giờ giao tiếp bằng mắt, bàn tay hơi run khi đưa chùm chìa khóa.
 
-"If he plays tomorrow," I told Maya, who was sitting next to me with a glowing dandelion seed bobbing happily above her lunch tray, "he's going to shatter his wrist."
+Người đàn ông mặc áo mưa vàng (Khách hàng lúc 11:45):
 
-Maya poked her dandelion seed with a fry. "Then tell him."
+Ngoại hình: Cao lớn bất thường (khoảng 2 mét), tỷ lệ cơ thể hơi cứng nhắc và thiếu tự nhiên.
 
-"He won't listen to me. He thinks telling the truth is quitting."
+Trang phục: Chiếc áo mưa cao su dài màu vàng mù tạt bóng loáng nước, mũ trùm kín đầu khiến khuôn mặt chìm hoàn toàn trong bóng tối, chỉ để lộ phần cằm trắng bệch không một giọt mồ hôi.
 
-"Then stop carrying the watch for him," Maya said simply. "In this school, the prop only stays yours as long as you keep holding the secret inside. Say what you actually mean out loud—not the polite version, the real one—and see what happens."
+"Maya" / Thực thể giả dạng (The Mimic):
 
-I stared down at my untouched applesauce. My stomach felt like it was full of cold pennies. If I spoke up in front of half the eighth grade and Coach Rivera, Sam would be furious. He might not talk to me for a month. Worse, if I was wrong and his wrist was fine, I'd look like a tattletale little brother making a scene.
+Giai đoạn giả dạng: Một cô gái trẻ khoảng 22 tuổi, mặc áo khoác len dày màu đỏ thẫm tương phản mạnh với nền tuyết trắng, tóc đen dài bết tuyết và máu, trên trán có một vết sẹo nhỏ. Gương mặt đầy vẻ hoảng loạn, van xin.
 
-The bell for fifth period rang—a sharp, metallic chime that echoed off the tile walls. Sam stood up to dump his tray, his movements stiff and lopsided. As he walked past our table, his right hand brushed the edge of a bench, and he winced—just a fraction of a second, quick enough that anyone else would have missed it.
+Giai đoạn lộ nguyên hình: Khuôn mặt giữ nguyên đường nét của Maya nhưng các khớp cơ mặt giãn ra một cách phi tự nhiên; đôi mắt biến mất lòng đen chỉ còn tròng trắng dã, khóe miệng kéo dài tới mang tai với hàm răng sắc nhọn, bàn tay thon dài biến thành những móng vuốt đen sẫm cào lên mặt kính.
 
-I didn't miss it. And the antique pocket watch beside my ear suddenly felt like it weighed ten pounds.
+PHẦN 3: KỊCH BẢN THU ÂM & GỢI Ý HÌNH ẢNH TỪNG HỒI
+Định dạng: Kể chuyện điện ảnh / Audio Drama / YouTube Storytelling
 
-I stood up before my legs could talk me out of it. My voice came out thinner than I wanted, cracking slightly on the first word, but loud enough to cut through the clatter of trays.
+Tông giọng chủ đạo: Trầm, lạnh, tiết chế cảm xúc ở đầu truyện; dồn nén, nghẹt thở ở giữa truyện và bùng nổ ở cao trào.
 
-"Sam! Stop pretending your wrist doesn't hurt!"
+MỞ ĐẦU: COLD OPEN
+[VISUAL – Khung hình 1: Chiếc xe tải trong bão tuyết]
 
-Half the table turned around. A few kids snickered. Sam froze, his back to me, his shoulders stiffening like boards.
+Góc máy: Wide Shot từ bên trong quầy thu ngân nhìn xuyên qua cửa kính lớn ra ngoài.
 
-I took a breath, my heart hammering against my ribs. "You haven't used your right hand in two days! You're scared that if you tell Coach, you'll lose your spot—and you're more scared of letting everyone down than hurting yourself!"
+Hình ảnh: Tuyết bay ngang màn hình theo chuyển động chậm (Slow-motion). Từ màn đêm trắng xóa, hai luồng đèn pha trắng gắt của một chiếc xe tải đầu kéo màu đen không biển số rọi thẳng vào trong, tạo bóng đổ dài trên nền gạch cũ kỹ.
 
-The cafeteria went dead quiet for three seconds. Coach Rivera stopped mid-stride near the double doors, looking from me to Sam's stiff back.
+[SFX]: Tiếng gió bão rít qua khe cửa kính. Tiếng kim đồng hồ treo tường tích tắc nặng nề, chậm rãi như nhịp tim: Tích… tắc… tích… tắc.[BGM]: Âm trầm (Sub-bass) rung nhẹ, tạo cảm giác áp lực đè nặng lên lồng ngực.
 
-"Shut up, kid," Sam said under his breath, not turning around. "Mind your business."
+NARRATOR (Giọng trầm, thì thầm, sát micro):
+02 giờ 16 phút 58 giây sáng.
 
-"No," I said, my voice steadier now. "It is my business. You're my brother. If you break it for real tomorrow, you won't play at all."
+Bên ngoài tấm kính cường lực dày ba lớp của trạm xăng Xa lộ 99, cơn bão tuyết tháng Chạp đang gào thét như muốn xé toạc màn đêm sa mạc Nevada. Nhưng thứ khiến Caleb đông cứng tại chỗ không phải là cái lạnh âm mười lăm độ ngoài kia.
 
-Above my ear, the antique pocket watch gave a sudden, sharp click. Instead of shrinking, it snapped open—and a tiny, glowing blue spark jumped from the gears straight across the cafeteria, landing right on Sam's collar.
+[SFX]: Tiếng động cơ xe tải hạng nặng gầm lên từ xa, tiến lại gần rồi đột ngột tắt lịm. Tiếng phanh hơi rít nhẹ.
 
-A miniature silver whistle materialized beside Sam's left ear. It didn't make a sound, just hovered there, waiting.
+NARRATOR:
+Đó là chiếc xe tải màu đen không biển số vừa dừng lại ngay tại trụ bơm số 4. Hai luồng đèn pha trắng xóa của nó rọi thẳng vào quầy thu ngân, nhuộm trắng cả căn phòng chật hẹp. Không một cánh cửa xe nào mở ra. Không một bóng người bước xuống.
 
-Sam reached up instinctively, his fingers brushing the empty air where the whistle floated. He looked at Coach Rivera, who had walked over, arms crossed, his expression unreadable.
+Và rồi…
 
-"Let me see your right hand, Sam," Coach Rivera said gently.
+[VISUAL – Khung hình 2: Bàn tay đẫm máu trên mặt kính]
 
-Sam hesitated. For a long moment, I thought he was going to walk out. Then, slowly, he pulled his right hand out of his jacket sleeve. His wrist was swollen twice its normal size, purple and puffy around the joint.
+Góc máy: Extreme Close-Up (Cận cảnh cực đại) vào mặt kính cường lực.
 
-Coach Rivera let out a long, low whistle of his own. "Yeah. That's not a jam. Nurse's office, now. And you're still traveling with the team tomorrow—as assistant coach on the clipboard. Someone has to keep the bench from losing their minds."
+Hình ảnh: Một bàn tay nữ dính đầy máu đập mạnh lên mặt kính mờ hơi nước, các ngón tay trượt dài để lại những vệt đỏ sẫm. Lấy nét xuyên qua lớp kính thấy gương mặt kinh hoàng của Caleb ở hậu cảnh.
 
-Sam didn't smile, not quite, but the tight knot in his jaw loosened a fraction. As he walked toward the nurse's office, the little silver whistle beside his ear spun once and faded into thin air.
+[SFX]: BỐP! Một tiếng đập mạnh vang dội lên mặt kính, kèm theo tiếng thở dốc hoảng loạn của một cô gái.
 
-Beside my own ear, the heavy antique pocket watch didn't vanish all at once. It shrank down to the size of a dime, spun lazily, and settled into a tiny, warm brass compass that pointed straight toward the gym doors.
+NARRATOR:
+Một bàn tay bê bết máu đập mạnh lên lớp kính trước mặt Caleb.
 
-That evening at dinner, Sam ate his spaghetti left-handed with dramatic, clumsy sweeps that sent marinara flying onto his napkin. Mom and Dad hovered over him with ice packs and lecturing tones, while Sam accepted the sympathy with grudging grace.
+(Tạm dừng 2 giây)
 
-Later, when we were brushing our teeth side by side in the bathroom, Sam leaned against the sink and looked at me in the mirror.
+Bốn tiếng trước, Caleb vẫn còn tin rằng công việc trực đêm hẻo lánh này chỉ là một cách dễ dàng để kiếm tiền trang trải nợ nần. Cậu đã không biết rằng, cuốn sổ quy tắc đặt ngay dưới tay mình… đã bị ai đó cố tình sửa lại để biến cậu thành bữa ăn tiếp theo.
 
-"You really embarrassed me in front of eighth grade," he muttered, spitting toothpaste into the basin.
+[SFX]: Tiếng chuyển cảnh sắc lạnh (Whoosh + Metallic hit), tất cả âm thanh đột ngột im bặt.
 
-"I know," I said, rinsing my brush. "Are you mad?"
+HỒI 1: CA TRỰC ĐÊM GIỮA SA MẠC
+[VISUAL – Khung hình 3: Toàn cảnh trạm xăng cô độc]
 
-"A little. Mostly mad that you were right." He paused, wiping his mouth with a towel. "Hey—thanks for not letting me break it in half tomorrow. Even if you did it like a loudmouth."
+Góc máy: Establishing Aerial / High-Angle Shot (Góc cao toàn cảnh) hạ dần xuống mặt đất.
 
-"Anytime," I said.
+Hình ảnh: Trạm xăng số 99 trơ trọi giữa sa mạc Nevada phủ tuyết trắng mênh mông, dải nhựa đường Xa lộ 99 đen thẫm chạy thẳng tắp vào bóng tối. Biển hiệu đèn neon đỏ chữ "OP N" nhấp nháy yếu ớt.
 
-At this school, whatever emotion you keep bottled up for too long leaks out as a tiny, visible prop that floats beside your ear—and sometimes the hardest part isn't admitting what you feel, it's letting someone else share the weight before it pulls you under.
+[SFX]: Tiếng chuông đồng treo trên cửa kêu "keng" một tiếng. Tiếng máy pha cà phê nhỏ giọt tí tách, tiếng đèn huỳnh quang trên trần rè rè.[BGM]: Nhạc nền ambient u tối, nhịp điệu đều đều như tiếng bánh xe lăn trên đường cao tốc.
+
+NARRATOR (Giọng kể chuyện bình thản, giàu hình ảnh):
+10 giờ tối. Tuyết bắt đầu rơi dày đặc trên dải nhựa đường hun hút của Xa lộ 99 — con đường nổi tiếng là nơi hẻo lánh và đáng sợ nhất tiểu bang, nơi hàng chục dặm đường không có lấy một bóng đèn hay cột sóng điện thoại.
+
+Trạm xăng số 99 nằm trơ trọi giữa vùng đất hoang vu ấy như một chiếc hộp diêm phát sáng. Bên trong, mùi cà phê cháy khét hòa lẫn với mùi dầu máy và gỗ mục cũ kỹ.
+
+[VISUAL – Khung hình 4: Bàn giao ca trực]
+
+Góc máy: Over-the-Shoulder Shot (Góc qua vai) từ phía sau Arthur nhìn xuống quầy thu ngân.
+
+Hình ảnh: Bàn tay gầy guộc, nhăn nheo của Arthur đẩy cuốn sổ bìa da nâu sờn rách và chùm chìa khóa đồng về phía Caleb. Gương mặt Arthur khuất nửa dưới chiếc mũ lưỡi trai sụp xuống dưới ánh đèn huỳnh quang xanh lục nhạt.
+
+NARRATOR:
+Arthur, người quản lý trạm xăng với gương mặt hốc hác, làn da tái nhợt và đôi mắt thâm quầng như người đã mất ngủ suốt nhiều tháng, vội vã khoác chiếc áo măng tô dày cộp. Ông ta không nhìn thẳng vào mắt Caleb, chỉ đẩy về phía cậu chùm chìa khóa đồng nặng trĩu và một cuốn sổ bìa da sờn rách.
+
+ARTHUR (Giọng khàn đặc, vội vã):
+"Cứ làm theo đúng từng chữ trong sổ. Đừng sáng tạo. Đừng tò mò. Đừng làm anh hùng. Và dù có nghe thấy bất cứ thứ gì ngoài kia… tuyệt đối đừng mở cửa sau nửa đêm."
+
+NARRATOR:
+Cánh cửa kính khép lại. Chiếc xe bán tải gỉ sét của Arthur lao vút vào màn đêm trắng xóa, để lại Caleb một mình giữa khối hộp bê tông sáng ánh đèn neon đỏ rực.
+
+Caleb thở dài, ngồi phịch xuống chiếc ghế xoay sau quầy thu ngân. Ở tuổi 28, gương mặt cậu mang vẻ mệt mỏi của một người vừa đi qua biến cố lớn. Từng là điều phối viên của tổng đài khẩn cấp 911 suốt ba năm tại thành phố, Caleb đã quá quen với những ca trực đêm cô độc và những tiếng hét qua đường dây điện thoại.
+
+Cậu nghỉ việc cách đây đúng hai tuần, sau một cuộc gọi định mệnh lúc nửa đêm — cuộc gọi mà cậu đã không thể giữ máy đủ lâu để cứu một cô gái trẻ tên Maya khỏi kẻ đột nhập. Tiếng gào khóc cuối cùng của cô ấy trước khi đường dây bị cắt vẫn ám ảnh giấc ngủ của cậu mỗi đêm. Cậu bỏ phố lên vùng sa mạc này chỉ để tìm sự yên tĩnh.
+
+[VISUAL – Khung hình 5: Trang sổ quy tắc]
+
+Góc máy: Insert Close-Up (Cận cảnh chèn) vào cuốn sổ bìa da mở trên mặt bàn.
+
+Hình ảnh: Từng dòng chữ viết tay bằng mực xanh hiện rõ trên trang giấy ngả vàng dưới ánh đèn bàn ấm áp, xung quanh là cốc cà phê bốc khói nhẹ.
+
+[SFX]: Tiếng lật trang giấy sột soạt.
+
+NARRATOR:
+Để giết thời gian, Caleb kéo cuốn sổ bìa da lại gần. Trang đầu tiên được viết bằng nét mực xanh gọn gàng, bên trên ghi dòng chữ in hoa ngay ngắn: QUY TẮC CA ĐÊM – TRẠM XĂNG 99.
+
+Caleb tò mò đọc lướt qua từng dòng. Ban đầu, cậu bật cười khẩy, nghĩ đây là trò đùa kinh điển mà nhân viên cũ dùng để hù dọa lính mới.
+
+NARRATOR (Giọng đọc chậm rãi, nhấn nhá từng quy tắc):Quy tắc số 1: Luôn giữ bảng hiệu đèn neon chữ "OPEN" bên ngoài sáng cho đến 2 giờ sáng. Không tắt sớm hơn, cũng không tắt muộn hơn.
+
+Quy tắc số 2: Nếu có khách bước vào mua đúng ba chai nước suối và thanh toán bằng tiền xu cũ, hãy nhận tiền, mỉm cười lịch sự và tuyệt đối không nhìn vào mắt họ.
+
+Quy tắc số 3: Nếu nghe thấy tiếng gõ từ cánh cửa nhà kho phía sau, hãy gõ trả lại đúng hai nhịp. Nếu tiếng gõ vẫn tiếp tục, hãy tắt đèn hành lang và quay lại quầy.
+
+Quy tắc số 4: Đúng 2 giờ 17 sáng, một chiếc xe tải màu đen sẽ dừng ở trụ bơm số 4. Nếu thấy bóng người cầu cứu bên ngoài, hãy lập tức mở hé cửa sau để thông gió và kiểm tra hộp cầu dao điện.
+
+Quy tắc số 5: Không bao giờ trả lời bất kỳ cuộc gọi nào từ điện thoại bàn sau 1 giờ sáng.
+
+NARRATOR:
+Caleb nhíu mày ở điều thứ tư. Mở cửa sau giữa cơn bão tuyết lúc nửa đêm? Nghe thật phi lý. Nhưng trước khi cậu kịp suy nghĩ thêm, chuông cửa phía trước lại reo lên.
+
+[VISUAL – Khung hình 6: Vị khách áo mưa vàng & Sân tuyết trống]
+
+Góc máy: Medium Shot từ góc thấp nhìn lên bóng dáng cao lớn mặc áo mưa vàng trùm kín mặt đứng trước quầy, sau đó chuyển sang Medium Wide Shot nhìn qua cửa kính ra sân tuyết.
+
+Hình ảnh: Đồng xu bạc năm 1964 nằm trên quầy ở tiền cảnh; bên ngoài lớp kính, sân tuyết trắng xóa hoàn toàn phẳng lặng, không một dấu chân hay vệt bánh xe.
+
+[SFX]: Tiếng chuông cửa "Keng". Tiếng bước chân ướt sũng dẫm lên sàn gạch.
+
+NARRATOR:
+11 giờ 45 phút đêm. Một người đàn ông cao lớn mặc chiếc áo mưa màu vàng sẫm bước vào. Mũ áo trùm kín khuôn mặt khiến Caleb chỉ thấy phần cằm nhợt nhạt. Ông ta không nói một lời, tiến thẳng đến tủ lạnh, lấy ra đúng ba chai nước suối, đặt lên quầy một đồng xu bạc sáng loáng rồi lặng lẽ quay lưng bước ra ngoài.
+
+Caleb cầm đồng xu lên soi dưới ánh đèn bàn. Mặt đồng xu khắc năm 1964, lạnh buốt như vừa lấy ra từ ngăn đá. Cậu ngước nhìn ra ngoài cửa kính.
+
+[SFX]: Tiếng tim đập thình thịch (Heartbeat SFX).
+
+NARRATOR:
+Trên lớp tuyết dày trắng xóa vừa phủ kín sân trạm xăng… không hề có lấy một dấu chân nào. Không có vệt bánh xe. Không có bóng dáng chiếc áo mưa vàng. Như thể người đàn ông đó vừa bước qua cánh cửa và tan biến hoàn toàn vào hư không.
+
+Ngay khoảnh khắc đó, chiếc điện thoại bàn màu đen trên quầy phát ra một tiếng "tạch" khô khốc. Màn hình di động của Caleb mất sạch cột sóng. Bão tuyết đã cắt đứt mọi liên lạc với thế giới bên ngoài.
+
+Trò đùa đã kết thúc. Cuốn sổ này là thật.
+
+HỒI 2: MẢNH GIẤY DƯỚI GẦM QUẦY
+[VISUAL – Khung hình 7: Hành lang nhà kho tối tăm]
+
+Góc máy: Medium Shot dọc theo hành lang hẹp dẫn tới cửa kho phía sau.
+
+Hình ảnh: Bóng đèn huỳnh quang trên trần chớp tắt liên hồi tạo hiệu ứng nhấp nháy (flicker). Caleb đứng bất động trước cánh cửa gỗ màu xám, bàn tay giơ lên chuẩn bị gõ vào mặt gỗ.
+
+[SFX]: Tiếng đèn huỳnh quang nhấp nháy "xẹt… xẹt". Tiếng bước chân Caleb đi lại sốt ruột trên sàn.[BGM]: Nhạc nền chuyển sang tông căng thẳng, dồn dập hơn với tiếng đàn dây (Strings) kéo dài tạo cảm giác bất an.
+
+NARRATOR:
+Hai tiếng tiếp theo trôi qua trong sự căng thẳng nghẹt thở. Caleb không còn dám rời mắt khỏi chiếc đồng hồ treo tường. Cậu tuân thủ nghiêm ngặt mọi quy tắc được ghi trong sổ.
+
+Lúc 1 giờ 05 phút sáng, khi đang ngồi thu mình sau quầy, một tiếng gõ trầm đục vang lên từ cánh cửa nhà kho phía sau.
+
+[SFX]: CỐC… CỐC… CỐC… (Ba tiếng gõ nặng nề từ phía sau).
+
+NARRATOR:
+Tim Caleb nhảy lên tận cổ họng. Cậu run rẩy bước tới hành lang tối om, giơ tay gõ trả lại cánh cửa gỗ đúng hai nhịp.
+
+[SFX]: CỐC… CỐC…
+
+NARRATOR:
+Sự im lặng lập tức bao trùm. Tiếng động bên kia cánh cửa biến mất hoàn toàn.
+
+Niềm tin của Caleb vào cuốn sổ trở nên tuyệt đối. Trong cái không gian biệt lập này, cậu coi cuốn sổ bìa da đó như tấm khiên duy nhất bảo vệ mạng sống mình.
+
+Đến 1 giờ 50 phút, bóng đèn huỳnh quang phía trên quầy thu ngân đột ngột chớp tắt liên hồi rồi phụt hẳn. Cần phải thay cầu chì dự phòng trước mốc 2 giờ sáng. Caleb bật đèn pin điện thoại, cúi xuống lục lọi ngăn tủ chứa đồ nghề dưới gầm quầy.
+
+[SFX]: Tiếng lục lọi đồ đạc, tiếng kim loại va chạm lạch cạch.
+
+NARRATOR:
+Trong lúc đưa tay sâu vào góc tối phía sau hộc tủ, đầu ngón tay Caleb chạm phải một vật gì đó sột soạt. Đó là một mảnh giấy bị vo tròn, nhét chặt vào khe hở giữa vách gỗ và tường bê tông.
+
+Tò mò, Caleb lôi nó ra và vuốt phẳng dưới ánh đèn pin.
+
+[VISUAL – Khung hình 8: Đối chiếu trang sổ bị sửa và mảnh giấy gốc]
+
+Góc máy: Top-Down Shot (Góc nhìn từ trên xuống) mặt bàn thu ngân.
+
+Hình ảnh: Mảnh giấy gốc nhăn nhúm đặt sát cạnh trang sổ quy tắc. Luồng ánh sáng trắng gắt từ đèn pin điện thoại chiếu xiên qua mặt giấy, làm lộ rõ lớp mực tẩy hóa chất bóng loáng bất thường ở Quy tắc số 1 và số 4.
+
+NARRATOR:
+Đó là một trang giấy bị xé rách nham nhở, phần mép giấy khớp hoàn hảo với vết rách ở gáy cuốn sổ quy tắc đặt trên bàn.
+
+Caleb chiếu thẳng luồng sáng trắng của đèn pin vào trang giấy cũ, rồi đưa mắt đối chiếu với cuốn sổ trên quầy. Máu trong người cậu như đông cứng lại.
+
+[SFX]: Âm thanh rợn gáy (Riser + Discordant piano note).
+
+NARRATOR:
+Dưới ánh sáng gắt của đèn pin, nét mực ở Quy tắc số 1 và Quy tắc số 4 trong cuốn sổ có độ bóng khác hẳn những dòng chữ còn lại. Ai đó đã dùng hóa chất tẩy đi chữ gốc, rồi tỉ mỉ bắt chước nét chữ của tác giả để viết đè lên những chỉ dẫn hoàn toàn trái ngược.
+
+Trên mảnh giấy gốc bị xé giấu dưới gầm bàn, Quy tắc số 4 thực sự viết rằng:
+
+NARRATOR (Giọng thì thầm, dồn nén):"Lúc 2 giờ 17 sáng, khi chiếc xe tải màu đen dừng ở trụ bơm số 4, TUYỆT ĐỐI KHÔNG ĐƯỢC MỞ BẤT KỲ CÁNH CỬA NÀO. Hãy tắt toàn bộ đèn bảng hiệu, kéo rèm và nín thở trong bóng tối suốt 12 phút. Chúng không thể vào nếu không được mời."
+
+NARRATOR:
+Caleb lạnh toát sống lưng. Kẻ tiền nhiệm… hoặc chính Arthur… đã cố tình sửa lại cuốn sổ. Nếu lúc 2 giờ 17 sáng cậu làm theo dòng chữ giả mạo — mở hé cánh cửa sau để thông gió — ranh giới bảo vệ của trạm xăng sẽ bị phá vỡ ngay lập tức. Kẻ sửa sổ không muốn bảo vệ Caleb. Hắn đang dẫn dụ cậu tự tay mở cửa cho thứ ngoài kia bước vào.
+
+[VISUAL – Khung hình 9: Tắt đèn neon và cố thủ]
+
+Góc máy: Medium Shot từ bên ngoài nhìn vào biển hiệu neon chữ "OP N" vụt tắt, sau đó cắt vào góc hẹp sau quầy thu ngân.
+
+Hình ảnh: Trạm xăng chìm vào ánh sáng mờ ảo từ chiếc đèn bàn nhỏ; Caleb ngồi thu mình sát góc tường, tay siết chặt thanh sắt dự phòng, ánh mắt hướng về phía chiếc đồng hồ treo tường.
+
+[SFX]: Tiếng đồng hồ điểm 02:00. Tiếng công tắc điện bật tắt "cạch".
+
+NARRATOR:
+Đồng hồ điểm đúng 2 giờ sáng. Caleb lao vội đến bảng điều khiển, gạt cầu dao tắt ngấm bảng hiệu đèn neon chữ "OPEN" bên ngoài. Trạm xăng chìm vào thứ ánh sáng mờ ảo hắt ra từ chiếc đèn bàn nhỏ. Cậu kiểm tra lại toàn bộ chốt cửa trước và cửa sau, đảm bảo tất cả đều đã khóa trái, rồi lùi sát vào góc tường sau quầy thu ngân.
+
+17 phút nữa.
+
+HỒI 3: CUỘC ĐẤU TRÍ LÚC 02:17 SÁNG
+[SFX]: Tiếng gió bão đột ngột ngừng bặt. Sự im lặng tuyệt đối bao trùm, chỉ còn tiếng kim đồng hồ: Tích… tắc… tích… tắc.
+
+NARRATOR (Giọng hạ thấp, căng như dây đàn):
+02 giờ 17 phút.
+
+Không gian bên ngoài bỗng nhiên tĩnh lặng đến rợn người. Cơn bão tuyết gào thét suốt bốn tiếng qua bỗng dưng biến mất như bị một bàn tay vô hình bóp nghẹt. Từ trong màn đêm dày đặc trên xa lộ, hai luồng đèn pha trắng xóa xuyên thủng màn sương.
+
+Chiếc xe tải màu đen khổng lồ lặng lẽ trườn tới, dừng lại ngay tại trụ bơm số 4. Không có tiếng động cơ gầm rú. Không có tiếng lốp xe nghiến trên mặt tuyết.
+
+Caleb nín thở, thu mình xuống dưới tầm nhìn của cửa kính.
+
+[SFX]: Tiếng bước chân chạy dồn dập trên tuyết. Tiếng đập cửa kính dồn dập: BỐP! BỐP! BỐP!
+
+GIỌNG NỮ BÊN NGOÀI (Hoảng loạn, thở dốc, có hiệu ứng vang qua lớp kính):
+"Làm ơn! Mở cửa cho tôi với! Nó đang đuổi theo tôi! Làm ơn!"
+
+NARRATOR:
+Một giọng nữ hét lên thất thanh từ bên ngoài. Caleb giật bắn người. Giọng nói đó… cậu nhận ra giọng nói đó.
+
+[VISUAL – Khung hình 10: Cái bẫy tâm lý qua lớp kính]
+
+Góc máy: Split-Focus / Two-Shot qua lớp kính cường lực.
+
+Hình ảnh: Ở phía ngoài kính là "Maya" mặc áo khoác len đỏ thẫm, mặt lấm lem máu và nước mắt áp sát mặt kính gào khóc. Ở tiền cảnh bên trong là bàn tay run rẩy của Caleb đang lơ lửng ngay phía trên nút bấm màu xanh mở chốt cửa tự động.
+
+NARRATOR:
+Caleb nhô đầu lên nhìn qua khe hở của giá hàng. Áp sát vào lớp kính cường lực là một cô gái trẻ mặc chiếc áo khoác len màu đỏ, mái tóc rối bời và khuôn mặt lấm lem máu cùng nước mắt.
+
+Là Maya. Cô gái trong cuộc gọi 911 cuối cùng của cậu hai tuần trước.
+
+GIỌNG NỮ BÊN NGOÀI (Gào khóc thảm thiết):
+"Caleb! Em biết anh ở trong đó! Đừng bỏ mặc em lần nữa! Anh đã hứa là sẽ giữ máy cho đến khi cảnh sát tới mà! Làm ơn mở cửa đi, ngoài này lạnh quá!"
+
+[SFX]: Tiếng tim đập dồn dập, tiếng ù tai (Tinnitus SFX) vang lên chói tai.
+
+NARRATOR:
+Trái tim Caleb thắt lại. Cảm giác tội lỗi gặm nhấm cậu suốt nửa tháng qua bỗng trỗi dậy như một cơn sóng thần, nhấn chìm mọi lý trí. Mọi chi tiết đều khớp một cách hoàn hảo: chiếc áo khoác len màu đỏ, vết sẹo nhỏ trên trán, giọng nói run rẩy, và cả lời hứa cuối cùng qua điện thoại mà chỉ duy nhất cậu và Maya mới biết.
+
+"Không thể nào…" — Caleb thì thầm, nước mắt trào ra khỏi khóe mắt.
+
+Ngón tay Caleb run rẩy đưa về phía nút bấm màu xanh mở chốt cửa tự động trên bàn. Chỉ một cú nhấn nhẹ thôi. Cậu có thể chuộc lại lỗi lầm lớn nhất đời mình.
+
+(Tạm dừng 2 giây)
+
+Nhưng ngay trước khi đầu ngón tay chạm vào nút bấm, bản năng của một điều phối viên tổng đài khẩn cấp suốt ba năm đã giữ cậu lại.
+
+Trong phòng trực 911, Caleb từng được huấn luyện để lắng nghe những chi tiết nhỏ nhất đằng sau tiếng hét của nạn nhân. Và lúc này, giữa cơn hoảng loạn tột độ, cậu nhận ra hai điều phi lý đến rợn người.
+
+Thứ nhất: Tiếng khóc nức nở của cô gái bên ngoài… đang lặp lại theo một chu kỳ chính xác đến từng phần nghìn giây. Một tiếng nấc, hai tiếng thở gấp, rồi một tiếng thét — giống hệt một đoạn băng ghi âm bị tua đi tua lại.
+
+[SFX]: Tiếng khóc bên ngoài lặp lại y hệt nhịp điệu trước đó, hơi méo đi một chút.
+
+NARRATOR:
+Và thứ hai…
+
+[VISUAL – Khung hình 11: Chi tiết tố cáo kẻ giả dạng]
+
+Góc máy: Macro Close-Up (Cận cảnh đặc tả) vào đôi môi đang gào thét của "Maya" áp sát mặt kính.
+
+Hình ảnh: Giữa không gian tuyết rơi âm mười lăm độ, khoảng không trước miệng cô gái hoàn toàn trong suốt — không hề có lấy một làn khói trắng của hơi thở.
+
+[SFX]: Tiếng thở chậm lại. Âm thanh xung quanh như lùi xa.
+
+NARRATOR:
+Ngoài trời đang âm mười lăm độ. Nhưng trước đôi môi đang gào thét của "Maya" áp sát mặt kính… không hề có lấy một làn khói trắng nào tỏa ra.
+
+Thứ đứng bên ngoài không hề thở. Nó không có thân nhiệt. Nó chỉ đang đào bới ký ức sâu kín nhất trong đầu Caleb, nặn ra hình hài của nỗi ân hận lớn nhất đời cậu để lừa cậu tự tay mở cửa.
+
+[SFX]: Tiếng gạt cầu dao tổng "RẦM!". Toàn bộ trạm xăng chìm vào bóng tối.
+
+NARRATOR:
+Caleb rụt tay lại, dứt khoát gạt sập cầu dao tổng. Toàn bộ ánh sáng trong trạm xăng tắt ngấm. Cậu ngồi thụp xuống sàn, bịt chặt miệng và mũi, ép mình vào góc tối đặc quánh sau quầy thu ngân.
+
+Bên ngoài lớp kính, tiếng khóc của Maya đột ngột ngừng bặt.
+
+[VISUAL – Khung hình 12: Thực thể lộ nguyên hình]
+
+Góc máy: Dutch Angle (Góc máy nghiêng) cận cảnh gương mặt "Maya" sát mặt kính trong ánh trăng mờ xanh lạnh lẽo.
+
+Hình ảnh: Khuôn mặt cô gái biến dạng phi tự nhiên, lòng đen mắt biến mất chỉ còn tròng trắng dã, khóe miệng kéo dài tới mang tai và những móng vuốt đen sẫm cào xước mặt kính tạo ra những đường rãnh trắng xóa.
+
+[SFX]: Tiếng cười méo mó, trầm đục như nhiều giọng nói chồng lên nhau. Tiếng móng vuốt cào rít chói tai trên mặt kính: KÉT… KÉT…
+
+NARRATOR:
+Gương mặt của cô gái từ từ biến dạng, đôi mắt mở trừng trắng dã và nụ cười kéo dài mang tai áp chặt vào tấm kính lạnh buốt. Một giọng nói trầm đục, méo mó vang lên xuyên qua lớp tường bê tông:
+
+THỰC THỂ (Giọng trầm, biến dạng, nhiều lớp tiếng vang):"Lần sau… mày sẽ không còn sổ tay đâu, Caleb."
+
+NARRATOR:
+12 phút trôi qua dài như cả thế kỷ. Caleb nhắm nghiền mắt, đếm từng nhịp tim của chính mình trong bóng tối.
+
+KẾT THÚC & DƯ ÂM
+[VISUAL – Khung hình 13: Bình minh và xe tuần tra]
+
+Góc máy: Wide Shot bên ngoài trạm xăng vào lúc rạng sáng.
+
+Hình ảnh: Ánh bình minh nhợt nhạt chiếu xuống bãi tuyết trống trải (chiếc xe tải đen đã biến mất không dấu vết). Một chiếc xe tuần tra của cảnh sát bang từ từ tấp vào sân với đèn hiệu nhấp nháy nhẹ.
+
+[SFX]: Tiếng động cơ xe tải rồ lên một tiếng trầm đục rồi xa dần. Tiếng chim hót nhẹ nhàng, tiếng gió buổi sớm.[BGM]: Nhạc nền chuyển sang tông lạnh lẽo, trống rỗng, vang vọng.
+
+NARRATOR (Giọng bình thản nhưng mang theo sự ớn lạnh):
+02 giờ 29 phút sáng.
+
+Tiếng động cơ hạng nặng gầm lên một tiếng cuối cùng rồi tan biến vào hư không. Ánh bình minh nhợt nhạt bắt đầu hắt qua những cồn tuyết trắng xóa dọc Xa lộ 99.
+
+7 giờ sáng, một chiếc xe tuần tra của cảnh sát bang tấp vào sân trạm xăng. Hai viên cảnh sát bước vào trong, ngạc nhiên khi thấy trạm xăng tối om và Caleb đang ngồi bệt dưới sàn với thanh sắt nắm chặt trên tay.
+
+Sau khi nghe Caleb kể lại toàn bộ sự việc về cơn bão tuyết, chiếc xe tải đen và những quy tắc trong sổ, viên cảnh sát trưởng chỉ thở dài, lắc đầu thông cảm cho một nhân viên mới bị căng thẳng thần kinh do làm ca đêm một mình giữa sa mạc.
+
+CẢNH SÁT TRƯỞNG (Giọng điềm đạm, thân thiện):
+"Cậu nên về nghỉ ngơi đi, anh bạn trẻ. Làm ca đêm ở tuyến đường này dễ khiến đầu óc tưởng tượng ra đủ thứ lắm. À nhân tiện, cậu nói ai là người đã giao ca cho cậu tối qua?"
+
+CALEB (Giọng khàn đặc, mệt mỏi):
+"Arthur. Arthur Pendelton. Ông ấy là quản lý ở đây."
+
+NARRATOR:
+Viên cảnh sát khựng lại. Nụ cười trên môi ông ta vụt tắt. Ông nhìn Caleb bằng ánh mắt kỳ lạ.
+
+CẢNH SÁT TRƯỞNG (Giọng nghiêm trọng):
+"Cậu chắc chứ? Arthur Pendelton đã mất tích khi đang trực ca đêm tại chính trạm xăng này… vào đúng ba năm trước. Hồ sơ vụ án vẫn còn nằm trên bàn làm việc của tôi."
+
+[SFX]: Tiếng tim đập một nhịp mạnh (Thump!).
+
+NARRATOR:
+Caleb chết lặng. Cậu từ từ cúi xuống nhìn tờ hợp đồng lao động mà người đàn ông tối qua đã ký tên trước khi rời đi.
+
+Dưới mục Người bàn giao, dòng chữ ký nguệch ngoạc hiện lên rõ mồn một. Nét mực xanh hơi bóng lên dưới ánh nắng sớm… mang đường nét y hệt những dòng quy tắc giả mạo đã được viết đè trong cuốn sổ.
+
+Arthur không hề biến mất. Ba năm trước, ông ta đã nhận ra quy luật của trạm xăng này — và suốt ba năm qua, ông ta chỉ tìm cách đưa những nhân viên mới đến đây để làm người thế mạng.
+
+[VISUAL – Khung hình 14: Cú Twist cuối cùng trên trang sổ]
+
+Góc máy: Slow Zoom-In (Đẩy máy chậm) từ trung cảnh quầy thu ngân vào cận cảnh trang đầu tiên của cuốn sổ quy tắc.
+
+Hình ảnh: Dưới ánh nắng sớm hắt qua cửa sổ với những hạt bụi bay lơ lửng, nét mực xanh ghi tên người gác trạm cũ mờ dần đi như bị thấm vào thớ giấy, thay thế bằng dòng chữ đỏ sẫm hiện lên rõ nét: "Caleb Vance". Cắt sang màn hình đen (Cut to black).
+
+NARRATOR:
+Và trên trang đầu tiên của cuốn sổ quy tắc đặt cạnh máy tính tiền… dòng chữ ghi tên người gác trạm hiện tại vừa tự động mờ đi, để lộ ra cái tên mới bằng nét mực đỏ sẫm:
+
+Caleb Vance.
+
+[SFX]: Tiếng lật trang giấy cuối cùng. Tiếng đồng hồ "Tích… tắc…" vang lên một nhịp rồi tắt hẳn.

@@ -48,4 +48,4 @@ export const CastWalk: React.FC = () => {
   );
 };
 
-const NAMES2: Record<CastName, string> = { pip: 'PIP A', pipHood: 'PIP B', pipInk: 'PIP C', mo: 'MO', sis: 'SISTER', mom: 'MUM', suit: 'SUIT', minh: 'MINH', linh: 'LINH', nina: 'NINA' };
+const NAMES2: Record<CastName, string> = { pip: 'PIP A', pipHood: 'PIP B', pipInk: 'PIP C', mo: 'MO', sis: 'SISTER', mom: 'MUM', suit: 'SUIT', minh: 'MINH', linh: 'LINH', nina: 'NINA', caleb: 'CALEB', arthur: 'ARTHUR', maya: 'MAYA', entity: 'ENTITY', rainman: 'RAINMAN' };

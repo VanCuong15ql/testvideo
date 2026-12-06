@@ -40,7 +40,8 @@ export type Look = {
   extra?: 'hood' | 'curls' | 'bunches' | 'bob' | 'suit' | 'short' | 'long' | 'twintails';
 };
 
-export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit' | 'minh' | 'linh' | 'nina';
+export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit' | 'minh' | 'linh' | 'nina'
+  | 'caleb' | 'arthur' | 'maya' | 'entity' | 'rainman';
 
 export const LOOKS: Record<CastName, Look> = {
   pip: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: C.jacket, jacketShade: C.jacketShade, accent: C.jacketShade, limb: C.jacket, line: C.ink, shoe: C.shoe, face: C.ink, hair: '#2B1F3A', pants: '#2E3A5C', pantsDark: '#222B47' },
@@ -53,6 +54,13 @@ export const LOOKS: Record<CastName, Look> = {
   minh: { skin: '#EAC9A6', skinShade: '#D2AE86', hand: '#EAC9A6', jacket: '#55604A', jacketShade: '#434C3B', accent: '#8C6A48', limb: '#33303C', line: '#1A161E', shoe: '#231D1A', face: '#221B20', hair: '#1E1614', extra: 'short' },
   linh: { skin: '#F0D3B4', skinShade: '#D9B895', hand: '#F0D3B4', jacket: '#8B7B58', jacketShade: '#756748', accent: '#5E5440', limb: '#3B3542', line: '#191420', shoe: '#4A3E34', face: '#241C22', hair: '#2A1B16', bust: true, extra: 'long' },
   nina: { skin: '#FBE3CE', skinShade: '#EFC7AC', hand: '#FBE3CE', jacket: '#F7A8C4', jacketShade: '#DE7FA0', accent: '#FFF1B8', limb: '#FFF3E4', line: '#2A1E2E', shoe: '#FF9EC7', face: C.ink, hair: '#8A5A3B', pants: '#9B8BC4', pantsDark: '#7E6DA8', bust: true, hipX: 18, bulk: 1.15, extra: 'twintails' },
+  // route99 cast: Caleb (ex-911, navy vest over grey tee), Arthur (khaki manager), Maya (red coat),
+  // entity (the mimic — paler, wrong), rainman (yellow slicker, face in hood shadow).
+  caleb: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: '#3E4A6B', jacketShade: '#2E3854', accent: '#8C6A48', limb: '#4A4E58', line: '#1A161E', shoe: '#3A322C', face: '#221B20', hair: '#3A2A1E', pants: '#2E3550', pantsDark: '#232840', extra: 'short' },
+  arthur: { skin: '#E4D2BC', skinShade: '#CBB79E', hand: '#E4D2BC', jacket: '#8A7B58', jacketShade: '#6E6044', accent: '#5A4A34', limb: '#6E6044', line: '#1A1614', shoe: '#3A3226', face: C.ink, hair: '#CFC8BC', pants: '#4A4238', pantsDark: '#38322A', extra: 'short' },
+  maya: { skin: '#F3D8BE', skinShade: '#DDBF9E', hand: '#F3D8BE', jacket: '#8E2F3C', jacketShade: '#6E2230', accent: '#D9A0A8', limb: '#4A3038', line: '#1A1216', shoe: '#3A2A2E', face: C.ink, hair: '#1E1A1C', pants: '#2E2A33', pantsDark: '#211E26', bust: true, extra: 'long' },
+  entity: { skin: '#EDE0D2', skinShade: '#D8C6B4', hand: '#EDE0D2', jacket: '#7E2833', jacketShade: '#5E1C26', accent: '#B98A92', limb: '#46323A', line: '#161014', shoe: '#33262B', face: '#F2EDE4', hair: '#141012', pants: '#2A242C', pantsDark: '#1D1921', bust: true, extra: 'long' },
+  rainman: { skin: '#D8C4AC', skinShade: '#BFA88E', hand: '#D8C4AC', jacket: '#C9A227', jacketShade: '#A8841E', accent: '#8A6D18', limb: '#B8912A', line: '#1C1810', shoe: '#2A2418', face: '#241C14', hair: '#1A1410', pants: '#8A6D18', pantsDark: '#6E5612', extra: 'hood' },
 };
 
 export type HandKind = 'open' | 'point';

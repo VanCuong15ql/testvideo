@@ -10,5 +10,6 @@ import { thermos } from './thermos';
 import { rules } from './rules';
 import { stepback } from './stepback';
 import { emotionProps } from './emotion-props';
+import { route99 } from './route99';
 
-export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps];
+export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps, route99];
