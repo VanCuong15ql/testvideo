@@ -1,0 +1,1555 @@
+{
+ "id": "Interstate99",
+ "slug": "interstate99",
+ "title": [
+  "Interstate99"
+ ],
+ "tail": 2.5,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "P1S1",
+   "size": "story",
+   "note": "02 -16 -58."
+  },
+  {
+   "id": "P1S2",
+   "size": "story",
+   "note": "Outside the triple -paned reinforced glass of Interstate 99 gas station,"
+  },
+  {
+   "id": "P1S3",
+   "size": "story",
+   "note": "the December blizzard howls as if trying to rip the Nevada night apart."
+  },
+  {
+   "id": "P1S4",
+   "size": "story",
+   "note": "Yet what freezes Caleb in place is not the 15 below zero cold outside."
+  },
+  {
+   "id": "P1S5",
+   "size": "story",
+   "note": "It is the black semi -truck with no license plates that just pulled up to pump"
+  },
+  {
+   "id": "P1S6",
+   "size": "story",
+   "note": "number four. Its blinding white headlights cut straight into the cashier booth,"
+  },
+  {
+   "id": "P1S7",
+   "size": "story",
+   "note": "washing the cramped room in harsh light."
+  },
+  {
+   "id": "P1S8",
+   "size": "story",
+   "note": "Neither cab door opens. Nobody steps out."
+  },
+  {
+   "id": "P1S9",
+   "size": "story",
+   "note": "And then, a blood -smeared hand slams against the glass right in"
+  },
+  {
+   "id": "P1S10",
+   "size": "story",
+   "note": "front of Caleb. Four hours earlier,"
+  },
+  {
+   "id": "P1S11",
+   "size": "story",
+   "note": "Caleb still believed this isolated night shift was an easy way to pay off his debt."
+  },
+  {
+   "id": "P1S12",
+   "size": "story",
+   "note": "He had no idea that the rulebook sitting right beneath his hand had already been"
+  },
+  {
+   "id": "P1S13",
+   "size": "story",
+   "note": "altered."
+  },
+  {
+   "id": "P1S14",
+   "size": "story",
+   "note": "10 p .m."
+  },
+  {
+   "id": "P1S15",
+   "size": "story",
+   "note": "Snow begins falling thick and heavy over the endless asphalt of Interstate"
+  },
+  {
+   "id": "P1S16",
+   "size": "story",
+   "note": "99. A stretch notorious across the state for isolation"
+  },
+  {
+   "id": "P1S17",
+   "size": "story",
+   "note": "and dread, with dozens of miles of darkness,"
+  },
+  {
+   "id": "P1S18",
+   "size": "story",
+   "note": "no streetlights, and no cell tower signal."
+  },
+  {
+   "id": "P1S19",
+   "size": "story",
+   "note": "Station No. 99 sits stranded in the wasteland like a lit matchbox."
+  },
+  {
+   "id": "P1S20",
+   "size": "story",
+   "note": "Inside, burnt coffee, boxes with motor oil, and damp, rotting wood."
+  },
+  {
+   "id": "P1S21",
+   "size": "story",
+   "note": "Arthur, the station manager with a gaunt face,"
+  },
+  {
+   "id": "P1S22",
+   "size": "story",
+   "note": "pale skin, and dark circles beneath his eyes,"
+  },
+  {
+   "id": "P1S23",
+   "size": "story",
+   "note": "like a man who hasn't slept properly in months,"
+  },
+  {
+   "id": "P1S24",
+   "size": "story",
+   "note": "hurries into a heavy trench coat."
+  },
+  {
+   "id": "P1S25",
+   "size": "story",
+   "note": "He doesn't look Caleb in the eye, only pushing a heavy brass key ring and a worn"
+  },
+  {
+   "id": "P1S26",
+   "size": "story",
+   "note": "brown leather notebook across the counter."
+  },
+  {
+   "id": "P1S27",
+   "size": "story",
+   "note": "Just follow every single word in the book."
+  },
+  {
+   "id": "P1S28",
+   "size": "story",
+   "note": "Don't improvise. Don't get curious."
+  },
+  {
+   "id": "P1S29",
+   "size": "story",
+   "note": "Don't play the hero. And no matter what you hear out there, do not open the door"
+  },
+  {
+   "id": "P1S30",
+   "size": "story",
+   "note": "after midnight. The glass door clicks shut."
+  },
+  {
+   "id": "P1S31",
+   "size": "story",
+   "note": "Arthur's rusty pickup truck roars off into the white void,"
+  },
+  {
+   "id": "P1S32",
+   "size": "story",
+   "note": "leaving Caleb alone inside the concrete box glowing with red neon light."
+  },
+  {
+   "id": "P2S1",
+   "size": "story",
+   "note": "Caleb exhales and drops into the swivel chair behind the register."
+  },
+  {
+   "id": "P2S2",
+   "size": "story",
+   "note": "At 28, his face carries the weariness of someone coming out of a breakdown."
+  },
+  {
+   "id": "P2S3",
+   "size": "story",
+   "note": "After three years as a 911 emergency dispatcher in the city,"
+  },
+  {
+   "id": "P2S4",
+   "size": "story",
+   "note": "he knows lonely night shifts and screaming voices on the line all too well."
+  },
+  {
+   "id": "P2S5",
+   "size": "story",
+   "note": "He quit two weeks ago after a midnight call he couldn't hold on to long enough"
+  },
+  {
+   "id": "P2S6",
+   "size": "story",
+   "note": "to save a young woman named Maya from a home intruder."
+  },
+  {
+   "id": "P2S7",
+   "size": "story",
+   "note": "Her final scream before the line went dead still haunts his sleep every night."
+  },
+  {
+   "id": "P2S8",
+   "size": "story",
+   "note": "He came out to the desert only for quiet."
+  },
+  {
+   "id": "P2S9",
+   "size": "story",
+   "note": "To pass the time, Caleb pulls the leather notebook closer."
+  },
+  {
+   "id": "P2S10",
+   "size": "story",
+   "note": "The first page is written in tidy blue ink with bold capital letters at the top."
+  },
+  {
+   "id": "P2S11",
+   "size": "story",
+   "note": "Night Shift Rules, Station 99."
+  },
+  {
+   "id": "P2S12",
+   "size": "story",
+   "note": "Caleb skims the lines. At first, he scoffs, assuming it's a classic"
+  },
+  {
+   "id": "P2S13",
+   "size": "story",
+   "note": "hazing prank left by old employees to rival. This skill was rarely used by the total rookies."
+  },
+  {
+   "id": "P2S14",
+   "size": "story",
+   "note": "Rule Number One. Keep the outside red neon open sign turned on until"
+  },
+  {
+   "id": "P2S15",
+   "size": "story",
+   "note": "2 am. Not a minute earlier. Not a minute later."
+  },
+  {
+   "id": "P2S16",
+   "size": "story",
+   "note": "Rule Number Two. If a customer walks in, buys exactly"
+  },
+  {
+   "id": "P2S17",
+   "size": "story",
+   "note": "three bottles of water, and pays with an old coin,"
+  },
+  {
+   "id": "P2S18",
+   "size": "story",
+   "note": "take the money, smile politely,"
+  },
+  {
+   "id": "P2S19",
+   "size": "story",
+   "note": "and do not look into their eyes."
+  },
+  {
+   "id": "P2S20",
+   "size": "story",
+   "note": "Rule Number Three. If you hear knocking from the back storage room door,"
+  },
+  {
+   "id": "P2S21",
+   "size": "story",
+   "note": "knock back exactly twice."
+  },
+  {
+   "id": "P2S22",
+   "size": "story",
+   "note": "If the knocking continues, turn off the hallway light and return to the counter."
+  },
+  {
+   "id": "P2S23",
+   "size": "story",
+   "note": "Rule number four. At exactly 2 .17 a .m., a black semi"
+  },
+  {
+   "id": "P2S24",
+   "size": "story",
+   "note": "-truck will stop at pump number four."
+  },
+  {
+   "id": "P2S25",
+   "size": "story",
+   "note": "If you see a figure outside pleading for help,"
+  },
+  {
+   "id": "P2S26",
+   "size": "story",
+   "note": "crack the back door open immediately to vent air and check the breaker box."
+  },
+  {
+   "id": "P2S27",
+   "size": "story",
+   "note": "Rule number five. Never answer any call on the desk phone after 1 a"
+  },
+  {
+   "id": "P2S28",
+   "size": "story",
+   "note": ".m. Caleb frowns at the fourth rule."
+  },
+  {
+   "id": "P2S29",
+   "size": "story",
+   "note": "Opening the back door in a blizzard past midnight makes no sense."
+  },
+  {
+   "id": "P2S30",
+   "size": "story",
+   "note": "Before he can dwell on it, the front bell chimes."
+  },
+  {
+   "id": "P3S1",
+   "size": "story",
+   "note": "11 .45 p .m., an unusually tall man in a dark yellow"
+  },
+  {
+   "id": "P3S2",
+   "size": "story",
+   "note": "raincoat steps inside. His hood covers his face so completely"
+  },
+  {
+   "id": "P3S3",
+   "size": "story",
+   "note": "that Caleb sees only a pale chin."
+  },
+  {
+   "id": "P3S4",
+   "size": "story",
+   "note": "Without speaking, he walks straight to the cooler,"
+  },
+  {
+   "id": "P3S5",
+   "size": "story",
+   "note": "takes three bottles of water, sets a shiny silver coin on the counter,"
+  },
+  {
+   "id": "P3S6",
+   "size": "story",
+   "note": "and silently turns back outside."
+  },
+  {
+   "id": "P3S7",
+   "size": "story",
+   "note": "Caleb holds the coin under the desk lamp."
+  },
+  {
+   "id": "P3S8",
+   "size": "story",
+   "note": "It is stamped 1964 and feels freezing cold,"
+  },
+  {
+   "id": "P3S9",
+   "size": "story",
+   "note": "as if pulled straight from a freezer."
+  },
+  {
+   "id": "P3S10",
+   "size": "story",
+   "note": "He looks out the front glass."
+  },
+  {
+   "id": "P3S11",
+   "size": "story",
+   "note": "Across the fresh snow blanket covering the station lot,"
+  },
+  {
+   "id": "P3S12",
+   "size": "story",
+   "note": "there are no footprints at all,"
+  },
+  {
+   "id": "P3S13",
+   "size": "story",
+   "note": "no tire tracks, no sign of the yellow raincoat."
+  },
+  {
+   "id": "P3S14",
+   "size": "story",
+   "note": "It is as though the man stepped through the door and dissolved into thin air."
+  },
+  {
+   "id": "P3S15",
+   "size": "story",
+   "note": "At that exact moment, the black,"
+  },
+  {
+   "id": "P3S16",
+   "size": "story",
+   "note": "desk phone gives a dry click."
+  },
+  {
+   "id": "P3S17",
+   "size": "story",
+   "note": "Caleb's cell phone screen drops to zero bars."
+  },
+  {
+   "id": "P3S18",
+   "size": "story",
+   "note": "The snowstorm has severed every link to the outside world."
+  },
+  {
+   "id": "P3S19",
+   "size": "story",
+   "note": "The joke is over. The book is real."
+  },
+  {
+   "id": "P3S20",
+   "size": "story",
+   "note": "The next two hours crawl by in suffocating tension."
+  },
+  {
+   "id": "P3S21",
+   "size": "story",
+   "note": "Caleb cannot take his eyes off the wall clock."
+  },
+  {
+   "id": "P3S22",
+   "size": "story",
+   "note": "He follows every instruction in the book to the letter."
+  },
+  {
+   "id": "P3S23",
+   "size": "story",
+   "note": "At 1 .05 a .m., while sitting curled behind the counter,"
+  },
+  {
+   "id": "P3S24",
+   "size": "story",
+   "note": "heavy knocking sounds from the back storage room door."
+  },
+  {
+   "id": "P3S25",
+   "size": "story",
+   "note": "Caleb's heart leaps into his throat."
+  },
+  {
+   "id": "P3S26",
+   "size": "story",
+   "note": "Trembling, he walks down the dark hallway and knocks back twice against the"
+  },
+  {
+   "id": "P3S27",
+   "size": "story",
+   "note": "wooden door. Silence drops instantly."
+  },
+  {
+   "id": "P3S28",
+   "size": "story",
+   "note": "Every sound behind the door vanishes."
+  },
+  {
+   "id": "P3S29",
+   "size": "story",
+   "note": "Caleb's trust in the notebook becomes absolute. In this cut -off place,"
+  },
+  {
+   "id": "P3S30",
+   "size": "story",
+   "note": "he treats the worn leather book as the only shield keeping him alive."
+  },
+  {
+   "id": "P3S31",
+   "size": "story",
+   "note": "The end. At 1 .50 a .m., the fluorescent light above the cash register flickers"
+  },
+  {
+   "id": "P4S1",
+   "size": "story",
+   "note": "wildly and dies. He needs to swap in a spare fuse before 2 a"
+  },
+  {
+   "id": "P4S2",
+   "size": "story",
+   "note": ".m. Caleb switches on his phone flashlight and kneels to search the supply"
+  },
+  {
+   "id": "P4S3",
+   "size": "story",
+   "note": "cabinet beneath the counter. Reaching deep into the dark gap behind the drawer,"
+  },
+  {
+   "id": "P4S4",
+   "size": "story",
+   "note": "Caleb's fingertips brush against something crinkly. It is a crumpled piece of"
+  },
+  {
+   "id": "P4S5",
+   "size": "story",
+   "note": "paper wedged tightly between the wooden cabinet and the concrete wall."
+  },
+  {
+   "id": "P4S6",
+   "size": "story",
+   "note": "Curious, Caleb pulls it free and smooths it out under his flashlight."
+  },
+  {
+   "id": "P4S7",
+   "size": "story",
+   "note": "It is a torn sheet of paper whose jagged edge matches the rip along the spine"
+  },
+  {
+   "id": "P4S8",
+   "size": "story",
+   "note": "of the rulebook on the counter. Caleb shines his flashlight directly onto the old"
+  },
+  {
+   "id": "P4S9",
+   "size": "story",
+   "note": "sheet, then compares it with the book above."
+  },
+  {
+   "id": "P4S10",
+   "size": "story",
+   "note": "His blood feels frozen. Under the harsh beam. The ink"
+  },
+  {
+   "id": "P4S11",
+   "size": "story",
+   "note": "on rules number one and number four inside the book has a different"
+  },
+  {
+   "id": "P4S12",
+   "size": "story",
+   "note": "sheen from the rest of the text."
+  },
+  {
+   "id": "P4S13",
+   "size": "story",
+   "note": "Someone chemically erased the original words and carefully imitated the author's"
+  },
+  {
+   "id": "P4S14",
+   "size": "story",
+   "note": "handwriting to write opposite instructions over them."
+  },
+  {
+   "id": "P4S15",
+   "size": "story",
+   "note": "On the original torn page hidden under the counter,"
+  },
+  {
+   "id": "P4S16",
+   "size": "story",
+   "note": "rule number four actually reads,"
+  },
+  {
+   "id": "P4S17",
+   "size": "story",
+   "note": "At 2 .17 a .m., when the black semi -truck, The truck stops at pump"
+  },
+  {
+   "id": "P4S18",
+   "size": "story",
+   "note": "number four. Do not open any door under any circumstances."
+  },
+  {
+   "id": "P4S19",
+   "size": "story",
+   "note": "Turn off all exterior signs,"
+  },
+  {
+   "id": "P4S20",
+   "size": "story",
+   "note": "draw the blinds, and hold your breath in the dark for twelve minutes."
+  },
+  {
+   "id": "P4S21",
+   "size": "story",
+   "note": "They cannot enter unless invited."
+  },
+  {
+   "id": "P4S22",
+   "size": "story",
+   "note": "A chill runs down Caleb's spine."
+  },
+  {
+   "id": "P4S23",
+   "size": "story",
+   "note": "Whoever came before him, or Arthur himself,"
+  },
+  {
+   "id": "P4S24",
+   "size": "story",
+   "note": "deliberately altered the book."
+  },
+  {
+   "id": "P4S25",
+   "size": "story",
+   "note": "If Caleb obeys the forged line, at 2 .17 a .m. and cracks open"
+  },
+  {
+   "id": "P4S26",
+   "size": "story",
+   "note": "the back door to vent air, the station's barrier will break immediately."
+  },
+  {
+   "id": "P4S27",
+   "size": "story",
+   "note": "Whoever changed the book isn't trying to save Caleb."
+  },
+  {
+   "id": "P4S28",
+   "size": "story",
+   "note": "They are baiting him to open the door for whatever waits outside."
+  },
+  {
+   "id": "P4S29",
+   "size": "story",
+   "note": "The clock strikes two a .m."
+  },
+  {
+   "id": "P4S30",
+   "size": "story",
+   "note": "Caleb rushes to the control panel and throws the breaker to kill the red"
+  },
+  {
+   "id": "P4S31",
+   "size": "story",
+   "note": "neon open sign outside. side."
+  },
+  {
+   "id": "P4S32",
+   "size": "story",
+   "note": "The station sinks into dim light cast by a small desk lamp."
+  },
+  {
+   "id": "P4S33",
+   "size": "story",
+   "note": "He checks every lock on the front and back doors to make sure they are deadbolted,"
+  },
+  {
+   "id": "P4S34",
+   "size": "story",
+   "note": "then presses himself into the corner behind the register."
+  },
+  {
+   "id": "P4S35",
+   "size": "story",
+   "note": "Seventeen minutes left. 02 .17 AM."
+  },
+  {
+   "id": "P5S1",
+   "size": "story",
+   "note": "The world outside goes eerily still."
+  },
+  {
+   "id": "P5S2",
+   "size": "story",
+   "note": "The blizzard that roared for four hours vanishes as if choked by an invisible"
+  },
+  {
+   "id": "P5S3",
+   "size": "story",
+   "note": "hand. Out of the thick dark along the highway,"
+  },
+  {
+   "id": "P5S4",
+   "size": "story",
+   "note": "two bright headlights pierce the mist."
+  },
+  {
+   "id": "P5S5",
+   "size": "story",
+   "note": "The massive black semi -truck glides forward and stops right beside pump number"
+  },
+  {
+   "id": "P5S6",
+   "size": "story",
+   "note": "four. No engine roar,"
+  },
+  {
+   "id": "P5S7",
+   "size": "story",
+   "note": "no crunch of tires in the snow."
+  },
+  {
+   "id": "P5S8",
+   "size": "story",
+   "note": "Caleb holds his breath and ducks below window level."
+  },
+  {
+   "id": "P5S9",
+   "size": "story",
+   "note": "Frantic footsteps running through snow,"
+  },
+  {
+   "id": "P5S10",
+   "size": "story",
+   "note": "rapid pounding on the glass. Bang, bang, bang."
+  },
+  {
+   "id": "P5S11",
+   "size": "story",
+   "note": "Please open the door. Something's chasing me, please."
+  },
+  {
+   "id": "P5S12",
+   "size": "story",
+   "note": "A woman's voice screams in terror from outside."
+  },
+  {
+   "id": "P5S13",
+   "size": "story",
+   "note": "Caleb flinches violently. That voice,"
+  },
+  {
+   "id": "P5S14",
+   "size": "story",
+   "note": "he knows that voice. Caleb raises his head slightly past the edge of a display rack."
+  },
+  {
+   "id": "P5S15",
+   "size": "story",
+   "note": "Pressed against the reinforced glass is a young woman in a thick red knit sweater."
+  },
+  {
+   "id": "P5S16",
+   "size": "story",
+   "note": "Dark hair matted with snow and blood."
+  },
+  {
+   "id": "P5S17",
+   "size": "story",
+   "note": "Her face streaked with tears."
+  },
+  {
+   "id": "P5S18",
+   "size": "story",
+   "note": "It is Maya, the girl from his final 911 call two weeks ago."
+  },
+  {
+   "id": "P5S19",
+   "size": "story",
+   "note": "Caleb, I know you're in there."
+  },
+  {
+   "id": "P5S20",
+   "size": "story",
+   "note": "Don't leave me behind again. You promised you'd stay on the line until police got there."
+  },
+  {
+   "id": "P5S21",
+   "size": "story",
+   "note": "Please open the door. It's so cold out here."
+  },
+  {
+   "id": "P5S22",
+   "size": "story",
+   "note": "Caleb's chest tightens. The guilt eating away at him for half a month surges"
+  },
+  {
+   "id": "P5S23",
+   "size": "story",
+   "note": "like a tidal wave, drowning out reason."
+  },
+  {
+   "id": "P5S24",
+   "size": "story",
+   "note": "Every detail matches. The red knit sweater,"
+  },
+  {
+   "id": "P5S25",
+   "size": "story",
+   "note": "the small scar on her forehead,"
+  },
+  {
+   "id": "P5S26",
+   "size": "story",
+   "note": "the trembling voice, and the final promise on the phone that only he and Maya"
+  },
+  {
+   "id": "P5S27",
+   "size": "story",
+   "note": "knew. No way."
+  },
+  {
+   "id": "P5S28",
+   "size": "story",
+   "note": "Caleb whispers, tears spilling over his lashes."
+  },
+  {
+   "id": "P5S29",
+   "size": "story",
+   "note": "His trembling finger moves toward the green button on the counter."
+  },
+  {
+   "id": "P5S30",
+   "size": "story",
+   "note": "That releases the electronic door lock."
+  },
+  {
+   "id": "P5S31",
+   "size": "story",
+   "note": "Just one press. He could make up for the worst failure of his life."
+  },
+  {
+   "id": "P6S1",
+   "size": "story",
+   "note": "Yet right before his fingertip touches the button,"
+  },
+  {
+   "id": "P6S2",
+   "size": "story",
+   "note": "the instinct of a three -year emergency dispatcher holds him back."
+  },
+  {
+   "id": "P6S3",
+   "size": "story",
+   "note": "Inside the 911 room, Caleb was trained to listen to the smallest details"
+  },
+  {
+   "id": "P6S4",
+   "size": "story",
+   "note": "beneath a caller's screams."
+  },
+  {
+   "id": "P6S5",
+   "size": "story",
+   "note": "Now, amid overwhelming panic,"
+  },
+  {
+   "id": "P6S6",
+   "size": "story",
+   "note": "two impossible details strike him with cold dread."
+  },
+  {
+   "id": "P6S7",
+   "size": "story",
+   "note": "First, the young woman sobbing outside repeats on a loop"
+  },
+  {
+   "id": "P6S8",
+   "size": "story",
+   "note": "accurate to the millisecond."
+  },
+  {
+   "id": "P6S9",
+   "size": "story",
+   "note": "One gasp, two sharp breaths, then a scream,"
+  },
+  {
+   "id": "P6S10",
+   "size": "story",
+   "note": "just like a tape recording rewinding and playing again."
+  },
+  {
+   "id": "P6S11",
+   "size": "story",
+   "note": "And second, it is 15 degrees below zero outside,"
+  },
+  {
+   "id": "P6S12",
+   "size": "story",
+   "note": "yet in front of Maya's screaming lips pressed against the glass,"
+  },
+  {
+   "id": "P6S13",
+   "size": "story",
+   "note": "there is not a single wisp of white breath."
+  },
+  {
+   "id": "P6S14",
+   "size": "story",
+   "note": "Whatever stands out there does not breathe."
+  },
+  {
+   "id": "P6S15",
+   "size": "story",
+   "note": "It has no body heat. It is only digging into the deepest guilt inside"
+  },
+  {
+   "id": "P6S16",
+   "size": "story",
+   "note": "Caleb's mind, shaping the face. It is the most obvious of his worst regret to trick him into opening"
+  },
+  {
+   "id": "P6S17",
+   "size": "story",
+   "note": "the door himself. Caleb pulls his hand back and decisively slams the main"
+  },
+  {
+   "id": "P6S18",
+   "size": "story",
+   "note": "breaker down. Every light in the station dies."
+  },
+  {
+   "id": "P6S19",
+   "size": "story",
+   "note": "He sinks to the floor, clamping a hand over his mouth and nose,"
+  },
+  {
+   "id": "P6S20",
+   "size": "story",
+   "note": "wedging himself into the pitch black corner behind the counter."
+  },
+  {
+   "id": "P6S21",
+   "size": "story",
+   "note": "Outside the glass, Maya's crying stops dead."
+  },
+  {
+   "id": "P6S22",
+   "size": "story",
+   "note": "The young woman's face slowly twists out of shape,"
+  },
+  {
+   "id": "P6S23",
+   "size": "story",
+   "note": "eyes staring wide and milky white,"
+  },
+  {
+   "id": "P6S24",
+   "size": "story",
+   "note": "with a grin stretched ear to ear against the freezing glass."
+  },
+  {
+   "id": "P6S25",
+   "size": "story",
+   "note": "A deep, warped voice,"
+  },
+  {
+   "id": "P6S26",
+   "size": "story",
+   "note": "layered with multiple echoes, carries straight through the concrete."
+  },
+  {
+   "id": "P6S27",
+   "size": "story",
+   "note": "Next time, you won't have a book,"
+  },
+  {
+   "id": "P6S28",
+   "size": "story",
+   "note": "Caleb. Twelve minutes drag on like a century."
+  },
+  {
+   "id": "P6S29",
+   "size": "story",
+   "note": "Caleb squeezes his eyes shut and counts every beat of his own heart in the dark."
+  },
+  {
+   "id": "P7S1",
+   "size": "story",
+   "note": "2 .29 a .m."
+  },
+  {
+   "id": "P7S2",
+   "size": "story",
+   "note": "The heavy engine roars one last time and fades into nothing."
+  },
+  {
+   "id": "P7S3",
+   "size": "story",
+   "note": "Pale dawn light begins spilling over snowdrifts along Interstate 99."
+  },
+  {
+   "id": "P7S4",
+   "size": "story",
+   "note": "At 7 a .m., a state patrol cruiser pulls into the gas station lot."
+  },
+  {
+   "id": "P7S5",
+   "size": "story",
+   "note": "Two officers step inside, surprised to find the store unlit and Caleb sitting"
+  },
+  {
+   "id": "P7S6",
+   "size": "story",
+   "note": "on the floor with a metal bar gripped tightly in his hand."
+  },
+  {
+   "id": "P7S7",
+   "size": "story",
+   "note": "After hearing Caleb's account of the snowstorm,"
+  },
+  {
+   "id": "P7S8",
+   "size": "story",
+   "note": "the black semi -truck, and the rules in the notebook,"
+  },
+  {
+   "id": "P7S9",
+   "size": "story",
+   "note": "the sergeant simply sighs and shakes his head in sympathetic pity for a new hire"
+  },
+  {
+   "id": "P7S10",
+   "size": "story",
+   "note": "rattled by nerves on a solo desert night shift."
+  },
+  {
+   "id": "P7S11",
+   "size": "story",
+   "note": "You should get some rest, kid. Night shifts out on this stretch can make your mind conjure up anything."
+  },
+  {
+   "id": "P7S12",
+   "size": "story",
+   "note": "By the way, who handed the shift over to you last night?"
+  },
+  {
+   "id": "P7S13",
+   "size": "story",
+   "note": "Arthur. Arthur Pendleton. He's the manager here."
+  },
+  {
+   "id": "P7S14",
+   "size": "story",
+   "note": "The sergeant freezes. The smile drops from his face."
+  },
+  {
+   "id": "P7S15",
+   "size": "story",
+   "note": "He stares at Caleb with a strange expression."
+  },
+  {
+   "id": "P7S16",
+   "size": "story",
+   "note": "You sure about that? Arthur Pendleton went missing while working the night shift at this exact"
+  },
+  {
+   "id": "P7S17",
+   "size": "story",
+   "note": "gas station. Three years ago to the day."
+  },
+  {
+   "id": "P7S18",
+   "size": "story",
+   "note": "The case file still sitting on my desk."
+  },
+  {
+   "id": "P7S19",
+   "size": "story",
+   "note": "Caleb goes numb. Slowly he looks down at the employment form the man signed last night"
+  },
+  {
+   "id": "P7S20",
+   "size": "story",
+   "note": "before driving off. Under handover slash supervisor, a scrawled"
+  },
+  {
+   "id": "P7S21",
+   "size": "story",
+   "note": "signature stands out clearly. The blue ink catches the early morning sunlight with a faint"
+  },
+  {
+   "id": "P7S22",
+   "size": "story",
+   "note": "sheen, matching the exact strokes of the forged rules written over the notebook."
+  },
+  {
+   "id": "P7S23",
+   "size": "story",
+   "note": "Arthur never vanished. Three years ago, he figured out the station's rule."
+  },
+  {
+   "id": "P7S24",
+   "size": "story",
+   "note": "And for three years since, he has only been bringing new hires here to take his place."
+  },
+  {
+   "id": "P7S25",
+   "size": "story",
+   "note": "And on the first page of the rule book beside the cash register,"
+  },
+  {
+   "id": "P7S26",
+   "size": "story",
+   "note": "the name of the current attendant quietly appears. He fades away,"
+  },
+  {
+   "id": "P7S27",
+   "size": "story",
+   "note": "revealing a new name in dark red ink."
+  },
+  {
+   "id": "P7S28",
+   "size": "story",
+   "note": "Caleb Vance."
+  }
+ ],
+ "sound": {
+  "clips": {
+   "blizzard_wind": [
+    "a fierce blizzard howling over a remote desert gas station at night, heavy wind-driven snow, eerie howling gusts, no voices",
+    10.0
+   ],
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "engine_idle": [
+    "a heavy black diesel pickup truck engine idling low and steady, deep mechanical rumble, no music",
+    4.0
+   ],
+   "door_chime": [
+    "a small gas station shop door bell chiming twice, a clear bright ding-dong, short",
+    1.5
+   ],
+   "knock": [
+    "two fists knocking on a hollow metal stockroom door, two dull knocks with a slight echo",
+    1.2
+   ],
+   "dark_drone": [
+    "dark ambient horror drone, low sustained cello and sub bass pulse, ominous slow dread, no percussion, no vocals",
+    20.0
+   ],
+   "fingers": [
+    "fingertips touching cool glass, a very soft tap",
+    0.8
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "body_jolt": [
+    "a tired body jolting upright in a chair, a cartoon creak and bonk",
+    0.6
+   ],
+   "phone_off": [
+    "a smartphone screen powering off with a small quiet click",
+    0.6
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "page_rustle": [
+    "old book pages rustling as they turn, a paper whisper",
+    1.2
+   ],
+   "glass_set": [
+    "a small glass object set gently on a wooden bench, soft clink",
+    1.0
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "lamp_off": [
+    "a small desk lamp switching off with a soft click, the room going quiet",
+    1.5
+   ],
+   "bulb_pop": [
+    "a small light bulb popping out, a tiny glass tink and fizz",
+    0.5
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "power_down": [
+    "a whole city losing power, a deep electrical power-down whine dropping in pitch into silence",
+    2.5
+   ],
+   "watch_click": [
+    "an antique brass pocket watch clicking open with a tiny mechanical snap and gear whirr, cartoon, close up",
+    0.7
+   ],
+   "whoosh_by": [
+    "a fast object zipping past close by through the air, a short cartoon whoosh",
+    0.7
+   ],
+   "car": [
+    "a small cartoon car engine puttering and driving away, short",
+    2.0
+   ],
+   "door_open": [
+    "a wooden door opening slowly with a soft creak and a small brass chime",
+    2.0
+   ],
+   "rewind": [
+    "a VHS tape rewinding fast, high whirring tape squeal with mechanical hum",
+    1.6
+   ],
+   "rewind_start": [
+    "a quick reverse swoosh, like a sound being sucked backwards",
+    0.7
+   ],
+   "heartbeat": [
+    "a soft heartbeat thump, two warm beats, close",
+    0.8
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "pencil": [
+    "a pencil scribbling quickly on paper, sketching lines, short",
+    1.2
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ]
+  },
+  "events": [
+   [
+    "P1S1+6",
+    "blizzard_wind",
+    0.06,
+    "onset",
+    "P1S10"
+   ],
+   [
+    "P1S5+6",
+    "engine_idle",
+    0.06
+   ],
+   [
+    "P1S9+12",
+    "body_jolt",
+    0.24
+   ],
+   [
+    "P1S9+18",
+    "heartbeat",
+    0.16
+   ],
+   [
+    "P1S10+2",
+    "whoosh_by",
+    0.14,
+    "peak"
+   ],
+   [
+    "P1S14+5",
+    "blizzard_wind",
+    0.06,
+    "onset",
+    "P1S21"
+   ],
+   [
+    "P1S20+4",
+    "room_tone",
+    0.05,
+    "onset",
+    "P6S17+64"
+   ],
+   [
+    "P1S30+60",
+    "door_open",
+    0.18
+   ],
+   [
+    "P1S31+4",
+    "car",
+    0.12
+   ],
+   [
+    "P2S9+8",
+    "page_rustle",
+    0.18
+   ],
+   [
+    "P2S14+4",
+    "page_rustle",
+    0.16
+   ],
+   [
+    "P2S23+10",
+    "page_rustle",
+    0.16
+   ],
+   [
+    "P2S30+6",
+    "door_chime",
+    0.22
+   ],
+   [
+    "P3S1+4",
+    "door_chime",
+    0.2
+   ],
+   [
+    "P3S5+6",
+    "glass_set",
+    0.2
+   ],
+   [
+    "P3S5+16",
+    "clink",
+    0.22
+   ],
+   [
+    "P3S16+2",
+    "phone_off",
+    0.24
+   ],
+   [
+    "P3S17+6",
+    "glitch",
+    0.14
+   ],
+   [
+    "P3S19+2",
+    "drone_hit",
+    0.12
+   ],
+   [
+    "P3S24+4",
+    "knock",
+    0.22
+   ],
+   [
+    "P3S26+6",
+    "knock",
+    0.2
+   ],
+   [
+    "P3S26+14",
+    "knock",
+    0.2
+   ],
+   [
+    "P3S31+85",
+    "lamp_off",
+    0.2
+   ],
+   [
+    "P4S1+95",
+    "bulb_pop",
+    0.24
+   ],
+   [
+    "P4S4+4",
+    "page_rustle",
+    0.18
+   ],
+   [
+    "P4S7+10",
+    "page_rustle",
+    0.18
+   ],
+   [
+    "P4S9+2",
+    "page_rustle",
+    0.18
+   ],
+   [
+    "P4S10+6",
+    "drone_hit",
+    0.12
+   ],
+   [
+    "P4S29+4",
+    "watch_click",
+    0.2
+   ],
+   [
+    "P4S31+2",
+    "switch_off",
+    0.16
+   ],
+   [
+    "P4S31+4",
+    "power_down",
+    0.1
+   ],
+   [
+    "P4S33+8",
+    "watch_click",
+    0.18
+   ],
+   [
+    "P4S35+8",
+    "blizzard_wind",
+    0.06,
+    "onset",
+    "P5S1+20"
+   ],
+   [
+    "P5S3+10",
+    "engine_idle",
+    0.06
+   ],
+   [
+    "P5S11+6",
+    "knock",
+    0.24
+   ],
+   [
+    "P5S11+100",
+    "body_jolt",
+    0.18
+   ],
+   [
+    "P5S13+6",
+    "gasp",
+    0.16
+   ],
+   [
+    "P5S22+8",
+    "heartbeat",
+    0.16
+   ],
+   [
+    "P5S29+12",
+    "fingers",
+    0.18
+   ],
+   [
+    "P6S7+8",
+    "rewind_start",
+    0.14,
+    "peak"
+   ],
+   [
+    "P6S8+4",
+    "rewind",
+    0.14
+   ],
+   [
+    "P6S17+8",
+    "switch_off",
+    0.18
+   ],
+   [
+    "P6S17+12",
+    "power_down",
+    0.1
+   ],
+   [
+    "P6S21+6",
+    "drone_hit",
+    0.12
+   ],
+   [
+    "P6S22+2",
+    "crack",
+    0.2
+   ],
+   [
+    "P6S23+4",
+    "glitch",
+    0.14
+   ],
+   [
+    "P6S27+8",
+    "drone_hit",
+    0.12
+   ],
+   [
+    "P7S1+4",
+    "car",
+    0.12
+   ],
+   [
+    "P7S4+8",
+    "car",
+    0.12
+   ],
+   [
+    "P7S5+6",
+    "door_open",
+    0.2
+   ],
+   [
+    "P7S14+10",
+    "drone_hit",
+    0.12
+   ],
+   [
+    "P7S20+4",
+    "page_rustle",
+    0.18
+   ],
+   [
+    "P7S21+6",
+    "sparkle",
+    0.15
+   ],
+   [
+    "P7S26+6",
+    "pencil",
+    0.16
+   ],
+   [
+    "P7S27+6",
+    "pencil",
+    0.16
+   ],
+   [
+    "P7S28+74",
+    "drone_hit",
+    0.18
+   ],
+   [
+    "P7S28+92",
+    "power_down",
+    0.14
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "P3S26+10",
+    "clip": "step",
+    "n": 5,
+    "every": 16,
+    "gain": [
+     0.06,
+     0.1
+    ],
+    "pitch": [
+     0.9,
+     1.1
+    ]
+   },
+   {
+    "at": "P6S29+10",
+    "clip": "heartbeat",
+    "n": 4,
+    "every": 38,
+    "gain": [
+     0.1,
+     0.16
+    ],
+    "pitch": [
+     0.95,
+     1.05
+    ]
+   }
+  ],
+  "music": {
+   "clip": "dark_drone",
+   "from": "P3S19+10",
+   "until": "P7S25"
+  },
+  "levels": {
+   "sfx_lu": -7.5,
+   "music_lu": -14.0
+  }
+ }
+}
