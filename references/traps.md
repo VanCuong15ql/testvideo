@@ -199,3 +199,18 @@ code review — check them deliberately.
   its `const` is a TDZ error tsc catches; keep position consts at file top.
 - **`walkPose(x, phase, ground, scale, extra, facing)`** — ground is a y-coordinate (feet baseline ~1000–1100
   on these sets), not a pose field; passing `(t, x, y, s, 'right')` type-errors immediately.
+
+## cartoon3d port (route993dtoon pilot)
+
+- **`@remotion/three` `<ThreeCanvas>` + `@react-three/postprocessing` `<EffectComposer>` renders a fully
+  transparent canvas under `remotion still`/`render` — uniform page background, no error.** ThreeCanvas sets
+  `frameloop="never"` while rendering and advances frames manually; the composer's effect chain never got a
+  tick, so nothing reached the screen (bare scene without composer rendered fine — that is how it was
+  isolated). Fix: use plain R3F `<Canvas>` (default `frameloop="always"`) inside the composition, exactly like
+  `Route993D.tsx` does; the composer then renders every rAF and stills come out correct. If a future Remotion
+  bump fixes ThreeCanvas+composer, re-test before switching back — verify with one `remotion still`, not
+  just typecheck.
+- **CI renders by episode slug, not composition id.** `render-what-if.yml` reads
+  `studio/src/episodes/<slug>/episode.json → id` and `timeline.json → total`; a composition registered only
+  in `Root.tsx` never renders on CI. Every renderable scene needs an episode dir stub even if it has no
+  audio/shots (see `route993dtoon/`).

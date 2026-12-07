@@ -9,6 +9,7 @@ import { CastWalk } from './CastWalk';
 import { Cls2 } from './Cls2';
 import { Thermos3D } from './Thermos3D';
 import { Route993D } from './Route993D';
+import { Route993DToon } from './cartoon3d/Route993DToon';
 
 // Every episode gets two compositions: <Id> (the film) and <Id>Board (one frame per shot, at its key frame, for the
 // storyboard). Cast renders the cast sheet.
@@ -30,6 +31,7 @@ export const Root: React.FC = () => {
       <Composition id="Cls2" component={Cls2} durationInFrames={1} {...common} />
       <Composition id="Thermos3D" component={Thermos3D} durationInFrames={360} {...common} />
       <Composition id="Route993D" component={Route993D} durationInFrames={450} {...common} />
+      <Composition id="Route993DToon" component={Route993DToon} durationInFrames={450} {...common} />
     </>
   );
 };
