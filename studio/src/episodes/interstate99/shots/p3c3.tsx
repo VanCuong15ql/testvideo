@@ -11,7 +11,7 @@ import * as K from './common';
 const {
   GasStore, Dust, Glow, DreadPulse,
   CALEB, CAL_SEAT, camT, kf, easeOut, shake,
-  poseAt, walkPose, faceAt, idle, Hero, Tag,
+  poseAt, walkPose, travel, faceAt, idle, Hero, Tag,
   StoreStack, HallStack, charZ, feetY,
 } = K;
 
@@ -95,7 +95,7 @@ export const P3S23: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 export const P3S24: React.FC<ShotProps> = ({ t, len }) => {
-  const caleb = walkPose(kf(t, [[0, 740], [len, 875]], easeOut), t * 0.35, 740, 0.92, { yaw: 0.6, look: 0.5 }, 1);
+  const caleb = travel(t, 740, 875, { f0: 0, f1: len, ground: 740, scale: 0.92, facing: 1, extra: { yaw: 0.6, look: 0.5 } });
   const full = { ...caleb, ...faceAt(t, [[0, 'worried']]) };
   const cam = { cx: kf(t, [[0, 900], [len, 940]]), cy: 540, s: kf(t, [[0, 1.25], [len, 1.38]]) };
   return (

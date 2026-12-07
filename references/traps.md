@@ -226,6 +226,10 @@ code review — check them deliberately.
   returns a full walk-then-stand Pose with gait phase derived from distance. Rule: horizontal moves
   > ~40 px go through `travel()`, never bare `kf` on `x`. When reviewing, check feet vs ground speed
   on any walking shot — phase must come from distance, not time.
+- **The slide came back in interstate99.** The fake-3D port copied highway99's
+  `walkPose(kf(t, [[0,x0],[len,x1]], ease), t * k, ...)` calls verbatim — eased `x` + linear-time
+  phase = foot sliding. When porting or converting scenes, `grep walkPose(` and convert every
+  horizontal mover to `travel(t, x0, x1, {f0, f1, ground, scale, facing, extra})`.
 
 ## fake3d review round 1
 

@@ -27,6 +27,7 @@ import {
   reachAngle,
   Hero,
   walkPose,
+  travel,
   Say,
   Glow,
   Dust,
@@ -608,7 +609,7 @@ export const HallStack: React.FC<{
 
 export {
   ShotProps, ShotMap, Pose, camT, depthT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, spring, settle, shake, rnd,
-  LOOKS, LEG_LEN, HEAD, joints, toWorld, reachAngle, Hero, walkPose, poseAt, faceAt, basePose,
+  LOOKS, LEG_LEN, HEAD, joints, toWorld, reachAngle, Hero, walkPose, travel, poseAt, faceAt, basePose,
   Say, Glow, Dust, Foreground, Sparkle, Tag, IconTag, IC, FocusRings, FONT,
   GasLot, GasStore, StockHall, LotThroughGlass, Snow, BlackTruck, GasPump, NeonOpen,
 };

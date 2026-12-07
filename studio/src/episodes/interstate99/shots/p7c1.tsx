@@ -11,7 +11,7 @@ import * as K from './common';
 
 const {
   CALEB, COP, kf, easeOut, easeIn,
-  poseAt, walkPose, faceAt, idle, Hero, Tag, Dust, Glow,
+  poseAt, walkPose, travel, faceAt, idle, Hero, Tag, Dust, Glow,
   PatrolCar,
   LotStack, StoreStack, DG, zAt, feetY,
 } = K;
@@ -53,8 +53,8 @@ export const P7S4: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 export const P7S5: React.FC<ShotProps> = ({ t, len }) => {
-  const cop1 = walkPose(kf(t, [[0, 1160], [len, 980]], easeOut), t * 0.45, 800, 0.96, { yaw: -0.5, look: -0.4 }, -1);
-  const cop2 = walkPose(kf(t, [[0, 1250], [len, 1090]], easeOut), t * 0.45 + 1.4, 800, 0.92, { yaw: -0.5, look: -0.4 }, -1);
+  const cop1 = travel(t, 1160, 980, { f0: 0, f1: len, ground: 800, scale: 0.96, facing: -1, extra: { yaw: -0.5, look: -0.4 } });
+  const cop2 = travel(t, 1250, 1090, { f0: 0, f1: len, ground: 800, scale: 0.92, facing: -1, extra: { yaw: -0.5, look: -0.4 } });
   const c1 = { ...cop1, ...faceAt(t, [[0, 'neutral']]) };
   const c2 = { ...cop2, ...faceAt(t, [[0, 'shock']]) };
   const cam = { cx: kf(t, [[0, 1120], [len, 1180]]), cy: 560, s: kf(t, [[0, 1.25], [len, 1.38]]) };

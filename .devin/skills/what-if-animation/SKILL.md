@@ -136,6 +136,12 @@ whose entries are pure functions of the shot clock `t`; merge them in `shots.tsx
 reactions, camera pushes) to those cues. New sets go in `src/engine/sets/`; new looks get a cast-sheet check
 (`npx remotion still src/index.ts Cast out/cast.png`).
 
+Walking characters: horizontal moves > ~40 px must use `travel(t, x0, x1, {f0, f1, ground, scale,
+facing, extra})` from the rig — its gait phase derives from distance travelled, so feet never slide.
+Never pass a hand-computed phase (`t * k`) into `walkPose` for a moving character (see
+`references/traps.md` → Motion engine). `<Hero>` already applies procedural `life()` (breathing,
+blinks) automatically — don't bake idle motion into poses.
+
 ```bash
 cd studio && npx tsc --noEmit
 python scripts/camaudit.py <slug>     # camera frames must stay inside set bounds or they render black

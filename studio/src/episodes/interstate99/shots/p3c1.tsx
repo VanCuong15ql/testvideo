@@ -11,12 +11,12 @@ import * as K from './common';
 const {
   Dust, Glow, Tag,
   CALEB, RAINMAN, CAL_SEAT, camT, kf, easeOut, easeInOut,
-  poseAt, walkPose, faceAt, idle, Hero, WaterBottles, Coin64,
+  poseAt, walkPose, travel, faceAt, idle, Hero, WaterBottles, Coin64,
   StoreStack, charZ, feetY, LEG_LEN,
 } = K;
 
 export const P3S1: React.FC<ShotProps> = ({ t, len }) => {
-  const rain = walkPose(kf(t, [[0, 1180], [len, 940]]), t * 0.45, 815, 1.08, { yaw: -0.65, look: -0.3 }, -1);
+  const rain = travel(t, 1180, 940, { f0: 0, f1: len, ground: 815, scale: 1.08, facing: -1, extra: { yaw: -0.65, look: -0.3 } });
   const full = { ...rain, ...faceAt(t, [[0, 'neutral']]) };
   const cam = { cx: kf(t, [[0, 1100], [len, 1020]]), cy: 560, s: kf(t, [[0, 1.18], [len, 1.32]]) };
   return (
@@ -62,7 +62,7 @@ export const P3S3: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 export const P3S4: React.FC<ShotProps> = ({ t, len }) => {
-  const rain = walkPose(kf(t, [[0, 860], [len, 420]], easeInOut), t * 0.42, 830, 1.05, { yaw: -0.75, look: -0.5 }, -1);
+  const rain = travel(t, 860, 420, { f0: 0, f1: len, ground: 830, scale: 1.05, facing: -1, extra: { yaw: -0.75, look: -0.5 } });
   const full = { ...rain, ...faceAt(t, [[0, 'neutral']]) };
   const cam = { cx: kf(t, [[0, 740], [len, 580]]), cy: 560, s: kf(t, [[0, 1.32], [len, 1.48]]) };
   return (
