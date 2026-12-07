@@ -247,3 +247,10 @@ code review — check them deliberately.
   default is now `(yaw > 0) !== (facing < 0)` — bit-identical for facing:1, mirrored for -1.
   Rule: anything in Hero keyed off facing/yaw must be checked for mirror symmetry — geometry
   mirroring without draw-order mirroring reads as broken elbows.
+- **Walk cycle: rear arm's elbow still clipped by torso.** `armRBack` was fixed per-pose, but
+  `walkPose` counter-swings both arms — the arm that swings forward stayed drawn BEHIND the
+  torso half the cycle, so its forearm disappeared under the body and read as an inward-bending
+  elbow. Fix: when `pose.armBack` is unset, pick the back arm per-frame by which hand sits
+  farther behind the facing direction (`facing * (armR.end.x - armL.end.x)`), falling back to
+  the yaw rule within ~6px so idle poses don't flicker. Rule: draw-order choices driven by limb
+  pose must be evaluated per-frame, not per-pose — a gait flips which limb is "near".
