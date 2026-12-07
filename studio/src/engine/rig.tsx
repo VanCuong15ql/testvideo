@@ -1,5 +1,6 @@
 import React from 'react';
-import { lerp, easeInOut } from './anim';
+import { lerp, easeInOut, rnd } from './anim';
+import { ShotClock } from './clock';
 
 // The cast, drawn entirely in code: one rig, and a costume (a Look) per character. Every character is built
 // once here, so they look identical in every shot: that's the "drawn, not guessed" point. Original
@@ -95,6 +96,9 @@ export type Pose = {
   armBack?: 'L' | 'R';
   glint?: number;
   glintColor?: string;
+  /** Procedural life amount 0..1 (breathing, weight shift, blinks) applied by Hero from the shot
+   *  clock; 0 freezes the character (posers, the entity, deliberate statues). Default 1. */
+  life?: number;
 };
 
 export const basePose: Pose = {
@@ -425,11 +429,16 @@ const Face: React.FC<{ expr: Expr; blink: number; look: number; glasses: number;
 };
 
 export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?: Look }> = ({
-  pose,
+  pose: poseIn,
   shadow = 1,
   rimId = 'rimR',
   look = LOOKS.pipHood,
 }) => {
+  const tick = React.useContext(ShotClock);
+  // Procedural life layer: every Hero inside an Episode gets breathing, weight shift and blinks
+  // for free, as a pure function of the shot clock (so backwards segments still work). Opt out per
+  // pose with `life: 0` (statues, the entity, frozen beats).
+  const pose = tick == null || Math.abs(poseIn.spin) > 0.01 ? poseIn : life(poseIn, tick, (poseIn.x * 0.73 + poseIn.y * 0.19) % 97);
   const L = look;
   const bulk = L.bulk ?? 1.15;
   const shX = L.bust ? SHOULDER_BUST_X : SHOULDER.x;
@@ -849,25 +858,100 @@ export const walkPose = (
   scale = 0.9,
   extra: Partial<Pose> = {},
   facing: 1 | -1 = 1,
+  amp = 1,
 ): Pose => {
   const s = Math.sin(phase);
   const g = typeof ground === 'number' ? ground : ground(x);
   return {
     ...basePose,
     x,
-    y: g - LEG_LEN * scale - Math.abs(Math.cos(phase)) * 7,
+    y: g - LEG_LEN * scale - Math.abs(Math.cos(phase)) * 7 * amp,
     scale,
     facing,
     yaw: facing,
     tilt: 5 * facing,
-    headTilt: 2 * Math.sin(phase * 2),
-    sway: 10 * Math.sin(phase + 0.8),
-    legL: { a: 28 * s, b: -Math.max(0, 40 * Math.sin(phase + 1.2)) },
-    legR: { a: -28 * s, b: -Math.max(0, 40 * Math.sin(phase + 1.2 + Math.PI)) },
-    armL: { a: 24 * s, b: 12 + 14 * Math.abs(s) },
-    armR: { a: 24 * s, b: 12 + 14 * Math.abs(s) },
+    headTilt: 2 * Math.sin(phase * 2) * amp,
+    sway: 10 * Math.sin(phase + 0.8) * amp,
+    legL: { a: 28 * s * amp, b: -Math.max(0, 40 * Math.sin(phase + 1.2)) * amp },
+    legR: { a: -28 * s * amp, b: -Math.max(0, 40 * Math.sin(phase + 1.2 + Math.PI)) * amp },
+    armL: { a: 24 * s * amp, b: (12 + 14 * Math.abs(s)) * amp },
+    armR: { a: 24 * s * amp, b: (12 + 14 * Math.abs(s)) * amp },
     ...extra,
   };
+};
+
+/** Expressions whose eyes already carry meaning — the auto-blink leaves them alone. */
+const LIFE_NO_BLINK: Expr[] = ['shock', 'oops', 'dizzy', 'tired'];
+
+/**
+ * Procedural "alive" layer for held poses: breathing bob, weight shift, head micro-motion and
+ * deterministic blinks — all pure functions of shot-clock t (seeded per placement, so the same
+ * spot blinks on the same frames every play-through, forwards or backwards).
+ * Applied automatically by <Hero> inside an Episode; call it directly only for poses drawn
+ * without Hero. `pose.life` scales the whole effect (0 = statue).
+ */
+export const life = (p: Pose, t: number, seed = 0): Pose => {
+  const w = p.life ?? 1;
+  if (w <= 0) return p;
+  const s = seed * 1.6180339;
+  const br = Math.sin(t * 0.085 + s); // ~2.1 s breath
+  const sw = Math.sin(t * 0.052 + s * 2.17); // ~3.6 s weight shift
+  const hd = Math.sin(t * 0.14 + s * 0.71); // head micro-motion
+  // one 4-frame blink per ~150-frame window at a seeded offset — never during meaningful eyes
+  const win = 150;
+  const idx = Math.floor(t / win);
+  const local = t - idx * win;
+  const bs = 18 + rnd(seed + 3.7, idx) * (win - 46);
+  const m = local - bs;
+  const blink = !LIFE_NO_BLINK.includes(p.expr) && m >= 0 && m < 4 ? Math.sin((m / 4) * Math.PI) : 0;
+  return {
+    ...p,
+    y: p.y + br * 1.7 * w,
+    sway: p.sway + sw * 4.5 * w,
+    headTilt: p.headTilt + hd * 1.7 * w,
+    tilt: p.tilt + sw * 0.9 * w,
+    blink: Math.max(p.blink, blink * w),
+  };
+};
+
+/**
+ * Walk a character from x0 to x1 between shot-clock frames f0..f1, then stand at x1.
+ * The gait phase is derived from DISTANCE travelled (not raw t), so foot speed matches ground
+ * speed — no foot sliding — and stride amplitude fades in/out over `soft` frames instead of
+ * popping between walk and stand poses. Standing beats still get `life()` from Hero.
+ *   const pose = travel(t, 920, 560, { f0: 0, f1: len, ground: 880, scale: 1.15, facing: -1,
+ *     extra: { yaw: -0.6, look: -0.3, expr: 'neutral' } });
+ */
+export const travel = (
+  t: number,
+  x0: number,
+  x1: number,
+  o: {
+    f0: number;
+    f1: number;
+    ground: number | ((x: number) => number);
+    scale?: number;
+    facing?: 1 | -1;
+    /** px per half gait-cycle; default ~115·scale. Tune if feet still slide. */
+    stride?: number;
+    /** ramp frames at each end of the move; default 9. */
+    soft?: number;
+    extra?: Partial<Pose>;
+  },
+): Pose => {
+  const scale = o.scale ?? 0.9;
+  const facing = o.facing ?? (x1 >= x0 ? 1 : -1);
+  const gAt = (x: number) => (typeof o.ground === 'number' ? o.ground : o.ground(x));
+  if (t <= o.f0 || t >= o.f1) {
+    const x = t <= o.f0 ? x0 : x1;
+    return { ...basePose, x, y: gAt(x) - LEG_LEN * scale, scale, facing, yaw: facing, ...o.extra };
+  }
+  const k = (t - o.f0) / (o.f1 - o.f0);
+  const x = lerp(x0, x1, easeInOut(k));
+  const phase = (Math.abs(x - x0) / (o.stride ?? 115 * scale)) * Math.PI;
+  const soft = o.soft ?? 9;
+  const amp = Math.min(1, (t - o.f0) / soft, (o.f1 - t) / soft);
+  return walkPose(x, phase, gAt(x), scale, o.extra ?? {}, facing, Math.max(0, amp));
 };
 
 export type TurnDir = 'left' | 'right' | 'front' | 'back';

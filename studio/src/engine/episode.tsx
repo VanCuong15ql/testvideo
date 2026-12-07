@@ -3,6 +3,7 @@ import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from 'remotion';
 import { clamp, lerp } from './anim';
 import { KitDefs } from './kit';
 import { SetDefs } from './light';
+import { ShotClock } from './clock';
 
 // The episode engine. An episode is a set of shots plus a timeline (written by scripts/plan.py from the voice's word
 // timings). Each shot is a pure function of its own clock t, so the edit can cut back to a shot, hold it, or play it
@@ -121,10 +122,13 @@ export const Episode: React.FC<EpisodeProps> = ({ timeline: tl, shots, looks = {
   const jitter = def?.jitter && lv > 0 ? Math.sin(f * 13.7) * def.jitter * lv : 0;
   const { flash, x, y } = fxAt(tl, f);
   const A = tl.audio;
+  const tick = clockAt(seg, f);
   return (
     <AbsoluteFill style={{ backgroundColor: bg }}>
       <AbsoluteFill style={{ transform: `translate(${x + jitter}px, ${y}px) scale(${x || y ? 1.02 : 1})`, filter: def?.grade && lv > 0 ? def.grade(lv) : undefined }}>
-        <ShotFrame>{Shot ? <Shot t={clockAt(seg, f)} len={info?.len ?? seg.b - seg.a} f={f} /> : null}</ShotFrame>
+        <ShotClock.Provider value={tick}>
+          <ShotFrame>{Shot ? <Shot t={tick} len={info?.len ?? seg.b - seg.a} f={f} /> : null}</ShotFrame>
+        </ShotClock.Provider>
       </AbsoluteFill>
       <Grade f={f} grain={grain} vignette={vignette} />
       {def?.Overlay && run ? (

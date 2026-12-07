@@ -11,7 +11,7 @@ const {CounterFace,
   GasLot, GasStore, StockHall, LotThroughGlass, NeonOpen, BlackTruck, Notebook,
   Glow, Dust, Snow,
   CALEB, camT, kf, clamp, lerp, easeOut, easeIn, backOut, spring, settle, shake, rnd,
-  poseAt, faceAt, idle, walkPose, joints, toWorld, Hero, Tag, Sparkle, DreadPulse, Say,
+  poseAt, faceAt, idle, walkPose, travel, joints, toWorld, Hero, Tag, Sparkle, DreadPulse, Say,
 } = K;
 
 const caleb = (t: number, expr: Pose['expr'], look = 0.5, extra: Partial<Pose> = {}): Pose => ({
@@ -215,8 +215,7 @@ export const P4S33: React.FC<ShotProps> = ({ t, len }) => {
 
 // ---------- P4S34–S35: he kills the neon ----------
 export const P4S34: React.FC<ShotProps> = ({ t, len }) => {
-  const run = kf(t, [[0, 500], [len * 0.6, 950], [len, 980]]);
-  const pose = walkPose(run, t * 0.6, 800, 0.95, { yaw: 0.6, look: 0.5, expr: 'worried', handR: 'open' }, 1);
+  const pose = travel(t, 500, 980, { f0: 0, f1: len * 0.7, ground: 800, scale: 0.95, extra: { yaw: 0.6, look: 0.5, expr: 'worried', handR: 'open' } });
   return (
     <g transform={camT(kf(t, [[0, 900], [len, 1050]]), kf(t, [[0, 620], [len, 600]]), kf(t, [[0, 1.3], [len, 1.6]]))}>
       {darkStore(t, 'gs434', 0.15)}

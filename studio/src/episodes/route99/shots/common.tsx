@@ -26,6 +26,8 @@ import {
   reachAngle,
   Hero,
   walkPose,
+  travel,
+  life,
   Say,
   Glow,
   Dust,
@@ -296,7 +298,7 @@ export const CounterProps: React.FC<{ t?: number; dark?: number }> = ({ t = 0, d
 // Re-export everything scene files need in one place.
 export {
   ShotProps, ShotMap, Pose, camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, spring, settle, shake, rnd,
-  LOOKS, LEG_LEN, HEAD, joints, toWorld, reachAngle, Hero, walkPose, poseAt, faceAt, basePose,
+  LOOKS, LEG_LEN, HEAD, joints, toWorld, reachAngle, Hero, walkPose, travel, life, poseAt, faceAt, basePose,
   Say, Glow, Dust, Foreground, Sparkle, Tag,
   GasLot, GasStore, StockHall, LotThroughGlass, Snow, BlackTruck, GasPump, NeonOpen,
 };

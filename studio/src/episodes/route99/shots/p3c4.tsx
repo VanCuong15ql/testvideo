@@ -9,7 +9,7 @@ import * as K from './common';
 const {
   GasStore, StockHall, LotThroughGlass, Notebook, Glow, Dust, Snow, Foreground,
   CALEB, camT, kf, clamp, lerp, easeOut, easeIn, backOut, spring, settle, shake, rnd,
-  poseAt, faceAt, idle, walkPose, joints, toWorld, Hero, Tag, Sparkle, DreadPulse, Say,
+  poseAt, faceAt, idle, walkPose, travel, joints, toWorld, Hero, Tag, Sparkle, DreadPulse, Say,
 } = K;
 
 const calebAt = (t: number, expr: Pose['expr'], look = 0.5, extra: Partial<Pose> = {}): Pose => ({
@@ -138,8 +138,7 @@ export const P3S25: React.FC<ShotProps> = ({ t, len }) => {
 
 export const P3S26: React.FC<ShotProps> = ({ t, len }) => {
   // Caleb walks down the hall toward the knock
-  const x = kf(t, [[0, 500], [len * 0.8, 1150], [len, 1180]]);
-  const pose = walkPose(x, t * 0.55, 880, 0.95, { yaw: 0.7, look: 0.5, expr: 'worried', handR: 'open' }, 1);
+  const pose = travel(t, 500, 1180, { f0: 0, f1: len * 0.85, ground: 880, scale: 0.95, extra: { yaw: 0.7, look: 0.5, expr: 'worried', handR: 'open' } });
   return (
     <g transform={camT(kf(t, [[0, 800], [len, 1050]]), kf(t, [[0, 640], [len, 620]]), kf(t, [[0, 1.0], [len, 1.3]]))}>
       <StockHall t={t + 650} id="hall326" dark={0.3} />

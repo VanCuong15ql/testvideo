@@ -214,3 +214,15 @@ code review — check them deliberately.
   `studio/src/episodes/<slug>/episode.json → id` and `timeline.json → total`; a composition registered only
   in `Root.tsx` never renders on CI. Every renderable scene needs an episode dir stub even if it has no
   audio/shots (see `route993dtoon/`).
+
+## Motion engine (life layer + travel)
+
+- **Characters read as statues/slides when poses are authored sparse.** `poseAt`/`idle` only
+  interpolate keyed limb angles — `blink` fired only at `faceAt` expression changes, `sway`/`headTilt`
+  defaulted to 0, and "walks" were either `kf`-slides of a standing pose (moonwalk) or `walkPose`
+  driven by `t * speed` while `x` ran on `kf` ease (foot sliding). Fixes shipped: `<Hero>` now applies
+  `life(pose, t, seed)` automatically from the `ShotClock` context (breathing, weight shift, seeded
+  blinks; `pose.life: 0` or `|spin|>0.01` opts out), and `travel(t, x0, x1, {f0,f1,ground,...})`
+  returns a full walk-then-stand Pose with gait phase derived from distance. Rule: horizontal moves
+  > ~40 px go through `travel()`, never bare `kf` on `x`. When reviewing, check feet vs ground speed
+  on any walking shot — phase must come from distance, not time.

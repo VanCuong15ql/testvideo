@@ -1,0 +1,108 @@
+{
+ "slug": "motiondemo",
+ "title": "MOTION DEMO — route99 shots, engine life + travel",
+ "fps": 30,
+ "total": 800,
+ "segments": [
+  {
+   "shot": "P3S4",
+   "a": 0,
+   "b": 140,
+   "t0": 0,
+   "t1": 140,
+   "line": "rainman walks to the shelf (travel)"
+  },
+  {
+   "shot": "P3S6",
+   "a": 140,
+   "b": 280,
+   "t0": 0,
+   "t1": 140,
+   "line": "coin on the counter"
+  },
+  {
+   "shot": "P3S20",
+   "a": 280,
+   "b": 400,
+   "t0": 0,
+   "t1": 120,
+   "line": "Caleb keeps watch (idle life)"
+  },
+  {
+   "shot": "P3S21",
+   "a": 400,
+   "b": 510,
+   "t0": 0,
+   "t1": 110,
+   "line": "cold coffee beat (idle life)"
+  },
+  {
+   "shot": "P3S26",
+   "a": 510,
+   "b": 660,
+   "t0": 0,
+   "t1": 150,
+   "line": "Caleb walks down the hall (travel)"
+  },
+  {
+   "shot": "P4S34",
+   "a": 660,
+   "b": 790,
+   "t0": 0,
+   "t1": 130,
+   "line": "Caleb runs to the breaker (travel)"
+  }
+ ],
+ "shots": [
+  {
+   "id": "P3S4",
+   "size": "story",
+   "key": 70,
+   "len": 140,
+   "first": 0,
+   "note": "rainman shelf walk"
+  },
+  {
+   "id": "P3S6",
+   "size": "story",
+   "key": 70,
+   "len": 140,
+   "first": 140,
+   "note": "coin on counter"
+  },
+  {
+   "id": "P3S20",
+   "size": "story",
+   "key": 60,
+   "len": 120,
+   "first": 280,
+   "note": "Caleb idle"
+  },
+  {
+   "id": "P3S21",
+   "size": "story",
+   "key": 55,
+   "len": 110,
+   "first": 400,
+   "note": "cold coffee"
+  },
+  {
+   "id": "P3S26",
+   "size": "story",
+   "key": 75,
+   "len": 150,
+   "first": 510,
+   "note": "hall walk"
+  },
+  {
+   "id": "P4S34",
+   "size": "story",
+   "key": 65,
+   "len": 130,
+   "first": 660,
+   "note": "breaker run"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

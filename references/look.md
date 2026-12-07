@@ -138,16 +138,26 @@ Movement is physics, not interpolation. Pick the helper that matches the beat:
 | `settle(t, amp)` | the wobble after a hit, catch or landing — decaying sine, never a hard stop |
 | `shake(t, from)` | impacts the camera should feel (a hit, a slam, a snap) |
 | `rnd(seed, i)` | scattering props deterministically — books, dust, confetti; never `Math.random()` |
+| `travel(t, x0, x1, {f0, f1, ground, scale, facing, extra})` | any walk/run across the floor — returns a full Pose; gait phase derives from distance travelled so feet match ground speed, stride fades in/out over `soft` frames, stands at each end |
+| `life` (automatic) | `<Hero>` inside an Episode applies breathing, weight shift, head micro-motion and seeded blinks from the shot clock — no authoring needed; `pose.life: 0` freezes a character on purpose |
 
 Rules:
 
 - **Never linear-only motion.** A bare `lerp`/`t * x` drift reads as a slide, not a move. Every
   translate, scale or rotation gets an ease; holds get a secondary motion (bob, sway, flicker).
+- **Any horizontal move > ~40 px uses `travel()` (or `walkPose` with a phase derived from
+  distance), never a bare `kf` on `x`.** A translated `idle`/`poseAt` pose is a moonwalk; a
+  `walkPose` fed `t * speed` while `x` runs on `kf` ease is foot sliding — both were the "stiff"
+  look. `travel()` handles the whole move: stand → stride → stand.
 - Entrances `easeOut`, exits `easeIn`, overshoots `backOut`, aftershocks `settle`. If a move has
   no overshoot and no settle, it probably needs one.
 - `poseAt` keys carry their own `ease` — put `easeOut` on arrivals and `backOut` on the final
   landing key of a big move, not on every key.
-- Idle is not still: breathing bob, blinking, dust, a sway — pick at least two per shot.
+- Idle is not still — and it no longer has to be authored: `life()` breathes, shifts weight and
+  blinks every Hero automatically. Still pick at least one *designed* secondary motion per shot
+  (a prop, dust, a lamp) so the frame isn't only alive through the character.
+- Freeze deliberately where the story wants it (the entity, a held breath, a poser):
+  `life: 0` on the pose. Everything else stays alive.
 - Anticipation before the big move (a crouch, a wind-up), a 2-frame hold on the realisation beat,
   then the action lands on its word.
 

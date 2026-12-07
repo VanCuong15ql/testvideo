@@ -11,7 +11,7 @@ import * as K from './common';
 const {
   GasStore, LotThroughGlass, Coin64, Glow, Dust, Foreground,
   CALEB, RAINMAN, camT, kf, clamp, lerp, easeOut, easeIn, backOut, spring, settle, shake, rnd,
-  poseAt, faceAt, idle, walkPose, joints, toWorld, Hero, Say, Tag, Sparkle, Notebook,
+  poseAt, faceAt, idle, walkPose, travel, joints, toWorld, Hero, Say, Tag, Sparkle, Notebook,
 } = K;
 
 const calebWatch = (t: number, extra: Partial<Pose> = {}): Pose => ({
@@ -85,8 +85,7 @@ export const P3S3: React.FC<ShotProps> = ({ t, len }) => {
 
 // ---------- P3S4: silent — straight to the shelf ----------
 export const P3S4: React.FC<ShotProps> = ({ t, len }) => {
-  const x = kf(t, [[0, 920], [len, 560]]);
-  const pose = walkPose(x, t * 0.6, 880, 1.15, { yaw: -0.6, look: -0.3, expr: 'neutral' }, -1);
+  const pose = travel(t, 920, 560, { f0: 0, f1: len, ground: 880, scale: 1.15, facing: -1, extra: { yaw: -0.6, look: -0.3, expr: 'neutral' } });
   return (
     <g transform={camT(kf(t, [[0, 800], [len, 700]]), kf(t, [[0, 620], [len, 610]]), kf(t, [[0, 1.3], [len, 1.5]]))}>
       <GasStore t={t + 510} id="gs304" dark={0.3} tubes={1} out={<LotThroughGlass t={t} neon={0.8} />} />
