@@ -62,9 +62,10 @@ copy it again and do not create `what-if-studio/`; every episode lives in `studi
   episodes reuse it — never left inline in a scene file.
 - **Script splitting.** If the script is too long, split it into pages (`script/<slug>/pageN.txt`) manually at
   content boundaries — do NOT use code for splitting. Each page should be a coherent section (~300-450 words).
-- **GitHub Actions rendering.** Video renders on GitHub Actions, not locally (see "Rendering on GitHub Actions"
-  below): commit the timing and shot files, keep generated audio out of git, expect a silent MP4 you mux audio
-  onto yourself.
+- **All renders — video AND images/stills — run on GitHub Actions, never locally.** Nothing produced by a
+  local `remotion render`/`still` is handed over; throwaway dev sanity checks (e.g. the cast sheet) are fine.
+  See "Rendering on GitHub Actions" below: commit the timing and shot files, keep generated audio out of git,
+  expect a silent MP4 you mux audio onto yourself.
 
 ## Setup (once per machine)
 
@@ -170,7 +171,7 @@ GitHub render is done before fetching artifacts or muxing audio.
 
 ## Rendering on GitHub Actions
 
-`.github/workflows/render-what-if.yml` renders the video on GitHub-hosted runners; push to `main` or dispatch
+**All renders — video and stills/images — happen here, never on the local machine.** `.github/workflows/render-what-if.yml` renders the video on GitHub-hosted runners; push to `main` or dispatch
 it with a slug. The workflow is **video-only**: it never calls the voice or sound APIs, so it costs no quota or
 credits. It produces a **silent** `<slug>-final.mp4` plus `report.json` as artifacts; mux the voice/sfx/music
 stems onto it locally afterwards.

@@ -13,6 +13,10 @@ on:
         description: 'Episode slug to render'
         required: true
         default: 'sandglass'
+      chunk_frames:
+        description: 'Target frames per render job (lower = more parallel jobs; 3D scenes need smaller chunks)'
+        required: false
+        default: '320'
 
 jobs:
   plan:
@@ -70,6 +74,7 @@ jobs:
         id: chunks
         env:
           SLUG: ${{ steps.slug.outputs.slug }}
+          CHUNK_FRAMES: ${{ github.event.inputs.chunk_frames }}
         run: |
           python - <<'EOF'
           import json, math, os
@@ -79,10 +84,12 @@ jobs:
           # Per-job frame budget -> job count. Each job pays ~2 min of fixed
           # setup (checkout, npm install, bundle), so chunks under ~200 frames
           # are overhead-dominated; ~320 frames (~11 s of video) is the sweet
-          # spot. MAX_JOBS stays under GitHub's practical matrix concurrency.
-          TARGET_FRAMES = 320
+          # spot for SVG episodes. MAX_JOBS stays under GitHub's practical
+          # matrix concurrency. chunk_frames input overrides TARGET_FRAMES for
+          # slow scenes (e.g. 3D) that need more, smaller parallel jobs.
+          TARGET_FRAMES = int(os.environ.get('CHUNK_FRAMES') or 320)
           MAX_JOBS = 20
-          MIN_CHUNK = 200
+          MIN_CHUNK = min(200, TARGET_FRAMES)
           n = max(1, min(MAX_JOBS, round(total / TARGET_FRAMES)))
           # never let a chunk shrink below MIN_CHUNK just to hit MAX_JOBS
           n = min(n, max(1, total // MIN_CHUNK))
@@ -142,7 +149,8 @@ jobs:
         run: |
           npx remotion render src/index.ts $(python -c "import json;print(json.load(open('src/episodes/$SLUG/episode.json',encoding='utf-8'))['id'])") \
             out/$SLUG/part-${{ matrix.chunk.i }}.mp4 \
-            --frames=${{ matrix.chunk.start }}-${{ matrix.chunk.end }} --log error
+            --frames=${{ matrix.chunk.start }}-${{ matrix.chunk.end }} --log error \
+            --timeout=180000
 
       - name: Upload chunk artifact
         uses: actions/upload-artifact@v4

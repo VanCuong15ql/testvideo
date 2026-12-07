@@ -30,7 +30,7 @@ cd studio
 npx tsc --noEmit                                  # typecheck (always run after editing shots)
 python ../scripts/camaudit.py <slug>             # audit camT bounds vs set coverage (run before push)
 python ../scripts/sfx.py <slug> --dry             # list clips, show what's cached (no API spend)
-python ../scripts/master.py <slug>                # local render + loudnorm to -14 LUFS
+python ../scripts/master.py <slug>                # legacy: local render + loudnorm — do NOT use for deliverables (renders go to CI)
 python ../scripts/master.py <slug> --skip-render  # loudnorm/copy an already-rendered <slug>-raw.mp4
 python ../scripts/ci_fetch.py <slug>              # download latest CI video artifact (aria2 x16, curl fallback)
 python ../scripts/ci_wait.py <slug>               # poll until the HEAD render finishes, then auto-fetch it
@@ -69,8 +69,10 @@ python ../scripts/ci_wait.py <slug>               # poll until the HEAD render f
 
 ## Git & CI
 
-- Video renders on GitHub Actions only (push to `main` or `workflow_dispatch` with a slug). The workflow is
-  video-only/silent — no API spend. It resolves the slug from the push diff (falls back to the most recently
+- **All renders — video AND images/stills — run on GitHub Actions, never locally.** Push to `main` or
+  `workflow_dispatch` with a slug; do not hand over anything produced by a local `remotion render`/`still`.
+  (Throwaway dev sanity checks like the cast-sheet still are fine locally — they are not deliverables.)
+  The workflow is video-only/silent — no API spend. It resolves the slug from the push diff (falls back to the most recently
   touched episode), splits `timeline.json` into ~320-frame jobs (cap 20), renders chunks in parallel, joins
   them, and uploads `what-if-<slug>-video` + `what-if-<slug>` artifacts. Concurrency group cancels stale runs.
 - Must be committed for a render: `episode.json`, `shots.tsx`, `index.tsx`, `timeline.json`, `plan.json` under
