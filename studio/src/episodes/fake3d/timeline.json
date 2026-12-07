@@ -1,0 +1,76 @@
+{
+ "slug": "fake3d",
+ "title": "FAKE 3D DEMO — multiplane parallax in the 2D pipeline",
+ "fps": 30,
+ "total": 450,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 120,
+   "t0": 0,
+   "t1": 120,
+   "line": "Route 99 dolly-in: far range / lot / snow fence at three depths"
+  },
+  {
+   "shot": "S2",
+   "a": 120,
+   "b": 240,
+   "t0": 0,
+   "t1": 120,
+   "line": "hero beat at the pumps: rim light, push-in, Mo crosses deep mid-ground"
+  },
+  {
+   "shot": "S3",
+   "a": 240,
+   "b": 360,
+   "t0": 0,
+   "t1": 120,
+   "line": "GasStore interior: wall z0.88 / staff z1.0 / counter z1.35 / shelf z1.6"
+  },
+  {
+   "shot": "S4",
+   "a": 360,
+   "b": 450,
+   "t0": 0,
+   "t1": 90,
+   "line": "pull-back + walk-off, fade to dark"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "story",
+   "key": 60,
+   "len": 120,
+   "first": 0,
+   "note": "exterior dolly-in, three planes"
+  },
+  {
+   "id": "S2",
+   "size": "story",
+   "key": 60,
+   "len": 120,
+   "first": 120,
+   "note": "hero beat, medium close-up"
+  },
+  {
+   "id": "S3",
+   "size": "story",
+   "key": 60,
+   "len": 120,
+   "first": 240,
+   "note": "interior multiplane, counter occluder"
+  },
+  {
+   "id": "S4",
+   "size": "story",
+   "key": 45,
+   "len": 90,
+   "first": 360,
+   "note": "pull-back walk-off"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}
