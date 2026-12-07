@@ -566,15 +566,7 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
   const back = pose.back ?? 0;
   // facing mirrors the whole figure, so the near/far arm must mirror too — otherwise
   // facing:-1 poses draw the wrong arm in front and elbows look like they bend inward.
-  // During a walk/gait the arms counter-swing, so pick the back arm per-frame by which
-  // hand sits farther behind the facing direction — a fixed armRBack leaves the
-  // forward-swinging arm clipped behind the torso half the cycle (reads as a broken elbow).
-  const armRBack = pose.armBack
-    ? pose.armBack === 'R'
-    : (() => {
-        const lead = pose.facing * (j.armR.end.x - j.armL.end.x);
-        return Math.abs(lead) > 6 ? lead < 0 : (pose.yaw > 0) !== (pose.facing < 0);
-      })();
+  const armRBack = pose.armBack ? pose.armBack === 'R' : (pose.yaw > 0) !== (pose.facing < 0);
 
   const torso = (
     <g transform={`rotate(${pose.tilt}) translate(${pose.yaw * 6} 0) scale(${kw} 1)`}>
@@ -888,8 +880,11 @@ export const walkPose = (
     sway: 10 * Math.sin(phase + 0.8) * amp,
     legL: { a: 28 * s * amp, b: -Math.max(0, 40 * Math.sin(phase + 1.2)) * amp },
     legR: { a: -28 * s * amp, b: -Math.max(0, 40 * Math.sin(phase + 1.2 + Math.PI)) * amp },
+    // `b` is applied before the per-side mirror (`dir = s*facing`), so the same sign bends
+    // the two elbows opposite ways in world space — armL needs b<0, armR needs b>0 for both
+    // forearms to flex the same anatomical direction during the swing.
     armL: { a: 24 * s * amp, b: -(20 + 14 * Math.abs(s)) * amp },
-    armR: { a: 24 * s * amp, b: -(20 + 14 * Math.abs(s)) * amp },
+    armR: { a: 24 * s * amp, b: (20 + 14 * Math.abs(s)) * amp },
     ...extra,
   };
 };
