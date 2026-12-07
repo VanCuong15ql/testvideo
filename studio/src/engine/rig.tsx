@@ -435,15 +435,19 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
   look = LOOKS.pipHood,
 }) => {
   const tick = React.useContext(ShotClock);
+  const uid = React.useId().replace(/[^a-zA-Z0-9]/g, '');
+  // life() seed must be stable per character: deriving it from pose.x/y re-rolls every frame
+  // while walking (travel moves x), turning breathing/blinks into jitter. Hash the instance id.
+  let lifeSeed = 7;
+  for (const ch of uid) lifeSeed = (lifeSeed * 31 + ch.charCodeAt(0)) % 997;
   // Procedural life layer: every Hero inside an Episode gets breathing, weight shift and blinks
   // for free, as a pure function of the shot clock (so backwards segments still work). Opt out per
   // pose with `life: 0` (statues, the entity, frozen beats).
-  const pose = tick == null || Math.abs(poseIn.spin) > 0.01 ? poseIn : life(poseIn, tick, (poseIn.x * 0.73 + poseIn.y * 0.19) % 97);
+  const pose = tick == null || Math.abs(poseIn.spin) > 0.01 ? poseIn : life(poseIn, tick, lifeSeed);
   const L = look;
   const bulk = L.bulk ?? 1.15;
   const shX = L.bust ? SHOULDER_BUST_X : SHOULDER.x;
   const j = joints(pose, L.hipX, shX);
-  const uid = React.useId().replace(/[^a-zA-Z0-9]/g, '');
   const pants = L.pants ?? tint(L.jacket, 0.45);
   const pantsDark = L.pantsDark ?? tint(pants, 0.72);
   const hairLight = tint(L.hair, 1.55);
@@ -874,8 +878,8 @@ export const walkPose = (
     sway: 10 * Math.sin(phase + 0.8) * amp,
     legL: { a: 28 * s * amp, b: -Math.max(0, 40 * Math.sin(phase + 1.2)) * amp },
     legR: { a: -28 * s * amp, b: -Math.max(0, 40 * Math.sin(phase + 1.2 + Math.PI)) * amp },
-    armL: { a: 24 * s * amp, b: (12 + 14 * Math.abs(s)) * amp },
-    armR: { a: 24 * s * amp, b: (12 + 14 * Math.abs(s)) * amp },
+    armL: { a: 24 * s * amp, b: -(12 + 14 * Math.abs(s)) * amp },
+    armR: { a: 24 * s * amp, b: -(12 + 14 * Math.abs(s)) * amp },
     ...extra,
   };
 };

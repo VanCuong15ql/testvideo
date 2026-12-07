@@ -226,3 +226,15 @@ code review — check them deliberately.
   returns a full walk-then-stand Pose with gait phase derived from distance. Rule: horizontal moves
   > ~40 px go through `travel()`, never bare `kf` on `x`. When reviewing, check feet vs ground speed
   on any walking shot — phase must come from distance, not time.
+
+## fake3d review round 1
+
+- **Characters jitter constantly while walking (`travel`/`walkPose`).** `<Hero>` seeded `life()`
+  from `pose.x/y` — but a walking pose changes x (and y via the gait bounce) every frame, so the
+  breathing/blink seed re-rolled per frame and the "life" layer became noise. Fix: seed from the
+  component instance (`useId` hash) — stable per character, still decorrelated between characters.
+  Rule: never derive per-frame animation seeds from pose position; poses move, seeds must not.
+- **Walk-cycle elbows bent backward.** `walkPose` gave both arms `b: +(12+14|s|)` while every
+  authored pose uses negative `b` for a natural elbow — forearms hyperextended on every step.
+  Fix: `armL.b`/`armR.b` now mirror the authored convention (negative). When authoring arm bends,
+  `b < 0` is the relaxed/natural direction; positive `b` reads as a broken elbow.
