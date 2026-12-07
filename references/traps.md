@@ -241,3 +241,9 @@ code review — check them deliberately.
   `basePose`/`turnPose` now `b: -20` (forearm ~10° behind vertical), `walkPose` `b: -(20+14|s|)`.
   Rule: for a relaxed arm, `a2 = a + b` should land near 0 or negative — check elbow direction
   on every walk/idle review, `b` sign AND magnitude both matter.
+- **Elbows look inward only on `facing: -1` characters.** `armRBack` (which arm draws in front
+  of the torso) defaulted to `pose.yaw > 0` and ignored `facing` — limb angles mirror via
+  `dir = s·facing` but draw order didn't, so the near arm stayed on the wrong side. Fix:
+  default is now `(yaw > 0) !== (facing < 0)` — bit-identical for facing:1, mirrored for -1.
+  Rule: anything in Hero keyed off facing/yaw must be checked for mirror symmetry — geometry
+  mirroring without draw-order mirroring reads as broken elbows.

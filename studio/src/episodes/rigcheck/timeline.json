@@ -1,0 +1,92 @@
+{
+ "slug": "rigcheck",
+ "title": "RIG CHECK — one character, all poses",
+ "fps": 30,
+ "total": 600,
+ "segments": [
+  {
+   "shot": "R1",
+   "a": 0,
+   "b": 120,
+   "t0": 0,
+   "t1": 120,
+   "line": "all expressions"
+  },
+  {
+   "shot": "R2",
+   "a": 120,
+   "b": 240,
+   "t0": 0,
+   "t1": 120,
+   "line": "walk right (facing +1)"
+  },
+  {
+   "shot": "R3",
+   "a": 240,
+   "b": 360,
+   "t0": 0,
+   "t1": 120,
+   "line": "walk left (facing -1)"
+  },
+  {
+   "shot": "R4",
+   "a": 360,
+   "b": 480,
+   "t0": 0,
+   "t1": 120,
+   "line": "arm gestures + hop"
+  },
+  {
+   "shot": "R5",
+   "a": 480,
+   "b": 600,
+   "t0": 0,
+   "t1": 120,
+   "line": "turns + facing -1 hold"
+  }
+ ],
+ "shots": [
+  {
+   "id": "R1",
+   "size": "story",
+   "key": 60,
+   "len": 120,
+   "first": 0,
+   "note": "expression cycle"
+  },
+  {
+   "id": "R2",
+   "size": "story",
+   "key": 60,
+   "len": 120,
+   "first": 120,
+   "note": "walk facing +1"
+  },
+  {
+   "id": "R3",
+   "size": "story",
+   "key": 60,
+   "len": 120,
+   "first": 240,
+   "note": "walk facing -1"
+  },
+  {
+   "id": "R4",
+   "size": "story",
+   "key": 60,
+   "len": 120,
+   "first": 360,
+   "note": "gestures"
+  },
+  {
+   "id": "R5",
+   "size": "story",
+   "key": 60,
+   "len": 120,
+   "first": 480,
+   "note": "turns + facing holds"
+  }
+ ],
+ "fx": [],
+ "audio": {}
+}

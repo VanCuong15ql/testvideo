@@ -13,5 +13,6 @@ import { emotionProps } from './emotion-props';
 import { route99 } from './route99';
 import { motiondemo } from './motiondemo';
 import { fake3d } from './fake3d';
+import { rigcheck } from './rigcheck';
 
-export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps, route99, motiondemo, fake3d];
+export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps, route99, motiondemo, fake3d, rigcheck];

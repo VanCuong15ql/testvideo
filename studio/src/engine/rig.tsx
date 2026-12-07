@@ -564,7 +564,9 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
 
   const kw = turnWidth(pose.yaw);
   const back = pose.back ?? 0;
-  const armRBack = pose.armBack ? pose.armBack === 'R' : pose.yaw > 0;
+  // facing mirrors the whole figure, so the near/far arm must mirror too — otherwise
+  // facing:-1 poses draw the wrong arm in front and elbows look like they bend inward.
+  const armRBack = pose.armBack ? pose.armBack === 'R' : (pose.yaw > 0) !== (pose.facing < 0);
 
   const torso = (
     <g transform={`rotate(${pose.tilt}) translate(${pose.yaw * 6} 0) scale(${kw} 1)`}>
