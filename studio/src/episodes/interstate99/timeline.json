@@ -3682,6 +3682,10 @@
  "fx": [],
  "audio": {
   "voice": "interstate99/voice.wav",
-  "voiceVol": 0.9
+  "voiceVol": 0.8,
+  "sfx": "interstate99/sfx.wav",
+  "sfxVol": 0.2871,
+  "music": "interstate99/music.wav",
+  "musicVol": 0.0586
  }
 }

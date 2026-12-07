@@ -259,7 +259,9 @@ export const GasStore: React.FC<{
   neon?: number;
   /** 0..1 how dark the room is (blackout) */
   dark?: number;
-}> = ({ t = 0, id = 'gs', out, tubes = 1, neon = 1, dark = 0 }) => {
+  /** skip the built-in counter + desk lamp so the scene can draw them on a nearer depth plane */
+  noCounter?: boolean;
+}> = ({ t = 0, id = 'gs', out, tubes = 1, neon = 1, dark = 0, noCounter = false }) => {
   const flick = tubes >= 1 ? 1 : tubes <= 0 ? 0 : (Math.sin(t * 0.9) > -0.2 ? 1 : 0.15);
   const lite = Math.max(flick, 1 - dark);
   return (
@@ -365,7 +367,8 @@ export const GasStore: React.FC<{
         );
       })}
       {lite > 0.2 ? <LightVeil id={`${id}veil`} lights={[[700, 270, 300], [1120, 270, 300], [1540, 320, 220], [960, 480, 380]]} o={0.34 * lite} /> : null}
-      {/* counter — right foreground, facing the glass */}
+      {/* counter — right foreground, facing the glass (skipped when the scene draws it on a nearer plane) */}
+      {!noCounter ? (<>
       <g>
         <polygon points="960,700 1900,640 2320,780 960,860" fill="#4A3A2C" stroke={INK} strokeWidth={5} />
         <polygon points="960,700 1900,640 2320,780 960,860" fill="#000" opacity={0.15} />
@@ -408,6 +411,7 @@ export const GasStore: React.FC<{
         <path d="M 18 -62 L 44 -52 L 30 -34 L 12 -44 Z" fill="#2E6E5A" stroke={INK} strokeWidth={3} />
         <Glow x={30} y={-30} r={120} o={0.35 * (1 - dark * 0.9)} />
       </g>
+      </>) : null}
       {/* dusty floor corner shadow + grime */}
       <ellipse cx={500} cy={980} rx={300} ry={60} fill="#0E0C1E" opacity={0.4} />
       <ellipse cx={2100} cy={1020} rx={260} ry={50} fill="#0E0C1E" opacity={0.35} />

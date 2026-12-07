@@ -5,13 +5,13 @@ import * as K from './common';
 // Scene p6c1 — 911 INSTINCTS & ANOMALY 1: LOOPED CRYING (P6S1–P6S10).
 // Design: Caleb's finger stops millimeters from the unlock switch as 911 training kicks in.
 // Cuts between Caleb's focused eyes, 911 memory console, and Maya's looped sobbing waveform.
-// Depth: Dark counter / GasStore / 911 memory → finger + unlock switch / Caleb / Maya → CryLoopWave + Tag.
-// Keyframe budget: >=3 independent movers per shot (hand pullback, camT zoom, waveform loop bars, FocusRings, pose keys).
+// FAKE-3D: store beats StoreStack (unlockGlow, FocusRings on air plane); console/waveform inserts flat.
+// Keyframe budget: >=3 independent movers per shot (hand pullback, cam moves, waveform loop bars, FocusRings, pose keys).
 
 const {
-  GasStore, LotThroughGlass, Glow, Tag, CryLoopWave, FocusRings,
-  CALEB, MAYA, camT, kf, easeOut, poseAt, faceAt, idle, Hero,
-  CounterFace, CounterProps, DreadPulse,
+  CALEB, camT, kf, easeOut, poseAt, faceAt, idle, Hero,
+  Glow, Tag, CryLoopWave, FocusRings, DreadPulse,
+  StoreStack, DG, charZ, feetY,
 } = K;
 
 export const P6S1: React.FC<ShotProps> = ({ t, len }) => (
@@ -37,27 +37,36 @@ export const P6S2: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(1200, 785, 1.1, { yaw: -0.3, look: -0.5, armL: { a: 46, b: -36 } }) },
     { f: len, p: idle(1200, 780, 1.1, { yaw: -0.35, look: -0.7, armL: { a: 34, b: -44 } }), ease: easeOut },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'shock'], [35, 'worried']]) };
+  const cam = { cx: 1200, cy: 540, s: kf(t, [[0, 1.85], [len, 2.02]]) };
   return (
-    <g transform={camT(1200, 540, kf(t, [[0, 1.85], [len, 2.02]]))}>
-      <GasStore t={t + 1960} id="h6s2" dark={0.85} tubes={0} neon={0} out={<LotThroughGlass t={t} truck neon={0} dark={0.5} />} />
-      <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'shock'], [35, 'worried']]) }} rimId="rimL" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0.4} unlockGlow={1} />
-      <FocusRings x={1190} y={530} t={t - 20} r0={20} />
-    </g>
+    <StoreStack t={t + 1960} cam={cam} id="h6s2" dark={0.85} tubes={0} neon={0}
+      out={<K.LotThroughGlass t={t} truck neon={0} dark={0.5} />}
+      unlockGlow={1}
+      chars={<Hero look={CALEB} pose={full} rimId="rimL" shadow={0} />}
+      charFeet={[feetY(full)]}
+      air={<FocusRings x={1190} y={530} t={t - 20} r0={20} />} />
   );
 };
 
 export const P6S3: React.FC<ShotProps> = ({ t, len }) => {
-  const caleb = idle(960, 790, 1.04, { yaw: 0.35, look: 0.4, armL: { a: 34, b: -50 }, armR: { a: 48, b: -68 } });
+  const caleb = { ...idle(960, 790, 1.04, { yaw: 0.35, look: 0.4, armL: { a: 34, b: -50 }, armR: { a: 48, b: -68 } }), ...faceAt(t, [[0, 'neutral']]) };
+  const cam = { cx: 960, cy: 540, s: kf(t, [[0, 1.45], [len, 1.62]]) };
+  const z = charZ(feetY(caleb));
   return (
-    <g transform={camT(960, 540, kf(t, [[0, 1.45], [len, 1.62]]))}>
-      <rect x={-400} y={-400} width={2800} height={1900} fill="#0F1422" />
-      <rect x={540} y={320} width={840} height={220} rx={12} fill="#182236" stroke="#3E6B8C" strokeWidth={4} />
-      <Glow x={960} y={440} r={420} o={0.28} kind="cool" />
-      <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'neutral']]) }} rimId="rimL" shadow={0} />
-      <rect x={420} y={690} width={1080} height={220} fill="#20263A" stroke="#0D0A14" strokeWidth={5} />
-    </g>
+    <>
+      <DG cam={cam} z={0.85}>
+        <rect x={-400} y={-400} width={2800} height={1900} fill="#0F1422" />
+        <rect x={540} y={320} width={840} height={220} rx={12} fill="#182236" stroke="#3E6B8C" strokeWidth={4} />
+        <Glow x={960} y={440} r={420} o={0.28} kind="cool" />
+      </DG>
+      <DG cam={cam} z={z}>
+        <Hero look={CALEB} pose={caleb} rimId="rimL" shadow={0} />
+      </DG>
+      <DG cam={cam} z={1.4}>
+        <rect x={420} y={690} width={1080} height={220} fill="#20263A" stroke="#0D0A14" strokeWidth={5} />
+      </DG>
+    </>
   );
 };
 
@@ -74,29 +83,30 @@ export const P6S5: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(1200, 785, 1.08, { yaw: -0.35, look: -0.75 }) },
     { f: len, p: idle(1200, 780, 1.08, { yaw: -0.4, look: -0.85 }), ease: easeOut },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'shock']]) };
+  const cam = { cx: 1200, cy: 540, s: kf(t, [[0, 1.8], [len, 1.98]]) };
   return (
     <>
-      <g transform={camT(1200, 540, kf(t, [[0, 1.8], [len, 1.98]]))}>
-        <GasStore t={t + 2000} id="h6s5" dark={0.86} tubes={0} neon={0} out={<LotThroughGlass t={t} truck neon={0} dark={0.5} figure="maya" />} />
-        <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'shock']]) }} rimId="rimL" shadow={0} />
-        <CounterFace />
-        <CounterProps t={t} dark={0.4} unlockGlow={0.8} />
-      </g>
+      <StoreStack t={t + 2000} cam={cam} id="h6s5" dark={0.86} tubes={0} neon={0}
+        out={<K.LotThroughGlass t={t} truck neon={0} dark={0.5} figure="maya" />}
+        unlockGlow={0.8}
+        chars={<Hero look={CALEB} pose={full} rimId="rimL" shadow={0} />}
+        charFeet={[feetY(full)]} />
       <DreadPulse t={t} o={0.2} />
     </>
   );
 };
 
 export const P6S6: React.FC<ShotProps> = ({ t, len }) => {
-  const caleb = idle(1200, 780, 1.12, { yaw: -0.35, look: -0.8, expr: 'shock' });
+  const caleb = { ...idle(1200, 780, 1.12, { yaw: -0.35, look: -0.8, expr: 'shock' }), ...faceAt(t, [[0, 'shock']]) };
+  const cam = { cx: 1200, cy: 520, s: kf(t, [[0, 2.02], [len, 2.24]]) };
   return (
-    <g transform={camT(1200, 520, kf(t, [[0, 2.02], [len, 2.24]]))}>
-      <GasStore t={t + 2012} id="h6s6" dark={0.86} tubes={0} neon={0} out={<LotThroughGlass t={t} truck neon={0} dark={0.5} />} />
-      <Hero look={CALEB} pose={caleb} rimId="rimL" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0.4} unlockGlow={0.7} />
-      <FocusRings x={1185} y={515} t={t - 8} r0={20} />
-    </g>
+    <StoreStack t={t + 2012} cam={cam} id="h6s6" dark={0.86} tubes={0} neon={0}
+      out={<K.LotThroughGlass t={t} truck neon={0} dark={0.5} />}
+      unlockGlow={0.7}
+      chars={<Hero look={CALEB} pose={caleb} rimId="rimL" shadow={0} />}
+      charFeet={[feetY(caleb)]}
+      air={<FocusRings x={1185} y={515} t={t - 8} r0={20} />} />
   );
 };
 
@@ -105,7 +115,7 @@ export const P6S7: React.FC<ShotProps> = ({ t, len }) => (
     <g transform={camT(960, 520, kf(t, [[0, 1.55], [len, 1.72]]))}>
       <rect x={-400} y={-400} width={2800} height={1900} fill="#101426" />
       <Glow x={960} y={480} r={320} o={0.26} kind="cool" />
-      <Hero look={MAYA} pose={{ ...idle(960, 780, 1.18, { yaw: 0.08, look: 0, armL: { a: 78, b: -14 }, armR: { a: 78, b: -14 } }), ...faceAt(t, [[0, 'shock']]) }} rimId="rimL" shadow={0} />
+      <Hero look={K.MAYA} pose={{ ...idle(960, 780, 1.18, { yaw: 0.08, look: 0, armL: { a: 78, b: -14 }, armR: { a: 78, b: -14 } }), ...faceAt(t, [[0, 'shock']]) }} rimId="rimL" shadow={0} />
       <CryLoopWave x={960} y={760} w={540} h={130} t={t} />
     </g>
     <Tag x={960} y={115} t={t - 8} text="ANOMALY #1: LOOPING" w={520} />
@@ -125,7 +135,7 @@ export const P6S9: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(960, 520, kf(t, [[0, 1.78], [len, 1.98]]))}>
       <rect x={-400} y={-400} width={2800} height={1900} fill="#101426" />
-      <Hero look={MAYA} pose={{ ...idle(960, 780, 1.2 + pulse * 0.02, { yaw: 0.08, look: 0, armL: { a: 80, b: -14 }, armR: { a: 80, b: -14 } }), ...faceAt(t, [[0, 'shock']]) }} rimId="rimL" shadow={0} />
+      <Hero look={K.MAYA} pose={{ ...idle(960, 780, 1.2 + pulse * 0.02, { yaw: 0.08, look: 0, armL: { a: 80, b: -14 }, armR: { a: 80, b: -14 } }), ...faceAt(t, [[0, 'shock']]) }} rimId="rimL" shadow={0} />
       <CryLoopWave x={960} y={770} w={560} h={120} t={t} />
     </g>
   );

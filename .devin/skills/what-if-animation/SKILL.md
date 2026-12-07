@@ -144,6 +144,25 @@ python scripts/camaudit.py <slug>     # camera frames must stay inside set bound
 Set backgrounds must overscan the canvas like the engine sets (`[-400,2400]×[-400,1500]` or more) — see
 `references/traps.md` → camera black margins.
 
+**Fake-3D multiplane style** (see `studio/src/episodes/fake3d/` and `interstate99/shots/layers.tsx` +
+`common.tsx` `StoreStack`/`LotStack`/`HallStack`): instead of one flat `camT` group per shot, stack several
+planes that share the same camera anchor but each has its own zoom `z`, via `depthT(cx, cy, s, z)`
+(`engine/anim.ts`). Nearest planes get the largest `z` so they slide fastest on camera moves — that
+parallax is what sells depth. Convention:
+
+- **Plane order**: set shell/far dressing (z ≈ 0.85–0.95) → haze/midground (≈ 0.9–1.1) → characters
+  (auto) → foreground occluders/dressing (≈ 1.2–1.5).
+- **Auto depth**: never hand-pick `z` per shot. `layers.tsx` exports `zAt(worldY)` — converts a pose's
+  ground-y to a plane zoom (far ≈ 0.9, near ≈ 1.45, clamped) — and `charZ(feetY(pose))` for character
+  size/depth, calibrated so a character at the counter line lands at z ≈ 1.0. Pass `charFeet` to the
+  stack components so each character can sit on its own plane.
+- **Scene conversion pattern**: wrap the shot camera as `{cx, cy, s}` kf object; use `StoreStack` /
+  `LotStack` / `HallStack` (or manual `DG` planes for one-offs) instead of a bare `camT` group; keep
+  screen-space siblings (Say bubbles, Tag, NoteCard, DreadPulse) **outside** the camera groups —
+  `scrZ` (not `scr`) computes their tail-tip projection on the speaker's plane.
+- Documents/inserts (contract pages, ledger cards, memory vignettes) stay flat — they are meant to read
+  as flat paper. Characters inside them still get `charZ`.
+
 ### 5. Sound
 
 Read `references/sound.md`. Add `sound` to `episode.json`: clips (prompt and length), one event per visible

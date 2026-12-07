@@ -5,13 +5,14 @@ import * as K from './common';
 // Scene p3c3 — WAITING UNTIL 01:05 AM & THE STOCKROOM DOOR KNOCK (P3S20–P3S26).
 // Design: Caleb watches the wall clock nervously, then at 01:05 a heavy knock sounds from the
 // stockroom door. Caleb edges down the flickering StockHall and knocks twice in return.
-// Depth: GasStore / StockHall → Caleb → CounterFace / CounterProps → Tag / Dust / DreadPulse.
-// Keyframe budget: >=3 independent movers per shot (pose keys, motivated camT, fluorescent flicker, dust, clock).
+// FAKE-3D: StoreStack interiors, HallStack corridor; knock-shake folded into cam cx/cy.
+// Keyframe budget: >=3 independent movers per shot (pose keys, motivated cam moves, fluorescent flicker, dust, clock).
 
 const {
-  GasStore, StockHall, LotThroughGlass, Dust, Glow, Tag,
+  GasStore, Dust, Glow, DreadPulse,
   CALEB, CAL_SEAT, camT, kf, easeOut, shake,
-  poseAt, walkPose, faceAt, idle, Hero, CounterFace, CounterProps, DreadPulse,
+  poseAt, walkPose, faceAt, idle, Hero, Tag,
+  StoreStack, HallStack, charZ, feetY,
 } = K;
 
 export const P3S18: React.FC<ShotProps> = ({ t, len }) => {
@@ -19,14 +20,13 @@ export const P3S18: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(CAL_SEAT.x, 782, CAL_SEAT.s, { yaw: -0.25, look: -0.2, armL: { a: 28, b: -38 }, armR: { a: 26, b: -36 } }) },
     { f: len, p: idle(CAL_SEAT.x, 782, CAL_SEAT.s, { yaw: -0.1, look: 0.3, armL: { a: 32, b: -44 }, armR: { a: 28, b: -40 } }), ease: easeOut },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'worried']]) };
+  const cam = { cx: kf(t, [[0, 1280], [len, 1340]]), cy: 540, s: kf(t, [[0, 1.32], [len, 1.44]]) };
   return (
-    <g transform={camT(kf(t, [[0, 1280], [len, 1340]]), 540, kf(t, [[0, 1.32], [len, 1.44]]))}>
-      <GasStore t={t + 980} id="h3s18" dark={0.34} tubes={0.75} out={<LotThroughGlass t={t} neon={0.9} />} />
-      <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0.2} />
-      <Dust t={t} seed={161} x0={780} y0={340} w={850} h={360} n={18} o={0.25} />
-    </g>
+    <StoreStack t={t + 980} cam={cam} id="h3s18" dark={0.34} tubes={0.75} neon={0.9}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]}
+      air={<Dust t={t} seed={161} x0={780} y0={340} w={850} h={360} n={18} o={0.25} />} />
   );
 };
 
@@ -42,13 +42,12 @@ export const P3S20: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(CAL_SEAT.x, 782, 1.02, { yaw: -0.2, look: -0.1, armL: { a: 34, b: -48 }, armR: { a: 32, b: -44 } }) },
     { f: len, p: idle(CAL_SEAT.x, 782, 1.02, { yaw: -0.25, look: -0.2, armL: { a: 38, b: -52 }, armR: { a: 36, b: -50 } }), ease: easeOut },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'worried']]) };
+  const cam = { cx: kf(t, [[0, 1340], [len, 1360]]), cy: 580, s: kf(t, [[0, 1.62], [len, 1.76]]) };
   return (
-    <g transform={camT(kf(t, [[0, 1340], [len, 1360]]), 580, kf(t, [[0, 1.62], [len, 1.76]]))}>
-      <GasStore t={t + 1008} id="h3s20" dark={0.34} tubes={0.78} out={<LotThroughGlass t={t} neon={0.85} />} />
-      <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0.2} />
-    </g>
+    <StoreStack t={t + 1008} cam={cam} id="h3s20" dark={0.34} tubes={0.78} neon={0.85}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]} />
   );
 };
 
@@ -57,14 +56,13 @@ export const P3S21: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(CAL_SEAT.x, 782, 1.0, { yaw: -0.2, look: -0.1, armL: { a: 36, b: -52 }, armR: { a: 34, b: -48 } }) },
     { f: len, p: idle(CAL_SEAT.x, 782, 1.0, { yaw: 0.25, look: 0.5, armL: { a: 28, b: -40 }, armR: { a: 26, b: -38 } }), ease: easeOut },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'worried']]) };
+  const cam = { cx: kf(t, [[0, 1340], [len, 1460]]), cy: 560, s: kf(t, [[0, 1.48], [len, 1.38]]) };
   return (
     <>
-      <g transform={camT(kf(t, [[0, 1340], [len, 1460]]), 560, kf(t, [[0, 1.48], [len, 1.38]]))}>
-        <GasStore t={t + 1020} id="h3s21" dark={0.38} tubes={0.72} out={<LotThroughGlass t={t} neon={0.85} />} />
-        <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />
-        <CounterFace />
-        <CounterProps t={t} dark={0.22} />
-      </g>
+      <StoreStack t={t + 1020} cam={cam} id="h3s21" dark={0.38} tubes={0.72} neon={0.85}
+        chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+        charFeet={[feetY(full)]} />
       <Tag x={960} y={115} t={t - 8} text="01:05 AM" w={280} />
     </>
   );
@@ -72,12 +70,10 @@ export const P3S21: React.FC<ShotProps> = ({ t, len }) => {
 
 export const P3S22: React.FC<ShotProps> = ({ t, len }) => {
   const sh = shake(t, 20, 9, 14);
+  const cam = { cx: 960 + sh.x, cy: 540 + sh.y, s: kf(t, [[0, 1.25], [len, 1.45]]) };
   return (
     <>
-      <g transform={camT(960 + sh.x, 540 + sh.y, kf(t, [[0, 1.25], [len, 1.45]]))}>
-        <StockHall t={t + 1034} id="h3s22" dark={0.35} doorGlow={0.45 + 0.25 * Math.sin(t * 0.25)} />
-        <Dust t={t} seed={171} x0={700} y0={320} w={520} h={380} n={18} o={0.3} />
-      </g>
+      <HallStack t={t + 1034} cam={cam} id="h3s22" dark={0.35} doorGlow={0.45 + 0.25 * Math.sin(t * 0.25)} />
       <DreadPulse t={t} from={18} o={0.2} />
     </>
   );
@@ -89,23 +85,23 @@ export const P3S23: React.FC<ShotProps> = ({ t, len }) => {
     { f: 22, p: idle(CAL_SEAT.x, 764, 1.08, { yaw: 0.55, look: 0.85, armL: { a: 34, b: -46 }, armR: { a: 38, b: -50 } }), ease: easeOut },
     { f: len, p: idle(CAL_SEAT.x, 766, 1.08, { yaw: 0.55, look: 0.85, armL: { a: 34, b: -46 }, armR: { a: 38, b: -50 } }) },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'shock']]) };
+  const cam = { cx: 1340, cy: 550, s: kf(t, [[0, 1.85], [len, 2.02]]) };
   return (
-    <g transform={camT(1340, 550, kf(t, [[0, 1.85], [len, 2.02]]))}>
-      <GasStore t={t + 1046} id="h3s23" dark={0.4} tubes={0.68} />
-      <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'shock']]) }} rimId="rimR" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0.25} />
-    </g>
+    <StoreStack t={t + 1046} cam={cam} id="h3s23" dark={0.4} tubes={0.68}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]} />
   );
 };
 
 export const P3S24: React.FC<ShotProps> = ({ t, len }) => {
   const caleb = walkPose(kf(t, [[0, 740], [len, 875]], easeOut), t * 0.35, 740, 0.92, { yaw: 0.6, look: 0.5 }, 1);
+  const full = { ...caleb, ...faceAt(t, [[0, 'worried']]) };
+  const cam = { cx: kf(t, [[0, 900], [len, 940]]), cy: 540, s: kf(t, [[0, 1.25], [len, 1.38]]) };
   return (
-    <g transform={camT(kf(t, [[0, 900], [len, 940]]), 540, kf(t, [[0, 1.25], [len, 1.38]]))}>
-      <StockHall t={t + 1058} id="h3s24" dark={0.4} doorGlow={0.35} />
-      <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />
-    </g>
+    <HallStack t={t + 1058} cam={cam} id="h3s24" dark={0.4} doorGlow={0.35}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]} />
   );
 };
 
@@ -119,11 +115,12 @@ export const P3S25: React.FC<ShotProps> = ({ t, len }) => {
     { f: 60, p: idle(875, 740, 0.94, { yaw: 0.7, look: 0.55, armR: { a: 76, b: -18 } }), ease: easeOut },
     { f: len, p: idle(875, 740, 0.94, { yaw: 0.65, look: 0.5, armR: { a: 48, b: -42 } }) },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'worried']]) };
+  const cam = { cx: 940 + sh1.x + sh2.x, cy: 550 + sh1.y + sh2.y, s: kf(t, [[0, 1.55], [len, 1.72]]) };
   return (
-    <g transform={camT(940 + sh1.x + sh2.x, 550 + sh1.y + sh2.y, kf(t, [[0, 1.55], [len, 1.72]]))}>
-      <StockHall t={t + 1070} id="h3s25" dark={0.42} doorGlow={0.4} />
-      <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />
-    </g>
+    <HallStack t={t + 1070} cam={cam} id="h3s25" dark={0.42} doorGlow={0.4}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]} />
   );
 };
 

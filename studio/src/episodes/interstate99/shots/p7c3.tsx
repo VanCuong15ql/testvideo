@@ -5,13 +5,14 @@ import * as K from './common';
 // Scene p7c3 — THE EMPLOYMENT CONTRACT & MATCHING BLUE INK (P7S19–P7S24).
 // Design: Caleb freezes, looks down at the signed contract on the counter: Arthur's signature
 // shares the exact glossy blue ink from the doctored rulebook. Flashback of Arthur trapping him.
-// Depth: GasStore / wood counter → Contract paper + Notebook → Caleb / Arthur → DreadPulse + Dust.
-// Keyframe budget: >=3 independent movers per shot (pose shock, camT push-in, ink gloss shimmer, dust).
+// FAKE-3D: store beat StoreStack, Arthur memory 3-plane vignette, lot night LotStack,
+// contract/notebook inserts flat.
+// Keyframe budget: >=3 independent movers per shot (pose shock, cam moves, ink gloss shimmer, dust).
 
 const {
-  GasStore, LotThroughGlass, Dust, Glow, FONT,
   CALEB, ARTHUR, camT, kf, easeOut, poseAt, faceAt, idle, Hero,
-  CounterFace, CounterProps, Notebook, DreadPulse,
+  Notebook, Glow, Dust, DreadPulse,
+  StoreStack, LotStack, DG, charZ, feetY,
 } = K;
 
 const Contract: React.FC<{ x: number; y: number; w?: number; t: number }> = ({ x, y, w = 540, t }) => {
@@ -45,14 +46,14 @@ export const P7S20: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(1340, 790, 1.04, { yaw: -0.4, look: -0.6 }) },
     { f: len, p: idle(1340, 795, 1.04, { yaw: -0.35, look: -0.2, headTilt: -0.14 }), ease: easeOut },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'shock']]) };
+  const cam = { cx: 1340, cy: 560, s: kf(t, [[0, 1.68], [len, 1.88]]) };
   return (
     <>
-      <g transform={camT(1340, 560, kf(t, [[0, 1.68], [len, 1.88]]))}>
-        <GasStore t={t + 2520} id="h7s20" dark={0.32} tubes={0.4} neon={0} out={<LotThroughGlass t={t} dawn />} />
-        <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'shock']]) }} rimId="rimR" shadow={0} />
-        <CounterFace />
-        <CounterProps t={t} dark={0.2} />
-      </g>
+      <StoreStack t={t + 2520} cam={cam} id="h7s20" dark={0.32} tubes={0.4} neon={0}
+        out={<K.LotThroughGlass t={t} dawn />}
+        chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+        charFeet={[feetY(full)]} />
       <DreadPulse t={t} o={0.22} />
     </>
   );
@@ -96,21 +97,24 @@ export const P7S24: React.FC<ShotProps> = ({ t, len }) => (
 );
 
 export const P7S25: React.FC<ShotProps> = ({ t, len }) => {
-  const arthur = idle(960, 795, 1.06, { yaw: 0.35, look: 0.2, headTilt: -0.06, expr: 'smug', armL: { a: 22, b: -24 }, armR: { a: 30, b: -34 } });
+  const arthur = { ...idle(960, 795, 1.06, { yaw: 0.35, look: 0.2, headTilt: -0.06, expr: 'smug', armL: { a: 22, b: -24 }, armR: { a: 30, b: -34 } }), ...faceAt(t, [[0, 'smug']]) };
+  const cam = { cx: 960, cy: 540, s: kf(t, [[0, 1.65], [len, 1.85]]) };
   return (
-    <g transform={camT(960, 540, kf(t, [[0, 1.65], [len, 1.85]]))}>
-      <rect x={-400} y={-400} width={2800} height={1900} fill="#14101C" />
-      <Glow x={960} y={480} r={340} o={0.26} kind="red" />
-      <Hero look={ARTHUR} pose={arthur} rimId="rimRed" shadow={0} />
-    </g>
+    <>
+      <DG cam={cam} z={0.85}>
+        <rect x={-400} y={-400} width={2800} height={1900} fill="#14101C" />
+        <Glow x={960} y={480} r={340} o={0.26} kind="red" />
+      </DG>
+      <DG cam={cam} z={charZ(feetY(arthur))}>
+        <Hero look={ARTHUR} pose={arthur} rimId="rimRed" shadow={0} />
+      </DG>
+    </>
   );
 };
 
 export const P7S26: React.FC<ShotProps> = ({ t, len }) => (
-  <g transform={camT(kf(t, [[0, 960], [len, 1020]]), 560, kf(t, [[0, 1.05], [len, 1.15]]))}>
-    <K.GasLot t={t + 2580} id="h7s26" time="night" dark={0.4} />
-    <K.Snow t={t} n={85} o={0.78} wind={34} />
-  </g>
+  <LotStack t={t + 2580} cam={{ cx: kf(t, [[0, 960], [len, 1020]]), cy: 560, s: kf(t, [[0, 1.05], [len, 1.15]]) }}
+    id="h7s26" time="night" dark={0.4} snowN={85} snowWind={34} snowO={0.78} />
 );
 
 export const p7c3Shots: ShotMap = { P7S19: P7S20, P7S20: P7S21, P7S21: P7S23, P7S22: P7S24, P7S23: P7S25, P7S24: P7S26 };

@@ -6,50 +6,53 @@ import * as K from './common';
 // Design: Flashback of Arthur handing the keys over, then slow zoom-in on the ledger in morning
 // sunlight with floating dust: the old keeper's blue ink fades and crimson-red "Caleb Vance" surfaces.
 // Closes on dark fade (#14101E) with zero end-card text.
-// Depth: GasStore counter / morning sunbeam → Ledger page → ink fade + crimson "Caleb Vance" → FadeBlack.
-// Keyframe budget: >=3 independent movers per shot (slow camT push, floating sunbeam dust, ink crossfade, end fade).
+// FAKE-3D: store beats StoreStack; sunbeam/dust ride charZ planes; ledger inserts flat.
+// Keyframe budget: >=3 independent movers per shot (slow cam moves, floating sunbeam dust, ink crossfade, end fade).
 
 const {
-  GasStore, LotThroughGlass, Dust, Glow, FONT,
   CALEB, ARTHUR, camT, kf, clamp, easeOut, poseAt, faceAt, idle, Hero,
-  CounterFace, CounterProps, DreadPulse,
+  Glow, Dust, FONT, DreadPulse,
+  StoreStack, DG, charZ, feetY,
 } = K;
 
 export const P7S27: React.FC<ShotProps> = ({ t, len }) => {
-  const arthur = idle(1040, 800, 0.96, { yaw: 0.5, look: 0.5, expr: 'smug', armR: { a: 46, b: -34 } });
-  const caleb = idle(1340, 790, 0.96, { yaw: -0.45, look: -0.6, expr: 'neutral', armL: { a: 36, b: -32 } });
+  const arthur = { ...idle(1040, 800, 0.96, { yaw: 0.5, look: 0.5, expr: 'smug', armR: { a: 46, b: -34 } }), ...faceAt(t, [[0, 'smug']]) };
+  const caleb = { ...idle(1340, 790, 0.96, { yaw: -0.45, look: -0.6, expr: 'neutral', armL: { a: 36, b: -32 } }), ...faceAt(t, [[0, 'neutral']]) };
+  const cam = { cx: 1180, cy: 560, s: kf(t, [[0, 1.32], [len, 1.48]]) };
   return (
-    <g transform={camT(1180, 560, kf(t, [[0, 1.32], [len, 1.48]]))}>
-      <GasStore t={t + 2600} id="h7s27" dark={0.28} tubes={0.8} out={<LotThroughGlass t={t} neon={0.9} />} />
-      <Hero look={ARTHUR} pose={arthur} rimId="rimRed" shadow={0} />
-      <Hero look={CALEB} pose={caleb} rimId="rimL" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0.15} />
-    </g>
+    <StoreStack t={t + 2600} cam={cam} id="h7s27" dark={0.28} tubes={0.8} neon={0}
+      out={<K.LotThroughGlass t={t} neon={0.9} />}
+      chars={[
+        <Hero key="a" look={ARTHUR} pose={arthur} rimId="rimRed" shadow={0} />,
+        <Hero key="k" look={CALEB} pose={caleb} rimId="rimL" shadow={0} />,
+      ]}
+      charFeet={[feetY(arthur), feetY(caleb)]} />
   );
 };
 
 export const P7S28: React.FC<ShotProps> = ({ t, len }) => {
-  const caleb = idle(1340, 790, 1.04, { yaw: -0.35, look: -0.5, expr: 'shock' });
+  const caleb = { ...idle(1340, 790, 1.04, { yaw: -0.35, look: -0.5, expr: 'shock' }), ...faceAt(t, [[0, 'shock']]) };
+  const cam = { cx: 1340, cy: 550, s: kf(t, [[0, 1.75], [len, 1.92]]) };
   return (
-    <g transform={camT(1340, 550, kf(t, [[0, 1.75], [len, 1.92]]))}>
-      <GasStore t={t + 2615} id="h7s28" dark={0.25} tubes={0.5} neon={0} out={<LotThroughGlass t={t} dawn />} />
-      <Hero look={CALEB} pose={caleb} rimId="rimR" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0.12} />
-    </g>
+    <StoreStack t={t + 2615} cam={cam} id="h7s28" dark={0.25} tubes={0.5} neon={0}
+      out={<K.LotThroughGlass t={t} dawn />}
+      chars={<Hero look={CALEB} pose={caleb} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(caleb)]} />
   );
 };
 
-export const P7S29: React.FC<ShotProps> = ({ t, len }) => (
-  <g transform={camT(kf(t, [[0, 1280], [len, 1420]]), kf(t, [[0, 560], [len, 620]]), kf(t, [[0, 1.35], [len, 1.75]]))}>
-    <GasStore t={t + 2630} id="h7s29" dark={0.18} tubes={0.4} neon={0} out={<LotThroughGlass t={t} dawn />} />
-    <CounterFace />
-    <CounterProps t={t} dark={0.05} />
-    <polygon points="900,320 1560,640 1320,840 620,460" fill="#FFE9B0" opacity={0.12} style={{ mixBlendMode: 'screen' }} />
-    <Dust t={t} seed={311} x0={1100} y0={420} w={600} h={340} n={24} o={0.32} />
-  </g>
-);
+export const P7S29: React.FC<ShotProps> = ({ t, len }) => {
+  const cam = { cx: kf(t, [[0, 1280], [len, 1420]]), cy: kf(t, [[0, 560], [len, 620]]), s: kf(t, [[0, 1.35], [len, 1.75]]) };
+  return (
+    <StoreStack t={t + 2630} cam={cam} id="h7s29" dark={0.18} tubes={0.4} neon={0}
+      out={<K.LotThroughGlass t={t} dawn />}
+      chars={null}
+      air={[
+        <polygon key="beam" points="900,320 1560,640 1320,840 620,460" fill="#FFE9B0" opacity={0.12} style={{ mixBlendMode: 'screen' }} />,
+        <Dust key="d" t={t} seed={311} x0={1100} y0={420} w={600} h={340} n={24} o={0.32} />,
+      ]} />
+  );
+};
 
 export const P7S30: React.FC<ShotProps> = ({ t, len }) => {
   const fade = clamp(t / Math.max(1, len));

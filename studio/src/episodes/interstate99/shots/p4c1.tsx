@@ -5,38 +5,38 @@ import * as K from './common';
 // Scene p4c1 — LIGHT GOES OUT & FINDING THE TORN PAGE UNDER THE COUNTER (P4S1–P4S9).
 // Design: Ceiling fluorescent flickers and pops dark; Caleb uses phone flashlight under the
 // counter cabinet, discovering a crumpled torn page wedged in the dark crevice that matches the ledger spine.
-// Depth: GasStore / cabinet wood → Caleb kneeling / PaperScrap / TornPage → CounterFace / Props → Dust & flashlight cone.
-// Keyframe budget: >=3 independent movers per shot (pose keys, motivated camT, tube flicker, flashlight cone sweep, dust).
+// FAKE-3D: store beats use StoreStack (charZ chars / counter props / air dust+flashlight); cabinet inserts flat.
+// Keyframe budget: >=3 independent movers per shot (pose keys, motivated cam moves, tube flicker, flashlight cone sweep, dust).
 
 const {
-  GasStore, LotThroughGlass, Dust, Glow,
-  CALEB, CAL_SEAT, camT, kf, easeOut, poseAt, faceAt, idle, Hero,
-  CounterFace, CounterProps, PaperScrap, TornPage, Notebook,
+  CALEB, camT, kf, easeOut, poseAt, faceAt, idle, Hero,
+  PaperScrap, TornPage, Notebook, Dust, Glow,
+  StoreStack, feetY,
 } = K;
 
 export const P4S1: React.FC<ShotProps> = ({ t, len }) => {
   const flick = t < 95 ? 0.35 + 0.55 * Math.sin(t * 1.1) : 0;
+  const dark = t > 95 ? 0.72 : 0.35;
+  const cam = { cx: kf(t, [[0, 1120], [len, 1180]]), cy: kf(t, [[0, 360], [len, 440]]), s: kf(t, [[0, 1.35], [len, 1.25]]) };
   return (
-    <g transform={camT(kf(t, [[0, 1120], [len, 1180]]), kf(t, [[0, 360], [len, 440]]), kf(t, [[0, 1.35], [len, 1.25]]))}>
-      <GasStore t={t + 1160} id="h4s1" dark={t > 95 ? 0.72 : 0.35} tubes={flick} out={<LotThroughGlass t={t} neon={0.9} />} />
-      <CounterFace />
-      <CounterProps t={t} dark={t > 95 ? 0.4 : 0.15} />
-    </g>
+    <StoreStack t={t + 1160} cam={cam} id="h4s1" dark={dark} tubes={flick} neon={0.9}
+      chars={null}
+      air={<Dust t={t} seed={191} x0={520} y0={340} w={920} h={360} n={20} o={0.3 * (1 - dark)} />}
+    />
   );
 };
 
 export const P4S2: React.FC<ShotProps> = ({ t, len }) => {
   const caleb = poseAt(t, [
-    { f: 0, p: idle(CAL_SEAT.x, 782, 1.02, { yaw: -0.25, look: -0.2, headTilt: 0.14 }) },
-    { f: len, p: idle(CAL_SEAT.x, 782, 1.02, { yaw: -0.35, look: -0.4, headTilt: -0.05, armR: { a: 36, b: -44 } }), ease: easeOut },
+    { f: 0, p: idle(1330, 782, 1.02, { yaw: -0.25, look: -0.2, headTilt: 0.14 }) },
+    { f: len, p: idle(1330, 782, 1.02, { yaw: -0.35, look: -0.4, headTilt: -0.05, armR: { a: 36, b: -44 } }), ease: easeOut },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'worried']]) };
+  const cam = { cx: kf(t, [[0, 1340], [len, 1360]]), cy: 540, s: kf(t, [[0, 1.55], [len, 1.68]]) };
   return (
-    <g transform={camT(kf(t, [[0, 1340], [len, 1360]]), 540, kf(t, [[0, 1.55], [len, 1.68]]))}>
-      <GasStore t={t + 1175} id="h4s2" dark={0.74} tubes={0} out={<LotThroughGlass t={t} neon={0.9} />} />
-      <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0.4} />
-    </g>
+    <StoreStack t={t + 1175} cam={cam} id="h4s2" dark={0.74} tubes={0} neon={0.9}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]} />
   );
 };
 
@@ -45,14 +45,19 @@ export const P4S3: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(1420, 795, 0.96, { yaw: -0.5, look: -0.5, armL: { a: 42, b: -46 }, armR: { a: 46, b: -50 } }) },
     { f: len, p: idle(1410, 840, 0.96, { yaw: -0.55, look: -0.6, squash: 0.18, armL: { a: 54, b: -36 }, armR: { a: 62, b: -42 } }), ease: easeOut },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'neutral']]) };
+  const cam = { cx: kf(t, [[0, 1380], [len, 1400]]), cy: kf(t, [[0, 580], [len, 650]]), s: kf(t, [[0, 1.48], [len, 1.66]]) };
   return (
-    <g transform={camT(kf(t, [[0, 1380], [len, 1400]]), kf(t, [[0, 580], [len, 650]]), kf(t, [[0, 1.48], [len, 1.66]]))}>
-      <GasStore t={t + 1190} id="h4s3" dark={0.76} tubes={0} out={<LotThroughGlass t={t} neon={0.85} />} />
-      <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'neutral']]) }} rimId="rimR" shadow={0} />
-      {/* phone flashlight cone */}
-      <polygon points="1340,730 1120,860 1240,940" fill="#EEF6FF" opacity={0.28} style={{ mixBlendMode: 'screen' }} />
-      <Glow x={1250} y={830} r={170} o={0.35} kind="cool" />
-    </g>
+    <StoreStack t={t + 1190} cam={cam} id="h4s3" dark={0.76} tubes={0} neon={0.85}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]}
+      air={
+        <>
+          {/* phone flashlight cone */}
+          <polygon points="1340,730 1120,860 1240,940" fill="#EEF6FF" opacity={0.28} style={{ mixBlendMode: 'screen' }} />
+          <Glow x={1250} y={830} r={170} o={0.35} kind="cool" />
+        </>
+      } />
   );
 };
 

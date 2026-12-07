@@ -5,13 +5,13 @@ import * as K from './common';
 // Scene p2c2 — OPENING THE LEDGER & CALEB CHUCKLING AT THE RULES (P2S9–P2S13).
 // Design: Caleb pulls the leather notebook toward himself on the counter, inspects the neat
 // blue-ink title "NIGHT SHIFT RULES – STATION 99", skims lines and laughs it off as a hazing prank.
-// Depth: Counter wood surface / GasStore → Notebook / Caleb → CounterProps → Dust + Glow.
-// Keyframe budget: >=3 independent movers per shot (pose shifts, camT push, notebook slide/rotate, coffee steam, dust).
+// FAKE-3D: StoreStack for counter beats; Notebook inserts stay single-plane (graphic shots).
+// Keyframe budget: >=3 independent movers per shot (pose shifts, cam push, notebook slide/rotate, coffee steam, dust).
 
 const {
   GasStore, LotThroughGlass, Dust, Glow, FONT,
   CALEB, CAL_SEAT, camT, kf, easeOut, poseAt, faceAt, idle, Hero,
-  CounterFace, CounterProps, Notebook,
+  Notebook, StoreStack, charZ, feetY,
 } = K;
 
 export const P2S11: React.FC<ShotProps> = ({ t, len }) => {
@@ -19,13 +19,12 @@ export const P2S11: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(CAL_SEAT.x, 782, CAL_SEAT.s, { yaw: -0.25, look: -0.2, armL: { a: 42, b: -50 }, armR: { a: 34, b: -44 } }) },
     { f: len, p: idle(CAL_SEAT.x, 784, CAL_SEAT.s, { yaw: -0.3, look: -0.1, tilt: -0.06, armL: { a: 54, b: -64 }, armR: { a: 46, b: -58 } }), ease: easeOut },
   ]);
+  const full = { ...pose, ...faceAt(t, [[0, 'neutral']]) };
+  const cam = { cx: kf(t, [[0, 1340], [len, 1380]]), cy: kf(t, [[0, 590], [len, 600]]), s: kf(t, [[0, 1.38], [len, 1.54]]) };
   return (
-    <g transform={camT(kf(t, [[0, 1340], [len, 1380]]), kf(t, [[0, 590], [len, 600]]), kf(t, [[0, 1.38], [len, 1.54]]))}>
-      <GasStore t={t + 460} id="h2s11" dark={0.14} tubes={1} out={<LotThroughGlass t={t} neon={0.9} />} />
-      <Hero look={CALEB} pose={{ ...pose, ...faceAt(t, [[0, 'neutral']]) }} rimId="rimR" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0} />
-    </g>
+    <StoreStack t={t + 460} cam={cam} id="h2s11" dark={0.14} tubes={1} neon={0.9}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]} />
   );
 };
 
@@ -67,13 +66,12 @@ export const P2S15: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(CAL_SEAT.x, 782, 1.05, { yaw: -0.22, look: -0.1, headTilt: -0.05, armL: { a: 28, b: -38 }, armR: { a: 32, b: -44 } }) },
     { f: len, p: idle(CAL_SEAT.x, 782, 1.05, { yaw: -0.18, look: 0.1, headTilt: 0.04, armL: { a: 24, b: -34 }, armR: { a: 36, b: -48 } }), ease: easeOut },
   ]);
+  const full = { ...pose, ...faceAt(t, [[0, 'neutral']]) };
+  const cam = { cx: kf(t, [[0, 1340], [len, 1355]]), cy: 560, s: kf(t, [[0, 1.75], [len, 1.88]]) };
   return (
-    <g transform={camT(kf(t, [[0, 1340], [len, 1355]]), 560, kf(t, [[0, 1.75], [len, 1.88]]))}>
-      <GasStore t={t + 500} id="h2s15" dark={0.14} tubes={1} out={<LotThroughGlass t={t} neon={0.9} />} />
-      <Hero look={CALEB} pose={{ ...pose, ...faceAt(t, [[0, 'neutral']]) }} rimId="rimR" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0} />
-    </g>
+    <StoreStack t={t + 500} cam={cam} id="h2s15" dark={0.14} tubes={1} neon={0.9}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]} />
   );
 };
 
@@ -83,13 +81,12 @@ export const P2S16: React.FC<ShotProps> = ({ t, len }) => {
     { f: 35, p: idle(CAL_SEAT.x, 778, 1.08, { yaw: -0.1, look: 0.15, headTilt: 0.08, armL: { a: 28, b: -38 }, armR: { a: 32, b: -46 } }), ease: easeOut },
     { f: len, p: idle(CAL_SEAT.x, 780, 1.08, { yaw: -0.12, look: 0.1, headTilt: 0.05, armL: { a: 24, b: -34 }, armR: { a: 28, b: -40 } }) },
   ]);
+  const full = { ...pose, ...faceAt(t, [[0, 'smug'], [32, 'happy']]) };
+  const cam = { cx: 1345, cy: kf(t, [[0, 560], [len, 548]]), s: kf(t, [[0, 1.95], [len, 2.12]]) };
   return (
-    <g transform={camT(1345, kf(t, [[0, 560], [len, 548]]), kf(t, [[0, 1.95], [len, 2.12]]))}>
-      <GasStore t={t + 512} id="h2s16" dark={0.12} tubes={1} out={<LotThroughGlass t={t} neon={0.9} />} />
-      <Hero look={CALEB} pose={{ ...pose, ...faceAt(t, [[0, 'smug'], [32, 'happy']]) }} rimId="rimR" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0} />
-    </g>
+    <StoreStack t={t + 512} cam={cam} id="h2s16" dark={0.12} tubes={1} neon={0.9}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]} />
   );
 };
 
@@ -98,14 +95,13 @@ export const P2S17: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(CAL_SEAT.x, 782, CAL_SEAT.s, { yaw: -0.25, look: -0.1, armL: { a: 24, b: -34 }, armR: { a: 28, b: -38 } }) },
     { f: len, p: idle(CAL_SEAT.x, 782, CAL_SEAT.s, { yaw: -0.2, look: 0.2, armL: { a: 30, b: -42 }, armR: { a: 34, b: -46 } }), ease: easeOut },
   ]);
+  const full = { ...pose, ...faceAt(t, [[0, 'smug']]) };
+  const cam = { cx: kf(t, [[0, 1280], [len, 1240]]), cy: 560, s: kf(t, [[0, 1.4], [len, 1.52]]) };
   return (
-    <g transform={camT(kf(t, [[0, 1280], [len, 1240]]), 560, kf(t, [[0, 1.4], [len, 1.52]]))}>
-      <GasStore t={t + 524} id="h2s17" dark={0.14} tubes={1} out={<LotThroughGlass t={t} neon={0.9} />} />
-      <Hero look={CALEB} pose={{ ...pose, ...faceAt(t, [[0, 'smug']]) }} rimId="rimR" shadow={0} />
-      <CounterFace />
-      <CounterProps t={t} dark={0} />
-      <Dust t={t} seed={111} x0={780} y0={360} w={900} h={340} n={18} o={0.26} />
-    </g>
+    <StoreStack t={t + 524} cam={cam} id="h2s17" dark={0.14} tubes={1} neon={0.9}
+      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+      charFeet={[feetY(full)]}
+      air={<Dust t={t} seed={111} x0={780} y0={360} w={900} h={340} n={18} o={0.26} />} />
   );
 };
 

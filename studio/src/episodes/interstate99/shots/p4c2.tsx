@@ -5,13 +5,13 @@ import * as K from './common';
 // Scene p4c2 — TOP-DOWN COMPARISON & REVELATION OF DOCTORED INK (P4S10–P4S14).
 // Design: Harsh phone flashlight rakes obliquely across the open ledger and torn original page,
 // exposing the glossy chemical erasure over Rules 1 and 4 while Caleb freezes in horror.
-// Depth: Dark wood counter → Notebook + TornPage → Flashlight sweep / Dust → Caleb reaction / DreadPulse.
-// Keyframe budget: >=3 independent movers per shot (motivated camT, flashlight beam sweep, gloss shimmer, pose shock).
+// FAKE-3D: Caleb's reaction uses StoreStack; notebook/ledger inserts stay single-plane.
+// Keyframe budget: >=3 independent movers per shot (motivated cam moves, flashlight beam sweep, gloss shimmer, pose shock).
 
 const {
-  GasStore, LotThroughGlass, Dust, Glow,
-  CALEB, CAL_SEAT, camT, kf, easeOut, poseAt, faceAt, idle, Hero,
-  CounterFace, CounterProps, Notebook, TornPage, DreadPulse,
+  CALEB, camT, kf, easeOut, poseAt, faceAt, idle, Hero,
+  Notebook, TornPage, Glow, DreadPulse,
+  StoreStack, feetY,
 } = K;
 
 export const P4S11: React.FC<ShotProps> = ({ t, len }) => (
@@ -35,19 +35,18 @@ export const P4S12: React.FC<ShotProps> = ({ t, len }) => (
 
 export const P4S13: React.FC<ShotProps> = ({ t, len }) => {
   const caleb = poseAt(t, [
-    { f: 0, p: idle(CAL_SEAT.x, 782, 1.06, { yaw: -0.25, look: -0.2, armL: { a: 34, b: -44 }, armR: { a: 40, b: -54 } }) },
-    { f: 30, p: idle(CAL_SEAT.x, 774, 1.06, { yaw: -0.2, look: -0.1, tilt: 0.06, armL: { a: 28, b: -38 }, armR: { a: 38, b: -50 } }), ease: easeOut },
-    { f: len, p: idle(CAL_SEAT.x, 774, 1.06, { yaw: -0.2, look: -0.1, tilt: 0.06, armL: { a: 28, b: -38 }, armR: { a: 38, b: -50 } }) },
+    { f: 0, p: idle(1330, 782, 1.06, { yaw: -0.25, look: -0.2, armL: { a: 34, b: -44 }, armR: { a: 40, b: -54 } }) },
+    { f: 30, p: idle(1330, 774, 1.06, { yaw: -0.2, look: -0.1, tilt: 0.06, armL: { a: 28, b: -38 }, armR: { a: 38, b: -50 } }), ease: easeOut },
+    { f: len, p: idle(1330, 774, 1.06, { yaw: -0.2, look: -0.1, tilt: 0.06, armL: { a: 28, b: -38 }, armR: { a: 38, b: -50 } }) },
   ]);
+  const full = { ...caleb, ...faceAt(t, [[0, 'worried'], [24, 'shock']]) };
+  const cam = { cx: 1340, cy: 560, s: kf(t, [[0, 1.75], [len, 1.98]]) };
   return (
     <>
-      <g transform={camT(1340, 560, kf(t, [[0, 1.75], [len, 1.98]]))}>
-        <GasStore t={t + 1260} id="h4s13" dark={0.76} tubes={0} out={<LotThroughGlass t={t} neon={0.85} />} />
-        <Hero look={CALEB} pose={{ ...caleb, ...faceAt(t, [[0, 'worried'], [24, 'shock']]) }} rimId="rimL" shadow={0} />
-        <CounterFace />
-        <CounterProps t={t} dark={0.45} />
-        <Glow x={1280} y={620} r={220} o={0.35} kind="cool" />
-      </g>
+      <StoreStack t={t + 1260} cam={cam} id="h4s13" dark={0.76} tubes={0} neon={0.85}
+        chars={<Hero look={CALEB} pose={full} rimId="rimL" shadow={0} />}
+        charFeet={[feetY(full)]}
+        air={<Glow x={1280} y={620} r={220} o={0.35} kind="cool" />} />
       <DreadPulse t={t} o={0.22} />
     </>
   );
@@ -85,7 +84,6 @@ export const P4S17: React.FC<ShotProps> = ({ t, len }) => (
       <Notebook x={960} y={540} w={700} rot={-3} gloss={[0, 3]} dark={0.2} t={t} />
       {/* faint ghost of chemical erasure */}
       <ellipse cx={960} cy={580} rx={260} ry={44} fill="#CFE8FF" opacity={0.24 + 0.1 * Math.sin(t * 0.25)} />
-      <Dust t={t} seed={221} x0={620} y0={320} w={680} h={420} n={16} o={0.25} />
     </g>
     <DreadPulse t={t} o={0.18} />
   </>

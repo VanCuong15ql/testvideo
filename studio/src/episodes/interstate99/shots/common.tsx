@@ -18,6 +18,7 @@ import {
   shake,
   rnd,
   camT,
+  depthT,
   LOOKS,
   LEG_LEN,
   HEAD,
@@ -47,6 +48,7 @@ import {
   GasPump,
   NeonOpen,
 } from '../../../engine';
+import { DG, ZI, ZL, ZH, charZ, StoreAir, StoreFg, LotHaze, LotYard, LotDrift, HallAir, HallJamb } from './layers';
 
 // Shared scene kit for "INTERSTATE 99 – THE RULES WERE CHANGED" (interstate99).
 // Cast on the shared rig: Caleb (ex-911 dispatcher), Arthur (night manager),
@@ -515,9 +517,102 @@ export const NoteCard: React.FC<{
   );
 };
 
+// ---------- Fake-3D composite stacks ----------
+// Standard multiplane assemblies so scene files stay terse. Planes (z):
+//   StoreStack: shell .88 → chars ~1.0 (charZ auto per feetY) → air 1.12 → counter 1.2 → fg 1.48
+//   LotStack:   set .96 → haze .7 → props (caller zAt) → yard 1.15 → drift+snow 1.52
+
+/** Interior stack. `chars` may be one node or an array paired with `charFeet` (feetY per char). */
+export const StoreStack: React.FC<{
+  t: number; cam: { cx: number; cy: number; s: number }; id: string;
+  dark?: number; tubes?: number; neon?: number; unlockGlow?: number;
+  chars: React.ReactNode; charFeet?: number[];
+  air?: React.ReactNode; counter?: React.ReactNode; fg?: React.ReactNode;
+  out?: React.ReactNode;
+}> = ({ t, cam, id, dark, tubes, neon, unlockGlow, chars, charFeet = [], air, counter, fg, out }) => (
+  <>
+    <DG cam={cam} z={ZI.shell}>
+      <GasStore t={t} id={id} dark={dark} tubes={tubes} neon={neon} noCounter out={out ?? <LotThroughGlass t={t} neon={neon ?? 1} />} />
+    </DG>
+    {charFeet.length
+      ? charFeet.map((f, i) => <DG key={i} cam={cam} z={charZ(f)}>{Array.isArray(chars) ? chars[i] : chars}</DG>)
+      : <DG cam={cam} z={ZI.char}>{chars}</DG>}
+    <DG cam={cam} z={ZI.air}>
+      <StoreAir t={t} seed={id.length * 7 + 3} o={0.45} />
+      {air}
+    </DG>
+    <DG cam={cam} z={ZI.counter}>
+      <CounterFace />
+      <CounterProps t={t} dark={dark ?? 0} unlockGlow={unlockGlow ?? 0} />
+      {counter}
+    </DG>
+    <DG cam={cam} z={ZI.fg}>
+      {fg ?? <StoreFg t={t} seed={id.length * 5 + 1} />}
+    </DG>
+  </>
+);
+
+/** Exterior stack. Caller slots `mid` for vehicles/figures (use zAt(depthY) per element). */
+export const LotStack: React.FC<{
+  t: number; cam: { cx: number; cy: number; s: number }; id: string;
+  time?: 'night' | 'dead' | 'dawn' | 'morning'; dark?: number; neon?: number; noTruck?: boolean;
+  mid?: React.ReactNode; yard?: boolean; hazeO?: number; overlay?: React.ReactNode;
+  snowN?: number; snowWind?: number; snowO?: number; seed?: number;
+}> = ({ t, cam, id, time = 'night', dark, neon, noTruck, mid, yard = true, hazeO, overlay, snowN = 95, snowWind = 40, snowO = 0.82, seed = 13 }) => (
+  <>
+    <DG cam={cam} z={ZL.set}>
+      <GasLot t={t} id={id} time={time} dark={dark} neon={neon} noTruck={noTruck} />
+    </DG>
+    <DG cam={cam} z={ZL.haze}>
+      <LotHaze t={t} o={hazeO} />
+      {overlay}
+    </DG>
+    {mid}
+    {yard ? (
+      <DG cam={cam} z={ZL.yard}>
+        <LotYard t={t} />
+      </DG>
+    ) : null}
+    <DG cam={cam} z={ZL.fg}>
+      <Snow t={t * 1.15} n={snowN} o={snowO} wind={snowWind} x0={-300} y0={700} w={2500} h={800} />
+      <LotDrift t={t} seed={seed} />
+    </DG>
+  </>
+);
+
+/** Stockroom corridor stack: hall .86 → chars ~1.0 → air 1.1 → jamb fg 1.55. */
+export const HallStack: React.FC<{
+  t: number; cam: { cx: number; cy: number; s: number }; id: string;
+  dark?: number; doorGlow?: number; ajar?: boolean;
+  chars?: React.ReactNode; charFeet?: number[];
+  mid?: React.ReactNode; fg?: React.ReactNode;
+}> = ({ t, cam, id, dark, doorGlow, ajar, chars, charFeet = [], mid, fg }) => (
+  <>
+    <DG cam={cam} z={ZH.hall}>
+      <StockHall t={t} id={id} dark={dark} doorGlow={doorGlow} ajar={ajar} />
+    </DG>
+    {chars
+      ? (charFeet.length
+          ? charFeet.map((f, i) => <DG key={i} cam={cam} z={charZ(f)}>{Array.isArray(chars) ? chars[i] : chars}</DG>)
+          : <DG cam={cam} z={ZH.char}>{chars}</DG>)
+      : null}
+    <DG cam={cam} z={ZH.air}>
+      <HallAir t={t} />
+      {mid}
+    </DG>
+    <DG cam={cam} z={ZH.fg}>
+      {fg ?? <HallJamb />}
+    </DG>
+  </>
+);
+
 export {
-  ShotProps, ShotMap, Pose, camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, spring, settle, shake, rnd,
+  ShotProps, ShotMap, Pose, camT, depthT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, spring, settle, shake, rnd,
   LOOKS, LEG_LEN, HEAD, joints, toWorld, reachAngle, Hero, walkPose, poseAt, faceAt, basePose,
   Say, Glow, Dust, Foreground, Sparkle, Tag, IconTag, IC, FocusRings, FONT,
   GasLot, GasStore, StockHall, LotThroughGlass, Snow, BlackTruck, GasPump, NeonOpen,
 };
+
+// Fake-3D multiplane kit: depthT planes (DG), automatic depth sizing (zAt/charZ/feetY),
+// and the lot/store/hall dressing layers. See shots/layers.tsx.
+export * from './layers';

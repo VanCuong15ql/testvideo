@@ -44,6 +44,14 @@ export const spring = (t: number, { damping = 12, stiffness = 100, mass = 1 }: {
 
 /** The camera: centre the world point (cx, cy) on screen at zoom s (1920 x 1080 frame). */
 export const camT = (cx: number, cy: number, s: number) => `translate(960 540) scale(${s}) translate(${-cx} ${-cy})`;
+
+/** Multiplane (fake-3D) transform: every depth layer shares the same world anchor (cx, cy)
+ *  but gets its own zoom factor z — far ≈0.6, mid = 1.0, near ≈1.5+. Because
+ *  screen = 960 + s·z·(world − anchor), any camera move makes layers slide at different
+ *  rates: foreground rushes past like a real dolly. Draw foreground planes oversized so
+ *  edges never show. dx/dy = optional screen-space nudge. */
+export const depthT = (cx: number, cy: number, s: number, z: number, dx = 0, dy = 0) =>
+  `translate(${960 + dx} ${540 + dy}) scale(${s * z}) translate(${-cx} ${-cy})`;
 /** A short, decaying camera shake for a hit inside a shot (the engine has its own for cue-driven shakes). */
 export const shake = (t: number, from: number, len = 8, amp = 10) =>
   t >= from && t < from + len ? { x: Math.sin(t * 2.9) * amp * (1 - (t - from) / len), y: Math.cos(t * 3.7) * amp * 0.7 * (1 - (t - from) / len) } : { x: 0, y: 0 };
