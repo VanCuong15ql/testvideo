@@ -567,6 +567,8 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
   // facing mirrors the whole figure, so the near/far arm must mirror too — otherwise
   // facing:-1 poses draw the wrong arm in front and elbows look like they bend inward.
   const armRBack = pose.armBack ? pose.armBack === 'R' : (pose.yaw > 0) !== (pose.facing < 0);
+  const armLDraw = <>{armLimb(j.armL, 11 * bulk)}{cuff(j.armL)}{hand(j.armL, 1, pose.handL)}</>;
+  const armRDraw = <>{armLimb(j.armR, 11 * bulk)}{cuff(j.armR)}{hand(j.armR, -1, pose.handR)}</>;
 
   const torso = (
     <g transform={`rotate(${pose.tilt}) translate(${pose.yaw * 6} 0) scale(${kw} 1)`}>
@@ -797,22 +799,15 @@ export const Hero: React.FC<{ pose: Pose; shadow?: number; rimId?: string; look?
       ) : null}
       <g transform={`translate(${pose.x} ${pose.y}) scale(${pose.scale}) rotate(${pose.spin} 0 -90)`} filter={`url(#${rimId})`}>
         <g transform={`translate(0 ${LEG_LEN}) scale(${1 + 0.6 * pose.squash} ${1 - pose.squash}) translate(0 ${-LEG_LEN})`}>
+          {/* rear arm goes behind the legs too — during a stride it swings back past them */}
+          {armRBack ? armRDraw : armLDraw}
           {pose.yaw < 0 ? (
             <>{leg(j.legR)}{shoe(j.legR)}{leg(j.legL)}{shoe(j.legL)}</>
           ) : (
             <>{leg(j.legL)}{shoe(j.legL)}{leg(j.legR)}{shoe(j.legR)}</>
           )}
-          {armRBack ? (
-            <>{armLimb(j.armR, 11 * bulk)}{cuff(j.armR)}{hand(j.armR, -1, pose.handR)}</>
-          ) : (
-            <>{armLimb(j.armL, 11 * bulk)}{cuff(j.armL)}{hand(j.armL, 1, pose.handL)}</>
-          )}
           {torso}
-          {armRBack ? (
-            <>{armLimb(j.armL, 11 * bulk)}{cuff(j.armL)}{hand(j.armL, 1, pose.handL)}</>
-          ) : (
-            <>{armLimb(j.armR, 11 * bulk)}{cuff(j.armR)}{hand(j.armR, -1, pose.handR)}</>
-          )}
+          {armRBack ? armLDraw : armRDraw}
           {L.extra === 'hood' ? (
             <g transform={`rotate(${pose.tilt}) rotate(${pose.headTilt * 0.5} 0 ${HEAD.y + 40})`}>
               <path

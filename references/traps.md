@@ -253,3 +253,7 @@ code review — check them deliberately.
   (the rear arm) hyperextended. Fix: `armR.b` is now POSITIVE `+(20+14|s|)` while `armL.b` stays
   negative — mirrored bend, same anatomical flexion. Rule: any pose field consumed through a
   mirrored `dir` must be checked per-side — a shared sign is only correct for ONE side.
+- **Rear arm must draw behind the legs, not just the torso.** During a stride the back arm
+  swings past the legs; drawing it between legs and torso left it overlapping the shins/feet.
+  Draw order is now rear arm → legs → torso → front arm. Rule: "behind body" means behind ALL
+  body parts on that depth layer, including limbs.
