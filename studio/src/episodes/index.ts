@@ -11,7 +11,6 @@ import { rules } from './rules';
 import { stepback } from './stepback';
 import { emotionProps } from './emotion-props';
 import { route99 } from './route99';
-import { highway99 } from './highway99';
 import { motiondemo } from './motiondemo';
 
-export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps, route99, highway99, motiondemo];
+export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps, route99, motiondemo];
