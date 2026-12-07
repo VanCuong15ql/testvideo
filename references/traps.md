@@ -234,7 +234,10 @@ code review — check them deliberately.
   breathing/blink seed re-rolled per frame and the "life" layer became noise. Fix: seed from the
   component instance (`useId` hash) — stable per character, still decorrelated between characters.
   Rule: never derive per-frame animation seeds from pose position; poses move, seeds must not.
-- **Walk-cycle elbows bent backward.** `walkPose` gave both arms `b: +(12+14|s|)` while every
-  authored pose uses negative `b` for a natural elbow — forearms hyperextended on every step.
-  Fix: `armL.b`/`armR.b` now mirror the authored convention (negative). When authoring arm bends,
-  `b < 0` is the relaxed/natural direction; positive `b` reads as a broken elbow.
+- **Walk-cycle elbows bent forward, idle elbows angled inward.** `walkPose` gave both arms a
+  positive `b` — forearms pumped forward every step. And `basePose`/`turnPose` used `b: -8/-10`,
+  so hanging arms kept `a2 = a+b ≈ +2` (forearm still slightly forward/inward). The genre
+  convention is joints bend BACKWARD like knees (`b` negative, large enough that `a2 < 0`):
+  `basePose`/`turnPose` now `b: -20` (forearm ~10° behind vertical), `walkPose` `b: -(20+14|s|)`.
+  Rule: for a relaxed arm, `a2 = a + b` should land near 0 or negative — check elbow direction
+  on every walk/idle review, `b` sign AND magnitude both matter.

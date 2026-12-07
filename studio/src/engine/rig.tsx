@@ -109,8 +109,8 @@ export const basePose: Pose = {
   tilt: 0,
   spin: 0,
   headTilt: 0,
-  armL: { a: 10, b: -8 },
-  armR: { a: 10, b: -8 },
+  armL: { a: 10, b: -20 },
+  armR: { a: 10, b: -20 },
   legL: { a: -6, b: 0 },
   legR: { a: 6, b: 0 },
   expr: 'neutral',
@@ -878,8 +878,8 @@ export const walkPose = (
     sway: 10 * Math.sin(phase + 0.8) * amp,
     legL: { a: 28 * s * amp, b: -Math.max(0, 40 * Math.sin(phase + 1.2)) * amp },
     legR: { a: -28 * s * amp, b: -Math.max(0, 40 * Math.sin(phase + 1.2 + Math.PI)) * amp },
-    armL: { a: 24 * s * amp, b: -(12 + 14 * Math.abs(s)) * amp },
-    armR: { a: 24 * s * amp, b: -(12 + 14 * Math.abs(s)) * amp },
+    armL: { a: 24 * s * amp, b: -(20 + 14 * Math.abs(s)) * amp },
+    armR: { a: 24 * s * amp, b: -(20 + 14 * Math.abs(s)) * amp },
     ...extra,
   };
 };
@@ -975,8 +975,8 @@ export const turnPose = (dir: TurnDir, extra: Partial<Pose> = {}): Partial<Pose>
     headTilt: 0,
     sway: 0,
     expr: 'neutral',
-    armL: { a: 12, b: -10 },
-    armR: { a: 12, b: -10 },
+    armL: { a: 12, b: -20 },
+    armR: { a: 12, b: -20 },
     // legs straight, angled out so the ankles land at the usual cast spacing even with a narrow hipX
     legL: { a: -8, b: 0 },
     legR: { a: 8, b: 0 },
