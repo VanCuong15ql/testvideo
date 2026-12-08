@@ -16,6 +16,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ci_fetch import token, github_repo, repo_root, api  # noqa: E402
 
 slug = sys.argv[1]
+
+
+def chime() -> None:
+    """Task-done beep (scripts/BipBipBip.py) so the user knows to come check."""
+    try:
+        subprocess.run([sys.executable, str(Path(__file__).parent / 'BipBipBip.py')],
+                       capture_output=True, timeout=10)
+    except Exception:
+        pass
+
+
 interval = 60
 if '--interval' in sys.argv:
     interval = int(sys.argv[sys.argv.index('--interval') + 1])
@@ -42,6 +53,7 @@ while rid is None:
         rid = run['id']
         print(f"run {rid} found: status={run['status']}", flush=True)
     elif time.time() > deadline:
+        chime()
         sys.exit('timeout: no run for HEAD appeared')
     else:
         time.sleep(interval)
@@ -54,8 +66,13 @@ while True:
         if conc == 'success':
             print('render succeeded — fetching artifact ...', flush=True)
             subprocess.run([sys.executable, str(Path(__file__).parent / 'ci_fetch.py'), slug], check=True)
+            print('video downloaded — chiming', flush=True)
+            chime()
             sys.exit(0)
+        print(f'run {rid} finished with conclusion={conc}', flush=True)
+        chime()
         sys.exit(f'run {rid} finished with conclusion={conc}')
     if time.time() > deadline:
+        chime()
         sys.exit('timeout waiting for run to complete')
     time.sleep(interval)

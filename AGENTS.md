@@ -15,6 +15,7 @@ root `SKILL.md`). This file is the map and the command cheat-sheet; `references/
   SRT): `voice_story.py` (multi-page stories), `plan_srt.py` (user-SRT planner — the only planner),
   `voice.py`, `plan_story.py`+`plan.py` (legacy short-episode flow), `sfx.py`, `mixcheck.py`,
   `camaudit.py`+`bordercheck.py` (camera/black-margin checks), `ci_fetch.py` (artifact download),
+  `BipBipBip.py` (task-done chime — `ci_wait.py` rings it when the render lands),
   `master.py`, `wi.py` (shared helpers). Run studio-dependent scripts **from `studio/`**.
 - `studio/` — the Remotion project (Node 18+): `src/engine/` (rig, kit, sets, ui), `src/episodes/<slug>/`
   (episode.json, plan.json, shots.tsx, index.tsx, shots/*.tsx, timeline.json), `public/<slug>/` (generated
