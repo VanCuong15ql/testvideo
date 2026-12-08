@@ -15,7 +15,7 @@ import * as K from './common';
 const {
   Hallway, HallForeground, FireAlarm, RuleBoard, Glow, GlueSplat,
   camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, spring,
-  shake, rnd, poseAt, faceAt, walkPose, Hero, Say,
+  shake, rnd, poseAt, faceAt, walkPose, walkPhase, Hero, Say,
   idle, MINH, TUNG, CHI, INK,
 } = K;
 
@@ -225,7 +225,7 @@ export const P4S4: React.FC<ShotProps> = ({ t, len }) => {
   const BREATH_END = 46;
   // walk to the glass box
   const wx = kf(t, [[0, 1030], [BREATH_END, 1030], [len, 500]]);
-  const wpose = walkPose(wx, Math.max(0, t - BREATH_END) * 0.34, HIP_Y + 140, 1.0, {
+  const wpose = walkPose(wx, walkPhase(wx, 1030, 1.0), HIP_Y + 140, 1.0, {
     facing: -1, look: -0.5, expr: 'cool',
     armL: { a: 18, b: -12 }, armR: { a: 22, b: -14 },
   }, -1);
@@ -435,7 +435,7 @@ export const P4S10: React.FC<ShotProps> = ({ t, len }) => {
   const runStart = 122;
   const running = t >= runStart;
   const rx = kf(t, [[runStart, 500], [runStart + 14, 540], [len, 1330]]);
-  const runPhase = Math.max(0, t - runStart) * 0.5;
+  const runPhase = walkPhase(rx, 500, 1.0);
 
   // Minh carries Chi on his back once running
   const carryP = clamp((t - runStart - 4) / 16);
@@ -452,7 +452,7 @@ export const P4S10: React.FC<ShotProps> = ({ t, len }) => {
     armL: { a: running ? 30 : 20, b: running ? -30 : -14 },
     armR: { a: running ? 34 : 20, b: running ? -32 : -14 },
   }, 1);
-  const tungRun = walkPose(rx + 180, runPhase + 0.6, HIP_Y + 140, 0.95, {
+  const tungRun = walkPose(rx + 180, walkPhase(rx + 180, 680, 0.95) + 0.6, HIP_Y + 140, 0.95, {
     facing: 1, expr: 'shock', look: 0.5,
     armL: { a: 40, b: -34 }, armR: { a: 46, b: -38 },
   }, 1);

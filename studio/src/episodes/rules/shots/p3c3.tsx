@@ -21,7 +21,7 @@ import * as K from './common';
 
 const {
   Hallway, HallClock, HallForeground, FireAlarm, Say, Tag, Glow, camT, kf, clamp, lerp,
-  easeOut, easeIn, easeInOut, backOut, spring, settle, poseAt, faceAt, walkPose, idle,
+  easeOut, easeIn, easeInOut, backOut, spring, settle, poseAt, faceAt, walkPose, walkPhase, idle,
   MINH, TUNG, CHI, INK, Dust,
 } = K;
 
@@ -172,12 +172,11 @@ export const P3S23: React.FC<ShotProps> = ({ t, len }) => {
   // they inch right the whole shot — the "moon walk"
   const mxX = kf(t, [[0, 620], [len * 0.55, 860], [len, 1030]]);
   const tuX = kf(t, [[0, 850], [len * 0.55, 1090], [len, 1260]]);
-  const phase = t * 0.085;
-  const mx = walkPose(mxX, phase, FEET, MX.s, {
+  const mx = walkPose(mxX, walkPhase(mxX, 620, MX.s), FEET, MX.s, {
     ...CARRY_ARMS,
     yaw: 0.9, look: 0.5, tilt: 3,
   });
-  const tu = walkPose(tuX, phase + 0.7, FEET - 8, TX.s, { yaw: -0.4, look: -0.5, tilt: 2 }, -1);
+  const tu = walkPose(tuX, walkPhase(tuX, 850, TX.s) + 0.7, FEET - 8, TX.s, { yaw: -0.4, look: -0.5, tilt: 2 }, -1);
   // Chi sags lower and lower — the exhaustion beat
   const droop = kf(t, [[0, 12], [len * 0.5, 30], [len, 52]]);
   const slump = kf(t, [[0, 0], [len * 0.6, 6], [len, 14]]);

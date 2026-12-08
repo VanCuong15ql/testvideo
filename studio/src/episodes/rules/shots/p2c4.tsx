@@ -367,7 +367,7 @@ export const P2S31: React.FC<ShotProps> = ({ t, len }) => {
   const moving = t > 4 && t < 66;
   const arrive = easeOut(clamp((t - 62) / 10));
   const cg = moving
-    ? walkPose(gx, t * 0.3, ground, sc, {
+    ? walkPose(gx, (Math.abs(gx - POD.x) / 115) * Math.PI, ground, sc, {
         yaw: -0.85, look: -0.55, headTilt: 5,
         ...faceAt(t, [[0, 'neutral'], [46, 'worried'], [len, 'shock']]),
       }, -1)

@@ -26,6 +26,7 @@ import {
   reachAngle,
   Hero,
   walkPose,
+  travel,
   Classroom,
   CLS,
   Kid,
@@ -1003,7 +1004,7 @@ export const DebugShot: React.FC<{ id: string; text?: string }> = ({ id, text = 
 export {
   ShotProps, ShotMap, Pose, basePose, poseAt, faceAt, kf, clamp, lerp,
   easeInOut, easeOut, easeIn, backOut, shake, rnd, settle, spring, camT,
-  LOOKS, LEG_LEN, HEAD, joints, toWorld, reachAngle, Hero, walkPose,
+  LOOKS, LEG_LEN, HEAD, joints, toWorld, reachAngle, Hero, walkPose, travel,
   Classroom, CLS, Kid, KIDS, SchoolDesk, Study, STUDY, Desk,
   Bedroom, bedSit, BedDuvet, LAMP,
   TitleCard, Tag, Toast, FloatLabel, HudChip, LightVeil, DrawOn, Glow, Dust,

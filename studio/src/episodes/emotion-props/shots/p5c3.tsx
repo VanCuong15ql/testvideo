@@ -10,7 +10,7 @@ import * as K from './common';
 
 const {
   ME, SAM, COACH, Cafeteria, CafTable, WatchProp, WhistleProp, Floaty, FloatLabel, Tag,
-  Hero, Glow, Dust, camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, poseAt, faceAt, idle, walkPose,
+  Hero, Glow, Dust, camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, poseAt, faceAt, idle, walkPose, walkPhase,
   INK, Say, scr, ClickRing, ClickTicks, Twinkle,
 } = K;
 
@@ -102,8 +102,8 @@ export const P5S25: React.FC<ShotProps> = ({ t, len }) => {
   const wk = clamp((t - 20) / 55);
   const samX = lerp(SAM_P.x, 1680, wk);
   const coachX = lerp(COACH_P.x, 1780, wk);
-  const p2 = { ...walkPose(samX, t * 0.12, 1010, SAM_P.s * 0.95, { ...faceAt(t, [[0, 'worried'], [60, 'neutral']]) }, 1), ...faceAt(t, [[0, 'worried'], [60, 'neutral']]) };
-  const p3 = { ...walkPose(coachX, t * 0.12, 1010, COACH_P.s, { ...faceAt(t, [[0, 'neutral']]) }, 1), ...faceAt(t, [[0, 'neutral']]) };
+  const p2 = { ...walkPose(samX, walkPhase(samX, SAM_P.x, SAM_P.s * 0.95), 1010, SAM_P.s * 0.95, { ...faceAt(t, [[0, 'worried'], [60, 'neutral']]) }, 1), ...faceAt(t, [[0, 'worried'], [60, 'neutral']]) };
+  const p3 = { ...walkPose(coachX, walkPhase(coachX, COACH_P.x, COACH_P.s), 1010, COACH_P.s, { ...faceAt(t, [[0, 'neutral']]) }, 1), ...faceAt(t, [[0, 'neutral']]) };
   const cam = { cx: kf(t, [[0, 1200], [len, 1450]]), cy: kf(t, [[0, 620], [len, 600]]), s: kf(t, [[0, 1.2], [len, 1.2]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>

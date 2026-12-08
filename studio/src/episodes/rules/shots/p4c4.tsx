@@ -90,7 +90,7 @@ export const P4S30: React.FC<ShotProps> = ({ t, len }) => {
 export const P4S31: React.FC<ShotProps> = ({ t, len }) => {
   const enter = easeIn(clamp((t - 78) / 58));
   const tx = lerp(2050, 1000, enter);
-  const tung = walkPose(tx, t * 0.5, GY, 0.95, { yaw: -0.3, look: -0.5 }, -1);
+  const tung = walkPose(tx, (Math.abs(tx - 2050) / (115 * 0.95)) * Math.PI, GY, 0.95, { yaw: -0.3, look: -0.5 }, -1);
   const minh = poseAt(t, [
     { f: 0, p: idle(780, 740, 1.0, { yaw: 0.45, look: 0.6, armL: { a: 30, b: -40 }, armR: { a: 8, b: -8 } }) },
     { f: len, p: { yaw: 0.5, look: 0.7, headTilt: 3 } },

@@ -10,7 +10,7 @@ import * as K from './common';
 // Keyframes: laugh = shoulder shake decay + shadow laugh mood; walk-off has continuous gait;
 // shadow follow slides down wall→floor with scale shrink; final close-up Pip + shadow peek.
 
-const { Classroom, ShadowFigure, Glow, Tag, camT, kf, clamp, lerp, easeOut, easeInOut, backOut, settle, poseAt, faceAt, walkPose, YOU, EMMA } = K;
+const { Classroom, ShadowFigure, Glow, Tag, camT, kf, clamp, lerp, easeOut, easeInOut, backOut, settle, poseAt, faceAt, walkPose, walkPhase, YOU, EMMA } = K;
 
 const idle = (x: number, y: number, s: number, extra: Partial<Pose> = {}): Pose => ({ ...K.basePose, x, y, scale: s, ...extra });
 
@@ -62,7 +62,10 @@ export const P1S42: React.FC<ShotProps> = ({ t, len }) => {
 
 // P1S43: Emma walked back to her seat — she walks down the aisle away from camera
 export const P1S43: React.FC<ShotProps> = ({ t, len }) => {
-  const walk = walkPose(kf(t, [[0, EMP_NEAR.x], [len, EMP_SEAT.x]]), t * 0.55, lerp(EMP_NEAR.y, EMP_SEAT.y, clamp(t / len)), lerp(EMP_NEAR.s, EMP_SEAT.s, clamp(t / len)), { yaw: 1, look: 0 }, 1);
+  const wx = kf(t, [[0, EMP_NEAR.x], [len, EMP_SEAT.x]]);
+  const wy = lerp(EMP_NEAR.y, EMP_SEAT.y, clamp(t / len));
+  const ws = lerp(EMP_NEAR.s, EMP_SEAT.s, clamp(t / len));
+  const walk = walkPose(wx, walkPhase(wx, EMP_NEAR.x, ws), wy, ws, { yaw: 1, look: 0 }, 1);
   return (
     <g transform={camT(kf(t, [[0, 985], [len, 970]]), kf(t, [[0, 580], [len, 570]]), kf(t, [[0, 1.4], [len, 1.5]]))}>
       <Cls t={t} id="c5c" />
@@ -79,7 +82,8 @@ export const P1S44: React.FC<ShotProps> = ({ t, len }) => {
   const sx = lerp(WALL_SH.x, 1330, k);
   const sy = lerp(WALL_SH.y, 700, k) + settle(t - len * 0.85, 8);
   const emmaX = lerp(EMP_NEAR.x, EMP_SEAT.x, clamp(t / len));
-  const emma = walkPose(emmaX, t * 0.55, lerp(EMP_NEAR.y, EMP_SEAT.y, clamp(t / len)), lerp(EMP_NEAR.s, EMP_SEAT.s, clamp(t / len)), { yaw: 1, look: 0 }, 1);
+  const emmaS = lerp(EMP_NEAR.s, EMP_SEAT.s, clamp(t / len));
+  const emma = walkPose(emmaX, walkPhase(emmaX, EMP_NEAR.x, emmaS), lerp(EMP_NEAR.y, EMP_SEAT.y, clamp(t / len)), emmaS, { yaw: 1, look: 0 }, 1);
   const mood = t < len * 0.45 ? 'thumb' : 'idle';
   return (
     <g transform={camT(kf(t, [[0, 985], [len, 970]]), kf(t, [[0, 580], [len, 570]]), kf(t, [[0, 1.4], [len, 1.5]]))}>

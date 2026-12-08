@@ -14,7 +14,7 @@ const {
   NOAH, TEACHER, ETHAN, Cls, Hamburger, WatchD, DogD, Dino, BikeD,
   SchoolDesk, Tag, Toast, Glow, AppearFx, Materialize, ShadowFigure, Say,
   camT, kf, clamp, lerp, easeOut, easeInOut, backOut,
-  poseAt, faceAt, joints, toWorld, idle, NOAH_POS, NOAH_DESK, TEACHER_POS, ETHAN_POS,
+  poseAt, faceAt, joints, toWorld, idle, walkPhase, NOAH_POS, NOAH_DESK, TEACHER_POS, ETHAN_POS,
 } = K;
 
 const NoahAtDesk: React.FC<{ pose: Pose; t?: number; burger?: boolean }> = ({ pose, t = 0, burger = true }) => (
@@ -156,7 +156,7 @@ const runPose = (x: number, y: number, s: number, phase: number, extra: Partial<
 export const P1S36: React.FC<ShotProps> = ({ t, len }) => {
   const nx = lerp(700, 1350, easeInOut(clamp(t / len)));
   const dx = lerp(430, 1080, easeInOut(clamp(t / len)));
-  const pose = runPose(nx, 830, 0.95, t * 0.55);
+  const pose = runPose(nx, 830, 0.95, walkPhase(nx, 700, 0.95));
   const dinoBob = Math.abs(Math.sin(t * 0.5)) * 26;
   return (
     <g transform={camT(kf(t, [[0, 1000], [len, 960]]), kf(t, [[0, 600], [len, 585]]), kf(t, [[0, 1.25], [len, 1.4]]))}>
@@ -183,7 +183,7 @@ export const P1S36: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S37: React.FC<ShotProps> = ({ t, len }) => {
   const nx = lerp(1250, 850, easeInOut(clamp(t / len)));
   const dx = lerp(1520, 1120, easeInOut(clamp(t / len)));
-  const pose = runPose(nx, 840, 1.05, t * 0.6 + 2);
+  const pose = runPose(nx, 840, 1.05, walkPhase(nx, 1250, 1.05));
   const snap = Math.sin(t * 0.9) > 0.5;
   return (
     <g transform={camT(kf(t, [[0, 1050], [len, 1010]]), kf(t, [[0, 640], [len, 618]]), kf(t, [[0, 1.7], [len, 1.9]]))}>
@@ -229,7 +229,7 @@ export const P1S38: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S39: React.FC<ShotProps> = ({ t, len }) => {
   const nx = lerp(500, 1150, easeInOut(clamp(t / len)));
   const dx = nx - 210;
-  const pose = runPose(nx, 835, 1.0, t * 0.62 + 4);
+  const pose = runPose(nx, 835, 1.0, walkPhase(nx, 500, 1.0));
   // bubble chases Noah's head across the frame (he sprints right)
   const ccx = kf(t, [[0, 980], [len, 950]]), ccy = kf(t, [[0, 620], [len, 600]]), ccs = kf(t, [[0, 1.6], [len, 1.8]]);
   const hx = (nx - ccx) * ccs + 960, hy = (659 - ccy) * ccs + 540;

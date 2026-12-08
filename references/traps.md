@@ -230,6 +230,12 @@ code review — check them deliberately.
   `walkPose(kf(t, [[0,x0],[len,x1]], ease), t * k, ...)` calls verbatim — eased `x` + linear-time
   phase = foot sliding. When porting or converting scenes, `grep walkPose(` and convert every
   horizontal mover to `travel(t, x0, x1, {f0, f1, ground, scale, facing, extra})`.
+- **Repo-wide sweep done; `walkPhase` covers hand-driven x.** Every episode's `walkPose` call was
+  audited: movers now use `travel()` or `walkPhase(x, xStart, scale)` (phase = distance/stride·π,
+  exported from the rig). Ellipse/orbit walkers (`stepback` dancers, loop demos) integrate arc
+  length numerically (`ellArc` in `stepback/shots/p1c4.tsx`) — same rule: phase ∝ distance, never t.
+  Legit exceptions: `walkPose` with constant `x` (in-place stepping, frozen mid-step beats) and
+  phases already derived from position (`mx * k`, `|x - x0| / stride * π`).
 
 ## fake3d review round 1
 

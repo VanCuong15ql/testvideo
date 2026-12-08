@@ -958,6 +958,15 @@ export const travel = (
   return walkPose(x, phase, gAt(x), scale, o.extra ?? {}, facing, Math.max(0, amp));
 };
 
+/**
+ * Gait phase for a hand-driven walkPose: derive it from DISTANCE travelled since the move's
+ * start x0, so feet match ground speed on any x(t) curve (kf, lerp, orbit…). Prefer travel()
+ * for plain A→B moves; use this when x is computed for other reasons too.
+ *   walkPose(x, walkPhase(x, X_START, scale), ground, scale, extra, facing)
+ */
+export const walkPhase = (x: number, x0: number, scale = 0.9, stride?: number): number =>
+  (Math.abs(x - x0) / (stride ?? 115 * scale)) * Math.PI;
+
 export type TurnDir = 'left' | 'right' | 'front' | 'back';
 
 /**

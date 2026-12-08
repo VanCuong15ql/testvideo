@@ -15,7 +15,7 @@ const {
   ALEX, MAYA, Gate, RedString,
   Tag, FloatLabel, Glow, Say, Toast,
   camT, kf, clamp, lerp, easeOut, easeInOut, easeIn, backOut, settle, spring, shake,
-  poseAt, faceAt, joints, toWorld, handR, handL, pinky, idle, walkPose,
+  poseAt, faceAt, joints, toWorld, handR, handL, pinky, idle, walkPose, travel,
 } = K;
 
 const AlexAt = (x: number, y: number, s: number, extra: Partial<Pose> = {}) =>
@@ -23,9 +23,7 @@ const AlexAt = (x: number, y: number, s: number, extra: Partial<Pose> = {}) =>
 
 // P1S21: wide on the gate — Alex arrives following the thread; Maya waits near the pillars
 export const P1S21: React.FC<ShotProps> = ({ t, len }) => {
-  const enter = easeInOut(clamp((t - 4) / 26));
-  const ax = lerp(300, 760, enter);
-  const pose = walkPose(ax, t * 0.315, 900, 0.95, { look: 0.5, expr: 'worried' }, 1);
+  const pose = travel(t, 300, 760, { f0: 4, f1: 30, ground: 900, scale: 0.95, facing: 1, extra: { look: 0.5, expr: 'worried' } });
   const fp = pinky({ ...pose }, 'L');
   const maya = poseAt(t, [
     { f: 0, p: idle(1330, 900, 0.95, { yaw: -0.3, look: -0.4, armL: { a: 20, b: -10 } }) },

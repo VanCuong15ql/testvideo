@@ -9,7 +9,7 @@ import * as K from './common';
 
 const {
   ME, Bedroom, Gym, WatchProp, Floaty, FloatLabel, Tag, Hero, Glow, Dust,
-  camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, poseAt, faceAt, idle, walkPose,
+  camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, poseAt, faceAt, idle, walkPose, walkPhase,
   INK, Say, scr, ClickRing, ClickTicks, Twinkle, Stars, Moon, NightSky, headTop,
 } = K;
 
@@ -167,7 +167,7 @@ export const P1S43: React.FC<ShotProps> = ({ t, len }) => {
 // Gym set; ME walks past bleachers (walkPose); watch glows brighter.
 export const P1S44: React.FC<ShotProps> = ({ t, len }) => {
   const wx = kf(t, [[0, 500], [len, 1450]]);
-  const p = walkPose(wx, t * 0.22, 1000, 1.0, { look: 0.8, ...faceAt(t, [[0, 'neutral'], [60, 'worried']]) }, 1);
+  const p = walkPose(wx, walkPhase(wx, 500, 1.0), 1000, 1.0, { look: 0.8, ...faceAt(t, [[0, 'neutral'], [60, 'worried']]) }, 1);
   const pp = p;
   const [ex, ey] = earAtR(pp);
   return (

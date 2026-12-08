@@ -6,7 +6,7 @@ import * as K from './common';
 // head on your shoulder. You walk into a puddle. Emma: "Can I tell you something?"
 // Brief: out/crush/scenes/p3c4_brief.md
 
-const { Street, Rain, Umbrella, ShadowFigure, Glow, Tag, camT, kf, clamp, lerp, easeOut, easeInOut, poseAt, faceAt, walkPose, YOU, EMMA } = K;
+const { Street, Rain, Umbrella, ShadowFigure, Glow, Tag, camT, kf, clamp, lerp, easeOut, easeInOut, poseAt, faceAt, walkPose, walkPhase, YOU, EMMA } = K;
 
 const idle = (x: number, y: number, s: number, extra: Partial<Pose> = {}): Pose => ({ ...K.basePose, x, y, scale: s, ...extra });
 
@@ -15,9 +15,9 @@ const EMP = { x: 1100, y: 845, s: 0.95 };
 const SH_X = 960;
 const SH_Y = 960;
 
-const walkPair = (t: number, px: number, ex: number) => ({
-  pip: { ...walkPose(px, t * 0.5, 868, 0.98, { yaw: 0.15, look: 0.25 }, 1), ...faceAt(t, [[0, 'neutral'] as const]) },
-  emp: { ...walkPose(ex, t * 0.5 + 3, 855, 0.93, { yaw: -0.15, look: -0.25 }, -1), ...faceAt(t, [[0, 'happy'] as const]) },
+const walkPair = (t: number, px: number, ex: number, px0: number, ex0: number) => ({
+  pip: { ...walkPose(px, walkPhase(px, px0, 0.98), 868, 0.98, { yaw: 0.15, look: 0.25 }, 1), ...faceAt(t, [[0, 'neutral'] as const]) },
+  emp: { ...walkPose(ex, walkPhase(ex, ex0, 0.93) + 3, 855, 0.93, { yaw: -0.15, look: -0.25 }, -1), ...faceAt(t, [[0, 'happy'] as const]) },
 });
 
 // P3S31: you looked down — her shadow doing something strange; low shot on wet ground
@@ -49,7 +49,7 @@ export const P3S31: React.FC<ShotProps> = ({ t, len }) => {
 
 // P3S32: imaginary umbrella over both of you — medium, shadow between them
 export const P3S32: React.FC<ShotProps> = ({ t, len }) => {
-  const { pip, emp } = walkPair(t, kf(t, [[0, PIP.x], [len, PIP.x + 120]]), kf(t, [[0, EMP.x], [len, EMP.x - 110]]));
+  const { pip, emp } = walkPair(t, kf(t, [[0, PIP.x], [len, PIP.x + 120]]), kf(t, [[0, EMP.x], [len, EMP.x - 110]]), PIP.x, EMP.x);
   return (
     <g transform={camT(kf(t, [[0, 985], [len, 968]]), kf(t, [[0, 585], [len, 572]]), kf(t, [[0, 1.4], [len, 1.52]]))}>
       <Street t={t} id="p4t" />
@@ -166,7 +166,7 @@ export const P3S37: React.FC<ShotProps> = ({ t, len }) => {
 
 // P3S38: you continued walking — the pair resumes, shadow still there
 export const P3S38: React.FC<ShotProps> = ({ t, len }) => {
-  const { pip, emp } = walkPair(t, kf(t, [[0, PIP.x + 60], [len, PIP.x + 260]]), kf(t, [[0, EMP.x - 60], [len, EMP.x - 240]]));
+  const { pip, emp } = walkPair(t, kf(t, [[0, PIP.x + 60], [len, PIP.x + 260]]), kf(t, [[0, EMP.x - 60], [len, EMP.x - 240]]), PIP.x + 60, EMP.x - 60);
   return (
     <g transform={camT(kf(t, [[0, 985], [len, 968]]), kf(t, [[0, 585], [len, 572]]), kf(t, [[0, 1.4], [len, 1.52]]))}>
       <Street t={t} id="p4z" />
@@ -183,7 +183,7 @@ export const P3S38: React.FC<ShotProps> = ({ t, len }) => {
 // P3S39: a few minutes later — transition: the pair further along, golden light shift
 export const P3S39: React.FC<ShotProps> = ({ t, len }) => {
   const k = clamp(t / len);
-  const { pip, emp } = walkPair(t * 0.7, kf(t, [[0, 700], [len, 560]]), kf(t, [[0, 1250], [len, 1380]]));
+  const { pip, emp } = walkPair(t * 0.7, kf(t, [[0, 700], [len, 560]]), kf(t, [[0, 1250], [len, 1380]]), 700, 1250);
   return (
     <g transform={camT(kf(t, [[0, 975], [len, 955]]), kf(t, [[0, 580], [len, 565]]), kf(t, [[0, 1.45], [len, 1.6]]))}>
       <Street t={t} id="p5s" />

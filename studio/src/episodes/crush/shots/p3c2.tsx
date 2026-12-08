@@ -5,7 +5,7 @@ import * as K from './common';
 // Scene p3c2 — "Want to share?" / "Unless you want to swim home." The umbrella is tiny;
 // you both squeeze under it and try to keep your distance. Brief: p3c2_brief.md
 
-const { Street, Rain, Umbrella, Glow, Tag, camT, kf, clamp, lerp, easeOut, easeInOut, poseAt, faceAt, walkPose, YOU, EMMA } = K;
+const { Street, Rain, Umbrella, Glow, Tag, camT, kf, clamp, lerp, easeOut, easeInOut, poseAt, faceAt, walkPose, walkPhase, YOU, EMMA } = K;
 
 const idle = (x: number, y: number, s: number, extra: Partial<Pose> = {}): Pose => ({ ...K.basePose, x, y, scale: s, ...extra });
 
@@ -13,9 +13,9 @@ const PIP = { x: 640, y: 860, s: 1.0 };
 const EMP = { x: 1120, y: 845, s: 0.95 };
 
 // walking pair under one tiny umbrella, mid-stride
-const pairPose = (px: number, ex: number, t: number, extraP: Partial<Pose> = {}, extraE: Partial<Pose> = {}) => ({
-  pip: { ...walkPose(px, t * 0.5, 870, 0.98, { yaw: 0.15, look: 0.3, ...extraP }, 1), ...faceAt(t, [[0, 'neutral'] as const]) },
-  emp: { ...walkPose(ex, t * 0.5 + 3, 858, 0.93, { yaw: -0.15, look: -0.3, ...extraE }, -1), ...faceAt(t, [[0, 'happy'] as const]) },
+const pairPose = (px: number, ex: number, t: number, px0: number, ex0: number, extraP: Partial<Pose> = {}, extraE: Partial<Pose> = {}) => ({
+  pip: { ...walkPose(px, walkPhase(px, px0, 0.98), 870, 0.98, { yaw: 0.15, look: 0.3, ...extraP }, 1), ...faceAt(t, [[0, 'neutral'] as const]) },
+  emp: { ...walkPose(ex, walkPhase(ex, ex0, 0.93) + 3, 858, 0.93, { yaw: -0.15, look: -0.3, ...extraE }, -1), ...faceAt(t, [[0, 'happy'] as const]) },
 });
 
 // P3S11: you looked at the umbrella — insert: the tiny canopy vs the rain
@@ -112,8 +112,10 @@ export const P3S15: React.FC<ShotProps> = ({ t, len }) => {
 
 // P3S16: "Okay. Fair enough." — agreement, walk begins
 export const P3S16: React.FC<ShotProps> = ({ t, len }) => {
-  const pip = walkPose(kf(t, [[0, PIP.x], [len, PIP.x + 140]]), t * 0.5, 865, 0.98, { yaw: 0.15, look: 0.3 }, 1);
-  const emp = walkPose(kf(t, [[0, EMP.x], [len, EMP.x - 130]]), t * 0.5 + 3, 852, 0.93, { yaw: -0.15, look: -0.3 }, -1);
+  const px = kf(t, [[0, PIP.x], [len, PIP.x + 140]]);
+  const ex = kf(t, [[0, EMP.x], [len, EMP.x - 130]]);
+  const pip = walkPose(px, walkPhase(px, PIP.x, 0.98), 865, 0.98, { yaw: 0.15, look: 0.3 }, 1);
+  const emp = walkPose(ex, walkPhase(ex, EMP.x, 0.93) + 3, 852, 0.93, { yaw: -0.15, look: -0.3 }, -1);
   return (
     <g transform={camT(kf(t, [[0, 990], [len, 975]]), kf(t, [[0, 585], [len, 575]]), kf(t, [[0, 1.5], [len, 1.62]]))}>
       <Street t={t} />
@@ -161,7 +163,7 @@ export const P3S18: React.FC<ShotProps> = ({ t, len }) => (
 
 // P3S19: walk close together — medium two-shot, shoulders almost touching
 export const P3S19: React.FC<ShotProps> = ({ t, len }) => {
-  const { pip, emp } = pairPose(kf(t, [[0, PIP.x], [len, PIP.x + 160]]), kf(t, [[0, EMP.x], [len, EMP.x - 150]]), t, {}, {});
+  const { pip, emp } = pairPose(kf(t, [[0, PIP.x], [len, PIP.x + 160]]), kf(t, [[0, EMP.x], [len, EMP.x - 150]]), t, PIP.x, EMP.x, {}, {});
   return (
     <g transform={camT(kf(t, [[0, 985], [len, 968]]), kf(t, [[0, 585], [len, 572]]), kf(t, [[0, 1.4], [len, 1.52]]))}>
       <Street t={t} />
@@ -176,8 +178,8 @@ export const P3S19: React.FC<ShotProps> = ({ t, len }) => {
 // P3S20: at first you tried to leave space — Pip leans away, gap highlighted
 export const P3S20: React.FC<ShotProps> = ({ t, len }) => {
   const k = clamp(t / len);
-  const pip = walkPose(PIP.x - k * 60, t * 0.5, 868, 0.98, { yaw: 0.3, look: 0.2 }, 1);
-  const emp = walkPose(EMP.x + k * 60, t * 0.5 + 3, 855, 0.93, { yaw: -0.3, look: -0.2 }, -1);
+  const pip = walkPose(PIP.x - k * 60, walkPhase(PIP.x - k * 60, PIP.x, 0.98), 868, 0.98, { yaw: 0.3, look: 0.2 }, 1);
+  const emp = walkPose(EMP.x + k * 60, walkPhase(EMP.x + k * 60, EMP.x, 0.93) + 3, 855, 0.93, { yaw: -0.3, look: -0.2 }, -1);
   return (
     <g transform={camT(kf(t, [[0, 985], [len, 968]]), kf(t, [[0, 585], [len, 572]]), kf(t, [[0, 1.4], [len, 1.52]]))}>
       <Street t={t} />

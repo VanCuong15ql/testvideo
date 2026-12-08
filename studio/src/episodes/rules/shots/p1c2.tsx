@@ -22,7 +22,7 @@ const {
   idle, Cls, CLS_MINH, CLS_TUNG, CLS_CHI, CLS_PODIUM,
   RuleBoard, BanhMi, Hero, Tag, Toast, Glow,
   camT, kf, clamp, lerp, easeOut, backOut, spring, settle, shake, rnd,
-  poseAt, faceAt, walkPose, Say, handWorld, UI,
+  poseAt, faceAt, walkPose, walkPhase, Say, handWorld, UI,
 } = K;
 
 // ---------- local props ----------
@@ -493,7 +493,7 @@ export const P1S15: React.FC<ShotProps> = ({ t, len }) => {
 // ---------- P1S16: "Sáng thứ 2... thầy Hùng Giám Thị bước lên một phát thanh." — podium entrance ----------
 export const P1S16: React.FC<ShotProps> = ({ t, len }) => {
   const x = kf(t, [[15, 430], [70, 1290], [94, 1330]]);
-  const wp = walkPose(x, t * 0.3, 880, 0.85, { ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) }, 1);
+  const wp = walkPose(x, walkPhase(x, 430, 0.85), 880, 0.85, { ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) }, 1);
   const hopK = clamp((t - 84) / 14);
   const sh = shake(t, 100, 9, 6);
   const thay: Pose = {

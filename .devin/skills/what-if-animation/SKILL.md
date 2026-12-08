@@ -138,9 +138,11 @@ reactions, camera pushes) to those cues. New sets go in `src/engine/sets/`; new 
 
 Walking characters: horizontal moves > ~40 px must use `travel(t, x0, x1, {f0, f1, ground, scale,
 facing, extra})` from the rig — its gait phase derives from distance travelled, so feet never slide.
-Never pass a hand-computed phase (`t * k`) into `walkPose` for a moving character (see
-`references/traps.md` → Motion engine). `<Hero>` already applies procedural `life()` (breathing,
-blinks) automatically — don't bake idle motion into poses.
+When `x` is computed by hand (kf keys, orbits, piecewise moves), pass
+`walkPhase(x, xStartX, scale)` as the phase instead of `t * k`. Never pass a hand-computed phase
+(`t * k`) into `walkPose` for a moving character (see `references/traps.md` → Motion engine).
+`<Hero>` already applies procedural `life()` (breathing, blinks) automatically — don't bake idle
+motion into poses.
 
 ```bash
 cd studio && npx tsc --noEmit

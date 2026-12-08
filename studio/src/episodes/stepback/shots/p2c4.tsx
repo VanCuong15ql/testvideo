@@ -10,7 +10,7 @@ import * as K from './common';
 const {
   LEO, SAM, Gate, Hall, Gym, Street, Bleachers, SnapFlash, NoteCards, Fries,
   Tag, FloatLabel, IconTag, IC, Glow, Sparkle, Dust, Hero,
-  idle, poseAt, faceAt, walkPose, clamp, lerp, easeInOut, backOut, camT,
+  idle, poseAt, faceAt, walkPose, walkPhase, clamp, lerp, easeInOut, backOut, camT,
 } = K;
 
 // ---------- helpers ----------
@@ -64,8 +64,8 @@ const sitPose = (x: number, y: number, s: number, facing: 1 | -1, extra: Partial
 });
 
 /** Lead-in-the-leg trudge: hunched, arms hanging, legs shuffling instead of striding. */
-const heavyPose = (x: number, t: number): Pose => {
-  const w = Math.sin(t * 0.33);
+const heavyPose = (x: number, _t: number): Pose => {
+  const w = Math.sin(((x - 300) / 115) * Math.PI);
   return {
     ...idle(x, 744, 1.0),
     facing: 1, yaw: 0.35, tilt: 5, headTilt: 17, look: 0.15, sway: 5 * w,
@@ -90,7 +90,7 @@ export const P2S20: React.FC<ShotProps> = ({ t }) => {
   const lt = t - R.t0;
   const p = clamp(lt / (R.t1 - R.t0));
   const x = lerp(170, 1750, p);
-  const pose = walkPose(x, lt * R.sp, R.ground, 1.0, { expr: 'neutral' }, 1);
+  const pose = walkPose(x, walkPhase(x, 170, 1.0), R.ground, 1.0, { expr: 'neutral' }, 1);
   return (
     <g transform={camT(960, R.cy, R.zoom)}>
       {R.set === 'gate' ? <Gate t={t} open={clamp(lt / 30)} /> : null}
@@ -108,7 +108,7 @@ export const P2S20: React.FC<ShotProps> = ({ t }) => {
 // ---------- P2S21 (71f): "better posture. Snap!" — upright jog, then the rewind flash ----------
 export const P2S21: React.FC<ShotProps> = ({ t, len }) => {
   const x = lerp(280, 1700, clamp(t / (len - 8)));
-  const pose = walkPose(x, t * 0.52, 945, 1.0, { expr: 'smug', tilt: 1, headTilt: -2 }, 1);
+  const pose = walkPose(x, walkPhase(x, 280, 1.0), 945, 1.0, { expr: 'smug', tilt: 1, headTilt: -2 }, 1);
   const fp = clamp((t - 53) / 15);
   return (
     <>
@@ -160,7 +160,7 @@ export const P2S23: React.FC<ShotProps> = ({ t }) => {
   const hpA = inA ? handWorld(poseA, 'R') : { x: 0, y: 0 };
   const lt = t - 50;
   const x = lerp(430, 660, clamp(lt / 40));
-  const poseB = walkPose(x, lt * 0.14, 890, 0.95, { expr: 'neutral' }, 1);
+  const poseB = walkPose(x, walkPhase(x, 430, 0.95), 890, 0.95, { expr: 'neutral' }, 1);
   return (
     <>
       {inA ? (

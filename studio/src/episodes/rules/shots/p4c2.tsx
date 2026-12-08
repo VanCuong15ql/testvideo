@@ -30,7 +30,7 @@ const {
   Hallway, HallClock, HallForeground, FireAlarm, GlueSplat, RuleWall, Infirmary, Gate, Yard,
   Stairwell, Banister, hipGround,
   Say, Tag, Glow, camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, spring,
-  shake, rnd, poseAt, faceAt, walkPose, idle, TitleCard,
+  shake, rnd, poseAt, faceAt, walkPose, walkPhase, idle, TitleCard,
   MINH, TUNG, CHI, OLD1, INK, LOOKS,
 } = K;
 
@@ -162,7 +162,7 @@ export const P4S11: React.FC<ShotProps> = ({ t, len }) => {
       {STUCK.map((s, i) => {
         const jit = t < s.pop ? Math.sin(t * 0.8 + i * 1.7) * 1.6 : 0;
         const step = easeOut(clamp((t - s.pop - 4) / 22)) * 46;
-        const ph = 2.1 + Math.max(0, t - s.pop - 6) * 0.07;
+        const ph = 2.1 + walkPhase(s.x + step, s.x, s.s);
         const p = walkPose(s.x + step + jit, ph, s.feet, s.s, { tilt: 12, headTilt: 4, ...faceAt(t, [[0, 'shock'], [s.pop + 10, 'worried'], [s.pop + 40, 'neutral']]) }, 1);
         return <K.Actor key={i} look={s.look} pose={p} shadow={0.4} />;
       })}
@@ -485,7 +485,7 @@ export const P4S16: React.FC<ShotProps> = ({ t, len }) => {
   const runK = easeOut(clamp(t / 72));
   const mx = lerp(-160, 430, runK);
   const tx = lerp(-40, 590, runK);
-  const ph = Math.min(t, 74) * 0.42;
+  const ph = walkPhase(mx, -160, 0.95);
   const heave = t > 78 ? Math.sin((t - 78) * 0.5) * 3.5 : 0;
 
   const wpM = walkPose(mx, ph, 960, 0.95, { tilt: 10, headTilt: 6 }, 1);
@@ -579,7 +579,7 @@ const BulletinBoard: React.FC<{ wipe: number }> = ({ wipe }) => {
 export const P4S18: React.FC<ShotProps> = ({ t, len }) => {
   const plugOn = t < 56;
   const wx = kf(t, [[0, 1400], [58, 1400], [102, 1640], [len, 1640]]);
-  const wph = Math.max(0, t - 58) * 0.5;
+  const wph = walkPhase(wx, 1400, 1.0);
   const wp = walkPose(wx, wph, 800, 1.0, {}, 1);
   // arm states: reach → yank → recover → board wipe
   const armR = t < 50

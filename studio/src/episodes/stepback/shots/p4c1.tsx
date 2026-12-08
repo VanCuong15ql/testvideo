@@ -11,7 +11,7 @@ import * as K from './common';
 const {
   Gate, Hall, SnapFlash, LEO, SAM, INK,
   idle, camT, kf, clamp, lerp, easeOut, easeIn, spring, settle,
-  poseAt, faceAt, walkPose, Hero, Tag, Say, Mug, handWorld,
+  poseAt, faceAt, walkPose, walkPhase, Hero, Tag, Say, Mug, handWorld,
 } = K;
 
 // ---------- shared blocking ----------
@@ -64,7 +64,7 @@ export const P4S1: React.FC<ShotProps> = ({ t, len }) => {
   const open = easeOut(clamp((t - 14) / 34)) * 0.9;
   const x = kf(t, [[0, 1750], [78, 1080], [len, 1020]]);
   const pose = {
-    ...walkPose(x, t * 0.24, GROUND_GATE, 1.0, { armR: { a: 42, b: -26 } }, -1),
+    ...walkPose(x, walkPhase(x, 1750, 1.0), GROUND_GATE, 1.0, { armR: { a: 42, b: -26 } }, -1),
     ...faceAt(t, [[0, 'neutral'], [58, 'happy'], [len, 'happy']]),
   };
   return (
@@ -167,7 +167,7 @@ export const P4S4: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   const leoPose = { ...leoBase, ...faceAt(t, [[0, 'neutral'], [len * 0.6, 'happy'], [len, 'happy']]) };
   const samPose: Pose = walking
-    ? { ...walkPose(sx, t * 0.3, 990, HALL_SAM.s, { armL: { a: 18, b: -12 }, armR: { a: 14, b: -10 } }, -1), ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) }
+    ? { ...walkPose(sx, walkPhase(sx, 1980, HALL_SAM.s), 990, HALL_SAM.s, { armL: { a: 18, b: -12 }, armR: { a: 14, b: -10 } }, -1), ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) }
     : { ...idle(HALL_SAM.x, HALL_SAM.y + land, HALL_SAM.s, { yaw: -0.45, look: -0.4, armL: { a: 14, b: -10 }, armR: { a: 14, b: -10 }, headTilt: 4 }), ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) };
   return (
     <g transform={camT(960, 552, 1.12)}>

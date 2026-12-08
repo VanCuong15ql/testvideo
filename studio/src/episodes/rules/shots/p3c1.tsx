@@ -25,7 +25,7 @@ const {
   idle, Cls, CLS_MINH, CLS_TUNG, CLS_CHI, CLS_PODIUM,
   Hero, Tag, Toast, Glow, Phone,
   camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, spring, settle, shake, rnd,
-  poseAt, faceAt, walkPose, Say, handWorld, UI, FloatLabel, IconTag, IC,
+  poseAt, faceAt, walkPose, walkPhase, Say, handWorld, UI, FloatLabel, IconTag, IC,
 } = K;
 
 // ---------- local props ----------
@@ -255,7 +255,7 @@ export const P3S5: React.FC<ShotProps> = ({ t, len }) => {
   };
   // the pop-up: switch to a stride once he's on his feet (~f92)
   const x = kf(t, [[92, 668], [len - 6, 1360]], easeInOut);
-  const walk = walkPose(x, (t - 92) * 0.34, CLS_MINH.y, CLS_MINH.s, {
+  const walk = walkPose(x, walkPhase(x, 668, CLS_MINH.s), CLS_MINH.y, CLS_MINH.s, {
     look: 0.55, headTilt: 3, sway: 12,
   }, 1);
   const minh: Pose = t < 92

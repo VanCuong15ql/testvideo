@@ -27,6 +27,7 @@ import {
   Hero,
   Actor,
   walkPose,
+  walkPhase,
   Classroom,
   CLS,
   Kid,
@@ -949,7 +950,7 @@ export const Twinkle: React.FC<{ x: number; y: number; t: number; s?: number; co
 // Re-exports so scene files import everything from './common' like the other episodes do.
 export {
   ShotProps, ShotMap, Pose, poseAt, faceAt, kf, clamp, lerp, easeInOut, easeOut, easeIn, backOut,
-  shake, rnd, settle, spring, camT, LOOKS, Hero, Actor, walkPose, Classroom, CLS, Kid, KIDS,
+  shake, rnd, settle, spring, camT, LOOKS, Hero, Actor, walkPose, walkPhase, Classroom, CLS, Kid, KIDS,
   SchoolDesk, Stairwell, SW, Banister, stepTop, hipGround, TitleCard, Tag, Toast, FloatLabel,
   LightVeil, DrawOn, Glow, Dust, Foreground, ShotFrame, Sparkle, UI,
   Say, IconTag, IC, handWorld, Phone, LEG_LEN, HEAD, joints, toWorld, reachAngle,

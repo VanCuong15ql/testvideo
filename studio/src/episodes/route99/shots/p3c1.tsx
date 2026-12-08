@@ -23,11 +23,6 @@ const calebWatch = (t: number, extra: Partial<Pose> = {}): Pose => ({
   ...faceAt(t, [[0, 'worried']]),
 });
 
-/** Rainman walk: hooded silhouette, minimal face, steady stride. */
-const rainmanWalk = (t: number, x: number, y: number, s: number, ph: number, extra: Partial<Pose> = {}): Pose => ({
-  ...walkPose(x, ph, y, s, { yaw: 0.55, look: -0.2, expr: 'neutral', handL: 'open', handR: 'open', ...extra }, 1),
-});
-
 // ---------- P3S1: 11:45 PM — Caleb alone at the counter ----------
 export const P3S1: React.FC<ShotProps> = ({ t, len }) => {
   return (

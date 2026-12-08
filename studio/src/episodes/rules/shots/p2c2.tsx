@@ -27,7 +27,7 @@ import * as K from './common';
 const {
   MINH, TUNG, CHI, THAY, Kid, KIDS, Canteen, CanteenTable, Cls, ClsForeground,
   Gate, RuleWall, WhisperBalloon, Tag, camT, kf, clamp, lerp, easeOut, easeIn,
-  easeInOut, backOut, shake, rnd, poseAt, faceAt, walkPose, idle, Actor,
+  easeInOut, backOut, shake, rnd, poseAt, faceAt, walkPose, walkPhase, idle, Actor,
   INK, PAPER,
 } = K;
 
@@ -295,7 +295,7 @@ export const P2S15: React.FC<ShotProps> = ({ t, len }) => {
   const pat = clamp((t - pound0 - 30) / 14) * (1 - clamp((t - pound0 - 70) / 20)); // chest-pat beat
   // walk cycle keeps its own arms until the pounding starts; then armR pounds, armL pats chest
   const th = poseAt(t, [
-    { f: 0, p: { ...walkPose(x, t * 0.3, 960, 0.95, { yaw: -1, look: -0.8, ...faceAt(t, [[0, 'neutral'], [pound0, 'worried'], [pound0 + 40, 'shock'], [len, 'shock']]) }, -1) } },
+    { f: 0, p: { ...walkPose(x, walkPhase(x, 1560, 0.95), 960, 0.95, { yaw: -1, look: -0.8, ...faceAt(t, [[0, 'neutral'], [pound0, 'worried'], [pound0 + 40, 'shock'], [len, 'shock']]) }, -1) } },
     { f: pound0, p: {} },
     { f: len, p: {} },
   ]);

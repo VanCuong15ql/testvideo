@@ -17,7 +17,7 @@ import * as K from './common';
 const {
   Yard, Hallway, RuleWall, GlueSplat, Tag, TitleCard, Say, FloatLabel,
   Hero, MINH, TUNG, camT, kf, clamp, lerp, easeOut, easeIn, backOut, settle, spring, shake,
-  poseAt, faceAt, idle, walkPose, Dust, LEG_LEN, INK, PAPER,
+  poseAt, faceAt, idle, walkPose, walkPhase, Dust, LEG_LEN, INK, PAPER,
 } = K;
 
 // ---------- blocking ----------
@@ -354,7 +354,7 @@ export const P1S9: React.FC<ShotProps> = ({ t, len }) => {
   const RUN_END = 62;
   const stopped = t > RUN_END;
   const runX = t < RUN_END ? lerp(430, 1180, easeIn(clamp(t / RUN_END))) : 1180;
-  const phase = t < RUN_END ? t * 0.6 : RUN_END * 0.6 + (t - RUN_END) * 0.06;
+  const phase = walkPhase(runX, 430, 1.0);
   const pose = walkPose(runX, phase, 1012, 1.0, {
     expr: 'shock',
     tilt: stopped ? lerp(14, 4, clamp((t - RUN_END) / 24)) : 8,

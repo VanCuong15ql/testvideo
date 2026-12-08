@@ -6,7 +6,7 @@ import * as K from './common';
 // history, pajama pants at assembly), then THE RULE itself: floorboards, step back = rewind to 7 AM.
 // P1S15–P1S24. Sets: Gate, Cls x2, Gym stage, Hall, two Schematic diagrams, one feet insert.
 
-const { Gate, Hall, Gym, Cls, Hero, LEO, SAM, MAYA, TEACHER, SENIOR, SchoolDesk, Kid, KIDS, TitleCard, Tag, FloatLabel, IconTag, IC, SnapFlash, DrawOn, Sparkle, camT, kf, clamp, lerp, easeOut, easeInOut, backOut, settle, poseAt, faceAt, walkPose, idle, INK, CREAM } = K;
+const { Gate, Hall, Gym, Cls, Hero, LEO, SAM, MAYA, TEACHER, SENIOR, SchoolDesk, Kid, KIDS, TitleCard, Tag, FloatLabel, IconTag, IC, SnapFlash, DrawOn, Sparkle, camT, kf, clamp, lerp, easeOut, easeInOut, backOut, settle, poseAt, faceAt, walkPose, walkPhase, idle, INK, CREAM } = K;
 
 // ---------- shared bits ----------
 /** Pajama pants worn over the rig's legs: drawn in the same translate/scale as the Hero
@@ -56,11 +56,11 @@ const Sneaker: React.FC<{ x: number; y: number; s?: number; dir?: 1 | -1; c?: st
 // ---------- P1S15 "Welcome to Northbridge High." — gate arrival + title ----------
 export const P1S15: React.FC<ShotProps> = ({ t, len }) => {
   const x = lerp(360, 1120, easeInOut(clamp(t / (len * 0.82))));
-  const walk = walkPose(0, t * 0.34, 915, 1.0, { expr: 'happy' });
+  const walk = walkPose(x, walkPhase(x, 360, 1.0), 915, 1.0, { expr: 'happy' });
   return (
     <g transform={camT(kf(t, [[0, 950], [len, 990]]), kf(t, [[0, 560], [len, 545]]), kf(t, [[0, 1.06], [len, 1.16]]))}>
       <Gate t={t} open={0.4} />
-      <Hero look={LEO} pose={{ ...walk, x }} rimId="rimR" shadow={0.5} />
+      <Hero look={LEO} pose={walk} rimId="rimR" shadow={0.5} />
       {/* two birds crossing the sky */}
       {[0, 1].map((k) => {
         const bx = 250 + ((t * 2.4 + k * 950) % 2100);
@@ -200,14 +200,14 @@ export const P1S19: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(600, 880, 0.98, { yaw: -0.3, look: 0.5, ...faceAt(t, [[0, 'worried'], [len * 0.6, 'tired']]), armL: { a: 20, b: -14 }, armR: { a: 25, b: -18 }, headTilt: 5 }) },
     { f: len, p: { headTilt: 9, sway: -5 } },
   ]);
-  const senior = walkPose(0, t * 0.22, 905, 0.9, { expr: 'cool', yaw: -0.5 });
   const sx = kf(t, [[0, 1780], [len, 1450]]);
+  const senior = walkPose(sx, walkPhase(sx, 1780, 0.9), 905, 0.9, { expr: 'cool', yaw: -0.5 });
   return (
     <g transform={camT(kf(t, [[0, 985], [len, 955]]), 580, kf(t, [[0, 1.1], [len, 1.18]]))}>
       <Hall t={t} />
       <Hero look={TEACHER} pose={teach} rimId="rimR" shadow={0.5} />
       <Hero look={LEO} pose={leo} rimId="rimR" shadow={0.5} />
-      <Hero look={SENIOR} pose={{ ...senior, x: sx, facing: -1 }} rimId="rimL" shadow={0.5} />
+      <Hero look={SENIOR} pose={{ ...senior, facing: -1 }} rimId="rimL" shadow={0.5} />
       <IconTag x={600} y={640} t={t - 55} icon={IC.frown} color="#FF9A8A" />
       <IconTag x={1240} y={660} t={t - 20} icon={IC.cool} />
       <Tag x={960} y={210} t={t - 95} text="PRINCIPAL: UNBOTHERED" />

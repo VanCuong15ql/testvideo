@@ -1,7 +1,7 @@
 import React from 'react';
 import {
   Hero, Cat, Mug, C, Pose, basePose, poseAt, kf, clamp, lerp, easeOut, easeIn, backOut, joints, toWorld, reachAngle, LEG_LEN, faceAt, LOOKS, HEAD,
-  Foreground, camT, Sparkle, Tag, FocusRings, DizzyStars, TitleCard, walkPose, stepTop, hipGround,
+  Foreground, camT, Sparkle, Tag, FocusRings, DizzyStars, TitleCard, walkPose, walkPhase, stepTop, hipGround,
   Study, Desk, Stairwell, Banister, Classroom, SchoolDesk, Rooftop, Kid, S3, Glow, rnd, ShotProps,
 } from '../../engine';
 
@@ -250,7 +250,7 @@ const CATX = 800;
 
 // ---------- SH5: wide, the trip ----------
 const sh5Pose = (tIn: number): Pose => {
-  if (tIn < 13) return { ...walkP(lerp(320, 700, tIn / 13), tIn * 0.6), ...faceAt(tIn, [[0, 'neutral']]) };
+  if (tIn < 13) { const x = lerp(320, 700, tIn / 13); return { ...walkP(x, walkPhase(x, 320, SC)), ...faceAt(tIn, [[0, 'neutral']]) }; }
   // the beat where he knows: a two-frame hold, caught mid-step, before the fall
   if (tIn < 15) return { ...walkP(700, 13 * 0.6), tilt: 16, sway: 14, armL: { a: 70, b: 30 }, armR: { a: 60, b: 20 }, ...faceAt(tIn, [[0, 'shock']]) };
   const t = tIn - 2;
@@ -369,7 +369,7 @@ export const Sh6: React.FC<ShotProps> = ({ t }) => {
 export const Sh7: React.FC<ShotProps> = ({ t }) => {
   let pose: Pose;
   if (t < 7) {
-    pose = { ...walkP(lerp(560, 640, clamp(t / 4)), Math.min(t, 4) * 0.6, { headTilt: kf(t, [[3, 0], [7, 18]]), look: 0.6 }) };
+    { const x = lerp(560, 640, clamp(t / 4)); pose = { ...walkP(x, walkPhase(x, 560, SC), { headTilt: kf(t, [[3, 0], [7, 18]]), look: 0.6 }) }; }
   } else if (t < 27) {
     const p = (t - 7) / 20;
     const lift = Math.sin(p * Math.PI);
@@ -382,7 +382,7 @@ export const Sh7: React.FC<ShotProps> = ({ t }) => {
       armR: { a: -50 * lift, b: 20 },
     };
   } else {
-    pose = walkP(lerp(905, 1060, (t - 27) / 19), (t - 27) * 0.6, { headTilt: -4 });
+    { const x = lerp(905, 1060, (t - 27) / 19); pose = walkP(x, walkPhase(x, 905, SC), { headTilt: -4 }); }
   }
   const squash = t >= 27 && t < 32 ? 0.08 * Math.sin(((t - 27) / 5) * Math.PI) : t >= 4 && t < 7 ? 0.06 * Math.sin(((t - 4) / 3) * Math.PI) : 0;
   const face = faceAt(t, [[0, 'neutral'], [6, 'smug']]);

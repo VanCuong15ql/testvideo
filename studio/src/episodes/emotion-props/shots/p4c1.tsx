@@ -9,7 +9,7 @@ import * as K from './common';
 
 const {
   ME, SAM, COACH, Cafeteria, CafTable, BellProp, WatchProp, Floaty, FloatLabel, Tag,
-  Hero, Glow, Dust, camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, poseAt, faceAt, idle, walkPose,
+  Hero, Glow, Dust, camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, poseAt, faceAt, idle, walkPose, walkPhase,
   INK, Say, scr, ClickRing, ClickTicks, Twinkle,
 } = K;
 
@@ -134,7 +134,7 @@ export const P4S3: React.FC<ShotProps> = ({ t, len }) => {
 // Sam walks; gait is uneven — one step shorter; motion lines rigid.
 export const P4S4: React.FC<ShotProps> = ({ t, len }) => {
   const walkX = kf(t, [[0, SAM_P.x], [len, SAM_P.x - 380]]);
-  const p = walkPose(walkX, t * 0.16, SAM_P.y, SAM_P.s, { look: -0.4, headTilt: 6 }, -1);
+  const p = walkPose(walkX, walkPhase(walkX, SAM_P.x, SAM_P.s), SAM_P.y, SAM_P.s, { look: -0.4, headTilt: 6 }, -1);
   const pp = { ...p, ...faceAt(t, [[0, 'tired'], [len, 'worried']]) };
   const p1 = meP(t, { look: -0.5 }, [[0, 'neutral'], [len, 'worried']]);
   return (
@@ -161,7 +161,7 @@ export const P4S4: React.FC<ShotProps> = ({ t, len }) => {
 // Tracking: Sam passes ME's table; right hand dips toward bench edge.
 export const P4S5: React.FC<ShotProps> = ({ t, len }) => {
   const walkX = kf(t, [[0, SAM_P.x - 200], [len, SAM_P.x - 700]]);
-  const p = walkPose(walkX, t * 0.16 + 2, SAM_P.y, SAM_P.s, { look: -0.5, headTilt: 8, armR: { a: -10, b: -30 } }, -1);
+  const p = walkPose(walkX, walkPhase(walkX, SAM_P.x - 200, SAM_P.s) + 2, SAM_P.y, SAM_P.s, { look: -0.5, headTilt: 8, armR: { a: -10, b: -30 } }, -1);
   const pp = { ...p, ...faceAt(t, [[0, 'tired'], [90, 'worried']]) };
   const p1 = meP(t, { look: -0.6 }, [[0, 'neutral'], [100, 'worried']]);
   const brushK = clamp((t - 90) / 40);

@@ -9,7 +9,7 @@ import * as K from './common';
 const {
   LEO, TEACHER, SnapFlash, idle, Cls, Hall, SchoolDesk,
   Tag, FloatLabel, Sparkle, camT, kf, clamp, lerp, easeInOut, easeOut,
-  shake, poseAt, faceAt, walkPose, Hero, Paper, DrawOn, Glow,
+  shake, poseAt, faceAt, walkPose, walkPhase, travel, Hero, Paper, DrawOn, Glow,
   IconTag, IC, handWorld,
 } = K;
 
@@ -57,7 +57,7 @@ const PopQuizBoard: React.FC<{ t: number; ace?: boolean }> = ({ t, ace = false }
 export const P2S1: React.FC<ShotProps> = ({ t, len }) => {
   const x = kf(t, [[0, 330], [len, 1640]]);
   const pose = {
-    ...walkPose(x, t * 0.3, 960, 1.0, { expr: 'smug', handR: 'point' }),
+    ...walkPose(x, walkPhase(x, 330, 1.0), 960, 1.0, { expr: 'smug', handR: 'point' }),
     ...faceAt(t, [[0, 'smug'], [len, 'smug']]),
   };
   return (
@@ -139,7 +139,7 @@ export const P2S4: React.FC<ShotProps> = ({ t, len }) => {
   const pose =
     t < 54
       ? {
-          ...walkPose(lerp(1500, 1260, easeInOut(clamp(t / 54))), t * 0.32, 985, 1.0, { expr: 'worried' }, -1),
+          ...travel(t, 1500, 1260, { f0: 0, f1: 54, ground: 985, scale: 1.0, facing: -1, extra: { expr: 'worried' } }),
           ...faceAt(t, [[0, 'worried'], [66, 'shock'], [96, 'worried']]),
         }
       : {

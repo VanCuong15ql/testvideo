@@ -18,7 +18,7 @@ import * as K from './common';
 
 const {
   MINH, TUNG, CHI, COGIAO, Cls, CLS_PODIUM, Hallway, HallForeground,
-  idle, poseAt, faceAt, walkPose, joints, toWorld, camT,
+  idle, poseAt, faceAt, walkPose, walkPhase, travel, joints, toWorld, camT,
   kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, settle, spring, shake, rnd,
   Say, GlueSplat, Glow, FloatLabel, INK,
 } = K;
@@ -295,11 +295,10 @@ export const P3S12: React.FC<ShotProps> = ({ t, len }) => {
 // ---------- P3S13: "Mình xốc Chi lên lưng, định lao ra hành lang." ----------
 export const P3S13: React.FC<ShotProps> = ({ t, len }) => {
   const mx = kf(t, [[0, 1000], [len, 1332]], easeIn);
-  const phase = t * 0.4;
-  const run = walkPose(mx, phase, GND - 4, 1.02, {
+  const run = travel(t, 1000, 1332, { f0: 0, f1: len, ground: GND - 4, scale: 1.02, facing: 1, extra: {
     tilt: 7, headTilt: -6, look: 0.9,
     armL: { a: -52, b: -32 }, armR: { a: -58, b: -28 },
-  }, 1);
+  } });
   const minh = { ...run, ...faceAt(t, [[0, 'worried'], [len * 0.7, 'shock'], [len, 'shock']]) };
   const cx = kf(t, [[0, 1160], [len, 1425]]);
   return (
@@ -320,7 +319,7 @@ export const P3S13: React.FC<ShotProps> = ({ t, len }) => {
 // ---------- P3S14: "Nhưng cậu vừa nhấc chân định chạy thì..." ----------
 export const P3S14: React.FC<ShotProps> = ({ t, len }) => {
   const mx = kf(t, [[0, 1142], [len, 950]], easeIn);
-  const p = walkPose(mx, 50.5 + t * 0.5, GND, 1.0, {
+  const p = walkPose(mx, 50.5 + (Math.abs(mx - 1142) / 115) * Math.PI, GND, 1.0, {
     tilt: -7, headTilt: -5, look: -0.7,
     armL: { a: -36, b: -46 }, armR: { a: -42, b: -42 },
   }, -1);
@@ -333,7 +332,7 @@ export const P3S14: React.FC<ShotProps> = ({ t, len }) => {
   p.headTilt = lerp(p.headTilt, -12, u);
   const minh = { ...p, ...faceAt(t, [[0, 'shock'], [len, 'shock']]) };
   // Tùng still back by the door, picking up speed
-  const tung = t > 42 ? walkPose(kf(t, [[42, 1420], [len, 1190]], easeIn), t * 0.55, 812, 0.72, { look: -0.6 }, -1) : null;
+  const tung = t > 42 ? travel(t, 1420, 1190, { f0: 42, f1: len, ground: 812, scale: 0.72, facing: -1, extra: { look: -0.6 } }) : null;
   const cx = kf(t, [[0, 1078], [len, 1008]]);
   const cy = kf(t, [[0, 716], [len, 692]]);
   const s = kf(t, [[0, 1.02], [len, 1.3]]);
@@ -358,7 +357,7 @@ export const P3S15: React.FC<ShotProps> = ({ t, len }) => {
   const AT = 17;
   const minhPose = (ta: number): Pose => {
     const x = kf(ta, [[0, 950], [AT, 934], [len, 931]]);
-    const ph = 100.4 + Math.min(ta, AT) * 0.5 + Math.max(0, ta - AT) * 0.035;
+    const ph = 100.4 + walkPhase(x, 950, 1.0);
     const p = walkPose(x, ph, GND, 1.0, {
       tilt: -9, headTilt: -6, look: -0.7,
       armL: { a: -38, b: -48 }, armR: { a: -44, b: -44 },
@@ -377,7 +376,7 @@ export const P3S15: React.FC<ShotProps> = ({ t, len }) => {
   const minh = { ...minhPose(t), ...faceAt(t, [[0, 'shock'], [AT + 4, 'worried'], [len, 'worried']]) };
   const ref = minhPose(AT);
   // Tùng charging in from the door side
-  const tung = walkPose(kf(t, [[0, 1360], [len, 1150]], easeIn), 60 + t * 0.6, 858, 0.9, { look: -0.6, tilt: -6 }, -1);
+  const tung = travel(t, 1360, 1150, { f0: 0, f1: len, ground: 858, scale: 0.9, facing: -1, extra: { look: -0.6, tilt: -6 } });
   const sh = shake(t, AT, 12, 13);
   const cx = kf(t, [[0, 990], [len, 978]]);
   const cy = kf(t, [[0, 722], [len, 716]]);
@@ -410,7 +409,7 @@ export const P3S16: React.FC<ShotProps> = ({ t, len }) => {
   };
   const ref = stuckPose(MX, 742, 1.0, -0.35);
   // Tùng's shoes entering frame right, still running
-  const tung = t > 8 ? walkPose(kf(t, [[8, 1420], [len, 1210]], easeIn), 80 + t * 0.5, 866, 0.92, { look: -0.6, tilt: -6 }, -1) : null;
+  const tung = t > 8 ? travel(t, 1420, 1210, { f0: 8, f1: len, ground: 866, scale: 0.92, facing: -1, extra: { look: -0.6, tilt: -6 } }) : null;
   return (
     <g transform={camT(kf(t, [[0, 952], [len, 946]]), 850, 2.05)}>
       <Hallway t={t} door="open" clock={false} />
@@ -437,7 +436,7 @@ export const P3S17: React.FC<ShotProps> = ({ t, len }) => {
   // Tùng: full sprint then dead stop into the glue
   const tungPose = (ta: number): Pose => {
     const x = kf(ta, [[0, 1330], [AT, 1014], [len, 1012]]);
-    const p = walkPose(x, 90 + ta * 0.5, GND, 0.95, { tilt: -7, headTilt: -5, look: -0.5 }, -1);
+    const p = walkPose(x, 90 + walkPhase(x, 1330, 0.95), GND, 0.95, { tilt: -7, headTilt: -5, look: -0.5 }, -1);
     if (ta > AT) {
       const u = clamp((ta - AT) / 5);
       const j = settle(ta - AT, 8, 1.2, 9);
@@ -517,10 +516,9 @@ export const P3S18: React.FC<ShotProps> = ({ t, len }) => {
 
 // ---------- P3S19: "Mình thử bước đi thật chậm. Từng bước, từng bước một." ----------
 const PERIOD = 66;
-const OMEGA = (Math.PI * 2) / PERIOD;
 const moonDrift = (sf: number) => kf(sf, [[0, 934], [230, 884]], easeInOut);
 const minhGait = (sf: number): Pose => {
-  const p = walkPose(moonDrift(sf), sf * OMEGA, GND, 1.0, {
+  const p = walkPose(moonDrift(sf), walkPhase(moonDrift(sf), 934, 1.0), GND, 1.0, {
     tilt: -4, headTilt: 9, look: -0.6,
     armL: { a: -56, b: -34 }, armR: { a: -62, b: -30 },
   }, -1);
@@ -529,7 +527,7 @@ const minhGait = (sf: number): Pose => {
   return p;
 };
 const tungGait = (sf: number): Pose => {
-  const p = walkPose(moonDrift(sf) + 82, sf * OMEGA - 0.8, GND, 0.94, {
+  const p = walkPose(moonDrift(sf) + 82, walkPhase(moonDrift(sf) + 82, 1016, 0.94) - 0.8, GND, 0.94, {
     tilt: -4, headTilt: 7, look: -0.5,
   }, -1);
   p.legL = { a: p.legL.a * 1.55, b: p.legL.b * 1.3 };

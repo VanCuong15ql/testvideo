@@ -15,7 +15,7 @@ const {
   Gym, Street, Hall, Wagon, Suitcase, Hero, Tag, FloatLabel, IconTag, IC,
   Sparkle, Glow, Dust, Pencil,
   camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut,
-  poseAt, faceAt, walkPose, idle, handWorld,
+  poseAt, faceAt, walkPose, walkPhase, idle, handWorld,
   LEO, SAM, MAYA, INK,
 } = K;
 
@@ -119,7 +119,7 @@ export const P3S2: React.FC<ShotProps> = ({ t, len }) => {
 // ---------- P3S3: "I walked out of those double doors at 2.50 p.m., feeling like the king of Northbridge High." ----------
 export const P3S3: React.FC<ShotProps> = ({ t, len }) => {
   const x = kf(t, [[0, 900], [len * 0.78, 1340], [len, 1380]]);
-  const pose = walkPose(x, t * 0.3, 872, 1.02, {
+  const pose = walkPose(x, walkPhase(x, 900, 1.02), 872, 1.02, {
     ...faceAt(t, [[0, 'smug'], [len * 0.5, 'cool'], [len, 'smug']]),
     tilt: -6, headTilt: -8, yaw: 0.15, look: 0.3,
     armR: { a: 34, b: -22 }, armL: { a: 22, b: -16 },

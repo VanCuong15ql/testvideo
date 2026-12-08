@@ -14,7 +14,7 @@ import * as K from './common';
 const {
   MINH, TUNG, CHI, THAY, Cls, BanhBao, WhisperBalloon, Say, Glow, FloatLabel,
   camT, kf, clamp, lerp, easeOut, easeInOut, backOut, shake, rnd,
-  spring, poseAt, faceAt, idle, handWorld, walkPose, IC, IconTag, INK,
+  spring, poseAt, faceAt, idle, handWorld, walkPose, walkPhase, IC, IconTag, INK,
 } = K;
 
 const M = K.CLS_MINH;
@@ -290,7 +290,7 @@ export const P1S24: React.FC<ShotProps> = ({ t, len }) => {
   const scr = (wx: number, wy: number): [number, number] => [960 + (wx - cx) * zoom, 540 + (wy - cy) * zoom];
   // thầy Hùng patrols the back of the room, right → left, during the warning
   const thayX = kf(t, [[0, 1560], [len, 1180]]);
-  const thayPose = walkPose(thayX, t * 0.11, 880, 0.62, { yaw: -1, look: -0.4, ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) }, -1);
+  const thayPose = walkPose(thayX, walkPhase(thayX, 1560, 0.62), 880, 0.62, { yaw: -1, look: -0.4, ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) }, -1);
   const minh = poseAt(t, [
     { f: 0, p: idle(M.x, M.y, M.s, { yaw: 0.15, look: 0.3, headTilt: 4, ...faceAt(t, [[0, 'neutral'], [len, 'worried']]) }) },
     { f: len * 0.45, p: { yaw: 0.5, look: 0.85, armR: { a: 34, b: -22 }, headTilt: 6 } }, // glances back at the patrol

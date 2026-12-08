@@ -10,7 +10,7 @@ import * as K from './common';
 const {
   Hall, LEO, SAM, MAYA, SENIOR, Pencil, Mug,
   camT, kf, clamp, lerp, easeInOut, easeOut, easeIn, settle,
-  faceAt, walkPose, idle, Hero, Tag, Sparkle, Say, DrawOn, IconTag, IC,
+  faceAt, walkPose, walkPhase, idle, Hero, Tag, Sparkle, Say, DrawOn, IconTag, IC,
   INK, CREAM,
 } = K;
 
@@ -20,6 +20,19 @@ const FLOOR = 872; // feet line for standing characters in the Hall
 /** Full ellipse path centred (cx,cy) — used for the dashed loop orbits. */
 const ell = (cx: number, cy: number, rx: number, ry: number) =>
   `M ${cx - rx} ${cy} A ${rx} ${ry} 0 1 1 ${cx + rx} ${cy} A ${rx} ${ry} 0 1 1 ${cx - rx} ${cy}`;
+
+/** Signed arc length along an ellipse from angle a0 to a1 (numeric quadrature) —
+ *  feeds walkPhase-style gait so orbiting feet match ground speed. */
+const ellArc = (rx: number, ry: number, a0: number, a1: number) => {
+  const n = Math.max(8, Math.ceil(Math.abs(a1 - a0) * 12));
+  let s = 0;
+  for (let i = 0; i < n; i++) {
+    const u0 = a0 + ((a1 - a0) * i) / n;
+    const u1 = a0 + ((a1 - a0) * (i + 1)) / n;
+    s += Math.hypot((Math.cos(u1) - Math.cos(u0)) * rx, (Math.sin(u1) - Math.sin(u0)) * ry);
+  }
+  return a1 >= a0 ? s : -s;
+};
 
 /** Gentle idle-life offsets so standing characters never freeze. */
 const life = (t: number, ph = 0) => ({
@@ -52,7 +65,8 @@ export const P1S25: React.FC<ShotProps> = ({ t, len }) => {
         const fy = d.fy + d.ry * Math.sin(th);
         const depth = (fy - (d.fy - d.ry)) / (2 * d.ry); // 0 far .. 1 near
         const sc = d.s * (0.93 + 0.14 * depth);
-        const pose = walkPose(x, t * 0.34 + d.ph * 2.7, fy, sc,
+        const gait = (ellArc(d.rx, d.ry, d.ph, th) / (115 * sc)) * Math.PI;
+        const pose = walkPose(x, gait, fy, sc,
           { ...life(t, i), expr: d.expr, look: Math.sin(th) * 0.35 },
           Math.sin(th) < 0 ? 1 : -1);
         return <Hero key={i} look={d.look} pose={pose} rimId={i % 2 ? 'rimL' : 'rimR'} shadow={0.45} />;
@@ -108,7 +122,8 @@ export const P1S26: React.FC<ShotProps> = ({ t, len }) => {
   const x = t < L0 ? xw : lp.x;
   const fy = t < L0 ? FLOOR : lp.y;
   const sc = t < L0 ? 1.0 : clamp(0.9 + (lp.y - 745) * 0.001, 0.85, 1.12);
-  const pose = walkPose(x, t * 0.32, fy, sc,
+  const gait = ((t < L0 ? Math.abs(xw - 560) : Math.abs(1167 - 560)) + Math.abs(ellArc(LC.rx, LC.ry, A_S, a))) / (115 * sc) * Math.PI;
+  const pose = walkPose(x, gait, fy, sc,
     { ...life(t), ...faceAt(t, [[0, 'neutral'], [L0 + 4, 'dizzy'], [L1 + 2, 'happy']]), headTilt: looping ? Math.sin(a * 2) * 6 : 0 },
     t < L0 ? 1 : Math.sin(a) >= 0 ? 1 : -1);
   // grab reach at the end
@@ -165,7 +180,8 @@ export const P1S27: React.FC<ShotProps> = ({ t, len }) => {
   const a = A_S + (A_END - A_S) * u * 1.0 - (t > T1 ? (t - T1) * 0.06 : 0);
   const lp = loopPos(a);
   const wob = Math.sin(t / 4) * 8;
-  const pose = walkPose(lp.x + wob * 0.4, t * 0.5, lp.y, clamp(0.92 + (lp.y - 745) * 0.001, 0.88, 1.12),
+  const sc = clamp(0.92 + (lp.y - 745) * 0.001, 0.88, 1.12);
+  const pose = walkPose(lp.x + wob * 0.4, (Math.abs(ellArc(LC.rx, LC.ry, A_S, a)) / (115 * sc)) * Math.PI, lp.y, sc,
     { ...faceAt(t, [[0, 'dizzy'], [len - 6, 'oops']]), look: 0.3 },
     Math.sin(a) >= 0 ? 1 : -1);
   const flail = { armL: { a: 46 + 12 * Math.sin(t / 5), b: -18 }, armR: { a: 52 + 12 * Math.sin(t / 5 + 2), b: -14 } };
@@ -188,7 +204,7 @@ export const P1S28: React.FC<ShotProps> = ({ t, len }) => {
   const arrive = 56;
   const samX = kf(t, [[0, 2050], [arrive, 1235]]);
   const sam = t < arrive
-    ? walkPose(samX, t * 0.3, 866, 0.97, { ...faceAt(t, [[0, 'smug'], [len, 'smug']]) }, -1)
+    ? walkPose(samX, walkPhase(samX, 2050, 0.97), 866, 0.97, { ...faceAt(t, [[0, 'smug'], [len, 'smug']]) }, -1)
     : { ...idle(1235, 866, 0.97, { ...life(t, 2), facing: -1, yaw: -0.35, look: -0.55, armL: { a: 18, b: -12 } }), ...faceAt(t, [[0, 'smug'], [len, 'happy']]) };
   const leo = { ...idle(735, FLOOR, 1.0, { ...life(t), yaw: 0.35, look: 0.4, expr: 'happy', armR: { a: 30, b: -18 } }) };
   return (
@@ -236,7 +252,7 @@ export const P1S30: React.FC<ShotProps> = ({ t, len }) => {
   const arrive = 58;
   const samX = kf(t, [[0, 1400], [arrive, 968]]);
   const sam = t < arrive
-    ? walkPose(samX, t * 0.32, 864, 0.96, { ...faceAt(t, [[0, 'neutral'], [len, 'smug']]) }, -1)
+    ? walkPose(samX, walkPhase(samX, 1400, 0.96), 864, 0.96, { ...faceAt(t, [[0, 'neutral'], [len, 'smug']]) }, -1)
     : { ...idle(968, 864, 0.96, { ...life(t, 2), facing: -1, yaw: -0.3, look: -0.5, armL: { a: 20, b: -14 } }), ...faceAt(t, [[0, 'smug'], [len, 'smug']]) };
   const leo = { ...idle(700, FLOOR, 1.0, { ...life(t), yaw: 0.35, look: 0.5, expr: 'happy' }) };
   // little wall clock, hands at 7:15

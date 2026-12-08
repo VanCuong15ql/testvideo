@@ -25,7 +25,7 @@ const {
   MINH, TUNG, OLD1, OLD2, THAY, KIDS, Kid, Cls, Canteen,
   RuleBoard, RuleWall, BanhMi, BanhBao, Tag, FloatLabel, Glow, Dust, Say, DrawOn,
   camT, kf, clamp, lerp, easeOut, easeIn, settle, shake, rnd,
-  poseAt, faceAt, walkPose, idle, Hero,
+  poseAt, faceAt, walkPose, travel, idle, Hero,
 } = K;
 
 // ---------- exam blocking ----------
@@ -233,7 +233,7 @@ export const P2S3: React.FC<ShotProps> = ({ t, len }) => {
 export const P2S4: React.FC<ShotProps> = ({ t, len }) => {
   const x = kf(t, [[0, -140], [len * 0.7, CT_TUNG.x], [len, CT_TUNG.x]], easeOut);
   const moving = t < len * 0.7;
-  const wp = walkPose(x, t * 0.3, 995, CT_TUNG.s, { expr: 'happy' }, 1);
+  const wp = travel(t, -140, CT_TUNG.x, { f0: 0, f1: len * 0.7, ground: 995, scale: CT_TUNG.s, facing: 1, extra: { expr: 'happy' } });
   const idleP = idle(CT_TUNG.x, CT_TUNG.y, CT_TUNG.s, {
     yaw: 0.45, look: 0.55, armL: { a: 45, b: -55 }, armR: { a: 45, b: -55 },
     ...faceAt(t, [[0, 'happy'], [len, 'happy']]),
@@ -301,9 +301,8 @@ export const P2S5: React.FC<ShotProps> = ({ t, len }) => {
 // quy định ở hành lang và đọc to." — Minh strolls in calm, stops, points at the sign
 export const P2S6: React.FC<ShotProps> = ({ t, len }) => {
   const STOP = 105; // frames to arrive (phase ≈ 10π → legs near neutral at stop)
-  const x = kf(t, [[0, -220], [STOP, CT_MINH.x], [len, CT_MINH.x]], easeOut);
   const moving = t < STOP;
-  const wp = walkPose(x, t * 0.3, 995, CT_MINH.s, { expr: 'neutral' }, 1);
+  const wp = travel(t, -220, CT_MINH.x, { f0: 0, f1: STOP, ground: 995, scale: CT_MINH.s, facing: 1, extra: { expr: 'neutral' } });
   // frozen stride at the stop frame → settle into the pointing pose
   const wpStop = walkPose(CT_MINH.x, STOP * 0.3, 995, CT_MINH.s, { expr: 'neutral' }, 1);
   const pose = moving

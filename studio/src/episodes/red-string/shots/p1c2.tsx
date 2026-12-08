@@ -15,7 +15,7 @@ const {
   ALEX, INK, DawnRoom, RedString, Scissors,
   Tag, FloatLabel, Glow, Say,
   camT, kf, clamp, lerp, easeOut, easeInOut, backOut, settle, spring,
-  poseAt, faceAt, joints, toWorld, handL, pinky, idle, walkPose,
+  poseAt, faceAt, joints, toWorld, handL, pinky, idle, walkPose, travel,
 } = K;
 
 /** Alex standing in the dawn room, mid-morning-routine. feet y=880. */
@@ -229,8 +229,7 @@ export const P1S19: React.FC<ShotProps> = ({ t, len }) => {
 // P1S20: he follows it downstairs and out — door opens, he steps through, string leads the way
 export const P1S20: React.FC<ShotProps> = ({ t, len }) => {
   const enter = easeInOut(clamp((t - len * 0.3) / 24));
-  const px = lerp(1100, 320, enter);
-  const pose = walkPose(px, t * 0.35, 880, 0.95, { look: -0.6, expr: 'worried' }, -1);
+  const pose = travel(t, 1100, 320, { f0: len * 0.3, f1: len * 0.3 + 24, ground: 880, scale: 0.95, facing: -1, extra: { look: -0.6, expr: 'worried' } });
   const fp = pinky({ ...pose }, 'L');
   return (
     <g transform={camT(kf(t, [[0, 1030], [len, 880]]), kf(t, [[0, 540], [len, 520]]), kf(t, [[0, 1.6], [len, 1.6]]))}>

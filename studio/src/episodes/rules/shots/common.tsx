@@ -28,6 +28,8 @@ import {
   Hero,
   Actor,
   walkPose,
+  walkPhase,
+  travel,
   Classroom,
   CLS,
   Kid,
@@ -708,7 +710,7 @@ export const RuleWall: React.FC<{ x0: number; y0: number; x1: number; y1: number
 
 export {
   ShotProps, ShotMap, Pose, poseAt, faceAt, kf, clamp, lerp, easeInOut, easeOut, easeIn, backOut,
-  shake, rnd, settle, spring, camT, LOOKS, Hero, Actor, walkPose, Classroom, CLS, Kid, KIDS,
+  shake, rnd, settle, spring, camT, LOOKS, Hero, Actor, walkPose, travel, walkPhase, Classroom, CLS, Kid, KIDS,
   SchoolDesk, Stairwell, SW, Banister, stepTop, hipGround, TitleCard, Tag, Toast, FloatLabel,
   LightVeil, DrawOn, Glow, Dust, Foreground, ShotFrame, Sparkle, UI,
   Say, IconTag, IC, handWorld, Phone, LEG_LEN, HEAD, joints, toWorld, reachAngle,

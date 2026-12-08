@@ -28,7 +28,7 @@ const {
   Infirmary, Gate, Yard, HallClock, MilkCarton,
   TitleCard, Tag, Glow, Sparkle, Dust, Foreground,
   camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, settle, spring,
-  poseAt, faceAt, walkPose, handWorld, idle, Hero,
+  poseAt, faceAt, walkPose, walkPhase, handWorld, idle, Hero,
 } = K;
 
 // ---------- shared blocking ----------
@@ -207,7 +207,7 @@ export const P4S23: React.FC<ShotProps> = ({ t, len }) => {
         if (p <= 0 || p >= 1) return null;
         const x = lerp(s.x0, s.x1, easeInOut(p));
         const sc = 0.62 + ((s.y - 780) / 240) * 0.42;
-        const pose = walkPose(x, (t - s.d) * 0.3 * s.v, s.y, sc, { ...face }, s.x1 > s.x0 ? 1 : -1);
+        const pose = walkPose(x, walkPhase(x, s.x0, sc), s.y, sc, { ...face }, s.x1 > s.x0 ? 1 : -1);
         return <K.Hero key={i} look={s.look} pose={pose} rimId="rimL" shadow={0.35} />;
       })}
       {/* drifting pollen in the morning light */}
@@ -256,8 +256,7 @@ export const P4S24: React.FC<ShotProps> = ({ t, len }) => {
 export const P4S25: React.FC<ShotProps> = ({ t, len }) => {
   const face = faceAt(t, [[0, 'neutral'], [30, 'happy'], [len, 'happy']]);
   const x = kf(t, [[0, 240], [len * 0.72, 812], [len, 812]]);
-  const move = 1 - easeInOut(clamp((t - len * 0.6) / (len * 0.25)));
-  const walk = walkPose(x, t * 0.3 * move, GATE_Y, 1.0, { ...face, armR: { a: 14, b: -14 } }, 1);
+  const walk = walkPose(x, walkPhase(x, 240, 1.0), GATE_Y, 1.0, { ...face, armR: { a: 14, b: -14 } }, 1);
   const stand = idle(812, GATE_Y, 1.0, { yaw: 0.2, look: 0.25, ...face, armR: { a: 12, b: -16 } });
   const pose = blendPose(walk, stand, easeInOut(clamp((t - len * 0.68) / (len * 0.2))));
   const hp = handWorld(pose, 'R');
@@ -268,7 +267,7 @@ export const P4S25: React.FC<ShotProps> = ({ t, len }) => {
       {(() => {
         const lx = lerp(-160, 1500, clamp((t - 10) / 60));
         return lx > -160 && lx < 1900 ? (
-          <Hero look={LOOKS.pipHood} pose={walkPose(lx, t * 0.26, 806, 0.62, { expr: 'neutral' }, 1)} rimId="rimL" shadow={0.3} />
+          <Hero look={LOOKS.pipHood} pose={walkPose(lx, walkPhase(lx, -160, 0.62), 806, 0.62, { expr: 'neutral' }, 1)} rimId="rimL" shadow={0.3} />
         ) : null;
       })()}
       <K.Hero look={MINH} pose={pose} rimId="rimR" shadow={0.5} />
@@ -304,7 +303,7 @@ export const P4S26: React.FC<ShotProps> = ({ t, len }) => {
         { x: lerp(2100, 1250, clamp((t - 34) / 60)), y: 792, s: 0.56, dl: 1 },
       ].map((w, i) => (
         w.x > -170 && w.x < 1900 ? (
-          <K.Hero key={i} look={i ? LOOKS.sis : LOOKS.nina} pose={walkPose(w.x, (t - w.dl * 20) * 0.3, w.y, w.s, { expr: 'neutral' }, i === 0 ? 1 : -1)} rimId="rimL" shadow={0.25} />
+          <K.Hero key={i} look={i ? LOOKS.sis : LOOKS.nina} pose={walkPose(w.x, walkPhase(w.x, i === 0 ? -160 : 2100, w.s), w.y, w.s, { expr: 'neutral' }, i === 0 ? 1 : -1)} rimId="rimL" shadow={0.25} />
         ) : null
       ))}
       <K.Hero look={MINH} pose={pose} rimId="rimR" shadow={0.5} />
@@ -360,7 +359,7 @@ export const P4S28: React.FC<ShotProps> = ({ t, len }) => {
   // one student drifting past far behind
   const lx = lerp(-160, 1700, clamp((t - 15) / (len - 20)));
   const walker = lx > -160 && lx < 1900 ? (
-    <K.Hero look={LOOKS.suit} pose={walkPose(lx, t * 0.24, 806, 0.6, { expr: 'neutral' }, 1)} rimId="rimL" shadow={0.25} />
+    <K.Hero look={LOOKS.suit} pose={walkPose(lx, walkPhase(lx, -160, 0.6), 806, 0.6, { expr: 'neutral' }, 1)} rimId="rimL" shadow={0.25} />
   ) : null;
   return (
     <g transform={camT(kf(t, [[0, 1010], [len, 1075]]), kf(t, [[0, 680], [len, 664]]), kf(t, [[0, 0.88], [len, 0.98]]))}>

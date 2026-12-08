@@ -8,7 +8,7 @@ import * as K from './common';
 
 const {
   Hero, camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut,
-  poseAt, faceAt, walkPose, idle, Tag, FloatLabel, SnapFlash, Sparkle,
+  poseAt, faceAt, walkPose, walkPhase, idle, Tag, FloatLabel, SnapFlash, Sparkle,
   Hall, Street, Gym, MicStand,
   LEO, MAYA, SENIOR, LOOKS, INK, CREAM,
 } = K;
@@ -162,13 +162,13 @@ export const P2S9: React.FC<ShotProps> = ({ t, len }) => {
 // ================= P2S10 — "By noon, I felt untouchable." =================
 // Street at noon: smug power-walk, UNTOUCHABLE label, sparkles. t 0..94.
 export const P2S10: React.FC<ShotProps> = ({ t, len }) => {
-  const walk = walkPose(0, t * 0.3, 890, 1.0, {
+  const x = kf(t, [[0, 420], [len, 1520]]);
+  const walk = walkPose(x, walkPhase(x, 420, 1.0), 890, 1.0, {
     ...faceAt(t, [[0, 'smug'], [len, 'cool']]),
     armR: { a: 46, b: -26 }, armL: { a: -18, b: -30 },
     yaw: 0.15, look: 0.3,
   });
-  const x = kf(t, [[0, 420], [len, 1520]]);
-  const pose: Pose = { ...walk, x, y: walk.y + Math.sin(t * 0.6) * 3 };
+  const pose: Pose = { ...walk, y: walk.y + Math.sin(t * 0.6) * 3 };
   return (
     <g transform={camT(kf(t, [[0, 780], [len, 1250]]), kf(t, [[0, 640], [len, 620]]), kf(t, [[0, 1.02], [len, 1.1]]))}>
       <Street t={t} />
@@ -193,7 +193,7 @@ export const P2S11: React.FC<ShotProps> = ({ t, len }) => {
   const x = lerp(lerp(200, 620, easeOut(floorP)), 905, easeInOut(hopP));
   const groundFeet = lerp(lerp(1010, 960, floorP), 560, easeInOut(hopP));
   const lift = Math.sin(Math.PI * clamp(hopP)) * 70;
-  const phase = t * (hopP > 0 && hopP < 1 ? 0.4 : 0.26);
+  const phase = ((x - 200) / 115) * Math.PI * (1 - Math.min(0.7, lift / 100));
   const pose = walkPose(x, phase, groundFeet + lift, 1.0, {
     ...faceAt(t, [[0, 'smug'], [len * 0.7, 'happy']]),
     armR: { a: hopP > 0.9 ? 20 : 30, b: -14 },

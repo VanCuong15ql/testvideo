@@ -22,6 +22,8 @@ import {
   Hero,
   Actor,
   walkPose,
+  walkPhase,
+  travel,
   turnPose,
   Classroom,
   Classroom2,
@@ -534,7 +536,7 @@ export const ClsForeground: React.FC<{ t: number }> = ({ t }) => (
 
 export {
   ShotProps, ShotMap, Pose, poseAt, faceAt, kf, clamp, lerp, easeInOut, easeOut, easeIn, backOut,
-  shake, rnd, settle, spring, camT, LOOKS, Hero, Actor, walkPose, turnPose, Classroom, Classroom2,
+  shake, rnd, settle, spring, camT, LOOKS, Hero, Actor, walkPose, travel, walkPhase, turnPose, Classroom, Classroom2,
   SchoolDesk, SchoolDesk2, Kid, KIDS, TitleCard, Tag, Toast, FloatLabel,
   LightVeil, DrawOn, Glow, Dust, Foreground, ShotFrame, Sparkle, UI,
   Say, IconTag, IC, handWorld, SHOULDER, SHOULDER_BUST_X, Mug, Paper, Phone,

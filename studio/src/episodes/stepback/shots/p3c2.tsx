@@ -7,7 +7,7 @@ import * as K from './common';
 // Leo panics and then deflates. P3S9–P3S18. Street set; slower camera, warm Glow,
 // minimal speed lines — this is the emotional peak, not a chase.
 
-const { Street, Wagon, Suitcase, NoteCards, Gym, MicStand, Hero, Say, Tag, Glow, Dust, camT, kf, clamp, lerp, easeInOut, easeOut, backOut, poseAt, faceAt, walkPose, idle, LEO, SAM: SAM_LOOK, INK, CREAM } = K;
+const { Street, Wagon, Suitcase, NoteCards, Gym, MicStand, Hero, Say, Tag, Glow, Dust, camT, kf, clamp, lerp, easeInOut, easeOut, backOut, poseAt, faceAt, walkPose, walkPhase, idle, LEO, SAM: SAM_LOOK, INK, CREAM } = K;
 
 // ---------- curb blocking ----------
 // Wagon is mirrored (scale(-1,1)) so its trunk lid sits on the LEFT/rear side next to Sam.
@@ -42,7 +42,7 @@ const SamHero: React.FC<{ t: number; pose: K.Pose; redEyes?: boolean }> = ({ t, 
 // P3S9: "'Sam?' I yelled, sprinting across the lawn." — Leo sprints in from off-frame left
 export const P3S9: React.FC<ShotProps> = ({ t, len }) => {
   const x = kf(t, [[0, -180], [len * 0.72, 1020], [len, LEO_END.x]]);
-  const leo = walkPose(x, t * 0.34, LEO_END.y, 1.0, {
+  const leo = walkPose(x, walkPhase(x, -180, 1.0), LEO_END.y, 1.0, {
     ...faceAt(t, [[0, 'shock'], [len * 0.45, 'worried'], [len, 'worried']]),
   });
   const sam = poseAt(t, [

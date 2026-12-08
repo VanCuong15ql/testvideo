@@ -12,7 +12,7 @@ import * as K from './common';
 const {
   Hall, Gym, Gate, Basketball, Hero, Say, IconTag, IC, Tag, Sparkle,
   camT, kf, clamp, lerp, easeOut, easeInOut, shake,
-  poseAt, faceAt, walkPose, idle, LEO, SAM, MAYA, INK, CREAM, Dust, Glow,
+  poseAt, faceAt, walkPose, walkPhase, idle, LEO, SAM, MAYA, INK, CREAM, Dust, Glow,
 } = K;
 
 // ---------- blocking ----------
@@ -365,7 +365,7 @@ export const P1S42: React.FC<ShotProps> = ({ t, len }) => {
 // speed lines, camera pans with him, Sam left behind
 export const P1S43: React.FC<ShotProps> = ({ t, len }) => {
   const x = kf(t, [[0, 720], [len * 0.55, 1380], [len, 1820]]);
-  const pose = walkPose(x, t * 0.62, GROUND, LP.s, {
+  const pose = walkPose(x, walkPhase(x, 720, LP.s), GROUND, LP.s, {
     ...faceAt(t, [[0, 'worried'], [len * 0.5, 'neutral']]),
     headTilt: -6, tilt: 7,
   }, 1);
@@ -399,7 +399,7 @@ export const P1S43: React.FC<ShotProps> = ({ t, len }) => {
 // English-class door at frame right; resolve in his step, bubble + spark as he closes in
 export const P1S44: React.FC<ShotProps> = ({ t, len }) => {
   const x = kf(t, [[0, 1080], [len * 0.5, 1420], [len, 1620]]);
-  const pose = walkPose(x, t * 0.6 + 6, GROUND, LP.s * 1.02, {
+  const pose = walkPose(x, walkPhase(x, 1080, LP.s * 1.02) + 6, GROUND, LP.s * 1.02, {
     ...faceAt(t, [[0, 'neutral'], [len * 0.45, 'smug']]),
     headTilt: -5, tilt: 6, yaw: 0.15,
   }, 1);

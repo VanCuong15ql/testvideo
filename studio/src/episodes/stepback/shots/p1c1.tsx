@@ -11,7 +11,7 @@ import * as K from './common';
 const {
   Gate, Basketball, Hero, TitleCard, Tag, FloatLabel, SnapFlash, DrawOn,
   camT, kf, clamp, lerp, easeOut, easeInOut, shake,
-  poseAt, faceAt, walkPose, idle, LEO, INK, CREAM, Dust, Glow,
+  poseAt, faceAt, walkPose, walkPhase, idle, LEO, INK, CREAM, Dust, Glow,
 } = K;
 
 // Leo blocks centre-right of the arch facing screen-right (toward gate/road).
@@ -42,7 +42,7 @@ export const P1S1: React.FC<ShotProps> = ({ t, len }) => {
 // P1S2: "This school has one rule," — Leo walks in toward the gate; a hanging rule placard drops in
 export const P1S2: React.FC<ShotProps> = ({ t, len }) => {
   const x = kf(t, [[0, 420], [len * 0.7, 760], [len, 800]]);
-  const pose = walkPose(x, t * 0.34, LEO_POS.ground, LEO_POS.s, {
+  const pose = walkPose(x, walkPhase(x, 420, LEO_POS.s), LEO_POS.ground, LEO_POS.s, {
     ...faceAt(t, [[0, 'neutral'], [len * 0.7, 'neutral']]),
     armR: { a: 16, b: -8 },
   }, 1);
@@ -66,7 +66,7 @@ export const P1S2: React.FC<ShotProps> = ({ t, len }) => {
 // P1S3: "never take a single step backward." — Leo strides forward while a left-arrow + slash draws itself on the pavement
 export const P1S3: React.FC<ShotProps> = ({ t, len }) => {
   const x = kf(t, [[0, 560], [len * 0.75, 860], [len, 920]]);
-  const pose = walkPose(x, t * 0.36, LEO_POS.ground, LEO_POS.s, {
+  const pose = walkPose(x, walkPhase(x, 560, LEO_POS.s), LEO_POS.ground, LEO_POS.s, {
     ...faceAt(t, [[0, 'worried'], [len * 0.4, 'neutral']]),
   }, 1);
   const arrowT = t - 6;

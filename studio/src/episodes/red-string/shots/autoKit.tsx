@@ -13,7 +13,7 @@ const {
   LaptopScreen, PhoneMsg, Scissors, DizzyStars,
   Tag, FloatLabel, Glow, Say, Toast,
   camT, kf, clamp, lerp, easeInOut, easeOut, easeIn, backOut, settle, spring, shake, rnd,
-  poseAt, faceAt, idle, walkPose, joints, toWorld, pinky,
+  poseAt, faceAt, idle, walkPose, travel, joints, toWorld, pinky,
   INK, PAPER, RED, RED_DARK, RED_GLOW, FONT,
 } = K;
 
@@ -112,9 +112,8 @@ export const Auto: React.FC<ShotProps & { spec: Spec }> = ({ t, len, spec }) => 
     const s = fg.s ?? 0.95;
     let base: Pose;
     if (fg.walk) {
-      const p = clamp(t / Math.max(1, len));
       const dir: 1 | -1 = fg.dir ?? (fg.walk[1] >= fg.walk[0] ? 1 : -1);
-      base = walkPose(lerp(fg.walk[0], fg.walk[1], easeInOut(p)), t * 0.3, y, s, {}, dir);
+      base = travel(t, fg.walk[0], fg.walk[1], { f0: 0, f1: len, ground: y, scale: s, facing: dir });
     } else {
       base = idle(fg.x, y, s, { yaw: fg.flip === -1 ? -0.35 : 0.35, look: fg.flip === -1 ? -0.3 : 0.3 });
     }

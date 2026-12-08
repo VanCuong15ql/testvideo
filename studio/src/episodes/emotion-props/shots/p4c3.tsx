@@ -10,7 +10,7 @@ import * as K from './common';
 
 const {
   ME, SAM, MAYA, COACH, Cafeteria, CafTable, WatchProp, WhistleProp, Floaty, FloatLabel, Tag,
-  Hero, Glow, Dust, camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, poseAt, faceAt, idle, walkPose,
+  Hero, Glow, Dust, camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, poseAt, faceAt, idle, walkPose, walkPhase,
   INK, Say, scr, ClickRing, ClickTicks, Twinkle,
 } = K;
 
@@ -80,7 +80,8 @@ export const P4S22: React.FC<ShotProps> = ({ t, len }) => {
 // Coach freeze-frames mid-walk at doors; motion lines stop.
 export const P4S23: React.FC<ShotProps> = ({ t, len }) => {
   const stopK = easeOut(clamp((t - 23) / 30));
-  const p = { ...walkPose(kf(t, [[0, 1900], [30, 1620], [len, 1620]]), t * 0.12, 900, 1.0, { look: -0.6, ...faceAt(t, [[0, 'neutral'], [60, 'shock']]) }, -1), ...{ x: kf(t, [[0, 1900], [30, 1620], [len, 1620]]) } };
+  const cx = kf(t, [[0, 1900], [30, 1620], [len, 1620]]);
+  const p = { ...walkPose(cx, walkPhase(cx, 1900, 1.0), 900, 1.0, { look: -0.6, ...faceAt(t, [[0, 'neutral'], [60, 'shock']]) }, -1), ...{ x: cx } };
   const cam = { cx: kf(t, [[0, 1500], [len, 1450]]), cy: kf(t, [[0, 600], [len, 570]]), s: kf(t, [[0, 1.15], [len, 1.15]]) };
   return (
     <g transform={camT(cam.cx, cam.cy, cam.s)}>

@@ -11,7 +11,7 @@ import * as K from './common';
 const {
   Gym, MicStand, Hero, Tag, IconTag, IC, Dust, Glow,
   camT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, settle, shake,
-  poseAt, faceAt, walkPose, idle,
+  poseAt, faceAt, walkPose, walkPhase, idle,
   LEO, MAYA, INK, CREAM,
 } = K;
 
@@ -93,7 +93,7 @@ export const P4S18: React.FC<ShotProps> = ({ t, len }) => {
   const x = lerp(lerp(280, 660, easeOut(floorP)), AT_MIC.x, easeInOut(hopP));
   const ground = lerp(lerp(985, 950, floorP), STAGE, easeInOut(hopP));
   const lift = Math.sin(Math.PI * clamp(hopP)) * 80;
-  const walk = walkPose(x, t * 0.3, ground + lift, 1.0, {
+  const walk = walkPose(x, ((x - 280) / 115) * Math.PI * (1 - Math.min(0.7, lift / 110)), ground + lift, 1.0, {
     ...faceAt(t, [[0, 'tired'], [56, 'neutral']]),
     yaw: 0.12, look: 0.4,
   });
@@ -380,7 +380,7 @@ export const P4S25: React.FC<ShotProps> = ({ t, len }) => {
   const desc = easeInOut(clamp((x - 1290) / 150));       // step down off the stage front
   const g = lerp(STAGE, 960, desc);
   const hop = Math.sin(Math.PI * desc) * 46;             // little hop on the way down
-  const pose = walkPose(x, t * 0.34, g - hop, 1.0, {
+  const pose = walkPose(x, walkPhase(x, AT_MIC.x, 1.0), g - hop, 1.0, {
     ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]),
     yaw: 0.1, look: 0.3, headTilt: 2,
   });
