@@ -49,7 +49,7 @@ import {
   GasPump,
   NeonOpen,
 } from '../../../engine';
-import { DG, ZI, ZL, ZH, charZ, StoreAir, StoreFg, LotHaze, LotYard, LotDrift, HallAir, HallJamb } from './layers';
+import { DG, ZI, ZL, ZH, charZ, feetY, dofBlur, StoreAir, StoreFg, LotHaze, LotYard, LotDrift, HallAir, HallJamb } from './layers';
 
 // Shared scene kit for "INTERSTATE 99 – THE RULES WERE CHANGED" (interstate99).
 // Cast on the shared rig: Caleb (ex-911 dispatcher), Arthur (night manager),
@@ -487,6 +487,40 @@ export const DreadPulse: React.FC<{ t: number; from?: number; o?: number }> = ({
   return <rect x={0} y={0} width={1920} height={1080} fill="#5A0E1E" opacity={o * k} style={{ mixBlendMode: 'multiply' }} />;
 };
 
+/** Cine lens dim: screen-space radial vignette that keeps the centre clear and darkens the
+ *  edges — reads as focus on whoever/whatever is framed centre. Draw AFTER the stacks, BEFORE Say. */
+export const FocusDim: React.FC<{ o?: number }> = ({ o = 0.5 }) => (
+  <>
+    <defs>
+      <radialGradient id="focusDimG" cx="50%" cy="46%" r="72%">
+        <stop offset="52%" stopColor="#05040C" stopOpacity="0" />
+        <stop offset="88%" stopColor="#05040C" stopOpacity={0.55 * o} />
+        <stop offset="100%" stopColor="#05040C" stopOpacity={0.8 * o} />
+      </radialGradient>
+    </defs>
+    <rect x={0} y={0} width={1920} height={1080} fill="url(#focusDimG)" />
+  </>
+);
+
+/** Imagined/memory treatment: sepia + desaturate + heavy vignette + slow film weave.
+ *  Wrap the world content (NOT screen-space Say/Tag). Signals "this is not real time". */
+export const Flashback: React.FC<{ t: number; children: React.ReactNode; o?: number }> = ({ t, children, o = 1 }) => {
+  const wx = Math.sin(t * 0.07) * 2.2 + Math.sin(t * 0.61) * 0.7;
+  const wy = Math.cos(t * 0.09) * 1.6;
+  return (
+    <g style={{ filter: 'sepia(0.55) saturate(0.5) contrast(1.08) brightness(0.9)' }}>
+      <defs>
+        <radialGradient id="flashVig" cx="50%" cy="50%" r="75%">
+          <stop offset="55%" stopColor="#0A0812" stopOpacity="0" />
+          <stop offset="100%" stopColor="#0A0812" stopOpacity={0.55 * o} />
+        </radialGradient>
+      </defs>
+      <g transform={`translate(${wx} ${wy})`}>{children}</g>
+      <rect x={0} y={0} width={1920} height={1080} fill="url(#flashVig)" />
+    </g>
+  );
+};
+
 /** Auto-fitted warning/rule callout card in screen space (measures text via wrapWords + textW). */
 export const NoteCard: React.FC<{
   x: number; y: number; text: string; t: number; at?: number; until?: number; fs?: number; maxW?: number; accent?: string;
@@ -523,35 +557,42 @@ export const NoteCard: React.FC<{
 //   StoreStack: shell .88 → chars ~1.0 (charZ auto per feetY) → air 1.12 → counter 1.2 → fg 1.48
 //   LotStack:   set .96 → haze .7 → props (caller zAt) → yard 1.15 → drift+snow 1.52
 
-/** Interior stack. `chars` may be one node or an array paired with `charFeet` (feetY per char). */
+/** Interior stack. `chars` may be one node or an array paired with `charFeet` (feetY per char).
+ *  `focusZ` = plane zoom kept sharp; other planes auto-blur via dofBlur (pass dof={false} to disable). */
 export const StoreStack: React.FC<{
   t: number; cam: { cx: number; cy: number; s: number }; id: string;
   dark?: number; tubes?: number; neon?: number; unlockGlow?: number;
   chars: React.ReactNode; charFeet?: number[];
   air?: React.ReactNode; counter?: React.ReactNode; fg?: React.ReactNode;
-  out?: React.ReactNode;
-}> = ({ t, cam, id, dark, tubes, neon, unlockGlow, chars, charFeet = [], air, counter, fg, out }) => (
+  out?: React.ReactNode; focusZ?: number; dof?: boolean;
+}> = ({ t, cam, id, dark, tubes, neon, unlockGlow, chars, charFeet = [], air, counter, fg, out, focusZ = ZI.char, dof = true }) => {
+  const db = (z: number) => (dof ? dofBlur(z, focusZ) : undefined);
+  // Auto depth-sort: far characters (smaller charZ) draw first, near ones on top.
+  const order = charFeet.map((f, i) => ({ f, i, z: charZ(f) }))
+    .sort((a, b) => a.z - b.z || a.i - b.i);
+  return (
   <>
-    <DG cam={cam} z={ZI.shell}>
+    <DG cam={cam} z={ZI.shell} blur={db(ZI.shell)}>
       <GasStore t={t} id={id} dark={dark} tubes={tubes} neon={neon} noCounter out={out ?? <LotThroughGlass t={t} neon={neon ?? 1} />} />
     </DG>
     {charFeet.length
-      ? charFeet.map((f, i) => <DG key={i} cam={cam} z={charZ(f)}>{Array.isArray(chars) ? chars[i] : chars}</DG>)
-      : <DG cam={cam} z={ZI.char}>{chars}</DG>}
-    <DG cam={cam} z={ZI.air}>
+      ? order.map(({ f, i }) => <DG key={i} cam={cam} z={charZ(f)} blur={db(charZ(f))}>{Array.isArray(chars) ? chars[i] : chars}</DG>)
+      : <DG cam={cam} z={ZI.char} blur={db(ZI.char)}>{chars}</DG>}
+    <DG cam={cam} z={ZI.air} blur={db(ZI.air)}>
       <StoreAir t={t} seed={id.length * 7 + 3} o={0.45} />
       {air}
     </DG>
-    <DG cam={cam} z={ZI.counter}>
+    <DG cam={cam} z={ZI.counter} blur={db(ZI.counter)}>
       <CounterFace />
       <CounterProps t={t} dark={dark ?? 0} unlockGlow={unlockGlow ?? 0} />
       {counter}
     </DG>
-    <DG cam={cam} z={ZI.fg}>
+    <DG cam={cam} z={ZI.fg} blur={db(ZI.fg)}>
       {fg ?? <StoreFg t={t} seed={id.length * 5 + 1} />}
     </DG>
   </>
-);
+  );
+};
 
 /** Exterior stack. Caller slots `mid` for vehicles/figures (use zAt(depthY) per element). */
 export const LotStack: React.FC<{
@@ -559,27 +600,31 @@ export const LotStack: React.FC<{
   time?: 'night' | 'dead' | 'dawn' | 'morning'; dark?: number; neon?: number; noTruck?: boolean;
   mid?: React.ReactNode; yard?: boolean; hazeO?: number; overlay?: React.ReactNode;
   snowN?: number; snowWind?: number; snowO?: number; seed?: number;
-}> = ({ t, cam, id, time = 'night', dark, neon, noTruck, mid, yard = true, hazeO, overlay, snowN = 95, snowWind = 40, snowO = 0.82, seed = 13 }) => (
+  focusZ?: number; dof?: boolean;
+}> = ({ t, cam, id, time = 'night', dark, neon, noTruck, mid, yard = true, hazeO, overlay, snowN = 95, snowWind = 40, snowO = 0.82, seed = 13, focusZ = ZL.yard, dof = true }) => {
+  const db = (z: number) => (dof ? dofBlur(z, focusZ) : undefined);
+  return (
   <>
-    <DG cam={cam} z={ZL.set}>
+    <DG cam={cam} z={ZL.set} blur={db(ZL.set)}>
       <GasLot t={t} id={id} time={time} dark={dark} neon={neon} noTruck={noTruck} />
     </DG>
-    <DG cam={cam} z={ZL.haze}>
+    <DG cam={cam} z={ZL.haze} blur={db(ZL.haze)}>
       <LotHaze t={t} o={hazeO} />
       {overlay}
     </DG>
     {mid}
     {yard ? (
-      <DG cam={cam} z={ZL.yard}>
+      <DG cam={cam} z={ZL.yard} blur={db(ZL.yard)}>
         <LotYard t={t} />
       </DG>
     ) : null}
-    <DG cam={cam} z={ZL.fg}>
+    <DG cam={cam} z={ZL.fg} blur={db(ZL.fg)}>
       <Snow t={t * 1.15} n={snowN} o={snowO} wind={snowWind} x0={-300} y0={700} w={2500} h={800} />
       <LotDrift t={t} seed={seed} />
     </DG>
   </>
-);
+  );
+};
 
 /** Stockroom corridor stack: hall .86 → chars ~1.0 → air 1.1 → jamb fg 1.55. */
 export const HallStack: React.FC<{
@@ -587,25 +632,31 @@ export const HallStack: React.FC<{
   dark?: number; doorGlow?: number; ajar?: boolean;
   chars?: React.ReactNode; charFeet?: number[];
   mid?: React.ReactNode; fg?: React.ReactNode;
-}> = ({ t, cam, id, dark, doorGlow, ajar, chars, charFeet = [], mid, fg }) => (
+  focusZ?: number; dof?: boolean;
+}> = ({ t, cam, id, dark, doorGlow, ajar, chars, charFeet = [], mid, fg, focusZ = ZH.char, dof = true }) => {
+  const db = (z: number) => (dof ? dofBlur(z, focusZ) : undefined);
+  const order = charFeet.map((f, i) => ({ f, i, z: charZ(f) }))
+    .sort((a, b) => a.z - b.z || a.i - b.i);
+  return (
   <>
-    <DG cam={cam} z={ZH.hall}>
+    <DG cam={cam} z={ZH.hall} blur={db(ZH.hall)}>
       <StockHall t={t} id={id} dark={dark} doorGlow={doorGlow} ajar={ajar} />
     </DG>
     {chars
       ? (charFeet.length
-          ? charFeet.map((f, i) => <DG key={i} cam={cam} z={charZ(f)}>{Array.isArray(chars) ? chars[i] : chars}</DG>)
-          : <DG cam={cam} z={ZH.char}>{chars}</DG>)
+          ? order.map(({ f, i }) => <DG key={i} cam={cam} z={charZ(f)} blur={db(charZ(f))}>{Array.isArray(chars) ? chars[i] : chars}</DG>)
+          : <DG cam={cam} z={ZH.char} blur={db(ZH.char)}>{chars}</DG>)
       : null}
-    <DG cam={cam} z={ZH.air}>
+    <DG cam={cam} z={ZH.air} blur={db(ZH.air)}>
       <HallAir t={t} />
       {mid}
     </DG>
-    <DG cam={cam} z={ZH.fg}>
+    <DG cam={cam} z={ZH.fg} blur={db(ZH.fg)}>
       {fg ?? <HallJamb />}
     </DG>
   </>
-);
+  );
+};
 
 export {
   ShotProps, ShotMap, Pose, camT, depthT, kf, clamp, lerp, easeOut, easeIn, easeInOut, backOut, spring, settle, shake, rnd,

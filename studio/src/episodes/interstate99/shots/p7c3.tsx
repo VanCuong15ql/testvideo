@@ -12,7 +12,7 @@ import * as K from './common';
 const {
   CALEB, ARTHUR, camT, kf, easeOut, poseAt, faceAt, idle, Hero,
   Notebook, Glow, Dust, DreadPulse,
-  StoreStack, LotStack, DG, charZ, feetY,
+  StoreStack, LotStack, DG, charZ, feetY, Flashback, FocusDim,
 } = K;
 
 const Contract: React.FC<{ x: number; y: number; w?: number; t: number }> = ({ x, y, w = 540, t }) => {
@@ -54,6 +54,7 @@ export const P7S20: React.FC<ShotProps> = ({ t, len }) => {
         out={<K.LotThroughGlass t={t} dawn />}
         chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
         charFeet={[feetY(full)]} />
+      <FocusDim o={0.4} />
       <DreadPulse t={t} o={0.22} />
     </>
   );
@@ -100,7 +101,7 @@ export const P7S25: React.FC<ShotProps> = ({ t, len }) => {
   const arthur = { ...idle(960, 795, 1.06, { yaw: 0.35, look: 0.2, headTilt: -0.06, expr: 'smug', armL: { a: 22, b: -24 }, armR: { a: 30, b: -34 } }), ...faceAt(t, [[0, 'smug']]) };
   const cam = { cx: 960, cy: 540, s: kf(t, [[0, 1.65], [len, 1.85]]) };
   return (
-    <>
+    <Flashback t={t}>
       <DG cam={cam} z={0.85}>
         <rect x={-400} y={-400} width={2800} height={1900} fill="#14101C" />
         <Glow x={960} y={480} r={340} o={0.26} kind="red" />
@@ -108,7 +109,7 @@ export const P7S25: React.FC<ShotProps> = ({ t, len }) => {
       <DG cam={cam} z={charZ(feetY(arthur))}>
         <Hero look={ARTHUR} pose={arthur} rimId="rimRed" shadow={0} />
       </DG>
-    </>
+    </Flashback>
   );
 };
 

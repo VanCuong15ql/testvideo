@@ -12,11 +12,13 @@ const {
   Dust, Glow, Tag,
   CALEB, RAINMAN, CAL_SEAT, camT, kf, easeOut, easeInOut,
   poseAt, walkPose, travel, faceAt, idle, Hero, WaterBottles, Coin64,
-  StoreStack, charZ, feetY, LEG_LEN,
+  StoreStack, charZ, feetY, LEG_LEN, FocusDim,
 } = K;
 
 export const P3S1: React.FC<ShotProps> = ({ t, len }) => {
-  const rain = travel(t, 1180, 940, { f0: 0, f1: len, ground: 815, scale: 1.08, facing: -1, extra: { yaw: -0.65, look: -0.3 } });
+  // Rainman ENTERS through the storefront door (world x≈1180–1320, floor y≈780) and
+  // walks the aisle toward the shelves — he must never pop into frame mid-store.
+  const rain = travel(t, 1330, 940, { f0: 0, f1: len, ground: 810, scale: 1.05, facing: -1, extra: { yaw: -0.65, look: -0.3 } });
   const full = { ...rain, ...faceAt(t, [[0, 'neutral']]) };
   const cam = { cx: kf(t, [[0, 1100], [len, 1020]]), cy: 560, s: kf(t, [[0, 1.18], [len, 1.32]]) };
   return (
@@ -37,9 +39,12 @@ export const P3S2: React.FC<ShotProps> = ({ t, len }) => {
   const full = { ...rain, ...faceAt(t, [[0, 'neutral']]) };
   const cam = { cx: kf(t, [[0, 960], [len, 975]]), cy: kf(t, [[0, 560], [len, 520]]), s: kf(t, [[0, 1.65], [len, 1.85]]) };
   return (
-    <StoreStack t={t + 774} cam={cam} id="h3s2" dark={0.32} tubes={0.75} neon={0.85}
-      chars={<Hero look={RAINMAN} pose={full} rimId="rimL" shadow={0} />}
-      charFeet={[feetY(full)]} />
+    <>
+      <StoreStack t={t + 774} cam={cam} id="h3s2" dark={0.32} tubes={0.75} neon={0.85}
+        chars={<Hero look={RAINMAN} pose={full} rimId="rimL" shadow={0} />}
+        charFeet={[feetY(full)]} />
+      <FocusDim o={0.35} />
+    </>
   );
 };
 

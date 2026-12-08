@@ -267,3 +267,23 @@ code review — check them deliberately.
   swings past the legs; drawing it between legs and torso left it overlapping the shins/feet.
   Draw order is now rear arm → legs → torso → front arm. Rule: "behind body" means behind ALL
   body parts on that depth layer, including limbs.
+
+## interstate99 review round 2 (blocking continuity + cine effects)
+
+- **Characters vanished on close-ups.** Shot/reverse-shot convention dropped the off-screen
+  party from `chars` entirely, so Caleb/cops "disappeared" mid-scene. Fix: every character
+  physically present stays in `chars` — the camera zoom does the singling-out, not deletion.
+  Prevention: when writing a tight shot, copy the room's full cast and let `charZ`/frame edge
+  handle visibility.
+- **Rainman popped into frame mid-store.** He spawned at x≈1180 already inside instead of
+  entering through the storefront door (world x≈1180–1320). Fix: `travel` starts AT the door
+  and walks in. Prevention: any character first appearing in a room needs an entrance beat —
+  door/window/edge + walk cycle — never a mid-frame materialize.
+- **Imagined rule vignettes read as real scenes.** The Rule 1–3 vignettes (incl. Rainman) looked
+  identical to present-time footage, so the yellow stranger seemed to appear out of nowhere.
+  Fix: wrap imagined/memory beats in `Flashback` (sepia + weave + vignette). Prevention: any
+  "what the rule looks like" or flashback insert MUST carry the imagined treatment.
+- **Char occlusion depended on array order.** `charFeet.map` drew in caller order, so a nearer
+  character listed first got covered by a farther one. Fix: stacks now sort by `charZ`
+  ascending (far → near) before drawing. Caller `mid`/`air`/`counter` nodes are still manual —
+  place them far→near in JSX order.

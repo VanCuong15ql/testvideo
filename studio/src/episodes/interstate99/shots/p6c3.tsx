@@ -13,7 +13,7 @@ const {
   CALEB, ENTITY, kf, easeOut, clamp, shake,
   poseAt, faceAt, idle, Hero, Say, headTop, Dust, Glow,
   GlassClaws, BlankEyes, DreadPulse, Tag,
-  StoreStack, DG, charZ, feetY, scrZ,
+  StoreStack, DG, charZ, feetY, scrZ, FocusDim,
 } = K;
 
 /** Entity-at-glass vignette: dark bg plane, char+eyes+claws at auto depth, near-frost fg plane. */
@@ -104,6 +104,7 @@ export const P6S22: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <>
       <EntityShot t={t} cam={cam} pose={full} eyes={false} claws={false} />
+      <FocusDim o={0.42} />
       <DreadPulse t={t} o={0.25} />
     </>
   );

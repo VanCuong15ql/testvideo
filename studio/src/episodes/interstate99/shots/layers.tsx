@@ -42,10 +42,21 @@ export const ZI = { shell: 0.88, char: 1.0, air: 1.12, counter: 1.2, fg: 1.48 } 
 // Stockroom corridor: hall .86, characters 1.0, air 1.1, near jamb 1.3, fg 1.55.
 export const ZH = { hall: 0.86, char: 1.0, air: 1.1, near: 1.3, fg: 1.55 } as const;
 
-/** One depth plane: <DG cam={cam} z={ZI.counter}>…</DG> */
-export const DG: React.FC<{ cam: Cam; z: number; dx?: number; dy?: number; children?: React.ReactNode }> = ({
-  cam, z, dx = 0, dy = 0, children,
-}) => <g transform={depthT(cam.cx, cam.cy, cam.s, z, dx, dy)}>{children}</g>;
+/** Depth-of-field: plane zoom distance from the focus plane → blur radius (engine blur3/6/10).
+ *  Keeps the subject plane sharp while near/far planes soften — pairs with multiplane fake-3D. */
+export const dofBlur = (z: number, focus = 1.0): number | undefined => {
+  const d = Math.abs(z - focus);
+  return d > 0.45 ? 10 : d > 0.25 ? 6 : d > 0.12 ? 3 : undefined;
+};
+
+/** One depth plane: <DG cam={cam} z={ZI.counter}>…</DG>. `blur` = engine blurN id number. */
+export const DG: React.FC<{ cam: Cam; z: number; dx?: number; dy?: number; blur?: number; children?: React.ReactNode }> = ({
+  cam, z, dx = 0, dy = 0, blur, children,
+}) => (
+  <g transform={depthT(cam.cx, cam.cy, cam.s, z, dx, dy)} filter={blur ? `url(#blur${blur})` : undefined}>
+    {children}
+  </g>
+);
 
 // ---------- EXTERIOR planes ----------
 

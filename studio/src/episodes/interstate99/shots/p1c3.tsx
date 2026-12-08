@@ -22,11 +22,15 @@ export const P1S18: React.FC<ShotProps> = ({ t, len }) => {
     { f: len, p: idle(1025, ARTHUR_POS.y, ARTHUR_POS.s, { yaw: 0.55, look: 0.2, facing: 1, armL: { a: 16, b: -14 }, armR: { a: 34, b: -40 } }), ease: easeOut },
   ]);
   const aFace = faceAt(t, [[0, 'tired']]);
+  const caleb = { ...idle(1340, 780, 0.96, { yaw: -0.45, look: -0.7, armL: { a: 14, b: -14 }, armR: { a: 20, b: -22 } }), ...faceAt(t, [[0, 'worried']]) };
   const cam = { cx: kf(t, [[0, 1060], [len, 1080]]), cy: kf(t, [[0, 560], [len, 550]]), s: kf(t, [[0, 1.42], [len, 1.58]]) };
   return (
     <StoreStack t={t + 210} cam={cam} id="h1s18" dark={0.14} tubes={1} neon={0.9}
-      chars={<Hero look={ARTHUR} pose={{ ...arthur, ...aFace }} rimId="rimR" shadow={0} />}
-      charFeet={[feetY(arthur)]}
+      chars={[
+        <Hero key="a" look={ARTHUR} pose={{ ...arthur, ...aFace }} rimId="rimR" shadow={0} />,
+        <Hero key="c" look={CALEB} pose={caleb} rimId="rimL" shadow={0} />,
+      ]}
+      charFeet={[feetY(arthur), feetY(caleb)]}
       air={<Dust t={t} seed={51} x0={700} y0={360} w={900} h={350} n={20} o={0.28} />} />
   );
 };
@@ -37,11 +41,15 @@ export const P1S19: React.FC<ShotProps> = ({ t, len }) => {
     { f: len, p: idle(1035, ARTHUR_POS.y, 1.02, { yaw: 0.45, look: -0.5, headTilt: -0.1, armL: { a: 22, b: -24 }, armR: { a: 42, b: -52 } }), ease: easeOut },
   ]);
   const aFace = faceAt(t, [[0, 'worried']]);
+  const caleb = { ...idle(1340, 780, 0.96, { yaw: -0.45, look: -0.7, armL: { a: 14, b: -14 }, armR: { a: 20, b: -22 } }), ...faceAt(t, [[0, 'worried']]) };
   const cam = { cx: kf(t, [[0, 1040], [len, 1045]]), cy: kf(t, [[0, 555], [len, 545]]), s: kf(t, [[0, 1.88], [len, 2.08]]) };
   return (
     <StoreStack t={t + 225} cam={cam} id="h1s19" dark={0.2} tubes={0.9} neon={0.8}
-      chars={<Hero look={ARTHUR} pose={{ ...arthur, ...aFace }} rimId="rimR" shadow={0} />}
-      charFeet={[feetY(arthur)]} />
+      chars={[
+        <Hero key="a" look={ARTHUR} pose={{ ...arthur, ...aFace }} rimId="rimR" shadow={0} />,
+        <Hero key="c" look={CALEB} pose={caleb} rimId="rimL" shadow={0} />,
+      ]}
+      charFeet={[feetY(arthur), feetY(caleb)]} />
   );
 };
 
@@ -51,11 +59,15 @@ export const P1S20: React.FC<ShotProps> = ({ t, len }) => {
     { f: len, p: idle(1065, ARTHUR_POS.y, 0.98, { yaw: 0.72, look: 0.5, armL: { a: 44, b: -52 }, armR: { a: 30, b: -34 } }), ease: easeOut },
   ]);
   const aFace = faceAt(t, [[0, 'worried']]);
+  const caleb = { ...idle(1340, 780, 0.96, { yaw: -0.45, look: -0.7, armL: { a: 14, b: -14 }, armR: { a: 20, b: -22 } }), ...faceAt(t, [[0, 'worried']]) };
   const cam = { cx: kf(t, [[0, 1060], [len, 1080]]), cy: 580, s: kf(t, [[0, 1.55], [len, 1.68]]) };
   return (
     <StoreStack t={t + 238} cam={cam} id="h1s20" dark={0.18} tubes={0.95} neon={0.9}
-      chars={<Hero look={ARTHUR} pose={{ ...arthur, ...aFace }} rimId="rimR" shadow={0} />}
-      charFeet={[feetY(arthur)]} />
+      chars={[
+        <Hero key="a" look={ARTHUR} pose={{ ...arthur, ...aFace }} rimId="rimR" shadow={0} />,
+        <Hero key="c" look={CALEB} pose={caleb} rimId="rimL" shadow={0} />,
+      ]}
+      charFeet={[feetY(arthur), feetY(caleb)]} />
   );
 };
 
@@ -115,13 +127,17 @@ export const P1S23: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(ARTHUR_POS.x, ARTHUR_POS.y, 1.04, { yaw: 0.45, look: 0.5, armL: { a: 22, b: -24 }, armR: { a: 48, b: -22 }, handR: 'point' }) },
     { f: len, p: idle(ARTHUR_POS.x + 8, ARTHUR_POS.y, 1.04, { yaw: 0.5, look: 0.6, tilt: 0.05, armL: { a: 28, b: -30 }, armR: { a: 58, b: -18 }, handR: 'point' }), ease: easeOut },
   ]);
+  const caleb = { ...idle(1340, 780, 0.96, { yaw: -0.45, look: -0.7, armL: { a: 14, b: -14 }, armR: { a: 20, b: -22 } }), ...faceAt(t, [[0, 'worried']]) };
   const cam = { cx: kf(t, [[0, 1060], [len, 1080]]), cy: 560, s: kf(t, [[0, 1.72], [len, 1.88]]) };
   const [tx, ty] = scr(1070, 560, 1.8, ...headTop(arthur));
   return (
     <>
       <StoreStack t={t + 279} cam={cam} id="h1s23" dark={0.22} tubes={0.9} neon={0.85}
-        chars={<Hero look={ARTHUR} pose={{ ...arthur, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />}
-        charFeet={[feetY(arthur)]} />
+        chars={[
+          <Hero key="a" look={ARTHUR} pose={{ ...arthur, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />,
+          <Hero key="c" look={CALEB} pose={caleb} rimId="rimL" shadow={0} />,
+        ]}
+        charFeet={[feetY(arthur), feetY(caleb)]} />
       <Say x={560} y={230} tx={tx} ty={ty} text="Don't improvise. Don't get curious. Don't play the hero." at={13} until={len} t={t} maxW={480} />
     </>
   );
@@ -157,13 +173,17 @@ export const P1S25: React.FC<ShotProps> = ({ t, len }) => {
     { f: 65, p: idle(1190, 795, 0.94, { yaw: -0.65, look: -0.5, facing: -1, armL: { a: 45, b: -15 } }), ease: easeOut },
     { f: len, p: idle(1235, 795, 0.92, { yaw: -0.8, look: -0.6, facing: -1, armL: { a: 20, b: -10 } }), ease: easeIn },
   ]);
+  const caleb = { ...idle(1340, 780, 0.96, { yaw: -0.45, look: -0.7, armL: { a: 14, b: -14 }, armR: { a: 20, b: -22 } }), ...faceAt(t, [[0, 'worried']]) };
   const cam = { cx: kf(t, [[0, 1140], [len, 1180]]), cy: 550, s: kf(t, [[0, 1.45], [len, 1.58]]) };
   const [tx, ty] = scr(1160, 550, 1.5, ...headTop(arthur));
   return (
     <>
       <StoreStack t={t + 304} cam={cam} id="h1s25" dark={0.24} tubes={0.9} neon={0.85}
-        chars={<Hero look={ARTHUR} pose={{ ...arthur, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />}
-        charFeet={[feetY(arthur)]} />
+        chars={[
+          <Hero key="a" look={ARTHUR} pose={{ ...arthur, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0} />,
+          <Hero key="c" look={CALEB} pose={caleb} rimId="rimL" shadow={0} />,
+        ]}
+        charFeet={[feetY(arthur), feetY(caleb)]} />
       <Say x={640} y={230} tx={tx} ty={ty} text="Do not open the door after midnight." at={13} until={64} t={t} maxW={440} />
     </>
   );

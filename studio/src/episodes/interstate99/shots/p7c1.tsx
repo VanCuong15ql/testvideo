@@ -109,13 +109,18 @@ export const P7S8: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(1020, 800, 1.0, { yaw: 0.45, look: 0.5, headTilt: -0.05 }) },
     { f: len, p: idle(1020, 800, 1.0, { yaw: 0.4, look: 0.4, headTilt: 0.06, armR: { a: 28, b: -38 } }), ease: easeOut },
   ]);
+  const caleb = { ...idle(1360, 845, 0.96, { yaw: -0.4, look: -0.6, squash: 0.3, armR: { a: 54, b: -38 } }), ...faceAt(t, [[0, 'worried']]) };
   const full = { ...cop, ...faceAt(t, [[0, 'neutral']]) };
   const cam = { cx: 1060, cy: 560, s: kf(t, [[0, 1.55], [len, 1.7]]) };
   return (
     <StoreStack t={t + 2352} cam={cam} id="h7s8" dark={0.2} tubes={0.5} neon={0}
       out={DawnOut(t)}
-      chars={<Hero look={COP} pose={full} rimId="rimL" shadow={0} />}
-      charFeet={[feetY(full)]} />
+      chars={[
+        <Hero key="c" look={COP} pose={full} rimId="rimL" shadow={0} />,
+        <Hero key="k" look={CALEB} pose={caleb} rimId="rimR" shadow={0} />,
+      ]}
+      charFeet={[feetY(full), feetY(caleb)]}
+      air={<line x1={1300} y1={815} x2={1245} y2={705} stroke="#5A6270" strokeWidth={10} strokeLinecap="round" />} />
   );
 };
 
@@ -124,14 +129,21 @@ export const P7S9: React.FC<ShotProps> = ({ t, len }) => {
     { f: 0, p: idle(1020, 800, 1.04, { yaw: 0.45, look: 0.5, headTilt: 0.05 }) },
     { f: len, p: idle(1020, 800, 1.04, { yaw: 0.4, look: 0.45, headTilt: -0.06 }), ease: easeOut },
   ]);
+  const caleb = { ...idle(1360, 845, 0.96, { yaw: -0.4, look: -0.6, squash: 0.3, armR: { a: 54, b: -38 } }), ...faceAt(t, [[0, 'worried']]) };
   const full = { ...cop, ...faceAt(t, [[0, 'happy']]) };
   const cam = { cx: 1040, cy: 540, s: kf(t, [[0, 1.72], [len, 1.88]]) };
   return (
     <StoreStack t={t + 2366} cam={cam} id="h7s9" dark={0.2} tubes={0.5} neon={0}
       out={DawnOut(t)}
-      chars={<Hero look={COP} pose={full} rimId="rimL" shadow={0} />}
-      charFeet={[feetY(full)]}
-      air={<Dust t={t} seed={281} x0={780} y0={360} w={700} h={340} n={18} o={0.25} />} />
+      chars={[
+        <Hero key="c" look={COP} pose={full} rimId="rimL" shadow={0} />,
+        <Hero key="k" look={CALEB} pose={caleb} rimId="rimR" shadow={0} />,
+      ]}
+      charFeet={[feetY(full), feetY(caleb)]}
+      air={[
+        <line key="bar" x1={1300} y1={815} x2={1245} y2={705} stroke="#5A6270" strokeWidth={10} strokeLinecap="round" />,
+        <Dust key="d" t={t} seed={281} x0={780} y0={360} w={700} h={340} n={18} o={0.25} />,
+      ]} />
   );
 };
 

@@ -14,16 +14,18 @@ const {
   CALEB, RAINMAN, CAL_SEAT,
   camT, kf, easeOut, poseAt, faceAt, idle, Hero,
   CounterProps, Notebook, WaterBottles, Coin64, Tag,
-  LotStack, StoreStack, HallStack, charZ, feetY, scrZ, ZI, ZL, DG, zAt,
+  LotStack, StoreStack, HallStack, charZ, feetY, scrZ, ZI, ZL, DG, zAt, Flashback,
 } = K;
 
 export const P2S18: React.FC<ShotProps> = ({ t, len }) => {
   const cam = { cx: kf(t, [[0, 1140], [len, 1180]]), cy: kf(t, [[0, 360], [len, 340]]), s: kf(t, [[0, 1.55], [len, 1.78]]) };
   return (
     <>
-      <LotStack t={t + 540} cam={cam} id="h2s18" time="night"
-        mid={<DG cam={cam} z={ZL.set}><NeonOpen x={1180} y={318} w={380} flicker={0.9 + 0.1 * Math.sin(t * 0.4)} id="h2s18n" /></DG>}
-        snowN={85} snowWind={34} />
+      <Flashback t={t}>
+        <LotStack t={t + 540} cam={cam} id="h2s18" time="night"
+          mid={<DG cam={cam} z={ZL.set}><NeonOpen x={1180} y={318} w={380} flicker={0.9 + 0.1 * Math.sin(t * 0.4)} id="h2s18n" /></DG>}
+          snowN={85} snowWind={34} />
+      </Flashback>
       <Tag x={960} y={115} t={t - 6} text="RULE 1: KEEP THE OPEN SIGN LIT" w={440} />
     </>
   );
@@ -62,15 +64,17 @@ export const P2S21: React.FC<ShotProps> = ({ t, len }) => {
   const propsY = 672; // counter face world-y — props sit on the counter plane
   return (
     <>
-    <StoreStack t={t + 585} cam={cam} id="h2s21" dark={0.24} tubes={0.85}
-      chars={<Hero look={RAINMAN} pose={full} rimId="rimR" shadow={0} />}
-      charFeet={[feetY(full)]}
-      counter={
-        <>
-          <WaterBottles x={1150} y={propsY} s={1.0} />
-          <Coin64 x={1230} y={668} r={14} t={t} />
-        </>
-      } />
+    <Flashback t={t}>
+      <StoreStack t={t + 585} cam={cam} id="h2s21" dark={0.24} tubes={0.85}
+        chars={<Hero look={RAINMAN} pose={full} rimId="rimR" shadow={0} />}
+        charFeet={[feetY(full)]}
+        counter={
+          <>
+            <WaterBottles x={1150} y={propsY} s={1.0} />
+            <Coin64 x={1230} y={668} r={14} t={t} />
+          </>
+        } />
+    </Flashback>
     <Tag x={960} y={115} t={t - 6} text="RULE 2: 3 WATERS + OLD COIN" w={520} />
     </>
   );
@@ -94,8 +98,10 @@ export const P2S23: React.FC<ShotProps> = ({ t, len }) => {
   const cam = { cx: 960, cy: kf(t, [[0, 560], [len, 535]]), s: kf(t, [[0, 1.15], [len, 1.32]]) };
   return (
     <>
-      <HallStack t={t + 610} cam={cam} id="h2s23" dark={0.22} doorGlow={0.35}
-        mid={<Dust t={t} seed={121} x0={700} y0={300} w={520} h={400} n={18} o={0.32} />} />
+      <Flashback t={t}>
+        <HallStack t={t + 610} cam={cam} id="h2s23" dark={0.22} doorGlow={0.35}
+          mid={<Dust t={t} seed={121} x0={700} y0={300} w={520} h={400} n={18} o={0.32} />} />
+      </Flashback>
       <Tag x={960} y={115} t={t - 6} text="RULE 3: STOCKROOM KNOCKS" w={440} />
     </>
   );
@@ -110,9 +116,11 @@ export const P2S24: React.FC<ShotProps> = ({ t, len }) => {
   const full = { ...caleb, ...faceAt(t, [[0, 'worried']]) };
   const cam = { cx: 950, cy: 560, s: kf(t, [[0, 1.55], [len, 1.72]]) };
   return (
-    <HallStack t={t + 622} cam={cam} id="h2s24" dark={0.25} doorGlow={0.4}
-      chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
-      charFeet={[feetY(full)]} />
+    <Flashback t={t}>
+      <HallStack t={t + 622} cam={cam} id="h2s24" dark={0.25} doorGlow={0.4}
+        chars={<Hero look={CALEB} pose={full} rimId="rimR" shadow={0} />}
+        charFeet={[feetY(full)]} />
+    </Flashback>
   );
 };
 
@@ -124,9 +132,11 @@ export const P2S25: React.FC<ShotProps> = ({ t, len }) => {
   const full = { ...caleb, ...faceAt(t, [[0, 'worried']]) };
   const cam = { cx: kf(t, [[0, 960], [len, 900]]), cy: 540, s: kf(t, [[0, 1.28], [len, 1.18]]) };
   return (
-    <HallStack t={t + 634} cam={cam} id="h2s25" dark={kf(t, [[0, 0.25], [len, 0.72]])}
-      chars={<Hero look={CALEB} pose={full} rimId="rimL" shadow={0} />}
-      charFeet={[feetY(full)]} />
+    <Flashback t={t}>
+      <HallStack t={t + 634} cam={cam} id="h2s25" dark={kf(t, [[0, 0.25], [len, 0.72]])}
+        chars={<Hero look={CALEB} pose={full} rimId="rimL" shadow={0} />}
+        charFeet={[feetY(full)]} />
+    </Flashback>
   );
 };
 

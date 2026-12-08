@@ -168,8 +168,28 @@ parallax is what sells depth. Convention:
   `LotStack` / `HallStack` (or manual `DG` planes for one-offs) instead of a bare `camT` group; keep
   screen-space siblings (Say bubbles, Tag, NoteCard, DreadPulse) **outside** the camera groups —
   `scrZ` (not `scr`) computes their tail-tip projection on the speaker's plane.
-- Documents/inserts (contract pages, ledger cards, memory vignettes) stay flat — they are meant to read
-  as flat paper. Characters inside them still get `charZ`.
+- **Occlusion is automatic per character**: the stacks sort `charFeet` by `charZ` before drawing, so a
+  nearer character always overlaps a farther one regardless of array order. Caller-supplied `mid` /
+  `air` / `counter` nodes are NOT sorted — place them in far→near JSX order yourself.
+- **DOF blur is automatic**: `dofBlur(z, focusZ)` blurs planes away from the focus plane (engine
+  `blur3/6/10` filters); stacks default `focusZ` to the character plane and `dof={false}` disables it.
+  Characters on their own `charZ` planes blur too when they stand well behind/ahead of the focus.
+- **Documents/inserts** (contract pages, ledger cards, memory vignettes) stay flat — they are meant to
+  read as flat paper. Characters inside them still get `charZ`.
+
+**Blocking continuity rules** (user-report traps — see `references/traps.md`):
+
+- **Everyone present stays rendered.** A close-up is a camera move, not a cut to an empty room: keep
+  every character who is physically in the scene in `chars`, even if they land at the frame edge or
+  partially out of frame. Never drop a present character just because the shot focuses someone else.
+- **Characters must enter through a door.** Nobody pops into frame mid-scene — entrances/exits go
+  through a door, window, or edge of frame with a walk cycle (`travel`), then settle into position.
+- **Imagined/memory beats get the `Flashback` wrapper** (sepia + desaturate + vignette + film weave,
+  in `common.tsx`) so the viewer reads them as "in their head", not real time — otherwise imagined
+  characters look like continuity errors.
+- **Cinematic accents** (all screen/world-space, keep Say/Tag outside): `FocusDim` (radial edge dim,
+  draw after stacks), `shake(t, from, len, amp)` added to `cam.cx/cy` on impact beats, `DreadPulse` for
+  dread. Use sparingly — one accent per beat.
 
 ### 5. Sound
 
