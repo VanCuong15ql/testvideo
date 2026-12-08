@@ -35,7 +35,8 @@ Describe the physical source, the material and the length: "a ceramic coffee mug
 scattering and liquid splash" beats "smash sound". Add "cartoon" for exaggerated comedy sounds (a tiptoe, dizzy
 birds), "short" for one-shots, "no voices" for ambiences. Durations: 0.5 to 1.6 s for hits, 2 to 12 s for
 ambiences, the episode's length for the music bed ("playful quirky cartoon background music, pizzicato strings,
-glockenspiel and soft bass, light and curious, 110 bpm, no vocals").
+glockenspiel and soft bass, light and curious, 110 bpm, no vocals"). If the bed clip is shorter than the span it
+must cover, set `"loop": true` in `episode.json`'s `music` block — `sfx.py` tiles it to fill `from`→`until`.
 
 Check the library first (`python <skill>/scripts/sfx.py <slug> --dry` lists what's cached): reuse a clip by giving
 it the same name, prompt and length.
