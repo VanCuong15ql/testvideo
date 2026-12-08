@@ -13,8 +13,9 @@ Writes public/<slug>/sfx.wav and music.wav, sets their volumes in timeline.json,
                                                         where the clip is cut with a short fade
   "repeats": [{"at": cue, "clip": name, "n": 15, "every": 2, "gain": [lo, hi], "pitch": [lo, hi]}]
                                                         one clip many times, each pitched a little differently
-  "music":   {"clip": name, "until": cue, "reverse_looks": ["rewind"], "from": cue}
-                                                        the bed starts at "from" (default 0), cut at "until"; during a look
+  "music":   {"clip": name, "until": cue, "reverse_looks": ["rewind"], "from": cue, "loop": true}
+                                                        the bed starts at "from" (default 0), cut at "until"; "loop"
+                                                        tiles the clip to fill the whole span; during a look
                                                         listed in reverse_looks it plays what just played, backwards
   "levels":  {"sfx_lu": 1.5, "music_lu": -9.5}         integrated loudness of each stem against the voice's
 }
@@ -115,6 +116,11 @@ M = S.get('music')
 if M:
     m = clips[M['clip']]
     m0 = int(cue(M['from']) / FPS * SR) if M.get('from') else 0
+    if M.get('loop') and len(m):
+        span_end = int(cue(M['until']) / FPS * SR) if M.get('until') else len(music)
+        span = max(0, span_end - m0)
+        if span > len(m):
+            m = np.tile(m, int(np.ceil(span / len(m))))[:span]
     n = min(len(music) - m0, len(m))
     music[m0:m0 + n] = m[:n]
     for seg_look in M.get('reverse_looks', []):
