@@ -8,8 +8,8 @@ import * as K from './common';
 const { JUNE, VIVIAN, WILLA, SewingMachine, WeddingDress, Scissors, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, Bedroom, BEDROOM, bedTop, WINDOW, Say, LightVeil, Dust, Foreground } = K;
 
 // ---------- workshop blocking ----------
-const WS_JUNE = { x: 960, y: 780, s: 1.0 };
-const WS_TABLE = { x: 960, y: 750 };
+const WS_JUNE = { x: 960, y: 680, s: 1.0 };  // Adjusted y from 780 to 680 (higher position)
+const WS_TABLE = { x: 960, y: 650 };
 
 // P1S1: "Chương 1 / Người mẹ trong gương" — title card over the workshop
 export const P1S1: React.FC<ShotProps> = ({ t, len }) => {
@@ -26,11 +26,11 @@ export const P1S1: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S2: React.FC<ShotProps> = ({ t, len }) => {
   const pose = idle(WS_JUNE.x, WS_JUNE.y, WS_JUNE.s, { yaw: 0.3, look: 0.3, armR: { a: 30, b: -20 } });
   return (
-    <g transform={camT(960, 540, kf(t, [[0, 0.85], [len, 0.9]]))}>
-      <Workshop t={t + 120} id="seamstress" lamp={0.6} />
+    <g transform={camT(kf(t, [[0, 960], [len * 0.5, 1000], [len, 920]]), kf(t, [[0, 540], [len * 0.5, 500], [len, 550]]), kf(t, [[0, 0.6], [len * 0.5, 0.8], [len, 0.7]]))}>
+      <Workshop t={t + 120} id="seamstress" lamp={0.6 + 0.1 * Math.sin(t * 0.5)} />
       <K.Hero look={JUNE} pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) }} rimId="rimR" shadow={0.5} />
-      <SewingMachine x={1200} y={750} s={0.8} t={t} />
-      <WeddingDress x={700} y={720} s={0.7} />
+      <SewingMachine x={1150} y={620} s={1.0} t={t} />
+      <WeddingDress x={720} y={590} s={0.8} />
     </g>
   );
 };
@@ -43,10 +43,10 @@ export const P1S3: React.FC<ShotProps> = ({ t, len }) => {
     { f: len, p: { armR: { a: 40, b: -25 } } },
   ]);
   return (
-    <g transform={camT(960, 600, kf(t, [[0, 1.8], [len, 2.0]]))}>
-      <Workshop t={t + 140} id="seamstress" lamp={0.6} />
+    <g transform={camT(960, 600, kf(t, [[0, 2.2], [len, 2.5]]))}>
+      <Workshop t={t + 140} id="seamstress" lamp={0.65} />
       <K.Hero look={JUNE} pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) }} rimId="rimR" shadow={0.5} />
-      <SewingMachine x={1100} y={750} s={1.2} t={t} />
+      <SewingMachine x={1100} y={650} s={1.3} t={t} />
     </g>
   );
 };

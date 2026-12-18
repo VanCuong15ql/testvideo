@@ -8,9 +8,9 @@ import * as K from './common';
 const { JUNE, VIVIAN, WILLA, OWEN, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, Say, LightVeil, Dust, Foreground, travel } = K;
 
 // ---------- blocking ----------
-const HL_JUNE = { x: 700, y: 820, s: 1.0 };
-const HL_WILLA = { x: 500, y: 860, s: 0.7 };
-const HL_OWEN = { x: 1200, y: 780, s: 1.0 };
+const HL_JUNE = { x: 700, y: 720, s: 1.0 };  // Adjusted y from 820 to 720
+const HL_WILLA = { x: 500, y: 760, s: 0.7 };  // Adjusted y from 860 to 760
+const HL_OWEN = { x: 1200, y: 680, s: 1.0 };  // Adjusted y from 780 to 680
 
 // P1S31: "Con xin lỗi, con sẽ không làm bẩn áo mẹ đâu" — Willa flinches
 export const P1S31: React.FC<ShotProps> = ({ t, len }) => {

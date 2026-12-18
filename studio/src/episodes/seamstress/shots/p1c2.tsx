@@ -8,12 +8,12 @@ import * as K from './common';
 const { JUNE, VIVIAN, WILLA, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, BEDROOM, bedTop, bedSit, BedDuvet, LAMP, WINDOW, Say, LightVeil, Dust, Foreground, travel } = K;
 
 // ---------- bedroom blocking ----------
-const BD_JUNE = { x: 900, y: 780, s: 0.95 };
-const BD_DOOR = { x: 1400, y: 760 };
+const BD_JUNE = { x: 900, y: 680, s: 0.95 };  // Adjusted y from 780 to 680
+const BD_DOOR = { x: 1400, y: 660 };
 
 // ---------- hallway blocking ----------
-const HL_JUNE = { x: 700, y: 820, s: 1.0 };
-const HL_WILLA = { x: 500, y: 860, s: 0.7 };
+const HL_JUNE = { x: 700, y: 720, s: 1.0 };  // Adjusted y from 820 to 720
+const HL_WILLA = { x: 500, y: 760, s: 0.7 };  // Adjusted y from 860 to 760
 
 // P1S14: "Khi mở mắt lần nữa, cô nghe thấy tiếng một đứa trẻ thì thầm ở bên ngoài" — June wakes up in strange bedroom
 export const P1S14: React.FC<ShotProps> = ({ t, len }) => {
