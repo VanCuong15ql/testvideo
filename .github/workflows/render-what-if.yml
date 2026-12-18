@@ -77,7 +77,7 @@ jobs:
               done
             fi
             s="${s:-sandglass}"
-            rt="video"  # default to video on push
+            rt="storyboard"  # default to storyboard on push (TEMPORARY for seamstress)
             si="10"
           fi
           echo "slug=$s" >> "$GITHUB_OUTPUT"
