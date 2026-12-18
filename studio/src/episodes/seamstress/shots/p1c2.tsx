@@ -1,11 +1,11 @@
 import React from 'react';
-import { ShotMap, ShotProps, Pose } from '../../../engine';
+import { ShotMap, ShotProps, Pose, Bedroom } from '../../../engine';
 import * as K from './common';
 
 // Scene p1c2 — Căn phòng xa lạ & Đứa trẻ trên hành lang: June tỉnh dậy trong phòng Vivian,
 // gặp Willa ở hành lang. P1S14–P1S30. Sets: Bedroom (Vivian's), Hallway.
 
-const { JUNE, VIVIAN, WILLA, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, Bedroom, BEDROOM, bedTop, bedSit, BedDuvet, LAMP, WINDOW, Say, LightVeil, Dust, Foreground, travel } = K;
+const { JUNE, VIVIAN, WILLA, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, BEDROOM, bedTop, bedSit, BedDuvet, LAMP, WINDOW, Say, LightVeil, Dust, Foreground, travel } = K;
 
 // ---------- bedroom blocking ----------
 const BD_JUNE = { x: 900, y: 780, s: 0.95 };

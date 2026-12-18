@@ -1,11 +1,11 @@
 import React from 'react';
-import { ShotMap, ShotProps, Pose } from '../../../engine';
+import { ShotMap, ShotProps, Pose, Bedroom } from '../../../engine';
 import * as K from './common';
 
 // Scene p1c3 — Owen xuất hiện và ký ức Vivian: Willa freezes, Owen appears,
 // June gets Vivian's memories. P1S31–P1S52. Sets: Hallway, Bedroom.
 
-const { JUNE, VIVIAN, WILLA, OWEN, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, Say, LightVeil, Dust, Foreground, travel, Bedroom } = K;
+const { JUNE, VIVIAN, WILLA, OWEN, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, Say, LightVeil, Dust, Foreground, travel } = K;
 
 // ---------- blocking ----------
 const HL_JUNE = { x: 700, y: 820, s: 1.0 };

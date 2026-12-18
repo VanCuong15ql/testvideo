@@ -1,11 +1,11 @@
 import React from 'react';
-import { ShotMap, ShotProps, Pose } from '../../../engine';
+import { ShotMap, ShotProps, Pose, Workshop } from '../../../engine';
 import * as K from './common';
 
 // Scene p1c1 — Xưởng may lúc nửa đêm: June làm việc, ngã xỉu, tỉnh dậy ở phòng khác
 // P1S1–P1S13. Sets: Workshop, then Bedroom (Vivian's room).
 
-const { JUNE, VIVIAN, WILLA, SewingMachine, WeddingDress, Scissors, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, Bedroom, BEDROOM, bedTop, WINDOW, Say, LightVeil, Dust, Foreground, Workshop } = K;
+const { JUNE, VIVIAN, WILLA, SewingMachine, WeddingDress, Scissors, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, Bedroom, BEDROOM, bedTop, WINDOW, Say, LightVeil, Dust, Foreground } = K;
 
 // ---------- workshop blocking ----------
 const WS_JUNE = { x: 960, y: 780, s: 1.0 };
