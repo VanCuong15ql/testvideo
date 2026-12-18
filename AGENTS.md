@@ -8,8 +8,8 @@ root `SKILL.md`). This file is the map and the command cheat-sheet; `references/
 ## Layout
 
 - Skill — `.devin/skills/what-if-animation/SKILL.md` (pipeline: script pages → voice → user captions →
-  plan_srt → shots → sound → CI render; no image passes — typecheck + camaudit, review on the CI video) and
-  the GitHub Actions render flow. Follow it in order.
+  plan_srt → shots → storyboard on CI (multi-threaded, loop until approved) → sound → CI render; storyboard
+  pass required before final video) and the GitHub Actions render flow. Follow it in order.
 - `references/` — look.md, kit.md, sound.md, voice.md, traps.md (read the one each step names).
 - `scripts/` — pipeline scripts (Python 3.9+, numpy+Pillow; **no Whisper** — timing comes from the user's
   SRT): `voice_story.py` (multi-page stories), `plan_srt.py` (user-SRT planner — the only planner),
@@ -57,9 +57,15 @@ python ../scripts/ci_wait.py <slug>               # poll until the HEAD render f
   Once the SRT arrives, plan with `python scripts/plan_srt.py <slug> --srt-dir "I:/My Drive/audiovideo/caption"`
   (writes plan.json/timeline.json/episode.json from cue timings — do not correct user timings); thermos-run
   traps are in `references/traps.md` → "Captioned-story run".
-  **No image passes at all:** no storyboard, no stills, no motion grids — long episodes go straight to the CI
-  render and get reviewed on the video. Before pushing, run `scripts/camaudit.py <slug>` — camera frames that
-  exceed set bounds render as black margins (see `references/traps.md` → rules review round 1).
+- **Storyboard pass on CI is mandatory.** After writing shots, trigger a storyboard render on GitHub Actions
+  with `render_type=storyboard` (multi-threaded still images, never local). Download with
+  `python scripts/ci_fetch.py <slug>` and review the images in `studio/out/<slug>/ci/storyboard/`. Loop:
+  adjust shots → commit/push → render storyboard → download → review until quality is met. Then pause and show
+  the storyboard to the user. Wait for their approval: if OK, continue to sound; if changes requested, apply
+  feedback and repeat the storyboard loop.
+- **Continuous camera angle changes.** Never keep the camera angle fixed for long periods. Vary the camera
+  continuously to keep the video engaging — change angles, zoom levels, or perspective every few seconds.
+  Motivated camera moves (zoom/pan toward the subject) are preferred, but avoid static shots (>5 seconds).
 - Speech bubbles for quoted dialogue: comic style, timed to word spans, tail on the speaker — pattern in
   `references/look.md` → On-screen text. Any border/box/cloud around text must auto-fit it via `wrapWords` +
   `textW` (`src/engine/ui.tsx`) — never hardcode box size for variable text.

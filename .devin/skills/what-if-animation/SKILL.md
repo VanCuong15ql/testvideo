@@ -44,8 +44,14 @@ copy it again and do not create `what-if-studio/`; every episode lives in `studi
   at hand-over time, it can lag.
 - **No Whisper, no word timestamps.** Timing comes from the user's SRT only. Shots cue on shot ids, frames and
   seconds (`P1S3+2`, `f:46`, `s:1.5`) — there is no `words.json` anymore.
-- **No image passes.** No storyboard, no stills, no motion grids — the pre-push checks are `npx tsc --noEmit`
-  and `scripts/camaudit.py <slug>`; everything visual is reviewed on the CI-rendered video.
+- **Storyboard pass on GitHub Actions.** After writing shots, create a storyboard render on GitHub Actions
+  (multi-threaded parallel splits, never local — local machines are too weak). Download and review it. Repeat
+  the loop (adjust shots → render storyboard → download → review) until the storyboard meets quality standards.
+  Then pause and show the storyboard to the user. Wait for user approval: if they say OK, continue to video render;
+  if they request changes, apply their feedback and repeat the storyboard loop.
+- **Continuous camera angle changes.** Never keep the camera angle fixed for long periods. Vary the camera
+  continuously to keep the video engaging — change angles, zoom levels, or perspective every few seconds.
+  Motivated camera moves (zoom/pan toward the subject) are preferred, but avoid static shots.
 - **Design before code, per scene.** Before writing a scene's shots, write its design note (in the scene file's
   header comment or the brief): the set's object inventory, the depth layers (foreground/midground/background),
   where each character blocks, and the keyframe budget — every shot gets ≥3 independently moving elements
@@ -190,8 +196,45 @@ parallax is what sells depth. Convention:
 - **Cinematic accents** (all screen/world-space, keep Say/Tag outside): `FocusDim` (radial edge dim,
   draw after stacks), `shake(t, from, len, amp)` added to `cam.cx/cy` on impact beats, `DreadPulse` for
   dread. Use sparingly — one accent per beat.
+- **Camera angle variety.** Every shot must have camera motion or angle changes. Avoid static shots —
+  pan, zoom, or change perspective every few seconds to keep viewers engaged. Long static shots are
+  a trap; if a shot lasts >5 seconds, it must have some camera movement (dolly, push, pull, or orbit).
 
-### 5. Sound
+### 5. Storyboard render on GitHub Actions
+
+Commit the shot files (`episode.json`, `shots.tsx`, `index.tsx`, `timeline.json`, `plan.json`) and push to
+trigger a storyboard render on GitHub Actions. The workflow splits the timeline into chunks and renders
+still frames in parallel (multi-threaded) to generate a storyboard. This runs on CI — never locally,
+as local machines are too weak for this workload.
+
+**Agent must wait for render automatically** — after pushing, run `ci_wait.py <slug>` to poll until the
+GitHub Actions render completes, then auto-fetch the artifact. Do not ask the user to wait or manually check the render status.
+
+```bash
+cd studio && python ../scripts/ci_wait.py <slug>   # poll until render completes, then auto-fetch
+```
+
+The script will wait for the render to complete and automatically download the storyboard artifact to
+`studio/out/<slug>/ci/storyboard/`.
+
+Review the storyboard images in `studio/out/<slug>/ci/storyboard/`. Check:
+- Camera angle variety (continuous changes, no long static shots)
+- Character blocking and continuity
+- Scene composition and depth
+- Overall visual quality
+
+If the storyboard needs fixes:
+1. Adjust the shots code (`shots/p{n}c{m}.tsx`)
+2. Commit and push again
+3. Run `ci_wait.py <slug>` to wait for the new render
+4. Review the downloaded storyboard again
+
+Repeat this loop until the storyboard meets quality standards. Then **pause and show the storyboard to the
+user**. Wait for their approval:
+- If they say OK → proceed to Step 6 (Sound)
+- If they request changes → apply their feedback and repeat the storyboard loop
+
+### 6. Sound
 
 Read `references/sound.md`. Add `sound` to `episode.json`: clips (prompt and length), one event per visible
 action cued to its shot, ambiences, music bed, levels. Reuse `library/sfx/` clips verbatim (same name + prompt +
@@ -206,12 +249,13 @@ python ../scripts/mixcheck.py <slug>   # no sound event within 3 dB of a spoken 
 Cues are shot ids (`P1S3`, `P1S3+2`), frames (`f:46`) and seconds (`s:1.5`) — there is no `words.json`, so cue
 on shot boundaries or fixed offsets, not on individual words.
 
-### 6. Render on GitHub Actions and hand over
+### 7. Final video render on GitHub Actions and hand over
 
-Video renders on CI — push to `main` or dispatch `.github/workflows/render-what-if.yml` with the slug. Commit
-`episode.json`, `shots.tsx`, `index.tsx`, `timeline.json` and `plan.json` under the episode dir; `public/`
-audio stays gitignored. The workflow renders silent chunks in parallel and uploads `what-if-<slug>-video` +
-`what-if-<slug>` artifacts — see "Rendering on GitHub Actions" below for the fetch + audio-mux recipe.
+After storyboard approval and sound design, render the final video on CI — push to `main` or dispatch
+`.github/workflows/render-what-if.yml` with the slug. Commit `episode.json`, `shots.tsx`, `index.tsx`,
+`timeline.json` and `plan.json` under the episode dir; `public/` audio stays gitignored. The workflow
+renders silent chunks in parallel and uploads `what-if-<slug>-video` + `what-if-<slug>` artifacts — see
+"Rendering on GitHub Actions" below for the fetch + audio-mux recipe.
 
 **After pushing, stop.** The render takes tens of minutes — end the turn and wait for the user to say the
 GitHub render is done before fetching artifacts or muxing audio.

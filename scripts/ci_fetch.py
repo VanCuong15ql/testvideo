@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Download the latest CI-rendered video artifact for an episode.
+"""Download the latest CI-rendered video or storyboard artifact for an episode.
 
 Finds the newest successful run of render-what-if.yml, picks the
-`what-if-<slug>-video` artifact, and downloads it with aria2c (16 connections)
-when available, falling back to curl. Extracts <slug>-final.mp4 into
-studio/out/<slug>/ci/.
+`what-if-<slug>-video` (for video) or `what-if-<slug>-storyboard` (for storyboard)
+artifact, and downloads it with aria2c (16 connections) when available, falling back
+to curl. Extracts <slug>-final.mp4 into studio/out/<slug>/ci/ for video, or
+storyboard images into studio/out/<slug>/ci/storyboard/ for storyboard.
 
 Usage (from anywhere in the repo):
-    python scripts/ci_fetch.py rules [--run <id>] [--out <dir>]
+    python scripts/ci_fetch.py <slug> [--type video|storyboard] [--run <id>] [--out <dir>]
 
 Needs: git credential for github.com (push access), aria2c on PATH for the
 fast path (winget install aria2.aria2).
@@ -65,7 +66,7 @@ def api(tok, path):
         return json.load(r)
 
 
-def find_artifact(tok, repo, slug, run_id):
+def find_artifact(tok, repo, slug, run_id, artifact_type="video"):
     if run_id is None:
         wf = api(tok, f"/repos/{repo}/actions/workflows")
         wf_id = next(w["id"] for w in wf["workflows"]
@@ -76,7 +77,10 @@ def find_artifact(tok, repo, slug, run_id):
         run_id = run["id"]
         print(f"latest successful run: {run_id} ({run['head_sha'][:7]})")
     arts = api(tok, f"/repos/{repo}/actions/runs/{run_id}/artifacts")["artifacts"]
-    want = f"what-if-{slug}-video"
+    if artifact_type == "storyboard":
+        want = f"what-if-{slug}-storyboard"
+    else:
+        want = f"what-if-{slug}-video"
     art = next((a for a in arts if a["name"] == want), None)
     if art is None:
         sys.exit(f"artifact {want!r} not in run {run_id}; have: "
@@ -137,6 +141,8 @@ def download(tok, repo, art_id, size_mb, dest_zip):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slug")
+    ap.add_argument("--type", choices=["video", "storyboard"], default="video",
+                    help="artifact type to download (default: video)")
     ap.add_argument("--run", type=int, help="workflow run id (default: latest success)")
     ap.add_argument("--out", help="output dir (default: studio/out/<slug>/ci)")
     a = ap.parse_args()
@@ -144,19 +150,30 @@ def main():
     root = repo_root()
     repo = github_repo(root)
     tok = token()
-    art_id, size_mb = find_artifact(tok, repo, a.slug, a.run)
+    art_id, size_mb = find_artifact(tok, repo, a.slug, a.run, a.type)
 
     out = Path(a.out) if a.out else root / "studio" / "out" / a.slug / "ci"
     out.mkdir(parents=True, exist_ok=True)
-    dest_zip = out / f"{a.slug}-video.zip"
+    if a.type == "storyboard":
+        dest_zip = out / f"{a.slug}-storyboard.zip"
+    else:
+        dest_zip = out / f"{a.slug}-video.zip"
     download(tok, repo, art_id, size_mb, dest_zip)
 
     with zipfile.ZipFile(dest_zip) as z:
         names = z.namelist()
         z.extractall(out)
     dest_zip.unlink()
-    mp4 = out / f"{a.slug}-final.mp4"
-    print(f"done: {mp4} ({mp4.stat().st_size // 2**20} MB) from {names}")
+
+    if a.type == "storyboard":
+        storyboard_dir = out / "storyboard"
+        if storyboard_dir.exists():
+            print(f"done: storyboard images in {storyboard_dir}/")
+        else:
+            print(f"done: extracted to {out}/")
+    else:
+        mp4 = out / f"{a.slug}-final.mp4"
+        print(f"done: {mp4} ({mp4.stat().st_size // 2**20} MB) from {names}")
 
 
 if __name__ == "__main__":
