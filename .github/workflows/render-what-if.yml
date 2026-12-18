@@ -169,24 +169,14 @@ jobs:
         run: |
           if [ "${{ needs.plan.outputs.render_type }}" = "storyboard" ]; then
             # Storyboard mode: render still images at intervals
-            python - <<'EOF'
-            import os, subprocess
-            slug = os.environ['SLUG']
-            start = ${{ matrix.chunk.start }}
-            end = ${{ matrix.chunk.end }}
-            interval = int("${{ needs.plan.outputs.storyboard_interval }}")
-            ep_id = subprocess.check_output(
-              f'python -c "import json;print(json.load(open(\'src/episodes/{slug}/episode.json\',encoding=\'utf-8\'))[\'id\'])"',
-              shell=True, text=True
-            ).strip()
-            os.makedirs(f'out/{slug}/storyboard', exist_ok=True)
-            for f in range(start, end + 1, interval):
-              subprocess.run([
-                'npx', 'remotion', 'still', 'src/index.ts', ep_id,
-                f'out/{slug}/storyboard/frame-{f:06d}.png',
-                f'--frame={f}', '--log=error'
-              ], check=True)
-            EOF
+            ep_id=$(python -c "import json;print(json.load(open('src/episodes/$SLUG/episode.json',encoding='utf-8'))['id'])")
+            interval=${{ needs.plan.outputs.storyboard_interval }}
+            start=${{ matrix.chunk.start }}
+            end=${{ matrix.chunk.end }}
+            mkdir -p out/$SLUG/storyboard
+            for f in $(seq $start $interval $end); do
+              npx remotion still src/index.ts $ep_id out/$SLUG/storyboard/frame-$(printf '%06d' $f).png --frame=$f --log=error
+            done
           else
             # Video mode: render MP4 chunk
             npx remotion render src/index.ts $(python -c "import json;print(json.load(open('src/episodes/$SLUG/episode.json',encoding='utf-8'))['id'])") \
