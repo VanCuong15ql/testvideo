@@ -1,0 +1,34 @@
+{
+  "quotes": [
+    "arthur",
+    "note",
+    "emma",
+    "emma",
+    "caleb",
+    "entity",
+    "cop",
+    "caleb",
+    "cop"
+  ],
+  "female": ["emma"],
+  "narration": "cold, restrained, cinematic storyteller, low and close to the mic",
+  "base_styles": {
+    "arthur": "hoarse, hurried, uneasy, low",
+    "note": "whispered, tense, quiet dread",
+    "emma": "young woman, panicked, crying, desperate",
+    "caleb": "hoarse, exhausted, quiet",
+    "entity": "deep, distorted, layered, menacing whisper",
+    "cop": "calm, clear, conversational"
+  },
+  "styles": {
+    "0": "hoarse, hurried, uneasy, warning",
+    "1": "whispered, slow, terrible revelation",
+    "2": "panicked, sobbing, pleading through glass",
+    "3": "desperate, guilt-tripping, crying",
+    "4": "devastated whisper, breaking voice",
+    "5": "deep, distorted, many layered voices, menacing",
+    "6": "calm, kind, a little weary",
+    "7": "hoarse, tired, subdued",
+    "8": "grave, serious, measured"
+  }
+}

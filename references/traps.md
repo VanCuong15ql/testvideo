@@ -103,6 +103,9 @@ shot or a character.
   (30-60 minute videos need the full 32).
 - **Concat chunks with `-c copy`,** not re-encode: same renderer settings mean identical streams, and re-encoding
   1080p for minutes costs more than the render saved.
+- **ci_wait.py only fetched the video artifact,** so a successful storyboard run "failed" at the fetch step
+  (`what-if-<slug>-video` not in run). Symptom → root cause → prevention: ci_wait now falls back to
+  `ci_fetch.py <slug> --type storyboard` when the video artifact is absent.
 
 ## Captioned-story run (thermos, ~300 s, 83 shots)
 

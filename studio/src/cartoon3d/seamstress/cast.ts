@@ -199,11 +199,15 @@ export const VIVIAN: Outfit = {
 export const WILLA: Outfit = {
   jacket: "#C4AE98", pants: "#B7A88E", boots: "#F0C9A8", hair: "#6B4A32", hat: "hair", dress: "#D8C7B2", skin: "#FBE3CE", build: "kid",
 };
+export const OWEN: Outfit = {
+  jacket: "#3A3A3A", pants: "#2D2D2D", boots: "#1F1F1F", hair: "#4A4A4A", hat: "hair", dress: "#252525", skin: "#E8D4BC", build: "adult",
+};
 
 const WHO = {
   june: { i: 11, o: JUNE, okey: "june" },
   vivian: { i: 23, o: VIVIAN, okey: "vivian" },
   willa: { i: 37, o: WILLA, okey: "willa" },
+  owen: { i: 41, o: OWEN, okey: "owen" },
 } satisfies Record<string, Who>;
 
 type ActorState = {
@@ -314,6 +318,8 @@ const stageHall = (id: number, t: number, cam: CamInfo, out: Stage) => {
   }
   if (id === 23) wexpr = "pained";
   if (id >= 26) wexpr = "nervous";
+  // add nervous expression for long shots
+  if (id >= 18 && id <= 22) wexpr = "nervous";
   put(out, cam, t, { who: "willa", x: wpos[0], y: wpos[1], z: wpos[2], dx: 0.3, dz: 1, mode: wmode, expr: wexpr, look: wlook, scale: wscale, phase: lt * 1.1 });
 
   // Vivian(June) blocking
@@ -331,6 +337,10 @@ const stageHall = (id: number, t: number, cam: CamInfo, out: Stage) => {
   if (id === 27 || id === 28) { vpos = [-1.5, 0, -0.5]; vmode = "stand"; vexpr = "shock"; vscale = 0.85; }
   put(out, cam, t, { who: "vivian", x: vpos[0], y: vpos[1], z: vpos[2], dx: 0.2, dz: 1, mode: vmode, expr: vexpr, look: vlook, tilt: vtilt, scale: vscale, phase: lt * 0.9 });
 
+  // memory insert: Owen yelling at child (S27), door slamming (S27)
+  if (id === 27) {
+    put(out, cam, t, { who: "owen", x: -0.3, y: 0, z: -1.8, dx: 0, dz: 1, mode: "stand", expr: "stern", look: 0.5, scale: 1, visible: true });
+  }
   // memory insert: tiny Willa curled inside the dark child's-room doorway (S28)
   if (id === 28) {
     put(out, cam, t, { who: "willa", x: 0.3, y: 0, z: -5.6, dx: 0, dz: 1, mode: "sit", expr: "nervous", scale: 0.7, visible: true });

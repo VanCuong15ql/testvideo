@@ -1,0 +1,26 @@
+{
+  "language": "vi",
+  "voices": {"male": "Narrator/Charon", "female": "Emma/Leda"},
+  "note": "june -> June (người mẹ trong cơ thể Vivian), willa -> Willa (con gái 6 tuổi), owen -> Owen (chồng). narration là người kể chuyện.",
+  "quotes": [
+    "willa", "willa", "june", "willa", "willa", "june", "owen", "owen", "june"
+  ],
+  "female": ["june", "willa"],
+  "styles": {
+    "0": "small, scared, whispering, cold",
+    "1": "small, pleading, cold",
+    "2": "gentle, concerned, soft",
+    "3": "resigned, sad, accepting",
+    "4": "scared, apologetic, small",
+    "5": "warm, reassuring, gentle",
+    "6": "sharp, protective, angry",
+    "7": "firm, protective, tired",
+    "8": "calm, accepting, gentle"
+  },
+  "base_styles": {
+    "willa": "small, childlike, scared, soft",
+    "june": "warm, gentle, caring, emotional",
+    "owen": "tired, firm, protective, male"
+  },
+  "narration": "warm, gentle, emotional, storytelling"
+}

@@ -1,0 +1,245 @@
+P1S1     0.0-    2.7 ( 2.7s) f0-80  2 giờ 16 phút, / nằm 18 giây sáng.
+P1S2     2.7-    7.1 ( 4.4s) f80-212  Bên ngoài tấm kính cường lực dày 3 lớp của trạm xăng xa lộ 99.
+P1S3     7.1-   12.2 ( 5.2s) f212-367  Cơn bão tuyết tháng chạp đang gào thét như muốn xé toạt màn đêm sa mạc Nevada.
+P1S4    12.2-   17.9 ( 5.7s) f367-538  Nhưng thứ khiến Caleb đông cứng tại chỗ không phải là cây lạnh âm 15 độ ngoài kia.
+P1S5    17.9-   22.8 ( 4.9s) f538-685  Đó là chiếc xe tải màu đen không biển số vừa dừng lại ngay tại trụ bơm số 4.
+P1S6    22.8-   27.3 ( 4.5s) f685-820  Hai luồng đèn pha trắng xóa của nó rọi thẳng vào quầy thu ngân,
+P1S7    27.3-   29.3 ( 1.9s) f820-878  nhụm trắng cả căn phòng chật hẹp.
+P1S8    29.3-   33.9 ( 4.7s) f878-1018  Không một cánh cửa xe nào mở ra, / không một bóng người bước xuống.
+P1S9    33.9-   35.3 ( 1.3s) f1018-1058  Và rồi,
+P1S10    35.3-   39.7 ( 4.4s) f1058-1190  một bàn tay bê bớt máu đập mạnh lên lớp kính trước mặt Caleb.
+P1S11    39.7-   40.9 ( 1.3s) f1190-1228  4 tiếng trước,
+P1S12    40.9-   48.1 ( 7.2s) f1228-1444  Caleb vẫn còn tin rằng công việc trực đêm hẹo lánh này chỉ là một cách dễ dàng để kiếm tiền trang trại nờ nần.
+P1S13    48.1-   57.5 ( 9.4s) f1444-1726  Cậu đã không biết rằng cuốn sổ quy tắc đặt ngay dưới tay mình đã bị ai đó cố tình sửa lại để biến cậu thành bữa ăn tiếp theo.
+P1S14    57.5-   59.4 ( 1.9s) f1726-1783  10 giờ tối.
+P1S15    59.4-   63.5 ( 4.1s) f1783-1906  Tuyết bắt đầu rơi dày đặc trên giãi nhựa đường hung hút của Sao Lộ 99.
+P1S16    63.5-   67.2 ( 3.7s) f1906-2017  Con đường nổi tiếng là nơi hẹo lánh và đáng sợ nhất tiểu bang.
+P1S17    67.2-   71.6 ( 4.3s) f2017-2147  Nơi hàng chục dặm đường không khó lấy một móng đen hay cột sóng điện thoại.
+P1S18    71.6-   77.6 ( 6.0s) f2147-2327  Trạm xăng số 99 nằm trơ trội giữa vùng đất hoang vu ấy như một chiếc hột diêm phát sáng.
+P1S19    77.6-   78.9 ( 1.3s) f2327-2367  Bên trong,
+P1S20    78.9-   83.4 ( 4.5s) f2367-2503  mùi cà phê cháy khét hòa lẫn với mùi dầu máy và gỗ mục cụ kỵ.
+P1S21    83.4-   87.8 ( 4.4s) f2503-2635  Arthur, / người quản lý trạm xăng, / với gương mặt hóc hát,
+P1S22    87.8-   92.3 ( 4.5s) f2635-2770  làn da tái nhợt và đôi mắt đẹp. / Thầm quần như người đã mất ngủ suốt nhiều tháng.
+P1S23    92.3-   95.2 ( 2.9s) f2770-2856  Vội và khóa chiếc áo măng tô dày cột.
+P1S24    95.2-   97.6 ( 2.4s) f2856-2929  Ông ta không nhìn thẳng vào mắt Caleb,
+P1S25    97.6-  102.5 ( 4.9s) f2929-3075  chỉ đẩy về phía cầu chùm chìa khóa đồng nặng triểu và một cuốn sổ bì da sờn rách.
+P1S26   102.5-  104.9 ( 2.4s) f3075-3147  Cứ làm theo đúng từng chữ trong sổ.
+P1S27   104.9-  107.8 ( 2.9s) f3147-3233  Đừng sáng tạo. / Đừng tò mò.
+P1S28   107.8-  109.2 ( 1.4s) f3233-3276  Đừng làm anh hùng.
+P1S29   109.2-  114.4 ( 5.2s) f3276-3431  Và dù có nghe thấy bất cứ thứ gì ngoài kia, / tuyệt đối đừng mở cửa sau nửa đêm.
+P1S30   114.4-  116.5 ( 2.2s) f3431-3496  Cánh cửa kính khép lại.
+P1S31   116.5-  121.4 ( 4.8s) f3496-3641  Chiếc xe bán tải kỵ xét của Arthur. / Arthur lao vút vào mạng đêm trắng xóa.
+P1S32   121.4-  126.5 ( 5.1s) f3641-3795  Để lại Caleb một mình giữa khối hộp bê tông sáng ánh đèn nê ông đỏ rực.
+P2S1   126.5-  131.2 ( 4.7s) f3795-3936  Caleb thở dài, / ngồi phịch xuống chiếc ghế xoay sau quầy thu ngân.
+P2S2   131.2-  133.2 ( 2.0s) f3936-3996  Ở tuổi 28,
+P2S3   133.2-  138.1 ( 4.9s) f3996-4144  gương mặt cậu mang vẻ mệt mỏi của một người vừa đi qua biến cố lớn.
+P2S4   138.1-  144.0 ( 5.9s) f4144-4320  Từng là điều phó diên của Tổng đài khẩn cấp 911 suốt 3 năm tại thành phố,
+P2S5   144.0-  150.2 ( 6.2s) f4320-4505  Caleb đã quá quen với những ca trực đêm cô độc và những tiếng hét qua đường dây điện thoại.
+P2S6   150.2-  156.0 ( 5.8s) f4505-4680  Cậu nghỉ việc cách đây đúng 2 tuần, / sau một cuộc gọi định mệnh lúc nửa đêm.
+P2S7   156.0-  162.4 ( 6.4s) f4680-4873  Cuộc gọi mà cậu đã không thể giữ máy đủ lâu để cứu một cô gái trẻ tên Maya khỏi kẻ độc nhập.
+P2S8   162.4-  167.0 ( 4.6s) f4873-5010  Tiếng gào khóc cuối cùng của cô ấy trước khi đường dây bị cắt,
+P2S9   167.0-  169.3 ( 2.3s) f5010-5078  giận ám mạnh giấc ngủ của cậu mỗi đêm.
+P2S10   169.3-  173.7 ( 4.4s) f5078-5211  Cậu bỏ phố lên dùng sa mạc này chỉ để tìm sự yên tĩnh.
+P2S11   173.7-  178.5 ( 4.8s) f5211-5354  Để giết thời gian, / Caleb kéo cuốn sổ bìa da lại gần.
+P2S12   178.5-  182.2 ( 3.8s) f5354-5467  Trang đầu tiên được giết bằng nét mực xanh gọn gàng,
+P2S13   182.2-  185.1 ( 2.9s) f5467-5553  bên trên ghi dòng giữ in qua ngay ngắn,
+P2S14   185.1-  188.1 ( 3.0s) f5553-5643  quy tắc cả đêm. / Trạm xăng 99.
+P2S15   188.1-  192.2 ( 4.1s) f5643-5765  Caleb tò mò đọc lướt qua từng giọng.
+P2S16   192.2-  194.6 ( 2.4s) f5765-5838  Ban đầu cậu bật cười khẩy,
+P2S17   194.6-  198.2 ( 3.6s) f5838-5945  nghĩ đây là trò đùa kinh điển mà nhân viên cũ dùng để hù dọa lính mới.
+P2S18   198.2-  199.4 ( 1.2s) f5945-5982  Quy tắc số 1.
+P2S19   199.4-  204.5 ( 5.1s) f5982-6135  Luôn giữ bản hiệu đèn neon chữ OPEN bên ngoài sáng cho đến 2 giờ sáng.
+P2S20   204.5-  207.9 ( 3.4s) f6135-6237  Không tắt sớm hơn, / cũng không tắt muộn hơn.
+P2S21   207.9-  210.2 ( 2.3s) f6237-6305  Quy tắc số 2.
+P2S22   210.2-  214.8 ( 4.7s) f6305-6445  Nếu có khách bước vào mua đúng 3 chai nước suối và thanh toán bằng tiền xu cũ,
+P2S23   214.8-  220.2 ( 5.4s) f6445-6607  hãy nhận tiền, / đừng mỉm cười lịch sự và tuyệt đối không nhìn vào mặt họ.
+P2S24   220.2-  222.5 ( 2.3s) f6607-6676  Quy tắc số 3.
+P2S25   222.5-  227.7 ( 5.2s) f6676-6832  Nếu nghe thấy tiếng gõ từ cánh cửa nhà kho phía sau, / hãy gõ trả lại đúng 2 nhịp.
+P2S26   227.7-  233.2 ( 5.4s) f6832-6995  Nếu tiếng gõ vẫn tiếp tục, / hãy tắt đèn hành lang và quay lại quậy.
+P2S27   233.2-  234.9 ( 1.7s) f6995-7046  Quy tắc số 4.
+P2S28   234.9-  239.9 ( 5.0s) f7046-7197  Đúng 2 giờ 17 sáng, / một chiếc xe tải màu đen sẽ dừng ở trụ bơm số 4.
+P2S29   239.9-  245.3 ( 5.4s) f7197-7359  Nếu thấy 4 người cầu củ bên ngoài, / hãy lập tức mở hé cửa sau để thông gió,
+P2S30   245.3-  247.4 ( 2.1s) f7359-7422  và kiểm tra hộp cầu giao điện.
+P2S31   247.4-  248.9 ( 1.5s) f7422-7468  Quy tắc số 5.
+P2S32   248.9-  253.3 ( 4.4s) f7468-7599  Không bao giờ trả lời bất kỳ cuộc gọi nào từ điện thoại bàn sau 1 giờ sáng.
+P2S33   253.3-  255.9 ( 2.6s) f7599-7678  Caleb nhíu mây ở điều thứ 4.
+P2S34   255.9-  260.1 ( 4.2s) f7678-7803  Mở cửa sau giữa cơn bão tuyết lúc nửa đêm.
+P2S35   260.1-  262.4 ( 2.3s) f7803-7871  Nghe thật phi lý.
+P2S36   262.4-  268.2 ( 5.8s) f7871-8046  Nhưng trước khi cậu kịp suy nghĩ thêm, / chuông cửa phía trước lại reo lên.
+P3S1   268.2-  270.3 ( 2.1s) f8046-8108  11 giờ 45 phút đêm,
+P3S2   270.3-  274.9 ( 4.7s) f8108-8248  một người đàn ông cao lớn mặc chiếc áo mưa màu vàng sẫm bước vào.
+P3S3   274.9-  280.0 ( 5.1s) f8248-8401  Mũ áo trùng kín khuôn mặt, / khiến Caleb chỉ thấy phần cầm nhợt nhạt.
+P3S4   280.0-  284.3 ( 4.3s) f8401-8530  Ông ta không nói một lời, / tiến thẳng đến tủ lạnh,
+P3S5   284.3-  286.6 ( 2.3s) f8530-8598  lấy ra đúng ba che nước suối,
+P3S6   286.6-  292.2 ( 5.6s) f8598-8766  đặt lên quầy một đồng su bạc sáng loáng, / rồi lặng lẽ quay lưng bước ra ngoài.
+P3S7   292.2-  298.4 ( 6.2s) f8766-8951  Caleb cầm đồng su lên so dưới ánh đèn bạc, / mặc đồng su khắc năm 1964,
+P3S8   298.4-  302.1 ( 3.7s) f8951-9063  lạnh buốt như vừa lấy ra từ ngăn đá.
+P3S9   302.1-  304.8 ( 2.7s) f9063-9143  Cậu ngước nhìn ra ngoài cửa kính.
+P3S10   304.8-  309.2 ( 4.4s) f9143-9275  Trên lớp tuyết dày trắng xóa vừa vụ kính sân trạm xăng,
+P3S11   309.2-  311.3 ( 2.2s) f9275-9340  không hề có lấy một dấu chân nào,
+P3S12   311.3-  315.5 ( 4.2s) f9340-9465  không có vợt bánh xe, / không có bóng dán chiếc áo mưa vàng.
+P3S13   315.5-  321.4 ( 5.9s) f9465-9643  Như thế, / người đàn ông đó vừa bước qua cánh cửa và tan biến hoàn toàn vào hư không.
+P3S14   321.4-  323.8 ( 2.4s) f9643-9715  Ngay khoảnh khắc đó,
+P3S15   323.8-  328.4 ( 4.5s) f9715-9851  chiếc điện thoại bàn màu đen trên quầy phát ra một tiếng tạch, / khổ khóc.
+P3S16   328.4-  331.5 ( 3.2s) f9851-9946  Màn hình dĩ động của Caleb mất sạch cột sóng.
+P3S17   331.5-  335.3 ( 3.8s) f9946-10060  Bão tuyết đã cắt đứt mọi liên lạc với thế giới bên ngoài.
+P3S18   335.3-  336.9 ( 1.6s) f10060-10108  Chò đùa đã kết thúc.
+P3S19   336.9-  338.7 ( 1.8s) f10108-10162  Cuốn sổ này là thật.
+P3S20   338.7-  342.9 ( 4.1s) f10162-10286  Hai tiếng tiếp theo trôi qua trong sự căng thẳng, / nghẹt thở.
+P3S21   342.9-  346.5 ( 3.6s) f10286-10394  Caleb không còn dám rời mắt khỏi chiếc đồng hồ treo tường.
+P3S22   346.5-  350.0 ( 3.6s) f10394-10501  Cậu tuận thủ nghiêm ngặt một quy tắc được ghi trong sổ.
+P3S23   350.0-  355.3 ( 5.3s) f10501-10660  Lúc 1 giờ 05 phút sáng, / khi đang ngồi thu mình sau quầy,
+P3S24   355.3-  359.1 ( 3.7s) f10660-10772  một tiếng gõ trầm đục vang lên từ cánh cửa nhà kho phía sau.
+P3S25   359.1-  362.0 ( 3.0s) f10772-10861  Tim Caleb nhảy lên tầng cổ họng.
+P3S26   362.0-  364.7 ( 2.7s) f10861-10942  Cậu rung rảy bước tới hành lãng tối ôm.
+P3S27   364.7-  368.2 ( 3.5s) f10942-11047  Giờ tay gõ trả lại cánh cửa gỗ đúng hai nhịp.
+P3S28   368.2-  370.7 ( 2.5s) f11047-11122  Sự im lặng lập tức bao trùm.
+P3S29   370.7-  373.7 ( 3.0s) f11122-11212  Tiếng động bên kia cánh cửa biến mất hoàn toàn.
+P3S30   373.7-  377.9 ( 4.2s) f11212-11337  Niềm tin của Caleb và cuốn sổ trở nên tuyệt đối.
+P3S31   377.9-  380.0 ( 2.1s) f11337-11400  Trong các không gian biệt lập,
+P3S32   380.0-  384.2 ( 4.2s) f11400-11525  cậu có cuốn sổ bị da đó như tấm khiên duy nhất bảo vệ mạng sống mình.
+P4S1   384.2-  386.0 ( 1.8s) f11525-11580  Đến 1 giờ 50 phút,
+P4S2   386.0-  391.0 ( 5.0s) f11580-11731  bóng đèn huỳnh quang phía trên quầy thu ngân đột ngột chấp tắt liên hội rồi phụt hẳn.
+P4S3   391.0-  394.7 ( 3.7s) f11731-11842  Cần phải thay cậu chỉ dự phòng trước móc 2 giờ sáng.
+P4S4   394.7-  400.3 ( 5.6s) f11842-12009  Caleb bật đèn pin điện thoại, / cúi xuống lục lọi ngăn tủ chú đồ nghề dưới găm quầy.
+P4S5   400.3-  403.9 ( 3.6s) f12009-12116  Trong lúc đưa tay sâu vào góc tối phía sau học tủ,
+P4S6   403.9-  407.3 ( 3.4s) f12116-12218  đầu ngón tay Caleb chạm phải một vật gì đó sột soạt.
+P4S7   407.3-  413.2 ( 6.0s) f12218-12397  Đó là một mảnh giấy bị vo trọn, / nhét chặt vào khe hở giữa vách gỗ và tường bê tông.
+P4S8   413.2-  418.0 ( 4.7s) f12397-12539  Tò mò, / Caleb lôi nó ra và vuốt phẳng dưới ánh đèn pin.
+P4S9   418.0-  421.2 ( 3.3s) f12539-12637  Đó là một trang giấy bị xé rách nhạm nhở,
+P4S10   421.2-  425.8 ( 4.5s) f12637-12773  phần mép giấy khớp hoàn hảo với vết trách ở gáy cuốn sổ quy tắc đặt trên bàn.
+P4S11   425.8-  429.9 ( 4.2s) f12773-12898  Caleb chiếu thẳng luồn sáng trắng của đèn pin vào trang giấy cũ,
+P4S12   429.9-  432.7 ( 2.7s) f12898-12980  rồi đưa mắt đối chiếu với cuốn sổ trên quầy.
+P4S13   432.7-  435.8 ( 3.1s) f12980-13073  Máu trong người cậu như đông cứng lại.
+P4S14   435.8-  438.1 ( 2.3s) f13073-13143  Dưới ánh sáng gắt của đèn pin,
+P4S15   438.1-  442.7 ( 4.6s) f13143-13282  nét mật ở quy tắc số 1 và quy tắc số 4 trong cuốn sổ.
+P4S16   442.7-  445.6 ( 2.9s) f13282-13369  Có độ bóng khác hẳn những dòng chữ còn lại.
+P4S17   445.6-  449.6 ( 4.0s) f13369-13489  Ai đó đã dùng hóa chất tẩy đi chữ gốc,
+P4S18   449.6-  456.4 ( 6.8s) f13489-13693  rồi tỉ mỉ bắt trước nét chữ của tác giả để viết đè lên những chỉ dẫn hoàn toàn trái ngược.
+P4S19   456.4-  459.8 ( 3.4s) f13693-13794  Trên mảnh giấy gốc bị xé giấu dưới gầm bàn,
+P4S20   459.8-  465.7 ( 5.9s) f13794-13972  quy tắc số 4 thật sự viết rằng Lúc 2 giờ 17 sáng,
+P4S21   465.7-  468.8 ( 3.0s) f13972-14063  khi chiếc xe tải màu đen dừng ở trụ bơm số 4,
+P4S22   468.8-  474.3 ( 5.5s) f14063-14228  tuyệt đối không được mở bất kỳ cánh cửa nào. / Hay tắt toàn bộ đèn bản hiệu,
+P4S23   474.3-  477.5 ( 3.3s) f14228-14326  kéo rem và nín thở trong bóng tối suốt 12 phút.
+P4S24   477.5-  480.4 ( 2.9s) f14326-14413  Chúng không thể vào nếu không được mời.
+P4S25   480.4-  483.7 ( 3.2s) f14413-14510  Caleb lạnh toát sóng lưng.
+P4S26   483.7-  486.4 ( 2.7s) f14510-14591  Kẻ tiền nhiệm, / hoặc chính Arthur,
+P4S27   486.4-  488.3 ( 1.9s) f14591-14649  đã cố tình sửa lại cuốn sổ.
+P4S28   488.3-  493.2 ( 4.9s) f14649-14795  Nếu lúc 2 giờ 17 sáng, / cậu làm theo dòng chữ giả mạo,
+P4S29   493.2-  495.9 ( 2.7s) f14795-14876  mở hé cánh cửa sau để thông gió.
+P4S30   495.9-  499.7 ( 3.8s) f14876-14991  Rành giới bảo vệ của trạm xăng sẽ bị phá vỡ ngay lập tức.
+P4S31   499.7-  502.9 ( 3.2s) f14991-15086  Kẻ sửa sổ không ngủ. / Cậu không muốn bảo vệ Caleb.
+P4S32   502.9-  507.5 ( 4.6s) f15086-15224  Hắn đang dẫn dụ cậu tự tay mở cửa cho thứ ngoài kia, / bước vào.
+P4S33   507.5-  510.2 ( 2.7s) f15224-15305  Đồng hồ điểm đúng 2 giờ sáng.
+P4S34   510.2-  513.0 ( 2.8s) f15305-15389  Caleb lao vội đến bảng điều khiển,
+P4S35   513.0-  517.0 ( 4.1s) f15389-15511  gạt cầu dao tắt ngắm bảng hiệu đèn neon chữ OPEN bên ngoài.
+P4S36   517.0-  522.1 ( 5.1s) f15511-15664  Trạm xăng chìm vào thứ ánh sáng mờ ảo hắt ra từ chiếc đèn bảng nhỏ.
+P4S37   522.1-  525.5 ( 3.4s) f15664-15766  Cậu kiểm tra lại toàn bộ chốt cửa trước và cửa sau.
+P4S38   525.5-  530.9 ( 5.4s) f15766-15927  Đảm bảo tất cả đều đã khóa trái, / rồi lùi sát vào góc tường sau quầy thu ngân.
+P4S39   530.9-  535.2 ( 4.3s) f15927-16057  17 phút nữa. / Hai giờ mười bảy phút.
+P5S1   535.2-  539.5 ( 4.3s) f16057-16185  Không gian bên ngoài, / bỗng nhiên tỉnh lặng đến rợn người.
+P5S2   539.5-  542.8 ( 3.3s) f16185-16283  Cơn bão tuyết gào thét suốt bốn tiếng qua,
+P5S3   542.8-  546.5 ( 3.8s) f16283-16396  bỗng dưng biến mất như bị một bàn tay vô hình bóp nghẹt.
+P5S4   546.5-  552.8 ( 6.3s) f16396-16584  Từ trong mạng đêm dày đặc trên xa lộ, / hai luồng đèn pha trắng xóa xuyên thủng màng sương.
+P5S5   552.8-  557.3 ( 4.5s) f16584-16719  Chiếc xe tải màu đen khổng lồ lặng lẽ trường tới,
+P5S6   557.3-  560.0 ( 2.7s) f16719-16800  dừng lại ngay tại trụ bơm số bốn.
+P5S7   560.0-  565.3 ( 5.3s) f16800-16959  Không có tiếng động cơ gầm rũ, / không có tiếng lốp xe nghiến trên mặt tuyết.
+P5S8   565.3-  569.8 ( 4.5s) f16959-17095  Caleb nín thở, / thu mình xuống dưới tầm nhìn của cửa kính.
+P5S9   569.8-  572.5 ( 2.7s) f17095-17175  Làm ơn, / mở cửa cho thô giới.
+P5S10   572.5-  574.9 ( 2.4s) f17175-17246  Nó đang đuổi theo tôi. / Làm ơn.
+P5S11   574.9-  578.8 ( 3.9s) f17246-17363  Caleb giật bắn người. / Giọng nói đó,
+P5S12   578.8-  580.5 ( 1.7s) f17363-17415  cậu nhận ra giọng nói đó.
+P5S13   580.5-  584.0 ( 3.5s) f17415-17521  Caleb nhô đầu lên, / nhìn qua khai hở của giá hàng.
+P5S14   584.0-  589.5 ( 5.5s) f17521-17685  Áp sát vào lều kính cương lực là một cô gái trẻ mặc chiếc áo khoác len màu đỏ.
+P5S15   589.5-  593.3 ( 3.8s) f17685-17799  Máy tóc rối bời và khuôn mặt lấm lem máu cùng nước mắt.
+P5S16   593.3-  595.2 ( 1.9s) f17799-17856  Làm may già,
+P5S17   595.2-  598.9 ( 3.7s) f17856-17968  cô gái trong cuộc gọi 911 cuối cùng của cậu hai tuần trước.
+P5S18   598.9-  601.8 ( 2.9s) f17968-18055  Caleb, / em biết anh ở trong đó.
+P5S19   601.8-  603.8 ( 2.0s) f18055-18114  Đừng bỏ mặt em lần nữa.
+P5S20   603.8-  607.1 ( 3.3s) f18114-18212  Anh đã hứa là sẽ giữ máy cho đến khi cảnh sát tới mà.
+P5S21   607.1-  610.0 ( 3.0s) f18212-18301  Làm ơn mở cửa đi, / ngoài này lạnh quá.
+P5S22   610.0-  612.1 ( 2.1s) f18301-18364  Trái tim Caleb thất lại.
+P5S23   612.1-  616.9 ( 4.7s) f18364-18506  Cảm giác tội lỗi gặm nhắm cậu suốt nửa tháng qua bỗng trỗi dậy như một cơn sóng thân.
+P5S24   616.9-  621.6 ( 4.7s) f18506-18648  Nhấn chìm mọi lý trí. / Mọi lý trí. / Mọi dị tiết đều khớp một cách hoàn hảo.
+P5S25   621.6-  625.1 ( 3.5s) f18648-18754  Chiếc áo khoác len màu đỏ, / vết sẹo nhỏ trên tráng,
+P5S26   625.1-  626.8 ( 1.7s) f18754-18804  giọng nói rung rảy,
+P5S27   626.8-  630.9 ( 4.1s) f18804-18928  và cả lời hứa cuối cùng qua điện thoại mà chỉ duy nhất cậu và may già mới biết.
+P5S28   630.9-  632.6 ( 1.7s) f18928-18979  Không thể nào.
+P5S29   632.6-  634.6 ( 2.0s) f18979-19038  Caleb thị thầm.
+P5S30   634.6-  637.4 ( 2.8s) f19038-19123  Nước mắt trào ra khỏi khóe mắt.
+P5S31   637.4-  644.1 ( 6.7s) f19123-19323  Ngón tay Caleb rung rảy đưa về phía nút bấm màu xanh mở chốt cửa tự động trên bàn.
+P5S32   644.1-  646.4 ( 2.3s) f19323-19393  Chỉ một cú nhấn nhẹ thôi.
+P5S33   646.4-  649.8 ( 3.4s) f19393-19494  Cậu có thể chuột lại lỗi lầm lớn nhất đợi.
+P5S34   649.8-  653.5 ( 3.7s) f19494-19606  Cậu có thể chuột lại lỗi lầm lớn nhất đợi. / Nhưng ngay trước khi đầu ngón tay chạm vào nút bấm,
+P6S1   653.5-  658.3 ( 4.8s) f19606-19749  bản năng của một điều phối viên tổng đại khẩn cấp suốt 3 năm đã giữ cậu lại.
+P6S2   658.3-  660.4 ( 2.1s) f19749-19811  Trong phòng trực 911,
+P6S3   660.4-  665.8 ( 5.4s) f19811-19973  Caleb từng được huấn luyện để lắng nghe những chi tiết nhỏ nhất đằng sau tiếng hét của nạn nhân.
+P6S4   665.8-  669.1 ( 3.3s) f19973-20072  Và lúc này, / giữa cơn hoảng loạn tột độ,
+P6S5   669.1-  672.1 ( 3.1s) f20072-20164  cậu nhận ra hai điều phi lý đến rợn người.
+P6S6   672.1-  674.1 ( 1.9s) f20164-20222  Thứ nhất,
+P6S7   674.1-  680.0 ( 5.9s) f20222-20400  tiếng khóc nức nở của cô gái bên ngoài đang lặp lại theo một chu kỳ chính xác đến từng phần nghìn giây.
+P6S8   680.0-  684.3 ( 4.3s) f20400-20529  Một tiếng nức, / hai tiếng thở gấp, / rồi một tiếng thét,
+P6S9   684.3-  687.3 ( 3.0s) f20529-20619  giống hệt một đoạn băng ghi âm bị tua đi tua lại.
+P6S10   687.3-  689.1 ( 1.8s) f20619-20673  Và thứ hai,
+P6S11   689.1-  691.6 ( 2.5s) f20673-20749  ngoài trời đang âm 15 độ,
+P6S12   691.6-  695.3 ( 3.7s) f20749-20859  nhưng trước đôi môi đang gào thét của ma gia áp sát mặt kính,
+P6S13   695.3-  698.8 ( 3.5s) f20859-20964  không hề có lấy một làng khói trắng nào tỏa ra.
+P6S14   698.8-  701.1 ( 2.3s) f20964-21032  Thứ đứng bên ngoài không hề thở,
+P6S15   701.1-  703.2 ( 2.1s) f21032-21096  nó không có thân nhiệt.
+P6S16   703.2-  707.3 ( 4.1s) f21096-21218  Nó chỉ đang đào bới ký ức sâu kính nhất trong đầu Caleb,
+P6S17   707.3-  710.9 ( 3.6s) f21218-21327  nặng ra hình hài của nỗi ân hận lớn nhất đời. / Hãy chờ cậu,
+P6S18   710.9-  714.2 ( 3.3s) f21327-21426  để lừa cậu từ tay mở cửa.
+P6S19   714.2-  717.5 ( 3.3s) f21426-21524  Caleb rụt tay lại,
+P6S20   717.5-  720.1 ( 2.6s) f21524-21602  dứt khoát gạt sắp cậu giao tổng.
+P6S21   720.1-  723.0 ( 2.9s) f21602-21690  Toàn bộ ánh sáng trong trạm xăng tắt ngấm.
+P6S22   723.0-  726.8 ( 3.8s) f21690-21804  Cậu ngồi thụt xuống sàn, / bích chặt miệng và mũi,
+P6S23   726.8-  729.5 ( 2.7s) f21804-21886  ép mình vào góc tối đắt quánh sau quầy thủ ngân.
+P6S24   729.5-  734.7 ( 5.2s) f21886-22042  Bên ngoài lấp kính, / tiếng khóc của ma gia đột ngột ngừng bật.
+P6S25   734.7-  738.1 ( 3.3s) f22042-22142  Gương mặt của cô gái từ từ biến dạng.
+P6S26   738.1-  742.7 ( 4.6s) f22142-22280  Đôi mắt mở trừng trắng dạ. / và nụ cười kéo dài tới mang tay,
+P6S27   742.7-  744.5 ( 1.9s) f22280-22336  áp chặt vào tấm kính lạnh buốt.
+P6S28   744.5-  749.6 ( 5.1s) f22336-22488  Một giọng nói trầm đục, / mẻo mó vàng lên xuyên của lớp thường bê tông.
+P6S29   749.6-  752.6 ( 3.0s) f22488-22579  Lần sau,
+P6S30   752.6-  756.2 ( 3.6s) f22579-22686  mày sẽ không còn sổ tay đâu, / Caleb.
+P6S31   756.2-  760.2 ( 4.0s) f22686-22806  12 phút trôi qua, / dài như cả thế kỷ.
+P6S32   760.2-  766.0 ( 5.8s) f22806-22981  Caleb nhắm nghiền mắt, / đếm từng nhịp tim của chính mình trong bỗng tối.
+P7S1   766.0-  768.4 ( 2.4s) f22981-23053  2 giờ 29 phút sáng,
+P7S2   768.4-  772.1 ( 3.7s) f23053-23164  tiếng động cơ hạng nặng gầm lên một tiếng cuối cùng,
+P7S3   772.1-  774.4 ( 2.3s) f23164-23233  rồi tan biến vào hư không.
+P7S4   774.4-  780.2 ( 5.8s) f23233-23406  Ánh bình minh nhợt nhạt bắt đầu hát qua những cồm tuyết trắng xóa dọc xa lộ 99.
+P7S5   780.2-  782.2 ( 2.0s) f23406-23467  7 giờ sáng,
+P7S6   782.2-  785.9 ( 3.6s) f23467-23576  một chiếc xe tuần tra của cảnh sát bang thắp vào sân trạm xăng.
+P7S7   785.9-  788.2 ( 2.4s) f23576-23647  Hai viên cảnh sát bước vào trong.
+P7S8   788.2-  794.7 ( 6.4s) f23647-23840  Ngạc nhiên khi thấy trạm xăng tối om và Khaled đang ngồi bệt dưới sàn với tanh sắt nắm chặt trên tay.
+P7S9   794.7-  798.9 ( 4.3s) f23840-23968  Sau khi nghe Khaled kể lại toàn bộ xử việc về cơn bão tuyết,
+P7S10   798.9-  801.5 ( 2.6s) f23968-24046  chiếc xe tải đen và những quy tắc trong sổ,
+P7S11   801.5-  804.6 ( 3.0s) f24046-24137  viên cảnh sát trưởng chỉ thở dài, / lắc đầu,
+P7S12   804.6-  810.4 ( 5.8s) f24137-24311  thông cảm cho một nhân viên mới bị căng thẳng thần kinh do làm ca đêm một mình giữa sa mạc.
+P7S13   810.4-  813.0 ( 2.6s) f24311-24390  Cậu nên về nghỉ ngơi đi, / anh bạn trẻ.
+P7S14   813.0-  817.9 ( 4.9s) f24390-24538  Làm ca đêm ở tuyến đường này dễ khiến đầu óc tưởng tượng ra đủ thứ lắm.
+P7S15   817.9-  822.3 ( 4.4s) f24538-24670  À, / nhân tiện, / cậu nói ai là người đã giao ca cho cậu tối qua?
+P7S16   822.3-  823.8 ( 1.5s) f24670-24715  À, / thưa...
+P7S17   823.8-  826.7 ( 2.9s) f24715-24801  Arthur Pendleton,
+P7S18   826.7-  829.1 ( 2.4s) f24801-24874  ông ấy là quản lý ở đây.
+P7S19   829.1-  831.8 ( 2.7s) f24874-24955  Viên cảnh sát khừng lại,
+P7S20   831.8-  834.8 ( 3.0s) f24955-25044  nụ cười trên môi ông ta, / vụt tắt.
+P7S21   834.8-  837.7 ( 2.9s) f25044-25130  Ông nhìn Khaled bằng ánh mắt kỳ lạ.
+P7S22   837.7-  839.3 ( 1.6s) f25130-25179  Cậu chắc chứ?
+P7S23   839.3-  844.3 ( 5.0s) f25179-25328  Arthur Pendleton đã mất tích khi đang trực ca đêm tại chính trạm xăng này.
+P7S24   844.3-  846.2 ( 1.9s) f25328-25386  Vào đúng ba năm trước,
+P7S25   846.2-  849.6 ( 3.4s) f25386-25489  hồ sơ vụ án vẫn còn nằm trên bàn làm việc của tôi.
+P7S26   849.6-  851.3 ( 1.7s) f25489-25540  Khaled chết lặng.
+P7S27   851.3-  854.6 ( 3.3s) f25540-25639  Cậu từ từ cúi xuống nhìn tờ hợp đồng lao động.
+P7S28   854.6-  857.8 ( 3.1s) f25639-25733  Mà người đàn ông tối qua đã ký tên trước khi rời đi.
+P7S29   857.8-  863.6 ( 5.8s) f25733-25907  Dưới một người bàn giao, / dòng chữ kiến ngoạch ngoạc hiện lên rõ mồm một.
+P7S30   863.6-  867.2 ( 3.7s) f25907-26017  Nét mực xanh hơi bóng lên như ánh nắng sớm.
+P7S31   867.2-  872.2 ( 4.9s) f26017-26165  Mang đường nét y hệt những dòng quy tắc giả màu đã được viết đè trong cuốn sổ.
+P7S32   872.2-  874.6 ( 2.4s) f26165-26237  Arthur không hề biến mất.
+P7S33   874.6-  878.8 ( 4.3s) f26237-26365  Ba năm trước, / ông ta đã nhận ra quy luật của trạm xăng này.
+P7S34   878.8-  881.0 ( 2.2s) f26365-26430  Và suốt ba năm qua,
+P7S35   881.0-  884.5 ( 3.5s) f26430-26534  ông ta chỉ tìm cách đưa những nhân viên mới đến đây.
+P7S36   884.5-  886.0 ( 1.5s) f26534-26579  Để làm người thế mạng.
+P7S37   886.0-  891.4 ( 5.4s) f26579-26741  Và trên trang đầu tiên của cuốn sổ quy tắc đặt cạnh máy tính tiện.
+P7S38   891.4-  896.1 ( 4.7s) f26741-26882  Dòng chữ ghi tên người gác trạm hiện tại vừa tự động mờ đi.
+P7S39   896.1-  900.1 ( 4.0s) f26882-27002  Để lộ ra cái tên mới bằng nét mực đỏ sẫm.
+P7S40   900.1-  902.3 ( 2.3s) f27002-27070  Khaled Vance

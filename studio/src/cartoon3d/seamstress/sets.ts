@@ -227,6 +227,10 @@ export function buildBedroom(parent: THREE.Object3D): SeamSet {
   for (const cx of [WX0 - 0.15, WX1 + 0.15])
     b.add(boxGeo(V(cx - 0.14, 0.4, Z0 + 0.05), V(cx + 0.14, H - 0.2, Z0 + 0.25), 0), M.silk);
   b.add(boxGeo(V(WX0 - 0.3, WY1 + 0.05, Z0 + 0.05), V(WX1 + 0.3, WY1 + 0.22, Z0 + 0.3), 0), M.silk); // valance
+  // warm light strip under the valance (moonlight through curtains)
+  const curtainLight = emissive("#ffeca0", WX1 - WX0 + 0.3, 0.04);
+  curtainLight.position.set((WX0 + WX1) / 2, WY1 + 0.12, Z0 + 0.15);
+  root.add(curtainLight);
 
   // ---- big mirror on back wall right (x 1.5..3.6) ----
   b.add(boxGeo(V(1.45, 0.85, Z0 + 0.02), V(3.65, 2.5, Z0 + 0.1), 0), M.frame);

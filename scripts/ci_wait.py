@@ -65,8 +65,11 @@ while True:
     if st == 'completed':
         if conc == 'success':
             print('render succeeded — fetching artifact ...', flush=True)
-            subprocess.run([sys.executable, str(Path(__file__).parent / 'ci_fetch.py'), slug], check=True)
-            print('video downloaded — chiming', flush=True)
+            r = subprocess.run([sys.executable, str(Path(__file__).parent / 'ci_fetch.py'), slug])
+            if r.returncode != 0:
+                # storyboard runs upload what-if-<slug>-storyboard, not -video
+                subprocess.run([sys.executable, str(Path(__file__).parent / 'ci_fetch.py'), slug, '--type', 'storyboard'], check=True)
+            print('artifact downloaded — chiming', flush=True)
             chime()
             sys.exit(0)
         print(f'run {rid} finished with conclusion={conc}', flush=True)
