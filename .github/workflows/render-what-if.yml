@@ -166,17 +166,7 @@ jobs:
 
       - name: Render chunk ${{ matrix.chunk.i }} (frames ${{ matrix.chunk.start }}-${{ matrix.chunk.end }})
         working-directory: studio
-        run: |
-          if [ "${{ needs.plan.outputs.render_type }}" = "storyboard" ]; then
-            # Storyboard mode: render 1 frame per shot from plan.json
-            python ../scripts/render_storyboard.py $SLUG
-          else
-            # Video mode: render MP4 chunk
-            npx remotion render src/index.ts $(python -c "import json;print(json.load(open('src/episodes/$SLUG/episode.json',encoding='utf-8'))['id'])") \
-              out/$SLUG/part-${{ matrix.chunk.i }}.mp4 \
-              --frames=${{ matrix.chunk.start }}-${{ matrix.chunk.end }} --log error \
-              --timeout=180000
-          fi
+        run: bash -c "if [ '${{ needs.plan.outputs.render_type }}' = 'storyboard' ]; then python ../scripts/render_storyboard.py $SLUG; else npx remotion render src/index.ts $(python -c 'import json;print(json.load(open(\"src/episodes/$SLUG/episode.json\",encoding=\"utf-8\"))[\"id\"]')\") out/$SLUG/part-${{ matrix.chunk.i }}.mp4 --frames=${{ matrix.chunk.start }}-${{ matrix.chunk.end }} --log error --timeout=180000; fi"
 
       - name: Upload chunk artifact
         uses: actions/upload-artifact@v4
