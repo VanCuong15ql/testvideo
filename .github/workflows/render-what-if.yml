@@ -13,10 +13,22 @@ on:
         description: 'Episode slug to render'
         required: true
         default: 'sandglass'
+      render_type:
+        description: 'Render type: video (full MP4) or storyboard (still images for review)'
+        required: false
+        default: 'video'
+        type: choice
+        options:
+          - video
+          - storyboard
       chunk_frames:
         description: 'Target frames per render job (lower = more parallel jobs; 3D scenes need smaller chunks)'
         required: false
         default: '320'
+      storyboard_interval:
+        description: 'Frames between storyboard images (lower = more images, slower)'
+        required: false
+        default: '10'
 
 jobs:
   plan:
@@ -24,6 +36,8 @@ jobs:
     outputs:
       chunks: ${{ steps.chunks.outputs.chunks }}
       slug: ${{ steps.slug.outputs.slug }}
+      render_type: ${{ steps.slug.outputs.render_type }}
+      storyboard_interval: ${{ steps.slug.outputs.storyboard_interval }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -35,6 +49,8 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             s="${{ github.event.inputs.slug }}"
+            rt="${{ github.event.inputs.render_type }}"
+            si="${{ github.event.inputs.storyboard_interval }}"
           else
             base="${{ github.event.before }}"
             [ "$base" = "0000000000000000000000000000000000000000" ] && base="HEAD~1"
@@ -61,9 +77,13 @@ jobs:
               done
             fi
             s="${s:-sandglass}"
+            rt="storyboard"  # default to storyboard on push (TEMPORARY)
+            si="10"
           fi
           echo "slug=$s" >> "$GITHUB_OUTPUT"
-          echo "resolved slug: $s"
+          echo "render_type=$rt" >> "$GITHUB_OUTPUT"
+          echo "storyboard_interval=${si:-10}" >> "$GITHUB_OUTPUT"
+          echo "resolved slug: $s, render_type: $rt"
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -147,16 +167,41 @@ jobs:
       - name: Render chunk ${{ matrix.chunk.i }} (frames ${{ matrix.chunk.start }}-${{ matrix.chunk.end }})
         working-directory: studio
         run: |
-          npx remotion render src/index.ts $(python -c "import json;print(json.load(open('src/episodes/$SLUG/episode.json',encoding='utf-8'))['id'])") \
-            out/$SLUG/part-${{ matrix.chunk.i }}.mp4 \
-            --frames=${{ matrix.chunk.start }}-${{ matrix.chunk.end }} --log error \
-            --timeout=180000
+          if [ "${{ needs.plan.outputs.render_type }}" = "storyboard" ]; then
+            # Storyboard mode: render still images at intervals
+            python - <<'EOF'
+            import os, subprocess
+            slug = os.environ['SLUG']
+            start = ${{ matrix.chunk.start }}
+            end = ${{ matrix.chunk.end }}
+            interval = int("${{ needs.plan.outputs.storyboard_interval }}")
+            ep_id = subprocess.check_output(
+              f'python -c "import json;print(json.load(open(\'src/episodes/{slug}/episode.json\',encoding=\'utf-8\'))[\'id\'])"',
+              shell=True, text=True
+            ).strip()
+            os.makedirs(f'out/{slug}/storyboard', exist_ok=True)
+            for f in range(start, end + 1, interval):
+              subprocess.run([
+                'npx', 'remotion', 'still', 'src/index.ts', ep_id,
+                f'out/{slug}/storyboard/frame-{f:06d}.png',
+                f'--frame={f}', '--log=error'
+              ], check=True)
+            EOF
+          else
+            # Video mode: render MP4 chunk
+            npx remotion render src/index.ts $(python -c "import json;print(json.load(open('src/episodes/$SLUG/episode.json',encoding='utf-8'))['id'])") \
+              out/$SLUG/part-${{ matrix.chunk.i }}.mp4 \
+              --frames=${{ matrix.chunk.start }}-${{ matrix.chunk.end }} --log error \
+              --timeout=180000
+          fi
 
       - name: Upload chunk artifact
         uses: actions/upload-artifact@v4
         with:
           name: part-${{ matrix.chunk.i }}
-          path: studio/out/${{ needs.plan.outputs.slug }}/part-${{ matrix.chunk.i }}.mp4
+          path: |
+            studio/out/${{ needs.plan.outputs.slug }}/part-${{ matrix.chunk.i }}.mp4
+            studio/out/${{ needs.plan.outputs.slug }}/storyboard/
           retention-days: 30
 
   join:
@@ -192,23 +237,37 @@ jobs:
       - name: Concatenate chunks into raw video
         working-directory: studio/out/${{ needs.plan.outputs.slug }}
         run: |
-          ls part-*.mp4 | sort -t- -k2 -n | while read f; do echo "file '$f'"; done > concat.txt
-          cat concat.txt
-          ffmpeg -y -v error -f concat -safe 0 -i concat.txt -c copy ${SLUG}-raw.mp4
+          if [ "${{ needs.plan.outputs.render_type }}" = "video" ]; then
+            ls part-*.mp4 | sort -t- -k2 -n | while read f; do echo "file '$f'"; done > concat.txt
+            cat concat.txt
+            ffmpeg -y -v error -f concat -safe 0 -i concat.txt -c copy ${SLUG}-raw.mp4
+          fi
 
       - name: "Master (silent: copy-through, no loudnorm)"
         working-directory: studio
-        run: python ../scripts/master.py $SLUG --skip-render
+        run: |
+          if [ "${{ needs.plan.outputs.render_type }}" = "video" ]; then
+            python ../scripts/master.py $SLUG --skip-render
+          fi
 
       - name: Upload final video
+        if: ${{ needs.plan.outputs.render_type == 'video' }}
         uses: actions/upload-artifact@v4
         with:
           name: what-if-${{ needs.plan.outputs.slug }}
           path: studio/out/${{ needs.plan.outputs.slug }}/report.json
           retention-days: 30
       - name: Upload final mp4
+        if: ${{ needs.plan.outputs.render_type == 'video' }}
         uses: actions/upload-artifact@v4
         with:
           name: what-if-${{ needs.plan.outputs.slug }}-video
           path: studio/out/${{ needs.plan.outputs.slug }}/${{ needs.plan.outputs.slug }}-final.mp4
+          retention-days: 30
+      - name: Upload storyboard images
+        if: ${{ needs.plan.outputs.render_type == 'storyboard' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: what-if-${{ needs.plan.outputs.slug }}-storyboard
+          path: studio/out/${{ needs.plan.outputs.slug }}/storyboard/
           retention-days: 30
