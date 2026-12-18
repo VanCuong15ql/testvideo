@@ -185,6 +185,10 @@ jobs:
     timeout-minutes: 60
     env:
       SLUG: ${{ needs.plan.outputs.slug }}
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJson(needs.plan.outputs.chunks) }}
 
     steps:
       - name: Checkout repository
@@ -209,11 +213,70 @@ jobs:
         working-directory: studio
         run: npm install
 
-      - name: Render storyboard (1 frame per shot)
+      - name: Render storyboard chunk ${{ matrix.chunk.i }} (frames ${{ matrix.chunk.start }}-${{ matrix.chunk.end }})
         working-directory: studio
-        run: python ../scripts/render_storyboard.py $SLUG
+        run: |
+          python - <<'EOF'
+          import json, subprocess, sys, os
+          slug = os.environ['SLUG']
+          chunk = ${{ matrix.chunk.i }}
+          start = ${{ matrix.chunk.start }}
+          end = ${{ matrix.chunk.end }}
+          plan_path = f'src/episodes/{slug}/plan.json'
+          episode_path = f'src/episodes/{slug}/episode.json'
+          out_dir = f'out/{slug}/storyboard'
+          os.makedirs(out_dir, exist_ok=True)
+          with open(plan_path, encoding='utf-8') as f:
+              plan = json.load(f)
+          with open(episode_path, encoding='utf-8') as f:
+              episode = json.load(f)
+          ep_id = episode['id']
+          shots = [s for s in plan['shots'] if s['a_f'] >= start and s['a_f'] <= end]
+          for shot in shots:
+              shot_id = shot['id']
+              a_f = shot['a_f']
+              b_f = shot['b_f']
+              mid_f = (a_f + b_f) // 2
+              out_file = f'{out_dir}/{shot_id}.png'
+              cmd = f"npx remotion still src/index.ts {ep_id} {out_file} --frame={mid_f} --log=error"
+              print(f"Rendering {shot_id} at frame {mid_f}...")
+              result = subprocess.run(cmd, shell=True, capture_output=True, text=True)
+              if result.returncode != 0:
+                  print(f"  ERROR: {result.stderr}")
+                  sys.exit(1)
+          EOF
 
-      - name: Upload storyboard artifact
+      - name: Upload storyboard chunk artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: storyboard-part-${{ matrix.chunk.i }}
+          path: studio/out/${{ needs.plan.outputs.slug }}/storyboard/
+          retention-days: 30
+
+  storyboard_join:
+    needs: [storyboard, plan]
+    if: needs.plan.outputs.render_type == 'storyboard'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SLUG: ${{ needs.plan.outputs.slug }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Download storyboard chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: storyboard-part-*
+          path: studio/out/${{ needs.plan.outputs.slug }}/storyboard/
+          merge-multiple: true
+
+      - name: Upload final storyboard
         uses: actions/upload-artifact@v4
         with:
           name: what-if-${{ needs.plan.outputs.slug }}-storyboard
