@@ -15,5 +15,6 @@ import { interstate99 } from './interstate99';
 import { motiondemo } from './motiondemo';
 import { fake3d } from './fake3d';
 import { rigcheck } from './rigcheck';
+import { seamstress } from './seamstress';
 
-export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps, route99, interstate99, motiondemo, fake3d, rigcheck];
+export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps, route99, interstate99, motiondemo, fake3d, rigcheck, seamstress];

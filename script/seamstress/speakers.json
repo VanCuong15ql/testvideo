@@ -1,0 +1,27 @@
+{
+  "quotes": ["june", "june", "willa", "june", "willa", "june", "willa", "june", "willa", "june", "willa", "june", "willa", "june", "willa", "june"],
+  "female": ["june", "willa"],
+  "styles": {
+    "0": "gentle, reflective, soft-spoken",
+    "1": "wistful, thoughtful, melancholic",
+    "2": "timid, scared, small voice",
+    "3": "confused, startled, waking",
+    "4": "timid, quiet, childlike",
+    "5": "disoriented, questioning",
+    "6": "pleading, shivering",
+    "7": "concerned, compassionate",
+    "8": "submissive, afraid",
+    "9": "shocked, worried",
+    "10": "submissive, resigned",
+    "11": "gentle, questioning",
+    "12": "sad, resigned, forgiving",
+    "13": "caring, protective",
+    "14": "resigned, brave",
+    "15": "whispered, overwhelmed"
+  },
+  "base_styles": {
+    "june": "warm, motherly, gentle, expressive",
+    "willa": "small, timid, childlike, soft-spoken"
+  },
+  "narration": "calm, storytelling, gentle"
+}

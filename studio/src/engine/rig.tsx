@@ -42,7 +42,7 @@ export type Look = {
 };
 
 export type CastName = 'pip' | 'pipHood' | 'pipInk' | 'mo' | 'sis' | 'mom' | 'suit' | 'minh' | 'linh' | 'nina'
-  | 'caleb' | 'arthur' | 'maya' | 'entity' | 'rainman';
+  | 'caleb' | 'arthur' | 'maya' | 'entity' | 'rainman' | 'june' | 'willa' | 'owen' | 'vivian';
 
 export const LOOKS: Record<CastName, Look> = {
   pip: { skin: C.skin, skinShade: C.skinShade, hand: C.skin, jacket: C.jacket, jacketShade: C.jacketShade, accent: C.jacketShade, limb: C.jacket, line: C.ink, shoe: C.shoe, face: C.ink, hair: '#2B1F3A', pants: '#2E3A5C', pantsDark: '#222B47' },
@@ -62,6 +62,11 @@ export const LOOKS: Record<CastName, Look> = {
   maya: { skin: '#F3D8BE', skinShade: '#DDBF9E', hand: '#F3D8BE', jacket: '#8E2F3C', jacketShade: '#6E2230', accent: '#D9A0A8', limb: '#4A3038', line: '#1A1216', shoe: '#3A2A2E', face: C.ink, hair: '#1E1A1C', pants: '#2E2A33', pantsDark: '#211E26', bust: true, extra: 'long' },
   entity: { skin: '#EDE0D2', skinShade: '#D8C6B4', hand: '#EDE0D2', jacket: '#7E2833', jacketShade: '#5E1C26', accent: '#B98A92', limb: '#46323A', line: '#161014', shoe: '#33262B', face: '#F2EDE4', hair: '#141012', pants: '#2A242C', pantsDark: '#1D1921', bust: true, extra: 'long' },
   rainman: { skin: '#D8C4AC', skinShade: '#BFA88E', hand: '#D8C4AC', jacket: '#C9A227', jacketShade: '#A8841E', accent: '#8A6D18', limb: '#B8912A', line: '#1C1810', shoe: '#2A2418', face: '#241C14', hair: '#1A1410', pants: '#8A6D18', pantsDark: '#6E5612', extra: 'hood' },
+  // seamstress cast: June (original body, modest dress), Willa (child, 0.7 scale), Owen (husband, worn suit), Vivian (elegant dress, blonde)
+  june: { skin: '#F0D3B4', skinShade: '#D9B895', hand: '#F0D3B4', jacket: '#6B5A4A', jacketShade: '#5A4A3A', accent: '#8A7A6A', limb: '#6B5A4A', line: '#1A1614', shoe: '#4A3A2A', face: C.ink, hair: '#3A2A1E', pants: '#5A4A3A', pantsDark: '#4A3A2A', bust: true, extra: 'long' },
+  willa: { skin: '#FBE3CE', skinShade: '#EFC7AC', hand: '#FBE3CE', jacket: '#F7A8C4', jacketShade: '#DE7FA0', accent: '#FFF1B8', limb: '#FFF3E4', line: '#2A1E2E', shoe: '#FF9EC7', face: C.ink, hair: '#6A4A3B', pants: '#9B8BC4', pantsDark: '#7E6DA8', bust: true, hipX: 18, bulk: 1.15, extra: 'bunches' },
+  owen: { skin: '#E4D2BC', skinShade: '#CBB79E', hand: '#E4D2BC', jacket: '#2B2F3A', jacketShade: '#20232C', accent: '#A8323E', limb: '#2B2F3A', line: '#0E0F14', shoe: '#14151A', face: C.ink, hair: '#3A2A1E', pants: '#2B2F3A', pantsDark: '#20232C', extra: 'short' },
+  vivian: { skin: '#FBE3CE', skinShade: '#EFC7AC', hand: '#FBE3CE', jacket: '#E8A8C8', jacketShade: '#D888A8', accent: '#FFF1D8', limb: '#E8A8C8', line: '#2A1E3E', shoe: '#D888A8', face: C.ink, hair: '#E8C8A8', pants: '#D888A8', pantsDark: '#B86888', bust: true, extra: 'long' },
 };
 
 export type HandKind = 'open' | 'point';

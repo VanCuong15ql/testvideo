@@ -1,0 +1,899 @@
+{
+ "slug": "seamstress",
+ "title": "seamstress",
+ "fps": 30,
+ "total": 6588,
+ "segments": [
+  {
+   "shot": "P1S1",
+   "a": 0,
+   "b": 65,
+   "t0": 0,
+   "t1": 65,
+   "line": "Chương / 1 / Người / mẹ / trong / gương"
+  },
+  {
+   "shot": "P1S2",
+   "a": 65,
+   "b": 198,
+   "t0": 0,
+   "t1": 133,
+   "line": "Đêm / ấy, / tuyết / rơi / dày / trên / thành / phố."
+  },
+  {
+   "shot": "P1S3",
+   "a": 198,
+   "b": 317,
+   "t0": 0,
+   "t1": 119,
+   "line": "Trong / một / xưởng / may / nhỏ / nằm / ở / cuối / con / phố,"
+  },
+  {
+   "shot": "P1S4",
+   "a": 317,
+   "b": 467,
+   "t0": 0,
+   "t1": 150,
+   "line": "June / Carter / vẫn / đang / cầm / cùi / sửa / chiếc / váy / cuối / cuối / cùng / của / ngày."
+  },
+  {
+   "shot": "P1S5",
+   "a": 467,
+   "b": 661,
+   "t0": 0,
+   "t1": 194,
+   "line": "Cô / đã / làm / việc / liên / tục / gần / 16 / tiếng, / nhưng / vẫn / không / chịu / rời / khỏi / chiếc / máy / may."
+  },
+  {
+   "shot": "P1S6",
+   "a": 661,
+   "b": 774,
+   "t0": 0,
+   "t1": 113,
+   "line": "June / từng / nghĩ / mình / sẽ / có / một / gia / đình."
+  },
+  {
+   "shot": "P1S7",
+   "a": 774,
+   "b": 946,
+   "t0": 0,
+   "t1": 172,
+   "line": "Cô / từng / nghĩ / sẽ / có / một / căn / nhà / nhỏ, / một / chiếc / bàn / ăn / đủ / chỗ / cho / ba / người,"
+  },
+  {
+   "shot": "P1S8",
+   "a": 946,
+   "b": 1041,
+   "t0": 0,
+   "t1": 95,
+   "line": "và / một / đứa / trẻ / có / thể / gọi / cô / là / mẹ."
+  },
+  {
+   "shot": "P1S9",
+   "a": 1041,
+   "b": 1199,
+   "t0": 0,
+   "t1": 158,
+   "line": "Nhưng / tuổi / thơ / trong / những / gia / đình / chăm / sóc / thay / thế / đã / dạy / cô / một / điều / khác."
+  },
+  {
+   "shot": "P1S10",
+   "a": 1199,
+   "b": 1350,
+   "t0": 0,
+   "t1": 151,
+   "line": "Có / những / người / luôn / phải / học / cách / rời / đi / trước / khi / bị / bỏ / lại."
+  },
+  {
+   "shot": "P1S11",
+   "a": 1350,
+   "b": 1512,
+   "t0": 0,
+   "t1": 162,
+   "line": "Cần / đầu / bất / ngờ / ấp / đến / khi / cô / vừa / hoàn / thành / đường / chỉ / cuối / cùng."
+  },
+  {
+   "shot": "P1S12",
+   "a": 1512,
+   "b": 1658,
+   "t0": 0,
+   "t1": 146,
+   "line": "Chỉ / kéo / rơi / xuống / sàn, / màn / hình / điện / thoại / sáng / lên / rồi / tắt."
+  },
+  {
+   "shot": "P1S13",
+   "a": 1658,
+   "b": 1738,
+   "t0": 0,
+   "t1": 80,
+   "line": "June / ngã / xuống / cạnh / bàn / may."
+  },
+  {
+   "shot": "P1S14",
+   "a": 1738,
+   "b": 1901,
+   "t0": 0,
+   "t1": 163,
+   "line": "Khi / mở / mắt / lần / nữa, / cô / nghe / thấy / tiếng / một / đứa / trẻ / thì / thầm / ở / bên / ngoài."
+  },
+  {
+   "shot": "P1S15",
+   "a": 1901,
+   "b": 2103,
+   "t0": 0,
+   "t1": 202,
+   "line": "Mommy, / con / xin / lỗi, / con / sẽ / không / khóc / nữa."
+  },
+  {
+   "shot": "P1S16",
+   "a": 2103,
+   "b": 2176,
+   "t0": 0,
+   "t1": 73,
+   "line": "June / tưởng / mình / đang / mơ."
+  },
+  {
+   "shot": "P1S17",
+   "a": 2176,
+   "b": 2367,
+   "t0": 0,
+   "t1": 191,
+   "line": "Cô / ngồi / bật / dậy / và / phát / hiện / căn / phòng / xa / lạ, / chiếc / giường / xa / hoa,"
+  },
+  {
+   "shot": "P1S18",
+   "a": 2367,
+   "b": 2494,
+   "t0": 0,
+   "t1": 127,
+   "line": "những / bức / tường / phủ / giấy / dán / đắt / tiền, / và / một / chiếc / gương / lớn."
+  },
+  {
+   "shot": "P1S19",
+   "a": 2494,
+   "b": 2615,
+   "t0": 0,
+   "t1": 121,
+   "line": "Người / phụ / nữ / trong / gương / không / phải / cô."
+  },
+  {
+   "shot": "P1S20",
+   "a": 2615,
+   "b": 2798,
+   "t0": 0,
+   "t1": 183,
+   "line": "Đó / là / một / gương / mặt / trẻ / trung, / xinh / đẹp, / với / mái / tóc / vàng / được / chăm / sóc / hoàn / hảo."
+  },
+  {
+   "shot": "P1S21",
+   "a": 2798,
+   "b": 2897,
+   "t0": 0,
+   "t1": 99,
+   "line": "Một / cánh / cửa / nằm / phía / trước / khẽ / rung / lên."
+  },
+  {
+   "shot": "P1S22",
+   "a": 2897,
+   "b": 3014,
+   "t0": 0,
+   "t1": 117,
+   "line": "Mommy, / con / có / thể / vào / không? / Ngoài / này / lạnh / quá."
+  },
+  {
+   "shot": "P1S23",
+   "a": 3014,
+   "b": 3148,
+   "t0": 0,
+   "t1": 134,
+   "line": "June / mở / cửa. / Một / cô / bé / sáu / tuổi / đang / co / ro / trên / sàn,"
+  },
+  {
+   "shot": "P1S24",
+   "a": 3148,
+   "b": 3266,
+   "t0": 0,
+   "t1": 118,
+   "line": "mặc / bộ / đồ / ngủ / mỏng, / và / ôm / một / chiếc / khăn / bếp / cũ."
+  },
+  {
+   "shot": "P1S25",
+   "a": 3266,
+   "b": 3356,
+   "t0": 0,
+   "t1": 90,
+   "line": "Bàn / chân / cô / bé / đỏ / ứng / vì / lạnh."
+  },
+  {
+   "shot": "P1S26",
+   "a": 3356,
+   "b": 3456,
+   "t0": 0,
+   "t1": 100,
+   "line": "Cô / bé / đỏ / ứng / vì / lạnh. / June / quỳ / xuống. / Con / tên / gì?"
+  },
+  {
+   "shot": "P1S27",
+   "a": 3456,
+   "b": 3607,
+   "t0": 0,
+   "t1": 151,
+   "line": "Cô / bé / cuối / đầu. / Willa, / mommy / lại / quên / tên / con / rồi / ạ."
+  },
+  {
+   "shot": "P1S28",
+   "a": 3607,
+   "b": 3781,
+   "t0": 0,
+   "t1": 174,
+   "line": "June / cảm / thấy / tim / mình / thắt / lại. / Cô / bé / không / hỏi / bằng / sự / tức / giận, / cô / hỏi"
+  },
+  {
+   "shot": "P1S29",
+   "a": 3781,
+   "b": 3921,
+   "t0": 0,
+   "t1": 140,
+   "line": "bằng / sự / chấp / nhận. / Như / thế / việc / bị / mẹ / quên / tên / đã / trở / thành / một / điều / bình / thường."
+  },
+  {
+   "shot": "P1S30",
+   "a": 3921,
+   "b": 4051,
+   "t0": 0,
+   "t1": 130,
+   "line": "June / ôm / lấy / cô / bé. / Ngay / lập / tức, / Willa / cứng / người."
+  },
+  {
+   "shot": "P1S31",
+   "a": 4051,
+   "b": 4153,
+   "t0": 0,
+   "t1": 102,
+   "line": "Con / xin / lỗi, / con / sẽ / không / làm / bẩn / áo / mẹ / đâu."
+  },
+  {
+   "shot": "P1S32",
+   "a": 4153,
+   "b": 4259,
+   "t0": 0,
+   "t1": 106,
+   "line": "June / buông / lỏng / vòng / tay, / nhìn / cô / bé / thật / lâu."
+  },
+  {
+   "shot": "P1S33",
+   "a": 4259,
+   "b": 4412,
+   "t0": 0,
+   "t1": 153,
+   "line": "Con / không / có / lòng. / Cần / xin / lỗi / vì / đột / ôm. / Đó / là / lần / đầu / tiên / Willa / nghe / thấy / câu / nói / ấy."
+  },
+  {
+   "shot": "P1S34",
+   "a": 4412,
+   "b": 4503,
+   "t0": 0,
+   "t1": 91,
+   "line": "Ngay / lúc / đó, / cánh / cửa / cuối / hành / lang / bật / mảo."
+  },
+  {
+   "shot": "P1S35",
+   "a": 4503,
+   "b": 4597,
+   "t0": 0,
+   "t1": 94,
+   "line": "Owen / Hale / xuất / hiện, / gương / mặt / đầy / mệt / mỏi."
+  },
+  {
+   "shot": "P1S36",
+   "a": 4597,
+   "b": 4694,
+   "t0": 0,
+   "t1": 97,
+   "line": "Anh / nhìn / thấy / vợ / đang / ôm / con / gái / và / lập / tức / bước / tới."
+  },
+  {
+   "shot": "P1S37",
+   "a": 4694,
+   "b": 4789,
+   "t0": 0,
+   "t1": 95,
+   "line": "Vivian, / tránh / xa / con / bé. / June / quay / lại."
+  },
+  {
+   "shot": "P1S38",
+   "a": 4789,
+   "b": 4885,
+   "t0": 0,
+   "t1": 96,
+   "line": "Trong / đầu / cô / bỗng / xuất / hiện / hàng / loạt / ký / ức / không / thuộc / về / mình."
+  },
+  {
+   "shot": "P1S39",
+   "a": 4885,
+   "b": 5010,
+   "t0": 0,
+   "t1": 125,
+   "line": "Một / người / phụ / nữ / tên / Vivian / Hale. / Một / người / chồng / tên / Owen."
+  },
+  {
+   "shot": "P1S40",
+   "a": 5010,
+   "b": 5177,
+   "t0": 0,
+   "t1": 167,
+   "line": "Một / cô / con / gái / tên / Willa. / Những / tiếng / quát / tháo, / những / bữa / ăn / lạnh, / những"
+  },
+  {
+   "shot": "P1S41",
+   "a": 5177,
+   "b": 5268,
+   "t0": 0,
+   "t1": 91,
+   "line": "lần / đóng / cửa, / những / lời / chê / bai / về / ngoại / hình / của / đứa / trẻ."
+  },
+  {
+   "shot": "P1S42",
+   "a": 5268,
+   "b": 5342,
+   "t0": 0,
+   "t1": 74,
+   "line": "Và / một / ký / ức / khiến / cô / lạnh / sống / lưng."
+  },
+  {
+   "shot": "P1S43",
+   "a": 5342,
+   "b": 5441,
+   "t0": 0,
+   "t1": 99,
+   "line": "Willa / đã / từng / đứng / ngoài / cửa / phòng / mẹ / suốt / một / đêm."
+  },
+  {
+   "shot": "P1S44",
+   "a": 5441,
+   "b": 5576,
+   "t0": 0,
+   "t1": 135,
+   "line": "Khóc / đến / khảng / giọng. / Vivian / chỉ / tăng / âm / lượng / nhạc / để / không / phải / nghe / thấy."
+  },
+  {
+   "shot": "P1S45",
+   "a": 5576,
+   "b": 5740,
+   "t0": 0,
+   "t1": 164,
+   "line": "June / nhìn / đứa / trẻ / trước / mặt. / Cô / hiểu / mình / không / chỉ / đang / sống / trong / một / cơ / thể / xa / lạ."
+  },
+  {
+   "shot": "P1S46",
+   "a": 5740,
+   "b": 5856,
+   "t0": 0,
+   "t1": 116,
+   "line": "Cô / đang / sống / trong / cuộc / đời / của / một / người / đã / làm / tổn / thương / một / đứa / trẻ."
+  },
+  {
+   "shot": "P1S47",
+   "a": 5856,
+   "b": 5945,
+   "t0": 0,
+   "t1": 89,
+   "line": "Đến / mức / cô / bé / không / còn / biết / cách / sinh / được / yêu / thương."
+  },
+  {
+   "shot": "P1S48",
+   "a": 5945,
+   "b": 6052,
+   "t0": 0,
+   "t1": 107,
+   "line": "Owen / kéo / Willa / ra / phía / sau. / Tôi / đã / nói / với / em / rồi."
+  },
+  {
+   "shot": "P1S49",
+   "a": 6052,
+   "b": 6157,
+   "t0": 0,
+   "t1": 105,
+   "line": "Tôi / sẽ / không / để / chuyện / này / tiếp / diễn. / June / không / phản / kháng."
+  },
+  {
+   "shot": "P1S50",
+   "a": 6157,
+   "b": 6315,
+   "t0": 0,
+   "t1": 158,
+   "line": "Cô / chỉ / nhẹ / nhàng / nói. / Anh / nói / đúng. / Con / bé / không / đáng / phải / chịu / thêm / bất / cứ / chuyện / gì / nữa."
+  },
+  {
+   "shot": "P1S51",
+   "a": 6315,
+   "b": 6422,
+   "t0": 0,
+   "t1": 107,
+   "line": "Owen / đứng / im. / Anh / không / biết / nên / phản / ứng / thế / nào."
+  },
+  {
+   "shot": "P1S52",
+   "a": 6422,
+   "b": 6513,
+   "t0": 0,
+   "t1": 91,
+   "line": "Người / phụ / nữ / trước / mặt / anh / chưa / từng / nhận / sai."
+  }
+ ],
+ "shots": [
+  {
+   "id": "P1S1",
+   "size": "story",
+   "key": 0,
+   "len": 65,
+   "first": 0,
+   "line": "Chương 1 Người mẹ trong gương",
+   "note": "Chương 1 Người mẹ trong gương"
+  },
+  {
+   "id": "P1S2",
+   "size": "story",
+   "key": 65,
+   "len": 133,
+   "first": 65,
+   "line": "Đêm ấy, tuyết rơi dày trên thành phố.",
+   "note": "Đêm ấy, tuyết rơi dày trên thành phố."
+  },
+  {
+   "id": "P1S3",
+   "size": "story",
+   "key": 4,
+   "len": 119,
+   "first": 198,
+   "line": "Trong một xưởng may nhỏ nằm ở cuối con phố,",
+   "note": "Trong một xưởng may nhỏ nằm ở cuối con phố,"
+  },
+  {
+   "id": "P1S4",
+   "size": "story",
+   "key": 26,
+   "len": 150,
+   "first": 317,
+   "line": "June Carter vẫn đang cầm cùi sửa chiếc váy cuối cuối cùng của ngày.",
+   "note": "June Carter vẫn đang cầm cùi sửa chiếc váy cuối cuối cùng của ngày."
+  },
+  {
+   "id": "P1S5",
+   "size": "story",
+   "key": 79,
+   "len": 194,
+   "first": 467,
+   "line": "Cô đã làm việc liên tục gần 16 tiếng, nhưng vẫn không chịu rời khỏi chiếc máy may.",
+   "note": "Cô đã làm việc liên tục gần 16 tiếng, nhưng vẫn không chịu rời khỏi chiếc máy may."
+  },
+  {
+   "id": "P1S6",
+   "size": "story",
+   "key": 79,
+   "len": 113,
+   "first": 661,
+   "line": "June từng nghĩ mình sẽ có một gia đình.",
+   "note": "June từng nghĩ mình sẽ có một gia đình."
+  },
+  {
+   "id": "P1S7",
+   "size": "story",
+   "key": 95,
+   "len": 172,
+   "first": 774,
+   "line": "Cô từng nghĩ sẽ có một căn nhà nhỏ, một chiếc bàn ăn đủ chỗ cho ba người,",
+   "note": "Cô từng nghĩ sẽ có một căn nhà nhỏ, một chiếc bàn ăn đủ chỗ cho ba người,"
+  },
+  {
+   "id": "P1S8",
+   "size": "story",
+   "key": 73,
+   "len": 95,
+   "first": 946,
+   "line": "và một đứa trẻ có thể gọi cô là mẹ.",
+   "note": "và một đứa trẻ có thể gọi cô là mẹ."
+  },
+  {
+   "id": "P1S9",
+   "size": "story",
+   "key": 71,
+   "len": 158,
+   "first": 1041,
+   "line": "Nhưng tuổi thơ trong những gia đình chăm sóc thay thế đã dạy cô một điều khác.",
+   "note": "Nhưng tuổi thơ trong những gia đình chăm sóc thay thế đã dạy cô một điều khác."
+  },
+  {
+   "id": "P1S10",
+   "size": "story",
+   "key": 35,
+   "len": 151,
+   "first": 1199,
+   "line": "Có những người luôn phải học cách rời đi trước khi bị bỏ lại.",
+   "note": "Có những người luôn phải học cách rời đi trước khi bị bỏ lại."
+  },
+  {
+   "id": "P1S11",
+   "size": "story",
+   "key": 89,
+   "len": 162,
+   "first": 1350,
+   "line": "Cần đầu bất ngờ ấp đến khi cô vừa hoàn thành đường chỉ cuối cùng.",
+   "note": "Cần đầu bất ngờ ấp đến khi cô vừa hoàn thành đường chỉ cuối cùng."
+  },
+  {
+   "id": "P1S12",
+   "size": "story",
+   "key": 57,
+   "len": 146,
+   "first": 1512,
+   "line": "Chỉ kéo rơi xuống sàn, màn hình điện thoại sáng lên rồi tắt.",
+   "note": "Chỉ kéo rơi xuống sàn, màn hình điện thoại sáng lên rồi tắt."
+  },
+  {
+   "id": "P1S13",
+   "size": "story",
+   "key": 9,
+   "len": 80,
+   "first": 1658,
+   "line": "June ngã xuống cạnh bàn may.",
+   "note": "June ngã xuống cạnh bàn may."
+  },
+  {
+   "id": "P1S14",
+   "size": "story",
+   "key": 89,
+   "len": 163,
+   "first": 1738,
+   "line": "Khi mở mắt lần nữa, cô nghe thấy tiếng một đứa trẻ thì thầm ở bên ngoài.",
+   "note": "Khi mở mắt lần nữa, cô nghe thấy tiếng một đứa trẻ thì thầm ở bên ngoài."
+  },
+  {
+   "id": "P1S15",
+   "size": "story",
+   "key": 58,
+   "len": 202,
+   "first": 1901,
+   "line": "Mommy, con xin lỗi, con sẽ không khóc nữa.",
+   "note": "Mommy, con xin lỗi, con sẽ không khóc nữa."
+  },
+  {
+   "id": "P1S16",
+   "size": "story",
+   "key": 66,
+   "len": 73,
+   "first": 2103,
+   "line": "June tưởng mình đang mơ.",
+   "note": "June tưởng mình đang mơ."
+  },
+  {
+   "id": "P1S17",
+   "size": "story",
+   "key": 42,
+   "len": 191,
+   "first": 2176,
+   "line": "Cô ngồi bật dậy và phát hiện căn phòng xa lạ, chiếc giường xa hoa,",
+   "note": "Cô ngồi bật dậy và phát hiện căn phòng xa lạ, chiếc giường xa hoa,"
+  },
+  {
+   "id": "P1S18",
+   "size": "story",
+   "key": 39,
+   "len": 127,
+   "first": 2367,
+   "line": "những bức tường phủ giấy dán đắt tiền, và một chiếc gương lớn.",
+   "note": "những bức tường phủ giấy dán đắt tiền, và một chiếc gương lớn."
+  },
+  {
+   "id": "P1S19",
+   "size": "story",
+   "key": 69,
+   "len": 121,
+   "first": 2494,
+   "line": "Người phụ nữ trong gương không phải cô.",
+   "note": "Người phụ nữ trong gương không phải cô."
+  },
+  {
+   "id": "P1S20",
+   "size": "story",
+   "key": 93,
+   "len": 183,
+   "first": 2615,
+   "line": "Đó là một gương mặt trẻ trung, xinh đẹp, với mái tóc vàng được chăm sóc hoàn hảo.",
+   "note": "Đó là một gương mặt trẻ trung, xinh đẹp, với mái tóc vàng được chăm sóc hoàn hảo."
+  },
+  {
+   "id": "P1S21",
+   "size": "story",
+   "key": 82,
+   "len": 99,
+   "first": 2798,
+   "line": "Một cánh cửa nằm phía trước khẽ rung lên.",
+   "note": "Một cánh cửa nằm phía trước khẽ rung lên."
+  },
+  {
+   "id": "P1S22",
+   "size": "story",
+   "key": 84,
+   "len": 117,
+   "first": 2897,
+   "line": "Mommy, con có thể vào không? Ngoài này lạnh quá.",
+   "note": "Mommy, con có thể vào không? Ngoài này lạnh quá."
+  },
+  {
+   "id": "P1S23",
+   "size": "story",
+   "key": 7,
+   "len": 134,
+   "first": 3014,
+   "line": "June mở cửa. Một cô bé sáu tuổi đang co ro trên sàn,",
+   "note": "June mở cửa. Một cô bé sáu tuổi đang co ro trên sàn,"
+  },
+  {
+   "id": "P1S24",
+   "size": "story",
+   "key": 44,
+   "len": 118,
+   "first": 3148,
+   "line": "mặc bộ đồ ngủ mỏng, và ôm một chiếc khăn bếp cũ.",
+   "note": "mặc bộ đồ ngủ mỏng, và ôm một chiếc khăn bếp cũ."
+  },
+  {
+   "id": "P1S25",
+   "size": "story",
+   "key": 65,
+   "len": 90,
+   "first": 3266,
+   "line": "Bàn chân cô bé đỏ ứng vì lạnh.",
+   "note": "Bàn chân cô bé đỏ ứng vì lạnh."
+  },
+  {
+   "id": "P1S26",
+   "size": "story",
+   "key": 58,
+   "len": 100,
+   "first": 3356,
+   "line": "Cô bé đỏ ứng vì lạnh. June quỳ xuống. Con tên gì?",
+   "note": "Cô bé đỏ ứng vì lạnh. June quỳ xuống. Con tên gì?"
+  },
+  {
+   "id": "P1S27",
+   "size": "story",
+   "key": 61,
+   "len": 151,
+   "first": 3456,
+   "line": "Cô bé cuối đầu. Willa, mommy lại quên tên con rồi ạ.",
+   "note": "Cô bé cuối đầu. Willa, mommy lại quên tên con rồi ạ."
+  },
+  {
+   "id": "P1S28",
+   "size": "story",
+   "key": 18,
+   "len": 174,
+   "first": 3607,
+   "line": "June cảm thấy tim mình thắt lại. Cô bé không hỏi bằng sự tức giận, cô hỏi",
+   "note": "June cảm thấy tim mình thắt lại. Cô bé không hỏi bằng sự tức giận, cô hỏi"
+  },
+  {
+   "id": "P1S29",
+   "size": "story",
+   "key": 95,
+   "len": 140,
+   "first": 3781,
+   "line": "bằng sự chấp nhận. Như thế việc bị mẹ quên tên đã trở thành một điều bình thường.",
+   "note": "bằng sự chấp nhận. Như thế việc bị mẹ quên tên đã trở thành một điều bình thường."
+  },
+  {
+   "id": "P1S30",
+   "size": "story",
+   "key": 41,
+   "len": 130,
+   "first": 3921,
+   "line": "June ôm lấy cô bé. Ngay lập tức, Willa cứng người.",
+   "note": "June ôm lấy cô bé. Ngay lập tức, Willa cứng người."
+  },
+  {
+   "id": "P1S31",
+   "size": "story",
+   "key": 74,
+   "len": 102,
+   "first": 4051,
+   "line": "Con xin lỗi, con sẽ không làm bẩn áo mẹ đâu.",
+   "note": "Con xin lỗi, con sẽ không làm bẩn áo mẹ đâu."
+  },
+  {
+   "id": "P1S32",
+   "size": "story",
+   "key": 79,
+   "len": 106,
+   "first": 4153,
+   "line": "June buông lỏng vòng tay, nhìn cô bé thật lâu.",
+   "note": "June buông lỏng vòng tay, nhìn cô bé thật lâu."
+  },
+  {
+   "id": "P1S33",
+   "size": "story",
+   "key": 88,
+   "len": 153,
+   "first": 4259,
+   "line": "Con không có lòng. Cần xin lỗi vì đột ôm. Đó là lần đầu tiên Willa nghe thấy câu nói ấy.",
+   "note": "Con không có lòng. Cần xin lỗi vì đột ôm. Đó là lần đầu tiên Willa nghe thấy câu nói ấy."
+  },
+  {
+   "id": "P1S34",
+   "size": "story",
+   "key": 47,
+   "len": 91,
+   "first": 4412,
+   "line": "Ngay lúc đó, cánh cửa cuối hành lang bật mảo.",
+   "note": "Ngay lúc đó, cánh cửa cuối hành lang bật mảo."
+  },
+  {
+   "id": "P1S35",
+   "size": "story",
+   "key": 41,
+   "len": 94,
+   "first": 4503,
+   "line": "Owen Hale xuất hiện, gương mặt đầy mệt mỏi.",
+   "note": "Owen Hale xuất hiện, gương mặt đầy mệt mỏi."
+  },
+  {
+   "id": "P1S36",
+   "size": "story",
+   "key": 38,
+   "len": 97,
+   "first": 4597,
+   "line": "Anh nhìn thấy vợ đang ôm con gái và lập tức bước tới.",
+   "note": "Anh nhìn thấy vợ đang ôm con gái và lập tức bước tới."
+  },
+  {
+   "id": "P1S37",
+   "size": "story",
+   "key": 38,
+   "len": 95,
+   "first": 4694,
+   "line": "Vivian, tránh xa con bé. June quay lại.",
+   "note": "Vivian, tránh xa con bé. June quay lại."
+  },
+  {
+   "id": "P1S38",
+   "size": "story",
+   "key": 36,
+   "len": 96,
+   "first": 4789,
+   "line": "Trong đầu cô bỗng xuất hiện hàng loạt ký ức không thuộc về mình.",
+   "note": "Trong đầu cô bỗng xuất hiện hàng loạt ký ức không thuộc về mình."
+  },
+  {
+   "id": "P1S39",
+   "size": "story",
+   "key": 35,
+   "len": 125,
+   "first": 4885,
+   "line": "Một người phụ nữ tên Vivian Hale. Một người chồng tên Owen.",
+   "note": "Một người phụ nữ tên Vivian Hale. Một người chồng tên Owen."
+  },
+  {
+   "id": "P1S40",
+   "size": "story",
+   "key": 63,
+   "len": 167,
+   "first": 5010,
+   "line": "Một cô con gái tên Willa. Những tiếng quát tháo, những bữa ăn lạnh, những",
+   "note": "Một cô con gái tên Willa. Những tiếng quát tháo, những bữa ăn lạnh, những"
+  },
+  {
+   "id": "P1S41",
+   "size": "story",
+   "key": 36,
+   "len": 91,
+   "first": 5177,
+   "line": "lần đóng cửa, những lời chê bai về ngoại hình của đứa trẻ.",
+   "note": "lần đóng cửa, những lời chê bai về ngoại hình của đứa trẻ."
+  },
+  {
+   "id": "P1S42",
+   "size": "story",
+   "key": 30,
+   "len": 74,
+   "first": 5268,
+   "line": "Và một ký ức khiến cô lạnh sống lưng.",
+   "note": "Và một ký ức khiến cô lạnh sống lưng."
+  },
+  {
+   "id": "P1S43",
+   "size": "story",
+   "key": 7,
+   "len": 99,
+   "first": 5342,
+   "line": "Willa đã từng đứng ngoài cửa phòng mẹ suốt một đêm.",
+   "note": "Willa đã từng đứng ngoài cửa phòng mẹ suốt một đêm."
+  },
+  {
+   "id": "P1S44",
+   "size": "story",
+   "key": 9,
+   "len": 135,
+   "first": 5441,
+   "line": "Khóc đến khảng giọng. Vivian chỉ tăng âm lượng nhạc để không phải nghe thấy.",
+   "note": "Khóc đến khảng giọng. Vivian chỉ tăng âm lượng nhạc để không phải nghe thấy."
+  },
+  {
+   "id": "P1S45",
+   "size": "story",
+   "key": 47,
+   "len": 164,
+   "first": 5576,
+   "line": "June nhìn đứa trẻ trước mặt. Cô hiểu mình không chỉ đang sống trong một cơ thể xa lạ.",
+   "note": "June nhìn đứa trẻ trước mặt. Cô hiểu mình không chỉ đang sống trong một cơ thể xa lạ."
+  },
+  {
+   "id": "P1S46",
+   "size": "story",
+   "key": 17,
+   "len": 116,
+   "first": 5740,
+   "line": "Cô đang sống trong cuộc đời của một người đã làm tổn thương một đứa trẻ.",
+   "note": "Cô đang sống trong cuộc đời của một người đã làm tổn thương một đứa trẻ."
+  },
+  {
+   "id": "P1S47",
+   "size": "story",
+   "key": 36,
+   "len": 89,
+   "first": 5856,
+   "line": "Đến mức cô bé không còn biết cách sinh được yêu thương.",
+   "note": "Đến mức cô bé không còn biết cách sinh được yêu thương."
+  },
+  {
+   "id": "P1S48",
+   "size": "story",
+   "key": 28,
+   "len": 107,
+   "first": 5945,
+   "line": "Owen kéo Willa ra phía sau. Tôi đã nói với em rồi.",
+   "note": "Owen kéo Willa ra phía sau. Tôi đã nói với em rồi."
+  },
+  {
+   "id": "P1S49",
+   "size": "story",
+   "key": 38,
+   "len": 105,
+   "first": 6052,
+   "line": "Tôi sẽ không để chuyện này tiếp diễn. June không phản kháng.",
+   "note": "Tôi sẽ không để chuyện này tiếp diễn. June không phản kháng."
+  },
+  {
+   "id": "P1S50",
+   "size": "story",
+   "key": 46,
+   "len": 158,
+   "first": 6157,
+   "line": "Cô chỉ nhẹ nhàng nói. Anh nói đúng. Con bé không đáng phải chịu thêm bất cứ chuyện gì nữa.",
+   "note": "Cô chỉ nhẹ nhàng nói. Anh nói đúng. Con bé không đáng phải chịu thêm bất cứ chuyện gì nữa."
+  },
+  {
+   "id": "P1S51",
+   "size": "story",
+   "key": 10,
+   "len": 107,
+   "first": 6315,
+   "line": "Owen đứng im. Anh không biết nên phản ứng thế nào.",
+   "note": "Owen đứng im. Anh không biết nên phản ứng thế nào."
+  },
+  {
+   "id": "P1S52",
+   "size": "story",
+   "key": 20,
+   "len": 91,
+   "first": 6422,
+   "line": "Người phụ nữ trước mặt anh chưa từng nhận sai.",
+   "note": "Người phụ nữ trước mặt anh chưa từng nhận sai."
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "seamstress/voice.wav",
+  "voiceVol": 0.9
+ }
+}
