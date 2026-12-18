@@ -54,6 +54,7 @@ import {
   SHOULDER,
   SHOULDER_BUST_X,
 } from '../../../engine';
+import { Workshop, WORKSHOP, benchTop } from '../../../engine/sets/workshop';
 
 // Shared kit for the seamstress story. June (original body) and Vivian (the body she wakes in),
 // Willa (the daughter), Owen (the husband). Sets: Workshop (custom), Bedroom (Vivian's house),
@@ -140,6 +141,6 @@ export {
   shake, rnd, settle, spring, camT, LOOKS, Hero, Actor, walkPose, walkPhase, travel,
   Bedroom, BEDROOM, bedTop, bedSit, BedDuvet, LAMP, WINDOW, Phone, TitleCard, Tag, Toast, FloatLabel,
   LightVeil, DrawOn, Glow, Dust, Foreground, ShotFrame, Sparkle, UI,
-  Say, ChatScreen, IconTag, IC, handWorld,
+  Say, ChatScreen, IconTag, IC, handWorld, Workshop,
 };
 export type { ChatMsg };

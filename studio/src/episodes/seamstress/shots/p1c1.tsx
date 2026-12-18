@@ -3,9 +3,9 @@ import { ShotMap, ShotProps, Pose } from '../../../engine';
 import * as K from './common';
 
 // Scene p1c1 — Xưởng may lúc nửa đêm: June làm việc, ngã xỉu, tỉnh dậy ở phòng khác
-// P1S1–P1S13. Sets: Workshop (custom set needed), then Bedroom (Vivian's room).
+// P1S1–P1S13. Sets: Workshop, then Bedroom (Vivian's room).
 
-const { JUNE, VIVIAN, WILLA, SewingMachine, WeddingDress, Scissors, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, Bedroom, BEDROOM, bedTop, WINDOW, Say, LightVeil, Dust, Foreground } = K;
+const { JUNE, VIVIAN, WILLA, SewingMachine, WeddingDress, Scissors, TitleCard, Tag, Glow, camT, kf, clamp, lerp, easeOut, backOut, settle, poseAt, faceAt, walkPose, easeIn, shake, idle, Bedroom, BEDROOM, bedTop, WINDOW, Say, LightVeil, Dust, Foreground, Workshop } = K;
 
 // ---------- workshop blocking ----------
 const WS_JUNE = { x: 960, y: 780, s: 1.0 };
@@ -15,8 +15,7 @@ const WS_TABLE = { x: 960, y: 750 };
 export const P1S1: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(960, 540, kf(t, [[0, 1.0], [len, 1.05]]))}>
-      {/* Workshop background placeholder - will need custom set */}
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 60} id="seamstress" lamp={0.4} />
       <rect x={0} y={0} width={1920} height={1080} fill="#0D0A14" opacity={1 - clamp(t / 14)} />
       <TitleCard t={t} lines={['CHƯƠNG 1', 'NGƯỜI MẸ TRONG GƯƠNG'] as [string, string]} y={150} size={88} />
     </g>
@@ -28,14 +27,7 @@ export const P1S2: React.FC<ShotProps> = ({ t, len }) => {
   const pose = idle(WS_JUNE.x, WS_JUNE.y, WS_JUNE.s, { yaw: 0.3, look: 0.3, armR: { a: 30, b: -20 } });
   return (
     <g transform={camT(960, 540, kf(t, [[0, 0.85], [len, 0.9]]))}>
-      {/* Workshop background with window */}
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
-      {/* Window with snow */}
-      <rect x={700} y={200} width={520} height={300} fill="#4A4A6A" stroke={K.INK} strokeWidth={4} />
-      {[0, 1, 2, 3, 4, 5].map((i) => {
-        const sy = 250 + ((t * 0.5 + i * 40) % 400);
-        return <circle key={i} cx={750 + i * 70} cy={sy} r={6} fill="#FFFFFF" opacity={0.8} />;
-      })}
+      <Workshop t={t + 120} id="seamstress" lamp={0.6} />
       <K.Hero look={JUNE} pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) }} rimId="rimR" shadow={0.5} />
       <SewingMachine x={1200} y={750} s={0.8} t={t} />
       <WeddingDress x={700} y={720} s={0.7} />
@@ -52,7 +44,7 @@ export const P1S3: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   return (
     <g transform={camT(960, 600, kf(t, [[0, 1.8], [len, 2.0]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 140} id="seamstress" lamp={0.6} />
       <K.Hero look={JUNE} pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [len, 'neutral']]) }} rimId="rimR" shadow={0.5} />
       <SewingMachine x={1100} y={750} s={1.2} t={t} />
     </g>
@@ -68,7 +60,7 @@ export const P1S4: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   return (
     <g transform={camT(960, 620, kf(t, [[0, 1.5], [len, 1.6]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 160} id="seamstress" lamp={0.6} />
       <K.Hero look={JUNE} pose={{ ...pose, ...faceAt(t, [[0, 'worried'], [len, 'tired']]) }} rimId="rimR" shadow={0.5} />
       <SewingMachine x={1150} y={720} s={1.0} t={t} />
       <WeddingDress x={750} y={680} s={0.6} />
@@ -81,7 +73,7 @@ export const P1S5: React.FC<ShotProps> = ({ t, len }) => {
   const pose = idle(WS_JUNE.x, WS_JUNE.y, WS_JUNE.s, { yaw: 0, look: 0, headTilt: 4 });
   return (
     <g transform={camT(960, 540, kf(t, [[0, 3.0], [len, 3.2]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 180} id="seamstress" lamp={0.5} />
       <K.Hero look={JUNE} pose={{ ...pose, ...faceAt(t, [[0, 'tired'], [len, 'tired']]) }} rimId="rimR" shadow={0.5} />
       <Tag x={1400} y={200} t={t + 10} text="16 TIẾNG!" w={160} />
     </g>
@@ -92,7 +84,7 @@ export const P1S5: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S6: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(900, 540, kf(t, [[0, 2.0], [len, 2.2]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 200} id="seamstress" lamp={0.4} />
       {/* Wedding photo frame */}
       <rect x={750} y={340} width={300} height={400} rx={8} fill="#8A7A6A" stroke={K.INK} strokeWidth={4} />
       <rect x={770} y={360} width={260} height={360} fill="#F0E8D8" />
@@ -107,7 +99,7 @@ export const P1S6: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S7: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(960, 540, kf(t, [[0, 1.8], [len, 2.0]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 220} id="seamstress" lamp={0.4} />
       {/* Small house drawing */}
       <rect x={800} y={500} width={320} height={280} fill="#D8C8B8" stroke={K.INK} strokeWidth={4} />
       <path d="M 780 500 L 960 380 L 1140 500 Z" fill="#8A6A5A" stroke={K.INK} strokeWidth={4} />
@@ -121,7 +113,7 @@ export const P1S7: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S8: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(920, 540, kf(t, [[0, 2.2], [len, 2.4]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 240} id="seamstress" lamp={0.4} />
       {/* Orphanage photo */}
       <rect x={700} y={320} width={440} height={440} rx={8} fill="#8A7A6A" stroke={K.INK} strokeWidth={4} />
       <rect x={720} y={340} width={400} height={400} fill="#E8D8C8" />
@@ -141,7 +133,7 @@ export const P1S9: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   return (
     <g transform={camT(960, 600, kf(t, [[0, 1.6], [len, 1.8]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 260} id="seamstress" lamp={0.5} />
       <K.Hero look={JUNE} pose={{ ...pose, ...faceAt(t, [[0, 'worried'], [len, 'neutral']]) }} rimId="rimR" shadow={0.5} />
       <SewingMachine x={1150} y={720} s={1.0} t={t} />
     </g>
@@ -152,7 +144,7 @@ export const P1S9: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S10: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(960, 700, kf(t, [[0, 3.5], [len, 4.0]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 280} id="seamstress" lamp={0.4} />
       {/* Hands with needle pricks */}
       <g transform="translate(960 750)">
         <ellipse cx={-40} cy={0} rx={35} ry={50} fill={JUNE.skin} stroke={K.INK} strokeWidth={4} />
@@ -175,7 +167,7 @@ export const P1S11: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   return (
     <g transform={camT(960, 620, kf(t, [[0, 1.5], [len, 1.7]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 300} id="seamstress" lamp={0.5} />
       <K.Hero look={JUNE} pose={{ ...pose, ...faceAt(t, [[0, 'neutral'], [len * 0.6, 'shock']]) }} rimId="rimR" shadow={0.5} />
       <SewingMachine x={1150} y={720} s={1.0} t={t} />
       <WeddingDress x={750} y={680} s={0.6} />
@@ -191,7 +183,7 @@ export const P1S12: React.FC<ShotProps> = ({ t, len }) => {
   const phoneGlow = t > len * 0.5 ? 1 - clamp((t - len * 0.5) / (len * 0.5)) : 0;
   return (
     <g transform={camT(960, 600, kf(t, [[0, 1.6], [len, 1.8]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 320} id="seamstress" lamp={0.4} />
       <K.Hero look={JUNE} pose={idle(WS_JUNE.x, WS_JUNE.y, WS_JUNE.s, { yaw: 0.3, look: 0.3, armL: { a: 80, b: -60 } })} rimId="rimR" shadow={0.5} />
       <SewingMachine x={1150} y={720} s={1.0} t={t} />
       {/* Falling scissors */}
@@ -218,7 +210,7 @@ export const P1S13: React.FC<ShotProps> = ({ t, len }) => {
   const fadeOut = 1 - clamp((t - len * 0.5) / (len * 0.5));
   return (
     <g transform={camT(960, 600, kf(t, [[0, 1.5], [len, 1.6]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Workshop t={t + 340} id="seamstress" lamp={0.3} />
       <K.Hero look={JUNE} pose={{ ...pose, ...faceAt(t, [[0, 'shock'], [len * 0.4, 'neutral']]) }} rimId="rimR" shadow={0.5} />
       <SewingMachine x={1150} y={720} s={1.0} t={t} />
       {/* Fade to black */}

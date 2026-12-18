@@ -25,7 +25,7 @@ export const P1S14: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   return (
     <g transform={camT(960, 580, kf(t, [[0, 1.2], [len, 1.4]]))}>
-      <Bedroom t={t + 60} lamp={0.6} />
+      <Bedroom t={t + 400} lamp={0.6} />
       <K.Hero look={VIVIAN} pose={{ ...pose, ...faceAt(t, [[0, 'shock'], [len * 0.4, 'worried']]) }} rimId="rimR" shadow={0.5} />
     </g>
   );
@@ -35,12 +35,7 @@ export const P1S14: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S15: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(1300, 620, kf(t, [[0, 1.8], [len, 2.0]]))}>
-      <Bedroom t={t + 120} lamp={0.4} />
-      {/* Door */}
-      <rect x={1380} y={380} width={26} height={470} fill="#3A2E28" stroke={K.INK} strokeWidth={4} />
-      <rect x={1520} y={380} width={26} height={470} fill="#3A2E28" stroke={K.INK} strokeWidth={4} />
-      <rect x={1380} y={380} width={166} height={26} fill="#3A2E28" stroke={K.INK} strokeWidth={4} />
-      {/* Speech bubble */}
+      <Bedroom t={t + 420} lamp={0.4} />
       <Say x={1650} y={500} tx={1700} ty={480} text="Mommy... con xin lỗi." at={2} until={len} t={t} />
     </g>
   );
@@ -51,7 +46,7 @@ export const P1S16: React.FC<ShotProps> = ({ t, len }) => {
   const pose = idle(BD_JUNE.x, BD_JUNE.y, BD_JUNE.s, { yaw: 0.2, look: 0.4, headTilt: 8 });
   return (
     <g transform={camT(960, 540, kf(t, [[0, 2.5], [len, 2.8]]))}>
-      <Bedroom t={t + 140} lamp={0.5} />
+      <Bedroom t={t + 440} lamp={0.5} />
       <K.Hero look={VIVIAN} pose={{ ...pose, ...faceAt(t, [[0, 'shock'], [len, 'worried']]) }} rimId="rimR" shadow={0.5} />
       <Tag x={1400} y={200} t={t + 10} text="MƠ?" w={120} />
     </g>
@@ -68,7 +63,7 @@ export const P1S17: React.FC<ShotProps> = ({ t, len }) => {
   ]);
   return (
     <g transform={camT(960, 580, kf(t, [[0, 1.3], [len, 1.5]]))}>
-      <Bedroom t={t + 160} lamp={0.5} />
+      <Bedroom t={t + 460} lamp={0.5} />
       <K.Hero look={VIVIAN} pose={{ ...pose, ...faceAt(t, [[0, 'shock'], [len, 'worried']]) }} rimId="rimR" shadow={0.5} />
     </g>
   );
@@ -78,7 +73,7 @@ export const P1S17: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S18: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 1200], [len, 1100]]), 540, kf(t, [[0, 1.0], [len, 1.2]]))}>
-      <Bedroom t={t + 180} lamp={0.4} />
+      <Bedroom t={t + 480} lamp={0.4} />
       {/* Large mirror */}
       <rect x={900} y={280} width={400} height={520} rx={10} fill="#C8B8A8" stroke={K.INK} strokeWidth={6} />
       <rect x={920} y={300} width={360} height={480} fill="#D8C8B8" />
@@ -90,7 +85,7 @@ export const P1S18: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S19: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(1100, 540, kf(t, [[0, 2.5], [len, 3.0]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Bedroom t={t + 500} lamp={0.3} />
       {/* Mirror frame */}
       <rect x={700} y={240} width={800} height={600} rx={10} fill="#C8B8A8" stroke={K.INK} strokeWidth={6} />
       <rect x={720} y={260} width={760} height={560} fill="#D8C8B8" />
@@ -105,7 +100,7 @@ export const P1S19: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S20: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(1100, 540, kf(t, [[0, 3.5], [len, 4.0]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Bedroom t={t + 520} lamp={0.3} />
       {/* Vivian's face close-up */}
       <circle cx={1100} cy={480} r={120} fill={VIVIAN.skin} stroke={K.INK} strokeWidth={4} />
       {/* Hair */}
@@ -124,7 +119,7 @@ export const P1S21: React.FC<ShotProps> = ({ t, len }) => {
   const knock = t > len * 0.3 ? Math.sin((t - len * 0.3) * 2) * 3 * (1 - (t - len * 0.3) / (len * 0.7)) : 0;
   return (
     <g transform={camT(1450, 620, kf(t, [[0, 1.4], [len, 1.6]]))}>
-      <Bedroom t={t + 200} lamp={0.4} />
+      <Bedroom t={t + 540} lamp={0.4} />
       {/* Door with knock animation */}
       <g transform={`translate(${knock} 0)`}>
         <rect x={1380} y={380} width={26} height={470} fill="#3A2E28" stroke={K.INK} strokeWidth={4} />
@@ -139,7 +134,7 @@ export const P1S21: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S22: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(1450, 620, kf(t, [[0, 1.5], [len, 1.7]]))}>
-      <Bedroom t={t + 220} lamp={0.4} />
+      <Bedroom t={t + 560} lamp={0.4} />
       <rect x={1380} y={380} width={26} height={470} fill="#3A2E28" stroke={K.INK} strokeWidth={4} />
       <rect x={1520} y={380} width={26} height={470} fill="#3A2E28" stroke={K.INK} strokeWidth={4} />
       <rect x={1380} y={380} width={166} height={26} fill="#3A2E28" stroke={K.INK} strokeWidth={4} />
@@ -153,7 +148,7 @@ export const P1S23: React.FC<ShotProps> = ({ t, len }) => {
   const walk = travel(t, BD_JUNE.x, BD_DOOR.x - 100, { f0: 0, f1: len * 0.8, ground: 780, scale: 0.95, facing: 1 });
   return (
     <g transform={camT(1200, 580, kf(t, [[0, 1.2], [len, 1.4]]))}>
-      <Bedroom t={t + 240} lamp={0.4} />
+      <Bedroom t={t + 580} lamp={0.4} />
       <K.Hero look={VIVIAN} pose={{ ...walk, ...faceAt(t, [[0, 'worried'], [len, 'neutral']]) }} rimId="rimR" shadow={0.5} />
       <rect x={1380} y={380} width={26} height={470} fill="#3A2E28" stroke={K.INK} strokeWidth={4} />
       <rect x={1520} y={380} width={26} height={470} fill="#3A2E28" stroke={K.INK} strokeWidth={4} />
@@ -167,10 +162,8 @@ export const P1S24: React.FC<ShotProps> = ({ t, len }) => {
   const willaPose = idle(HL_WILLA.x, HL_WILLA.y, HL_WILLA.s, { yaw: 0.3, look: 0.3, armL: { a: 40, b: -30 } });
   return (
     <g transform={camT(600, 640, kf(t, [[0, 1.3], [len, 1.5]]))}>
-      {/* Hallway background placeholder */}
-      <rect x={0} y={0} width={1920} height={1080} fill="#3A2E28" />
-      {/* Floor */}
-      <rect x={0} y={800} width={1920} height={280} fill="#5A4A3A" />
+      {/* Hallway background - use bedroom for now */}
+      <Bedroom t={t + 600} lamp={0.3} />
       <K.Hero look={WILLA} pose={{ ...willaPose, ...faceAt(t, [[0, 'worried'], [len, 'worried']]) }} rimId="rimR" shadow={0.5} />
       {/* Kitchen towel */}
       <rect x={HL_WILLA.x - 30} y={HL_WILLA.y - 60} width={50} height={70} rx={4} fill="#8A7A6A" stroke={K.INK} strokeWidth={3} />
@@ -182,8 +175,7 @@ export const P1S24: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S25: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(500, 860, kf(t, [[0, 3.0], [len, 3.5]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#3A2E28" />
-      <rect x={0} y={800} width={1920} height={280} fill="#5A4A3A" />
+      <Bedroom t={t + 620} lamp={0.3} />
       {/* Cold red feet */}
       <ellipse cx={480} cy={950} rx={25} ry={15} fill="#E89A8A" stroke={K.INK} strokeWidth={3} />
       <ellipse cx={530} cy={950} rx={25} ry={15} fill="#E89A8A" stroke={K.INK} strokeWidth={3} />
@@ -201,8 +193,7 @@ export const P1S26: React.FC<ShotProps> = ({ t, len }) => {
   const willaPose = idle(HL_WILLA.x, HL_WILLA.y, HL_WILLA.s, { yaw: 0.3, look: 0.3 });
   return (
     <g transform={camT(600, 640, kf(t, [[0, 1.2], [len, 1.4]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#3A2E28" />
-      <rect x={0} y={800} width={1920} height={280} fill="#5A4A3A" />
+      <Bedroom t={t + 640} lamp={0.3} />
       <K.Hero look={VIVIAN} pose={{ ...junePose, ...faceAt(t, [[0, 'worried'], [len, 'worried']]) }} rimId="rimR" shadow={0.5} />
       <K.Hero look={WILLA} pose={{ ...willaPose, ...faceAt(t, [[0, 'worried'], [len, 'worried']]) }} rimId="rimR" shadow={0.5} />
       <Say x={700} y={400} tx={650} ty={480} text="Con tên gì?" at={4} until={len} t={t} />
@@ -219,8 +210,7 @@ export const P1S27: React.FC<ShotProps> = ({ t, len }) => {
   const junePose = idle(HL_JUNE.x, HL_JUNE.y + 60, HL_JUNE.s, { yaw: 0.4, look: 0.4, tilt: 35 });
   return (
     <g transform={camT(550, 620, kf(t, [[0, 1.3], [len, 1.5]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#3A2E28" />
-      <rect x={0} y={800} width={1920} height={280} fill="#5A4A3A" />
+      <Bedroom t={t + 660} lamp={0.3} />
       <K.Hero look={VIVIAN} pose={{ ...junePose, ...faceAt(t, [[0, 'worried'], [len, 'shock']]) }} rimId="rimR" shadow={0.5} />
       <K.Hero look={WILLA} pose={{ ...willaPose, ...faceAt(t, [[0, 'worried'], [len, 'worried']]) }} rimId="rimR" shadow={0.5} />
       <Say x={450} y={350} tx={500} ty={480} text="Willa..." at={2} until={len} t={t} />
@@ -233,7 +223,7 @@ export const P1S28: React.FC<ShotProps> = ({ t, len }) => {
   const pose = idle(HL_JUNE.x, HL_JUNE.y + 60, HL_JUNE.s, { yaw: 0.4, look: 0.4, tilt: 35, headTilt: 8 });
   return (
     <g transform={camT(700, 580, kf(t, [[0, 2.0], [len, 2.3]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#3A2E28" />
+      <Bedroom t={t + 680} lamp={0.3} />
       <K.Hero look={VIVIAN} pose={{ ...pose, ...faceAt(t, [[0, 'shock'], [len, 'worried']]) }} rimId="rimR" shadow={0.5} />
     </g>
   );
@@ -243,7 +233,7 @@ export const P1S28: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S29: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(960, 540, kf(t, [[0, 1.0], [len, 1.1]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#2E2850" />
+      <Bedroom t={t + 700} lamp={0.2} />
       {/* Sepia overlay for flashback */}
       <rect x={0} y={0} width={1920} height={1080} fill="#C8A868" opacity={0.3} />
       {/* Vivian yelling at Willa (silhouette) */}
@@ -266,8 +256,7 @@ export const P1S30: React.FC<ShotProps> = ({ t, len }) => {
   const willaPose = idle(HL_WILLA.x, HL_WILLA.y, HL_WILLA.s, { yaw: 0.3, look: 0.3 });
   return (
     <g transform={camT(600, 640, kf(t, [[0, 1.2], [len, 1.4]]))}>
-      <rect x={0} y={0} width={1920} height={1080} fill="#3A2E28" />
-      <rect x={0} y={800} width={1920} height={280} fill="#5A4A3A" />
+      <Bedroom t={t + 720} lamp={0.3} />
       <K.Hero look={VIVIAN} pose={{ ...junePose, ...faceAt(t, [[0, 'worried'], [len, 'neutral']]) }} rimId="rimR" shadow={0.5} />
       <K.Hero look={WILLA} pose={{ ...willaPose, ...faceAt(t, [[0, 'worried'], [len, 'shock']]) }} rimId="rimR" shadow={0.5} />
     </g>
