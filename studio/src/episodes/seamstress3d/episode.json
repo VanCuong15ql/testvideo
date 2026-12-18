@@ -1,0 +1,161 @@
+{
+ "id": "Seamstress3D",
+ "slug": "seamstress3d",
+ "title": [
+  "Seamstress 3D — page1 storyboard"
+ ],
+ "tail": 0,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "S01",
+   "size": "story",
+   "note": "wide: xuong may nua dem, June may vay cuoi"
+  },
+  {
+   "id": "S02",
+   "size": "story",
+   "note": "MS: June khau duong chi cuoi"
+  },
+  {
+   "id": "S03",
+   "size": "story",
+   "note": "CU: kim may, ngon tay vet kim dam"
+  },
+  {
+   "id": "S04",
+   "size": "story",
+   "note": "pan qua tuong anh cam on cua khach"
+  },
+  {
+   "id": "S05",
+   "size": "story",
+   "note": "insert: anh nho June thoi tre"
+  },
+  {
+   "id": "S06",
+   "size": "story",
+   "note": "MS: June doc thoai ve vay cuoi hoan hao"
+  },
+  {
+   "id": "S07",
+   "size": "story",
+   "note": "June nhin chiec vay tren ma-noc"
+  },
+  {
+   "id": "S08",
+   "size": "story",
+   "note": "dien thoai rung, June nhin dong ho"
+  },
+  {
+   "id": "S09",
+   "size": "story",
+   "note": "June dung day, om nguc dot ngot"
+  },
+  {
+   "id": "S10",
+   "size": "story",
+   "note": "June nga, keo roi, dien thoai sang cuoc goi"
+  },
+  {
+   "id": "S11",
+   "size": "story",
+   "note": "WS: phong ngu sang trong, dong ho 3:17"
+  },
+  {
+   "id": "S12",
+   "size": "story",
+   "note": "CU: ban tay bam chan vao mep giuong"
+  },
+  {
+   "id": "S13",
+   "size": "story",
+   "note": "guong lon phan chieu Vivian, mat mo to"
+  },
+  {
+   "id": "S14",
+   "size": "story",
+   "note": "canh cua rung nhe, Willa thi tham ngoai cua"
+  },
+  {
+   "id": "S15",
+   "size": "story",
+   "note": "June bat day khoi giuong"
+  },
+  {
+   "id": "S16",
+   "size": "story",
+   "note": "June cham vao mat minh trong guong"
+  },
+  {
+   "id": "S17",
+   "size": "story",
+   "note": "June tien ve phia cua phong ngu"
+  },
+  {
+   "id": "S18",
+   "size": "story",
+   "note": "LS goc thap: Willa co ro canh cua"
+  },
+  {
+   "id": "S19",
+   "size": "story",
+   "note": "CU: ban chan do lanh cua Willa"
+  },
+  {
+   "id": "S20",
+   "size": "story",
+   "note": "CU: chiec khan bep mong lam chan"
+  },
+  {
+   "id": "S21",
+   "size": "story",
+   "note": "guong mat June/Vivian thay doi"
+  },
+  {
+   "id": "S22",
+   "size": "story",
+   "note": "two-shot: June hoi, Willa thi tham"
+  },
+  {
+   "id": "S23",
+   "size": "story",
+   "note": "Willa gan: Mommy lai quen ten con"
+  },
+  {
+   "id": "S24",
+   "size": "story",
+   "note": "June quy xuong hoi ten con"
+  },
+  {
+   "id": "S25",
+   "size": "story",
+   "note": "June coi ao khoac phu len vai Willa"
+  },
+  {
+   "id": "S26",
+   "size": "story",
+   "note": "June dinh om Willa — ky uc bat dau"
+  },
+  {
+   "id": "S27",
+   "size": "story",
+   "note": "ky uc: tieng quat, cua phong tre khoa"
+  },
+  {
+   "id": "S28",
+   "size": "story",
+   "note": "ky uc: bong Willa trong phong tre toi"
+  },
+  {
+   "id": "S29",
+   "size": "story",
+   "note": "June nham mat, thi tham"
+  },
+  {
+   "id": "S30",
+   "size": "story",
+   "note": "keo: hai me con trong hanh lang"
+  }
+ ]
+}

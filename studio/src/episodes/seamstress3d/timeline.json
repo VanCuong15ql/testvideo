@@ -1,0 +1,248 @@
+{
+ "slug": "seamstress3d",
+ "title": "seamstress3d",
+ "fps": 30,
+ "total": 2960,
+ "segments": [
+  {
+   "shot": "S01",
+   "a": 0,
+   "b": 110,
+   "t0": 0,
+   "t1": 110,
+   "line": "wide: xuong may nua dem, June may vay cuoi"
+  },
+  {
+   "shot": "S02",
+   "a": 110,
+   "b": 210,
+   "t0": 0,
+   "t1": 100,
+   "line": "MS: June khau duong chi cuoi"
+  },
+  {
+   "shot": "S03",
+   "a": 210,
+   "b": 300,
+   "t0": 0,
+   "t1": 90,
+   "line": "CU: kim may, ngon tay vet kim dam"
+  },
+  {
+   "shot": "S04",
+   "a": 300,
+   "b": 400,
+   "t0": 0,
+   "t1": 100,
+   "line": "pan qua tuong anh cam on cua khach"
+  },
+  {
+   "shot": "S05",
+   "a": 400,
+   "b": 480,
+   "t0": 0,
+   "t1": 80,
+   "line": "insert: anh nho June thoi tre"
+  },
+  {
+   "shot": "S06",
+   "a": 480,
+   "b": 580,
+   "t0": 0,
+   "t1": 100,
+   "line": "MS: June doc thoai ve vay cuoi hoan hao"
+  },
+  {
+   "shot": "S07",
+   "a": 580,
+   "b": 680,
+   "t0": 0,
+   "t1": 100,
+   "line": "June nhin chiec vay tren ma-noc"
+  },
+  {
+   "shot": "S08",
+   "a": 680,
+   "b": 780,
+   "t0": 0,
+   "t1": 100,
+   "line": "dien thoai rung, June nhin dong ho"
+  },
+  {
+   "shot": "S09",
+   "a": 780,
+   "b": 880,
+   "t0": 0,
+   "t1": 100,
+   "line": "June dung day, om nguc dot ngot"
+  },
+  {
+   "shot": "S10",
+   "a": 880,
+   "b": 1000,
+   "t0": 0,
+   "t1": 120,
+   "line": "June nga, keo roi, dien thoai sang cuoc goi"
+  },
+  {
+   "shot": "S11",
+   "a": 1000,
+   "b": 1100,
+   "t0": 0,
+   "t1": 100,
+   "line": "WS: phong ngu sang trong, dong ho 3:17"
+  },
+  {
+   "shot": "S12",
+   "a": 1100,
+   "b": 1200,
+   "t0": 0,
+   "t1": 100,
+   "line": "CU: ban tay bam chan vao mep giuong"
+  },
+  {
+   "shot": "S13",
+   "a": 1200,
+   "b": 1300,
+   "t0": 0,
+   "t1": 100,
+   "line": "guong lon phan chieu Vivian, mat mo to"
+  },
+  {
+   "shot": "S14",
+   "a": 1300,
+   "b": 1400,
+   "t0": 0,
+   "t1": 100,
+   "line": "canh cua rung nhe, Willa thi tham ngoai cua"
+  },
+  {
+   "shot": "S15",
+   "a": 1400,
+   "b": 1500,
+   "t0": 0,
+   "t1": 100,
+   "line": "June bat day khoi giuong"
+  },
+  {
+   "shot": "S16",
+   "a": 1500,
+   "b": 1600,
+   "t0": 0,
+   "t1": 100,
+   "line": "June cham vao mat minh trong guong"
+  },
+  {
+   "shot": "S17",
+   "a": 1600,
+   "b": 1700,
+   "t0": 0,
+   "t1": 100,
+   "line": "June tien ve phia cua phong ngu"
+  },
+  {
+   "shot": "S18",
+   "a": 1700,
+   "b": 1800,
+   "t0": 0,
+   "t1": 100,
+   "line": "LS goc thap: Willa co ro canh cua"
+  },
+  {
+   "shot": "S19",
+   "a": 1800,
+   "b": 1880,
+   "t0": 0,
+   "t1": 80,
+   "line": "CU: ban chan do lanh cua Willa"
+  },
+  {
+   "shot": "S20",
+   "a": 1880,
+   "b": 1960,
+   "t0": 0,
+   "t1": 80,
+   "line": "CU: chiec khan bep mong lam chan"
+  },
+  {
+   "shot": "S21",
+   "a": 1960,
+   "b": 2060,
+   "t0": 0,
+   "t1": 100,
+   "line": "guong mat June/Vivian thay doi"
+  },
+  {
+   "shot": "S22",
+   "a": 2060,
+   "b": 2160,
+   "t0": 0,
+   "t1": 100,
+   "line": "two-shot: June hoi, Willa thi tham"
+  },
+  {
+   "shot": "S23",
+   "a": 2160,
+   "b": 2260,
+   "t0": 0,
+   "t1": 100,
+   "line": "Willa gan: Mommy lai quen ten con"
+  },
+  {
+   "shot": "S24",
+   "a": 2260,
+   "b": 2360,
+   "t0": 0,
+   "t1": 100,
+   "line": "June quy xuong hoi ten con"
+  },
+  {
+   "shot": "S25",
+   "a": 2360,
+   "b": 2460,
+   "t0": 0,
+   "t1": 100,
+   "line": "June coi ao khoac phu len vai Willa"
+  },
+  {
+   "shot": "S26",
+   "a": 2460,
+   "b": 2560,
+   "t0": 0,
+   "t1": 100,
+   "line": "June dinh om Willa — ky uc bat dau"
+  },
+  {
+   "shot": "S27",
+   "a": 2560,
+   "b": 2660,
+   "t0": 0,
+   "t1": 100,
+   "line": "ky uc: tieng quat, cua phong tre khoa"
+  },
+  {
+   "shot": "S28",
+   "a": 2660,
+   "b": 2760,
+   "t0": 0,
+   "t1": 100,
+   "line": "ky uc: bong Willa trong phong tre toi"
+  },
+  {
+   "shot": "S29",
+   "a": 2760,
+   "b": 2860,
+   "t0": 0,
+   "t1": 100,
+   "line": "June nham mat, thi tham"
+  },
+  {
+   "shot": "S30",
+   "a": 2860,
+   "b": 2960,
+   "t0": 0,
+   "t1": 100,
+   "line": "keo: hai me con trong hanh lang"
+  }
+ ]
+}
