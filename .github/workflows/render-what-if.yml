@@ -169,24 +169,7 @@ jobs:
         run: |
           if [ "${{ needs.plan.outputs.render_type }}" = "storyboard" ]; then
             # Storyboard mode: render 1 frame per shot from plan.json
-            python - <<'EOF'
-            import json
-            slug = "${{ needs.plan.outputs.slug }}"
-            ep_id = json.load(open(f'src/episodes/{slug}/episode.json', encoding='utf-8'))['id']
-            plan = json.load(open(f'src/episodes/{slug}/plan.json', encoding='utf-8'))
-            import subprocess
-            import os
-            os.makedirs(f'out/{slug}/storyboard', exist_ok=True)
-            for shot in plan['shots']:
-                a_f = shot['a_f']
-                b_f = shot['b_f']
-                mid_f = (a_f + b_f) // 2
-                subprocess.run([
-                    'npx', 'remotion', 'still', 'src/index.ts', ep_id,
-                    f'out/{slug}/storyboard/{shot["id"]}.png',
-                    f'--frame={mid_f}', '--log=error'
-                ], check=True)
-            EOF
+            python ../scripts/render_storyboard.py $SLUG
           else
             # Video mode: render MP4 chunk
             npx remotion render src/index.ts $(python -c "import json;print(json.load(open('src/episodes/$SLUG/episode.json',encoding='utf-8'))['id'])") \
