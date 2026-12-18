@@ -168,15 +168,25 @@ jobs:
         working-directory: studio
         run: |
           if [ "${{ needs.plan.outputs.render_type }}" = "storyboard" ]; then
-            # Storyboard mode: render still images at intervals
-            ep_id=$(python -c "import json;print(json.load(open('src/episodes/$SLUG/episode.json',encoding='utf-8'))['id'])")
-            interval=${{ needs.plan.outputs.storyboard_interval }}
-            start=${{ matrix.chunk.start }}
-            end=${{ matrix.chunk.end }}
-            mkdir -p out/$SLUG/storyboard
-            for f in $(seq $start $interval $end); do
-              npx remotion still src/index.ts $ep_id out/$SLUG/storyboard/frame-$(printf '%06d' $f).png --frame=$f --log=error
-            done
+            # Storyboard mode: render 1 frame per shot from plan.json
+            python - <<'EOF'
+            import json
+            slug = "${{ needs.plan.outputs.slug }}"
+            ep_id = json.load(open(f'src/episodes/{slug}/episode.json', encoding='utf-8'))['id']
+            plan = json.load(open(f'src/episodes/{slug}/plan.json', encoding='utf-8'))
+            import subprocess
+            import os
+            os.makedirs(f'out/{slug}/storyboard', exist_ok=True)
+            for shot in plan['shots']:
+                a_f = shot['a_f']
+                b_f = shot['b_f']
+                mid_f = (a_f + b_f) // 2
+                subprocess.run([
+                    'npx', 'remotion', 'still', 'src/index.ts', ep_id,
+                    f'out/{slug}/storyboard/{shot["id"]}.png',
+                    f'--frame={mid_f}', '--log=error'
+                ], check=True)
+            EOF
           else
             # Video mode: render MP4 chunk
             npx remotion render src/index.ts $(python -c "import json;print(json.load(open('src/episodes/$SLUG/episode.json',encoding='utf-8'))['id'])") \
