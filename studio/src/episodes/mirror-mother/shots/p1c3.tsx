@@ -38,7 +38,7 @@ const juneKneeling = (t: number, keys: Parameters<typeof poseAt>[1]): Pose =>
 const Willa: React.FC<{ pose: Pose }> = ({ pose }) => (
   <>
     <ellipse cx={WILLA_SIT.x + 14} cy={826} rx={50} ry={10} fill="#000" opacity={0.34} />
-    <Willa pose={pose} />
+    <Hero look={K.WILLA} pose={pose} rimId="rimR" shadow={0} />
   </>
 );
 

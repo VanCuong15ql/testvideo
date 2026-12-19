@@ -306,3 +306,8 @@ code review — check them deliberately.
   (`{scenes:[{id,file,from,to,key}]}`, `key` = representative shot id) — `scene-<id>.png`;
   per-shot fallback kept for episodes without the file. Prevention: every new episode with
   many shots gets `scenes.json` alongside `plan.json`.
+- **Storyboard still hung forever on scene 1.3.** A bulk regex replaced `<Hero look={K.WILLA} ...>`
+  everywhere, including inside the new `Willa` wrapper, so `Willa` rendered itself — infinite
+  recursion, Remotion waited until timeout (33 s, then 123 s). Fix: restore `<Hero ...>` inside
+  the helper. Prevention: after a bulk replace, `grep -n` the helper definitions for self-calls;
+  tsc does not catch JSX recursion.
