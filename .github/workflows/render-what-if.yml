@@ -252,7 +252,7 @@ jobs:
               mid_f = (a_f + b_f) // 2
               out_file = f'{out_dir}/{shot_id}.png'
               # Render at half resolution for storyboard (960x540)
-              cmd = f"npx remotion still src/index.ts {ep_id} {out_file} --frame={mid_f} --log=error --scale=0.5"
+              cmd = f"npx remotion still src/index.ts {ep_id} {out_file} --frame={mid_f} --log=error --scale=0.5 --timeout=120000"
               print(f"Rendering {shot_id} at frame {mid_f} (scale=0.5)...")
               result = subprocess.run(cmd, shell=True, capture_output=True, text=True)
               if result.returncode != 0:
