@@ -290,3 +290,19 @@ code review — check them deliberately.
   character listed first got covered by a farther one. Fix: stacks now sort by `charZ`
   ascending (far → near) before drawing. Caller `mid`/`air`/`counter` nodes are still manual —
   place them far→near in JSX order.
+
+## mirror-mother review round 1 (leg poses, storyboard size)
+
+- **Seated / kneeling legs folded upward and floated.** `leg.a/b` is measured from straight down
+  with `a+b = 180` pointing up, so `a: 82, b: 104` put Willa's shin in the air and June's
+  `a: 66, b: 118` stuck a bent leg out sideways. Hips also sat at standing height, and `Hero`
+  draws its shadow at `y + 140*scale + 10`. Fix: sitting on the floor = thigh forward-up
+  (`a≈112-118`) + shin down-forward (`a+b≈24`), hip lowered to the floor, `shadow={0}` and a
+  manual ground ellipse; kneeling = thigh forward-down (`a≈24-36`) + shin folded flat backward
+  (`a+b≈-90`), hip raised to knee height. Prevention: compute `mid`/`end` from
+  `a` and `a+b` before choosing leg keys; check the storyboard still for feet touching the floor.
+- **Storyboard had one image per shot (128 images), too many to review.** Fix: the storyboard
+  job renders one middle frame per scene when `src/episodes/<slug>/scenes.json` exists
+  (`{scenes:[{id,file,from,to,key}]}`, `key` = representative shot id) — `scene-<id>.png`;
+  per-shot fallback kept for episodes without the file. Prevention: every new episode with
+  many shots gets `scenes.json` alongside `plan.json`.

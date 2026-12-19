@@ -14,14 +14,14 @@ import {
 // stands in front of her (JUNE_HALL), kneels for the dialogue (JUNE_KNEEL).
 // Keyframes: motivated pushes/pans, Willa's small movements, June kneeling + jacket, the memory flash.
 
-const WILLA_SIT = { x: 638, y: 744, s: 0.64 };
+const WILLA_SIT = { x: 638, y: 800, s: 0.64 };
 const JUNE_HALL = stand(MIRH, 0.46, 0.3);
-const JUNE_KNEEL = { x: 800, y: 792, s: JUNE_HALL.scale };
+const JUNE_KNEEL = { x: 800, y: 772, s: JUNE_HALL.scale };
 
 const willaSeated = (t: number, keys: Parameters<typeof poseAt>[1]): Pose =>
   poseAt(t, keys, K.idle(WILLA_SIT.x, WILLA_SIT.y, WILLA_SIT.s, {
-    yaw: 0.38, look: 0.4, legL: { a: 82, b: 104 }, legR: { a: 78, b: 108 },
-    armL: { a: 52, b: -96 }, armR: { a: 58, b: -100 }, expr: 'worried',
+    yaw: 0.38, look: 0.4, legL: { a: 112, b: -88 }, legR: { a: 118, b: -94 },
+    armL: { a: -18, b: -55 }, armR: { a: 55, b: -30 }, expr: 'worried',
   }));
 
 const juneStanding = (t: number, keys: Parameters<typeof poseAt>[1]): Pose =>
@@ -29,9 +29,26 @@ const juneStanding = (t: number, keys: Parameters<typeof poseAt>[1]): Pose =>
 
 const juneKneeling = (t: number, keys: Parameters<typeof poseAt>[1]): Pose =>
   poseAt(t, keys, K.idle(JUNE_KNEEL.x, JUNE_KNEEL.y, JUNE_KNEEL.s, {
-    yaw: -0.5, look: -0.55, legL: { a: 66, b: 118 }, legR: { a: 66, b: 118 },
+    yaw: -0.5, look: -0.55, legL: { a: 24, b: -112 }, legR: { a: 36, b: -128 },
     armL: { a: 34, b: -44 }, armR: { a: 38, b: -46 }, expr: 'worried',
   }));
+
+
+/** Willa seated on the floor: manual floor shadow under her (hips sit low, not at standing height). */
+const Willa: React.FC<{ pose: Pose }> = ({ pose }) => (
+  <>
+    <ellipse cx={WILLA_SIT.x + 14} cy={826} rx={50} ry={10} fill="#000" opacity={0.34} />
+    <Willa pose={pose} />
+  </>
+);
+
+/** June kneeling: manual shadow under her knees. */
+const JuneK: React.FC<{ pose: Pose; rimId?: string }> = ({ pose, rimId = 'rimL' }) => (
+  <>
+    <ellipse cx={JUNE_KNEEL.x + 6} cy={JUNE_KNEEL.y + 82} rx={78} ry={13} fill="#000" opacity={0.3} />
+    <Hero look={K.JUNE} pose={pose} rimId={rimId} shadow={0} />
+  </>
+);
 
 /** June's jacket draped over Willa's shoulders. */
 const JacketOnWilla: React.FC<{ x: number; y: number; s: number; p: number }> = ({ x, y, s, p }) => (
@@ -52,7 +69,7 @@ export const P1S52: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 960], [len, 915]]), kf(t, [[0, 540], [len, 575]]), kf(t, [[0, 1.0], [len, 1.12]]))}>
       <MirrorHall t={t + 10} veil={0.5} />
-      <Hero look={K.WILLA} pose={pose} rimId="rimR" shadow={0.4} />
+      <Willa pose={pose} />
     </g>
   );
 };
@@ -66,7 +83,7 @@ export const P1S53: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 890], [len, 1080]]), kf(t, [[0, 548], [len, 560]]), kf(t, [[0, 1.2], [len, 1.2]]))}>
       <MirrorHall t={t + 40} veil={0.5} />
-      <Hero look={K.WILLA} pose={pose} rimId="rimR" shadow={0.4} />
+      <Willa pose={pose} />
     </g>
   );
 };
@@ -88,7 +105,7 @@ export const P1S55: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 760], [len, 720]]), kf(t, [[0, 590], [len, 576]]), kf(t, [[0, 1.42], [len, 1.6]]))}>
       <MirrorHall t={t + 100} veil={0.48} />
-      <Hero look={K.WILLA} pose={pose} rimId="rimR" shadow={0.45} />
+      <Willa pose={pose} />
     </g>
   );
 };
@@ -104,7 +121,7 @@ export const P1S56: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 700], [len, 690]]), kf(t, [[0, 600], [len, 592]]), kf(t, [[0, 1.72], [len, 1.9]]))}>
       <MirrorHall t={t + 130} veil={0.48} />
-      <Hero look={K.WILLA} pose={{ ...pose, headTilt: pose.headTilt + fidget * 0.3 }} rimId="rimR" shadow={0.45} />
+      <Willa pose={{ ...pose, headTilt: pose.headTilt + fidget * 0.3 }} />
     </g>
   );
 };
@@ -118,7 +135,7 @@ export const P1S57: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 1080], [len, 1240]]), kf(t, [[0, 560], [len, 565]]), kf(t, [[0, 1.35], [len, 1.7]]))}>
       <MirrorHall t={t + 160} veil={0.5} />
-      <Hero look={K.WILLA} pose={pose} rimId="rimR" shadow={0.35} />
+      <Willa pose={pose} />
     </g>
   );
 };
@@ -135,7 +152,7 @@ export const P1S58: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 730], [len, 800]]), kf(t, [[0, 585], [len, 570]]), kf(t, [[0, 1.5], [len, 1.62]]))}>
       <MirrorHall t={t + 200} veil={0.46} open={0.35 + open * 0.65} />
-      <Hero look={K.WILLA} pose={wpose} rimId="rimR" shadow={0.45} />
+      <Willa pose={wpose} />
       <Hero look={K.JUNE} pose={pose} rimId="rimR" shadow={0.45} />
     </g>
   );
@@ -145,15 +162,15 @@ export const P1S58: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S59: React.FC<ShotProps> = ({ t, len }) => {
   const shift = easeInOut(clamp((t - 30) / 40));
   const pose = willaSeated(t, [
-    { f: 0, p: { legL: { a: 82, b: 104 }, legR: { a: 78, b: 108 } } },
-    { f: 30, p: { legR: { a: 78, b: 108 }, legL: { a: 82, b: 104 } } },
-    { f: 62, p: { legL: { a: 84, b: 92 }, legR: { a: 80, b: 96 } }, ease: easeOut },
-    { f: len, p: { legL: { a: 84, b: 94 }, legR: { a: 80, b: 98 } } },
+    { f: 0, p: { legL: { a: 112, b: -88 }, legR: { a: 118, b: -94 } } },
+    { f: 30, p: { legR: { a: 118, b: -94 }, legL: { a: 112, b: -88 } } },
+    { f: 62, p: { legL: { a: 110, b: -80 }, legR: { a: 116, b: -86 } }, ease: easeOut },
+    { f: len, p: { legL: { a: 110, b: -82 }, legR: { a: 116, b: -88 } } },
   ]);
   return (
     <g transform={camT(kf(t, [[0, 650], [len, 672]]), kf(t, [[0, 748], [len, 752]]), kf(t, [[0, 1.7], [len, 1.8]]))}>
       <MirrorHall t={t + 230} veil={0.48} />
-      <Hero look={K.WILLA} pose={pose} rimId="rimR" shadow={0.5} />
+      <Willa pose={pose} />
       <Hero look={K.JUNE} pose={juneStanding(t, [{ f: 0, p: {} }])} rimId="rimR" shadow={0} />
       {/* soft dust puff + faint scuff mark near her feet */}
       <ellipse cx={690} cy={806} rx={26 + shift * 10} ry={7} fill="#E8DCC6" opacity={0.16 + shift * 0.08} />
@@ -176,8 +193,8 @@ export const P1S60: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 960], [len, 875]]), kf(t, [[0, 540], [len, 585]]), kf(t, [[0, 1.0], [len, 1.18]]))}>
       <MirrorHall t={t + 260} veil={0.46} open={1} />
-      <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.45} />
-      <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'worried'], [len * 0.6, 'tired']]) }} rimId="rimR" shadow={0.45} />
+      <Willa pose={wp} />
+      <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'worried'], [len * 0.6, 'tired']]) }} rimId="rimR" />
     </g>
   );
 };
@@ -191,7 +208,7 @@ export const P1S61: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 680], [len, 676]]), kf(t, [[0, 650], [len, 644]]), kf(t, [[0, 2.2], [len, 2.35]]))}>
       <MirrorHall t={t + 290} veil={0.48} open={1} />
-      <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.4} />
+      <Willa pose={wp} />
       <Hero look={K.JUNE} pose={juneStanding(t, [{ f: 0, p: {} }])} rimId="rimR" shadow={0} />
     </g>
   );
@@ -208,8 +225,8 @@ export const P1S62: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 800], [len, 815]]), kf(t, [[0, 700], [len, 694]]), kf(t, [[0, 1.5], [len, 1.6]]))}>
       <MirrorHall t={t + 310} veil={0.46} open={1} />
-      <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.4} />
-      <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" shadow={0.4} />
+      <Willa pose={wp} />
+      <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'worried']]) }} rimId="rimR" />
     </g>
   );
 };
@@ -217,16 +234,16 @@ export const P1S62: React.FC<ShotProps> = ({ t, len }) => {
 // P1S63: "Cận bàn chân đỏ lạnh Cận chiếc khăn bếp dùng làm chăn" — macro: red cold feet, then the thin towel
 export const P1S63: React.FC<ShotProps> = ({ t, len }) => {
   const wp = willaSeated(t, [
-    { f: 0, p: { legL: { a: 82, b: 100 }, legR: { a: 78, b: 104 } } },
-    { f: len * 0.5, p: { legL: { a: 82, b: 90 }, legR: { a: 78, b: 94 } }, ease: easeOut },
-    { f: len, p: { legL: { a: 82, b: 100 }, legR: { a: 78, b: 104 } } },
+    { f: 0, p: { legL: { a: 112, b: -88 }, legR: { a: 118, b: -94 } } },
+    { f: len * 0.5, p: { legL: { a: 112, b: -82 }, legR: { a: 118, b: -88 } }, ease: easeOut },
+    { f: len, p: { legL: { a: 112, b: -88 }, legR: { a: 118, b: -94 } } },
   ]);
   const jp = juneStanding(t, [{ f: 0, p: {} }]);
   const towel = hallTowel();
   return (
     <g transform={camT(kf(t, [[0, 620], [len, 680]]), kf(t, [[0, 778], [len, 778]]), kf(t, [[0, 2.05], [len, 2.2]]))}>
       <MirrorHall t={t + 340} veil={0.44} open={1} />
-      <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.45} />
+      <Willa pose={wp} />
       <Hero look={K.JUNE} pose={jp} rimId="rimR" shadow={0} />
       {/* cold red glow on the feet and the towel */}
       <ellipse cx={towel.x} cy={towel.y - 6} rx={74} ry={16} fill="#C84A4A" opacity={0.12} />
@@ -245,8 +262,8 @@ export const P1S64: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 862], [len, 850]]), kf(t, [[0, 555], [len, 548]]), kf(t, [[0, 1.85], [len, 2.0]]))}>
       <MirrorHall t={t + 370} veil={0.48} open={1} />
-      <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0} />
-      <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'worried'], [len * 0.55, 'tired']]) }} rimId="rimR" shadow={0.35} />
+      <Willa pose={wp} />
+      <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'worried'], [len * 0.55, 'tired']]) }} rimId="rimR" />
     </g>
   );
 };
@@ -256,7 +273,7 @@ export const P1S65: React.FC<ShotProps> = ({ t, len }) => {
   const kn = easeInOut(clamp((t - 6) / 38));
   const jp = poseAt(t, [
     { f: 0, p: { x: JUNE_HALL.x, y: JUNE_HALL.y, yaw: -0.42, legL: { a: 8, b: 0 }, legR: { a: 10, b: 0 }, armL: { a: 14, b: -12 }, armR: { a: 18, b: -14 } } },
-    { f: 44, p: { x: JUNE_KNEEL.x, y: JUNE_KNEEL.y, yaw: -0.5, legL: { a: 66, b: 118 }, legR: { a: 66, b: 118 }, armL: { a: 34, b: -44 }, armR: { a: 38, b: -46 } }, ease: easeInOut },
+    { f: 44, p: { x: JUNE_KNEEL.x, y: JUNE_KNEEL.y, yaw: -0.5, legL: { a: 24, b: -112 }, legR: { a: 36, b: -128 }, armL: { a: 34, b: -44 }, armR: { a: 38, b: -46 } }, ease: easeInOut },
     { f: len, p: { headTilt: -4, armR: { a: 42, b: -50 } } },
   ], K.idle(JUNE_HALL.x, JUNE_HALL.y, JUNE_HALL.scale, { yaw: -0.42, legL: { a: 8, b: 0 }, legR: { a: 10, b: 0 }, armL: { a: 14, b: -12 }, armR: { a: 18, b: -14 } }));
   const wp = willaSeated(t, [
@@ -268,8 +285,8 @@ export const P1S65: React.FC<ShotProps> = ({ t, len }) => {
     <>
       <g transform={camT(kf(t, [[0, 800], [len, 800]]), kf(t, [[0, 570], [len, 600]]), kf(t, [[0, 1.5], [len, 1.55]]))}>
         <MirrorHall t={t + 400} veil={0.46} open={1} />
-        <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.45} />
-        <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" shadow={0.45} />
+        <Willa pose={wp} />
+        <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" />
       </g>
       <K.Bubble t={t} text="Con làm gì ở đây?" x={1090} y={190} tx={860} ty={430} at={67} until={len + 2} fs={42} maxW={400} />
     </>
@@ -292,8 +309,8 @@ export const P1S66: React.FC<ShotProps> = ({ t, len }) => {
     <>
       <g transform={camT(kf(t, [[0, 760], [len, 740]]), kf(t, [[0, 600], [len, 588]]), kf(t, [[0, 1.6], [len, 1.72]]))}>
         <MirrorHall t={t + 430} veil={0.46} open={1} />
-        <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.45} />
-        <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'worried'], [len * 0.6, 'tired']]) }} rimId="rimL" shadow={0.45} />
+        <Willa pose={wp} />
+        <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'worried'], [len * 0.6, 'tired']]) }} rimId="rimL" />
       </g>
       <K.Bubble t={t} text="Con ngủ ở đây ạ." x={430} y={200} tx={620} ty={520} at={43} until={96} fs={42} maxW={460} />
     </>
@@ -316,8 +333,8 @@ export const P1S67: React.FC<ShotProps> = ({ t, len }) => {
     <>
       <g transform={camT(kf(t, [[0, 745], [len, 770]]), kf(t, [[0, 595], [len, 585]]), kf(t, [[0, 1.62], [len, 1.7]]))}>
         <MirrorHall t={t + 460} veil={0.46} open={1} />
-        <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.45} />
-        <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'tired']]) }} rimId="rimL" shadow={0.45} />
+        <Willa pose={wp} />
+        <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'tired']]) }} rimId="rimL" />
       </g>
       <K.Bubble t={t} text="Suốt đêm sao?" x={1130} y={185} tx={880} ty={445} at={18} until={66} fs={42} maxW={360} />
       <K.Bubble t={t} text="Con đã nằm im." x={420} y={195} tx={610} ty={520} at={81} until={len + 2} fs={42} maxW={360} />
@@ -341,8 +358,8 @@ export const P1S68: React.FC<ShotProps> = ({ t, len }) => {
     <>
       <g transform={camT(kf(t, [[0, 770], [len, 745]]), kf(t, [[0, 588], [len, 598]]), kf(t, [[0, 1.7], [len, 1.62]]))}>
         <MirrorHall t={t + 490} veil={0.46} open={1} />
-        <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.45} />
-        <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'tired'], [len * 0.66, 'worried']]) }} rimId="rimL" shadow={0.45} />
+        <Willa pose={wp} />
+        <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'tired'], [len * 0.66, 'worried']]) }} rimId="rimL" />
       </g>
       <K.Bubble t={t} text="Con không làm ồn." x={420} y={195} tx={610} ty={520} at={18} until={70} fs={42} maxW={340} />
       <K.Bubble t={t} text="Con tên gì?" x={1130} y={185} tx={880} ty={445} at={88} until={len + 2} fs={42} maxW={340} />
@@ -367,7 +384,7 @@ export const P1S69: React.FC<ShotProps> = ({ t, len }) => {
     <>
       <g transform={camT(kf(t, [[0, 670], [len, 660]]), kf(t, [[0, 640], [len, 630]]), kf(t, [[0, 2.1], [len, 2.25]]))}>
         <MirrorHall t={t + 520} veil={0.46} open={1} />
-        <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.4} />
+        <Willa pose={wp} />
         <Hero look={K.JUNE} pose={jp} rimId="rimL" shadow={0} />
       </g>
       <K.Bubble t={t} text="Willa. Mommy lại quên tên con rồi ạ?" x={470} y={190} tx={620} ty={460} at={39} until={len + 2} fs={38} maxW={400} />
@@ -386,8 +403,8 @@ export const P1S70: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 850], [len, 838]]), kf(t, [[0, 580], [len, 574]]), kf(t, [[0, 2.0], [len, 2.15]]))}>
       <MirrorHall t={t + 550} veil={0.48} open={1} />
-      <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0} />
-      <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'tired'], [len * 0.4, 'worried']]) }} rimId="rimL" shadow={0.35} />
+      <Willa pose={wp} />
+      <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'tired'], [len * 0.4, 'worried']]) }} rimId="rimL" />
       {/* glint of a held-back tear */}
       <circle cx={820} cy={560} r={3.5} fill="#BFE2FF" opacity={0.5 + Math.sin(t * 0.2) * 0.2} />
     </g>
@@ -410,8 +427,8 @@ export const P1S71: React.FC<ShotProps> = ({ t, len }) => {
     <>
       <g transform={camT(kf(t, [[0, 760], [len, 775]]), kf(t, [[0, 590], [len, 584]]), kf(t, [[0, 1.65], [len, 1.58]]))}>
         <MirrorHall t={t + 580} veil={0.46} open={1} />
-        <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.45} />
-        <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" shadow={0.45} />
+        <Willa pose={wp} />
+        <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" />
       </g>
       <K.Bubble t={t} text="Con có lạnh không?" x={1120} y={185} tx={870} ty={445} at={45} until={100} fs={42} maxW={400} />
     </>
@@ -430,7 +447,7 @@ export const P1S72: React.FC<ShotProps> = ({ t, len }) => {
     <>
       <g transform={camT(kf(t, [[0, 660], [len, 670]]), kf(t, [[0, 640], [len, 634]]), kf(t, [[0, 2.1], [len, 2.2]]))}>
         <MirrorHall t={t + 610} veil={0.46} open={1} />
-        <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.4} />
+        <Willa pose={wp} />
         <Hero look={K.JUNE} pose={jp} rimId="rimL" shadow={0} />
       </g>
       <K.Bubble t={t} text="Không sao đâu ạ. Con quen rồi." x={470} y={190} tx={620} ty={460} at={17} until={len + 2} fs={40} maxW={400} />
@@ -457,9 +474,9 @@ export const P1S73: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 775], [len, 760]]), kf(t, [[0, 590], [len, 596]]), kf(t, [[0, 1.66], [len, 1.76]]))}>
       <MirrorHall t={t + 640} veil={0.46} open={1} />
-      <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.45} />
+      <Willa pose={wp} />
       {/* the jacket is in June's hands as she takes it off, then settles on Willa's shoulders */}
-      <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" shadow={0.45} />
+      <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'worried']]) }} rimId="rimL" />
       <JacketOnWilla x={WILLA_SIT.x - 8} y={WILLA_SIT.y + 40} s={WILLA_SIT.s * 0.94} p={cover} />
     </g>
   );
@@ -470,7 +487,7 @@ export const P1S74: React.FC<ShotProps> = ({ t, len }) => {
   const lean = easeInOut(clamp((t - 8) / 44));
   const hit = easeOut(clamp((t - 86) / 16));
   const jp = poseAt(t, [
-    { f: 0, p: K.idle(JUNE_KNEEL.x, JUNE_KNEEL.y, JUNE_KNEEL.s, { yaw: -0.5, look: -0.55, legL: { a: 66, b: 118 }, legR: { a: 66, b: 118 }, armL: { a: 40, b: -54 }, armR: { a: 80, b: -54 }, tilt: -4 }) },
+    { f: 0, p: K.idle(JUNE_KNEEL.x, JUNE_KNEEL.y, JUNE_KNEEL.s, { yaw: -0.5, look: -0.55, legL: { a: 24, b: -112 }, legR: { a: 36, b: -128 }, armL: { a: 40, b: -54 }, armR: { a: 80, b: -54 }, tilt: -4 }) },
     { f: 52, p: { x: JUNE_KNEEL.x - 36, y: JUNE_KNEEL.y + 4, tilt: -18, yaw: -0.62, armL: { a: 74, b: -72 }, armR: { a: 86, b: -80 }, headTilt: 6 }, ease: easeInOut },
     { f: len, p: { tilt: -20, headTilt: 10 } },
   ], K.idle(JUNE_KNEEL.x, JUNE_KNEEL.y, JUNE_KNEEL.s));
@@ -484,8 +501,8 @@ export const P1S74: React.FC<ShotProps> = ({ t, len }) => {
     <>
       <g transform={camT(kf(t, [[0, 772], [len, 760]]) + sh.x, kf(t, [[0, 596], [len, 586]]) + sh.y * 0.5, kf(t, [[0, 1.72], [len, 1.84]]))}>
         <MirrorHall t={t + 670} veil={0.46} open={1} />
-        <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.45} />
-        <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'worried'], [86, 'shock']]) }} rimId="rimL" shadow={0.45} />
+        <Willa pose={wp} />
+        <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'worried'], [86, 'shock']]) }} rimId="rimL" />
         <JacketOnWilla x={WILLA_SIT.x - 8} y={WILLA_SIT.y + 40} s={WILLA_SIT.s * 0.94} p={1} />
       </g>
       {/* white flash into the memory */}
@@ -561,7 +578,7 @@ export const P1S75: React.FC<ShotProps> = ({ t, len }) => {
 export const P1S76: React.FC<ShotProps> = ({ t, len }) => {
   const close = easeOut(clamp((t - 12) / 14));
   const jp = poseAt(t, [
-    { f: 0, p: { ...K.idle(JUNE_KNEEL.x, JUNE_KNEEL.y, JUNE_KNEEL.s, { yaw: -0.5, look: -0.55, legL: { a: 66, b: 118 }, legR: { a: 66, b: 118 }, armL: { a: 40, b: -54 }, armR: { a: 80, b: -54 }, tilt: -4, headTilt: 6 }) } },
+    { f: 0, p: { ...K.idle(JUNE_KNEEL.x, JUNE_KNEEL.y, JUNE_KNEEL.s, { yaw: -0.5, look: -0.55, legL: { a: 24, b: -112 }, legR: { a: 36, b: -128 }, armL: { a: 40, b: -54 }, armR: { a: 80, b: -54 }, tilt: -4, headTilt: 6 }) } },
     { f: len * 0.5, p: { headTilt: 12, tilt: -8, blink: close }, ease: easeOut },
     { f: len, p: { blink: 1, headTilt: 10 } },
   ], K.idle(JUNE_KNEEL.x, JUNE_KNEEL.y, JUNE_KNEEL.s));
@@ -569,8 +586,8 @@ export const P1S76: React.FC<ShotProps> = ({ t, len }) => {
   return (
     <g transform={camT(kf(t, [[0, 850], [len, 842]]), kf(t, [[0, 572], [len, 566]]), kf(t, [[0, 2.05], [len, 2.18]]))}>
       <MirrorHall t={t + 760} veil={0.48} open={1} />
-      <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0} />
-      <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'tired']]) }} rimId="rimL" shadow={0.35} />
+      <Willa pose={wp} />
+      <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'tired']]) }} rimId="rimL" />
       <rect x={0} y={0} width={1920} height={1080} fill="#0B0912" opacity={clamp(t / 18) * 0.12} />
     </g>
   );
@@ -592,8 +609,8 @@ export const P1S77: React.FC<ShotProps> = ({ t, len }) => {
     <>
       <g transform={camT(kf(t, [[0, 770], [len, 758]]), kf(t, [[0, 596], [len, 588]]), kf(t, [[0, 1.72], [len, 1.84]]))}>
         <MirrorHall t={t + 790} veil={0.48} open={1} />
-        <Hero look={K.WILLA} pose={wp} rimId="rimR" shadow={0.45} />
-        <Hero look={K.JUNE} pose={{ ...jp, ...faceAt(t, [[0, 'tired'], [len * 0.4, 'worried']]) }} rimId="rimL" shadow={0.45} />
+        <Willa pose={wp} />
+        <JuneK pose={{ ...jp, ...faceAt(t, [[0, 'tired'], [len * 0.4, 'worried']]) }} rimId="rimL" />
         <JacketOnWilla x={WILLA_SIT.x - 8} y={WILLA_SIT.y + 40} s={WILLA_SIT.s * 0.94} p={1} />
       </g>
       <K.Bubble t={t} text="Trời ơi..." x={1110} y={210} tx={858} ty={470} at={69} until={len + 4} fs={42} maxW={280} />
