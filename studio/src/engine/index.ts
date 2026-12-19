@@ -19,3 +19,4 @@ export * from './sets/schematic';
 export * from './sets/bedroom';
 export * from './sets/workshop';
 export * from './sets/gasstation';
+export * from './sets/mirrormother';
