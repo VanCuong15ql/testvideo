@@ -1,26 +1,29 @@
 {
-  "language": "vi",
-  "voices": {"male": "Narrator/Charon", "female": "Emma/Leda"},
-  "note": "june -> June (người mẹ trong cơ thể Vivian), willa -> Willa (con gái 6 tuổi), owen -> Owen (chồng). narration là người kể chuyện.",
-  "quotes": [
-    "willa", "willa", "june", "willa", "willa", "june", "owen", "owen", "june"
-  ],
+  "quotes": ["june", "june", "willa", "june", "willa", "june", "willa", "june", "willa", "june", "willa", "june", "willa", "june", "willa", "june", "owen", "june", "owen", "willa", "owen", "june", "june", "june", "owen", "june", "june", "june", "june"],
   "female": ["june", "willa"],
   "styles": {
-    "0": "small, scared, whispering, cold",
-    "1": "small, pleading, cold",
-    "2": "gentle, concerned, soft",
-    "3": "resigned, sad, accepting",
-    "4": "scared, apologetic, small",
-    "5": "warm, reassuring, gentle",
-    "6": "sharp, protective, angry",
-    "7": "firm, protective, tired",
-    "8": "calm, accepting, gentle"
+    "1": "reflective, gentle",
+    "2": "hopeful, soft",
+    "3": "timid, whispering",
+    "5": "childlike, soft",
+    "6": "confused, uncertain",
+    "7": "pleading, cold",
+    "13": "hurt, quiet",
+    "15": "resigned, flat",
+    "16": "distressed, whisper",
+    "18": "hesitant, weak",
+    "20": "protective, pleading",
+    "22": "overwhelmed, inner monologue",
+    "23": "realization, sad",
+    "24": "firm, resigned",
+    "26": "shocked, inner monologue",
+    "27": "matter-of-fact, detached",
+    "28": "guilty, inner monologue"
   },
   "base_styles": {
-    "willa": "small, childlike, scared, soft",
-    "june": "warm, gentle, caring, emotional",
-    "owen": "tired, firm, protective, male"
+    "june": "gentle, warm adult female",
+    "willa": "childlike, soft six-year-old girl",
+    "owen": "tired, strained adult male"
   },
-  "narration": "warm, gentle, emotional, storytelling"
+  "narration": "calm, atmospheric storyteller"
 }

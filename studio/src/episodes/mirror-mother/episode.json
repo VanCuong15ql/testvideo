@@ -1,0 +1,651 @@
+{
+ "id": "Mirror-Mother",
+ "slug": "mirror-mother",
+ "title": [
+  "Mirror-Mother"
+ ],
+ "tail": 2.5,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "P1S1",
+   "size": "story",
+   "note": "Chương bộ. Người mẹ trong gương."
+  },
+  {
+   "id": "P1S2",
+   "size": "story",
+   "note": "Hồi một. Một đêm lạnh."
+  },
+  {
+   "id": "P1S3",
+   "size": "story",
+   "note": "Phân cảnh 1 .1. Sưởng mây lúc nửa đêm."
+  },
+  {
+   "id": "P1S4",
+   "size": "story",
+   "note": "Setting. Một sưởng mây nhỏ nằm trong con phố cũ."
+  },
+  {
+   "id": "P1S5",
+   "size": "story",
+   "note": "Bên ngoài cửa kính, tuyết rơi liên tục."
+  },
+  {
+   "id": "P1S6",
+   "size": "story",
+   "note": "Ánh đèn vàng yếu ớt chiếu xuống bàn mây đầy vải vụn, kéo, thước dây,"
+  },
+  {
+   "id": "P1S7",
+   "size": "story",
+   "note": "cuộn chỉ và những bảng phát thảo."
+  },
+  {
+   "id": "P1S8",
+   "size": "story",
+   "note": "Một chiếc vây cưới màu trắng được đặt trên mannequin."
+  },
+  {
+   "id": "P1S9",
+   "size": "story",
+   "note": "Chiếc máy may cũ rung lên theo nhịp chân của người thợ."
+  },
+  {
+   "id": "P1S10",
+   "size": "story",
+   "note": "Không gian mang cảm giác cô độc nhưng ấm áp, như một nơi trú ẩn của người phụ nữ"
+  },
+  {
+   "id": "P1S11",
+   "size": "story",
+   "note": "đã dành cả đời để tạo ra vẻ đẹp cho người khác."
+  },
+  {
+   "id": "P1S12",
+   "size": "story",
+   "note": "SFX xét BGM. SFX."
+  },
+  {
+   "id": "P1S13",
+   "size": "story",
+   "note": "Tiếng máy may chạy đều. SFX."
+  },
+  {
+   "id": "P1S14",
+   "size": "story",
+   "note": "Tiếng gió rít ngoài cửa. SFX."
+  },
+  {
+   "id": "P1S15",
+   "size": "story",
+   "note": "Tiếng kim loại của chiếc kéo chạm xuống bàn."
+  },
+  {
+   "id": "P1S16",
+   "size": "story",
+   "note": "BGM. Piano chậm, đọc tấu."
+  },
+  {
+   "id": "P1S17",
+   "size": "story",
+   "note": "Giai điệu buồn. Nhưng dịu dàng. Visual."
+  },
+  {
+   "id": "P1S18",
+   "size": "story",
+   "note": "Cận cảnh đôi tay June khâu đường chỉ cuối cùng."
+  },
+  {
+   "id": "P1S19",
+   "size": "story",
+   "note": "Cận cảnh những đầu ngón tay có nhiều vết kim đâm."
+  },
+  {
+   "id": "P1S20",
+   "size": "story",
+   "note": "Máy quay lướt qua những bức ảnh cưới mà khách hàng từng gửi cảm ơn."
+  },
+  {
+   "id": "P1S21",
+   "size": "story",
+   "note": "Một bức ảnh nhỏ của June thời trẻ, chụp trước một căn nhà chăm sóc trẻ em."
+  },
+  {
+   "id": "P1S22",
+   "size": "story",
+   "note": "Context. June. Đọc thoại."
+  },
+  {
+   "id": "P1S23",
+   "size": "story",
+   "note": "Người ta thường nói vây cưới phải thật hoàn hảo."
+  },
+  {
+   "id": "P1S24",
+   "size": "story",
+   "note": "Đường chỉ không được lệch, vải không được nhăn."
+  },
+  {
+   "id": "P1S25",
+   "size": "story",
+   "note": "Chẳng có chỗ nào được phép sai. June nhìn chiếc váy."
+  },
+  {
+   "id": "P1S26",
+   "size": "story",
+   "note": "Nhưng có lẽ chẳng ai cần một cuộc đời hoàn hảo."
+  },
+  {
+   "id": "P1S27",
+   "size": "story",
+   "note": "Người ta chỉ cần một nơi để trở về."
+  },
+  {
+   "id": "P1S28",
+   "size": "story",
+   "note": "Điện thoại rung. June nhìn đồng hồ."
+  },
+  {
+   "id": "P1S29",
+   "size": "story",
+   "note": "Cô đã làm việc suốt đêm. Cô định đứng dậy lấy nước, thì đột nhiên ôm ngực."
+  },
+  {
+   "id": "P1S30",
+   "size": "story",
+   "note": "Chiếc kéo rơi xuống sàn. June ngã cạnh bàn máy."
+  },
+  {
+   "id": "P1S31",
+   "size": "story",
+   "note": "Mạng hình điện thoại sáng lên. Cô gọi đến không được trả lời. Cắt đen."
+  },
+  {
+   "id": "P1S32",
+   "size": "story",
+   "note": "Phần cảnh 1 .2. Căn phòng xa lạ."
+  },
+  {
+   "id": "P1S33",
+   "size": "story",
+   "note": "Setting. Một phòng ngủ sang trọng với tường màu kem, rèm"
+  },
+  {
+   "id": "P1S34",
+   "size": "story",
+   "note": "lụa, giường lớn và đồ nội thất đắt tiền."
+  },
+  {
+   "id": "P1S35",
+   "size": "story",
+   "note": "Mọi thứ được sắp xếp hoàn hảo, nhưng lạnh lẽo."
+  },
+  {
+   "id": "P1S36",
+   "size": "story",
+   "note": "Ánh sáng ban đêm chỉ lọt qua khe rèm."
+  },
+  {
+   "id": "P1S37",
+   "size": "story",
+   "note": "Một chiếc đồng hồ điện tử hiện 3 giờ 17 phút AM."
+  },
+  {
+   "id": "P1S38",
+   "size": "story",
+   "note": "SFX BGM"
+  },
+  {
+   "id": "P1S39",
+   "size": "story",
+   "note": "SFX Tiếng đồng hồ tích tắc"
+  },
+  {
+   "id": "P1S40",
+   "size": "story",
+   "note": "SFX Tiếng trẻ con gọi điện tử. SFX BGM"
+  },
+  {
+   "id": "P1S41",
+   "size": "story",
+   "note": "SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc"
+  },
+  {
+   "id": "P1S42",
+   "size": "story",
+   "note": "SFX Tiếng đồng hồ tích tắc"
+  },
+  {
+   "id": "P1S43",
+   "size": "story",
+   "note": "SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng"
+  },
+  {
+   "id": "P1S44",
+   "size": "story",
+   "note": "hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX"
+  },
+  {
+   "id": "P1S45",
+   "size": "story",
+   "note": "Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng"
+  },
+  {
+   "id": "P1S46",
+   "size": "story",
+   "note": "hồ tích tắc June ngồi"
+  },
+  {
+   "id": "P1S47",
+   "size": "story",
+   "note": "bật dậy June Ai đấy?"
+  },
+  {
+   "id": "P1S48",
+   "size": "story",
+   "note": "Willa Con là Willa June bước xuống giường"
+  },
+  {
+   "id": "P1S49",
+   "size": "story",
+   "note": "Chạm vào khuôn mặt mình trong gương June Đây là đâu?"
+  },
+  {
+   "id": "P1S50",
+   "size": "story",
+   "note": "Một tiếng gõ cửa nữa vang lên Willa Con có thể vào không?"
+  },
+  {
+   "id": "P1S51",
+   "size": "story",
+   "note": "Ngoài này lạnh quá June tiến về phía cửa"
+  },
+  {
+   "id": "P1S52",
+   "size": "story",
+   "note": "Phân cảnh 1 .3 Đứa trẻ trên hành lang"
+  },
+  {
+   "id": "P1S53",
+   "size": "story",
+   "note": "Setting Hành lang rộng Sàn gỗ lạnh"
+  },
+  {
+   "id": "P1S54",
+   "size": "story",
+   "note": "Đèn trần chỉ bật một nửa Một chiếc khăn bếp mỏng nằm trên sàn"
+  },
+  {
+   "id": "P1S55",
+   "size": "story",
+   "note": "Willa ngồi co ro cạnh cánh cửa phòng ngủ"
+  },
+  {
+   "id": "P1S56",
+   "size": "story",
+   "note": "Cô bé mặc đồ ngủ cũ Chân trần Mái tóc rối"
+  },
+  {
+   "id": "P1S57",
+   "size": "story",
+   "note": "Đằng xa là một căn phòng trẻ em rộng lớn Nhưng gần như không có dấu hiệu được sử dụng"
+  },
+  {
+   "id": "P1S58",
+   "size": "story",
+   "note": "SFX BGM SFX Tiếng cửa mở"
+  },
+  {
+   "id": "P1S59",
+   "size": "story",
+   "note": "SFX Tiếng chân trẻ con ngột chuyển trên sàn gỗ"
+  },
+  {
+   "id": "P1S60",
+   "size": "story",
+   "note": "BGM SFX Piano đơn giản Một nốt lập lại Tạo cảm giác"
+  },
+  {
+   "id": "P1S61",
+   "size": "story",
+   "note": "nghẹn ngào Visual"
+  },
+  {
+   "id": "P1S62",
+   "size": "story",
+   "note": "Góc máy thấp Ngang tầm mắt Willa"
+  },
+  {
+   "id": "P1S63",
+   "size": "story",
+   "note": "Cận bàn chân đỏ lạnh Cận chiếc khăn bếp dùng làm chăn"
+  },
+  {
+   "id": "P1S64",
+   "size": "story",
+   "note": "Gương mặt June thay đổi từ bối rối sang đau xót"
+  },
+  {
+   "id": "P1S65",
+   "size": "story",
+   "note": "Context June Con làm gì ở đây?"
+  },
+  {
+   "id": "P1S66",
+   "size": "story",
+   "note": "Willa cuối đầu Con ngủ ở đây ạ June"
+  },
+  {
+   "id": "P1S67",
+   "size": "story",
+   "note": "Suốt đêm sao? Willa Con đã nằm im"
+  },
+  {
+   "id": "P1S68",
+   "size": "story",
+   "note": "Con không làm ồn June quỳ xú Con tên gì?"
+  },
+  {
+   "id": "P1S69",
+   "size": "story",
+   "note": "Willa Willa Mommy lại quên tên con rồi à?"
+  },
+  {
+   "id": "P1S70",
+   "size": "story",
+   "note": "June không nói nên lời"
+  },
+  {
+   "id": "P1S71",
+   "size": "story",
+   "note": "Còn có lạnh không? Willa"
+  },
+  {
+   "id": "P1S72",
+   "size": "story",
+   "note": "Không sao đâu ạ Con quen rồi"
+  },
+  {
+   "id": "P1S73",
+   "size": "story",
+   "note": "June cởi áo khoác ngoài Nhẹ nhàng phủ lên vai đứa trẻ"
+  },
+  {
+   "id": "P1S74",
+   "size": "story",
+   "note": "Ngày lúc cô định ôm Willa Ký ức của Vivian bất ngờ xuất hiện"
+  },
+  {
+   "id": "P1S75",
+   "size": "story",
+   "note": "Một tiếng quát Một tiếng khóc Một cánh cửa khóa chặt"
+  },
+  {
+   "id": "P1S76",
+   "size": "story",
+   "note": "June nhắm mắt"
+  },
+  {
+   "id": "P1S77",
+   "size": "story",
+   "note": "June thì thầm Trời ơi"
+  },
+  {
+   "id": "P2S1",
+   "size": "story",
+   "note": "Hồi 2, những ký ức không thuộc về mình."
+  },
+  {
+   "id": "P2S2",
+   "size": "story",
+   "note": "Phân cảnh 1 .4, người cha xuất hiện."
+  },
+  {
+   "id": "P2S3",
+   "size": "story",
+   "note": "Xét tiết. Cuối hành lang,"
+  },
+  {
+   "id": "P2S4",
+   "size": "story",
+   "note": "cửa phòng làm việc bật mở. Ánh đèn trắng chiếu ra từ căn phòng tối giảng."
+  },
+  {
+   "id": "P2S5",
+   "size": "story",
+   "note": "Owen mặc sơ mi nhăn, tay cầm cốc cà phê nguội."
+  },
+  {
+   "id": "P2S6",
+   "size": "story",
+   "note": "Anh trông mệt mỏi như người đã không ngủ đủ trong nhiều tuần."
+  },
+  {
+   "id": "P2S7",
+   "size": "story",
+   "note": "SFX slash BGM. SFX, tiếng cửa mở mạnh."
+  },
+  {
+   "id": "P2S8",
+   "size": "story",
+   "note": "Owen, SFX, tiếng cốc cà phê đặt xuống."
+  },
+  {
+   "id": "P2S9",
+   "size": "story",
+   "note": "BGM, nhạc dây trầm, căng thẳng."
+  },
+  {
+   "id": "P2S10",
+   "size": "story",
+   "note": "Visual, Owen xuất hiện trong bóng tối."
+  },
+  {
+   "id": "P2S11",
+   "size": "story",
+   "note": "Ánh mắt anh lập tức thay đổi khi nhìn thấy June đang chạm vào Willa."
+  },
+  {
+   "id": "P2S12",
+   "size": "story",
+   "note": "Máy quay bắt cận bàn tay Owen kéo con gái ra sau lưng."
+  },
+  {
+   "id": "P2S13",
+   "size": "story",
+   "note": "Context, Owen. Vivienne, em đang làm gì?"
+  },
+  {
+   "id": "P2S14",
+   "size": "story",
+   "note": "June nhìn anh. June."
+  },
+  {
+   "id": "P2S15",
+   "size": "story",
+   "note": "Tôi. Owen, đừng chạm vào con bé."
+  },
+  {
+   "id": "P2S16",
+   "size": "story",
+   "note": "Willa lập tức đứng chắn trước mặt mẹ."
+  },
+  {
+   "id": "P2S17",
+   "size": "story",
+   "note": "Willa. Daddy, đừng giận mami, là lỗi của con."
+  },
+  {
+   "id": "P2S18",
+   "size": "story",
+   "note": "Owen cúi xuống nhìn con gái."
+  },
+  {
+   "id": "P2S19",
+   "size": "story",
+   "note": "Owen. Không, Burke,"
+  },
+  {
+   "id": "P2S20",
+   "size": "story",
+   "note": "không phải lỗi của con."
+  },
+  {
+   "id": "P2S21",
+   "size": "story",
+   "note": "June đứng chết lạnh."
+  },
+  {
+   "id": "P2S22",
+   "size": "story",
+   "note": "Trong đầu cô vang lên từng ký ức đứt đoạn."
+  },
+  {
+   "id": "P2S23",
+   "size": "story",
+   "note": "Người phụ nữ tên Vivienne từng làm Willa sợ hãi, từng chê bai con."
+  },
+  {
+   "id": "P2S24",
+   "size": "story",
+   "note": "Từng coi tiếng khóc của con là phiền phức."
+  },
+  {
+   "id": "P2S25",
+   "size": "story",
+   "note": "June, đọc thoại. Những ký ức này không phải của mình, nhưng chúng đang tràn vào"
+  },
+  {
+   "id": "P2S26",
+   "size": "story",
+   "note": "đầu mình. June nhìn gương mặt Willa."
+  },
+  {
+   "id": "P2S27",
+   "size": "story",
+   "note": "Đứa trẻ này đã sống với người mẹ ấy suốt sáu năm."
+  },
+  {
+   "id": "P2S28",
+   "size": "story",
+   "note": "Cô ngẩn lên nhìn Owen, June. Anh nói đúng."
+  },
+  {
+   "id": "P2S29",
+   "size": "story",
+   "note": "Con bé không đáng phải chịu thêm chuyện gì nữa."
+  },
+  {
+   "id": "P2S30",
+   "size": "story",
+   "note": "Owen nhìn cô đầy nghi ngờ."
+  },
+  {
+   "id": "P2S31",
+   "size": "story",
+   "note": "Owen, em vừa nói gì?"
+  },
+  {
+   "id": "P2S32",
+   "size": "story",
+   "note": "June không trả lời. Phân cảnh 1 .5 Cánh cửa đóng lại"
+  },
+  {
+   "id": "P2S33",
+   "size": "story",
+   "note": "Setting Phòng ngủ của June Đêm vẫn chưa kết thúc."
+  },
+  {
+   "id": "P2S34",
+   "size": "story",
+   "note": "Bên ngoài cửa, Owen đưa Willa về phòng trẻ em."
+  },
+  {
+   "id": "P2S35",
+   "size": "story",
+   "note": "June đứng một mình trước gương."
+  },
+  {
+   "id": "P2S36",
+   "size": "story",
+   "note": "SFX slash BGM"
+  },
+  {
+   "id": "P2S37",
+   "size": "story",
+   "note": "SFX, tiếng bước chân xa dần."
+  },
+  {
+   "id": "P2S38",
+   "size": "story",
+   "note": "SFX, tiếng khóa cửa chuyển động."
+  },
+  {
+   "id": "P2S39",
+   "size": "story",
+   "note": "BGM, piano buồn. BGM, âm thanh kinh tế."
+  },
+  {
+   "id": "P2S40",
+   "size": "story",
+   "note": "BGM, âm thanh kinh tế. June nhìn vào gương, rồi nhìn xuống bàn tay."
+  },
+  {
+   "id": "P2S41",
+   "size": "story",
+   "note": "Một loạt hình ảnh ký ức thoáng qua."
+  },
+  {
+   "id": "P2S42",
+   "size": "story",
+   "note": "Willa khóc. Vivian gạt tay con."
+  },
+  {
+   "id": "P2S43",
+   "size": "story",
+   "note": "Một chiếc đĩa thức ăn bị đẩy đi."
+  },
+  {
+   "id": "P2S44",
+   "size": "story",
+   "note": "Cận cảnh. June siết chặt hai bàn tay."
+  },
+  {
+   "id": "P2S45",
+   "size": "story",
+   "note": "Context June, đọc thoại."
+  },
+  {
+   "id": "P2S46",
+   "size": "story",
+   "note": "Claire, không. Vivian Hale."
+  },
+  {
+   "id": "P2S47",
+   "size": "story",
+   "note": "Cô nhìn vào gương. 32 tuổi."
+  },
+  {
+   "id": "P2S48",
+   "size": "story",
+   "note": "Có chồng. Có con gái."
+  },
+  {
+   "id": "P2S49",
+   "size": "story",
+   "note": "Có một căn nhà lớn. June nhìn xuống đôi tay được chăm sóc hoàn hảo."
+  },
+  {
+   "id": "P2S50",
+   "size": "story",
+   "note": "Và đã dùng tất cả những thứ mình có để khiến một đứa trẻ sợ hãi."
+  },
+  {
+   "id": "P2S51",
+   "size": "story",
+   "note": "Cô quay lại cửa. June không thể tiếp tục như thế này."
+  }
+ ]
+}

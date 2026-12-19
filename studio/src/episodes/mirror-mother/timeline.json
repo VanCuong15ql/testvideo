@@ -1,0 +1,2191 @@
+{
+ "slug": "mirror-mother",
+ "title": "mirror-mother",
+ "fps": 30,
+ "total": 15155,
+ "segments": [
+  {
+   "shot": "P1S1",
+   "a": 0,
+   "b": 65,
+   "t0": 0,
+   "t1": 65,
+   "line": "Chương / bộ. / Người / mẹ / trong / gương."
+  },
+  {
+   "shot": "P1S2",
+   "a": 65,
+   "b": 151,
+   "t0": 0,
+   "t1": 86,
+   "line": "Hồi / một. / Một / đêm / lạnh."
+  },
+  {
+   "shot": "P1S3",
+   "a": 151,
+   "b": 284,
+   "t0": 0,
+   "t1": 133,
+   "line": "Phân / cảnh / 1 / .1. / Sưởng / mây / lúc / nửa / đêm."
+  },
+  {
+   "shot": "P1S4",
+   "a": 284,
+   "b": 402,
+   "t0": 0,
+   "t1": 118,
+   "line": "Setting. / Một / sưởng / mây / nhỏ / nằm / trong / con / phố / cũ."
+  },
+  {
+   "shot": "P1S5",
+   "a": 402,
+   "b": 484,
+   "t0": 0,
+   "t1": 82,
+   "line": "Bên / ngoài / cửa / kính, / tuyết / rơi / liên / tục."
+  },
+  {
+   "shot": "P1S6",
+   "a": 484,
+   "b": 654,
+   "t0": 0,
+   "t1": 170,
+   "line": "Ánh / đèn / vàng / yếu / ớt / chiếu / xuống / bàn / mây / đầy / vải / vụn, / kéo, / thước / dây,"
+  },
+  {
+   "shot": "P1S7",
+   "a": 654,
+   "b": 724,
+   "t0": 0,
+   "t1": 70,
+   "line": "cuộn / chỉ / và / những / bảng / phát / thảo."
+  },
+  {
+   "shot": "P1S8",
+   "a": 724,
+   "b": 821,
+   "t0": 0,
+   "t1": 97,
+   "line": "Một / chiếc / vây / cưới / màu / trắng / được / đặt / trên / mannequin."
+  },
+  {
+   "shot": "P1S9",
+   "a": 821,
+   "b": 928,
+   "t0": 0,
+   "t1": 107,
+   "line": "Chiếc / máy / may / cũ / rung / lên / theo / nhịp / chân / của / người / thợ."
+  },
+  {
+   "shot": "P1S10",
+   "a": 928,
+   "b": 1102,
+   "t0": 0,
+   "t1": 174,
+   "line": "Không / gian / mang / cảm / giác / cô / độc / nhưng / ấm / áp, / như / một / nơi / trú / ẩn / của / người / phụ / nữ"
+  },
+  {
+   "shot": "P1S11",
+   "a": 1102,
+   "b": 1184,
+   "t0": 0,
+   "t1": 82,
+   "line": "đã / dành / cả / đời / để / tạo / ra / vẻ / đẹp / cho / người / khác."
+  },
+  {
+   "shot": "P1S12",
+   "a": 1184,
+   "b": 1294,
+   "t0": 0,
+   "t1": 110,
+   "line": "SFX / xét / BGM. / SFX."
+  },
+  {
+   "shot": "P1S13",
+   "a": 1294,
+   "b": 1389,
+   "t0": 0,
+   "t1": 95,
+   "line": "Tiếng / máy / may / chạy / đều. / SFX."
+  },
+  {
+   "shot": "P1S14",
+   "a": 1389,
+   "b": 1487,
+   "t0": 0,
+   "t1": 98,
+   "line": "Tiếng / gió / rít / ngoài / cửa. / SFX."
+  },
+  {
+   "shot": "P1S15",
+   "a": 1487,
+   "b": 1562,
+   "t0": 0,
+   "t1": 75,
+   "line": "Tiếng / kim / loại / của / chiếc / kéo / chạm / xuống / bàn."
+  },
+  {
+   "shot": "P1S16",
+   "a": 1562,
+   "b": 1673,
+   "t0": 0,
+   "t1": 111,
+   "line": "BGM. / Piano / chậm, / đọc / tấu."
+  },
+  {
+   "shot": "P1S17",
+   "a": 1673,
+   "b": 1775,
+   "t0": 0,
+   "t1": 102,
+   "line": "Giai / điệu / buồn. / Nhưng / dịu / dàng. / Visual."
+  },
+  {
+   "shot": "P1S18",
+   "a": 1775,
+   "b": 1868,
+   "t0": 0,
+   "t1": 93,
+   "line": "Cận / cảnh / đôi / tay / June / khâu / đường / chỉ / cuối / cùng."
+  },
+  {
+   "shot": "P1S19",
+   "a": 1868,
+   "b": 1969,
+   "t0": 0,
+   "t1": 101,
+   "line": "Cận / cảnh / những / đầu / ngón / tay / có / nhiều / vết / kim / đâm."
+  },
+  {
+   "shot": "P1S20",
+   "a": 1969,
+   "b": 2095,
+   "t0": 0,
+   "t1": 126,
+   "line": "Máy / quay / lướt / qua / những / bức / ảnh / cưới / mà / khách / hàng / từng / gửi / cảm / ơn."
+  },
+  {
+   "shot": "P1S21",
+   "a": 2095,
+   "b": 2258,
+   "t0": 0,
+   "t1": 163,
+   "line": "Một / bức / ảnh / nhỏ / của / June / thời / trẻ, / chụp / trước / một / căn / nhà / chăm / sóc / trẻ / em."
+  },
+  {
+   "shot": "P1S22",
+   "a": 2258,
+   "b": 2354,
+   "t0": 0,
+   "t1": 96,
+   "line": "Context. / June. / Đọc / thoại."
+  },
+  {
+   "shot": "P1S23",
+   "a": 2354,
+   "b": 2452,
+   "t0": 0,
+   "t1": 98,
+   "line": "Người / ta / thường / nói / vây / cưới / phải / thật / hoàn / hảo."
+  },
+  {
+   "shot": "P1S24",
+   "a": 2452,
+   "b": 2557,
+   "t0": 0,
+   "t1": 105,
+   "line": "Đường / chỉ / không / được / lệch, / vải / không / được / nhăn."
+  },
+  {
+   "shot": "P1S25",
+   "a": 2557,
+   "b": 2669,
+   "t0": 0,
+   "t1": 112,
+   "line": "Chẳng / có / chỗ / nào / được / phép / sai. / June / nhìn / chiếc / váy."
+  },
+  {
+   "shot": "P1S26",
+   "a": 2669,
+   "b": 2770,
+   "t0": 0,
+   "t1": 101,
+   "line": "Nhưng / có / lẽ / chẳng / ai / cần / một / cuộc / đời / hoàn / hảo."
+  },
+  {
+   "shot": "P1S27",
+   "a": 2770,
+   "b": 2872,
+   "t0": 0,
+   "t1": 102,
+   "line": "Người / ta / chỉ / cần / một / nơi / để / trở / về."
+  },
+  {
+   "shot": "P1S28",
+   "a": 2872,
+   "b": 2962,
+   "t0": 0,
+   "t1": 90,
+   "line": "Điện / thoại / rung. / June / nhìn / đồng / hồ."
+  },
+  {
+   "shot": "P1S29",
+   "a": 2962,
+   "b": 3110,
+   "t0": 0,
+   "t1": 148,
+   "line": "Cô / đã / làm / việc / suốt / đêm. / Cô / định / đứng / dậy / lấy / nước, / thì / đột / nhiên / ôm / ngực."
+  },
+  {
+   "shot": "P1S30",
+   "a": 3110,
+   "b": 3224,
+   "t0": 0,
+   "t1": 114,
+   "line": "Chiếc / kéo / rơi / xuống / sàn. / June / ngã / cạnh / bàn / máy."
+  },
+  {
+   "shot": "P1S31",
+   "a": 3224,
+   "b": 3386,
+   "t0": 0,
+   "t1": 162,
+   "line": "Mạng / hình / điện / thoại / sáng / lên. / Cô / gọi / đến / không / được / trả / lời. / Cắt / đen."
+  },
+  {
+   "shot": "P1S32",
+   "a": 3386,
+   "b": 3487,
+   "t0": 0,
+   "t1": 101,
+   "line": "Phần / cảnh / 1 / .2. / Căn / phòng / xa / lạ."
+  },
+  {
+   "shot": "P1S33",
+   "a": 3487,
+   "b": 3651,
+   "t0": 0,
+   "t1": 164,
+   "line": "Setting. / Một / phòng / ngủ / sang / trọng / với / tường / màu / kem, / rèm"
+  },
+  {
+   "shot": "P1S34",
+   "a": 3651,
+   "b": 3763,
+   "t0": 0,
+   "t1": 112,
+   "line": "lụa, / giường / lớn / và / đồ / nội / thất / đắt / tiền."
+  },
+  {
+   "shot": "P1S35",
+   "a": 3763,
+   "b": 3903,
+   "t0": 0,
+   "t1": 140,
+   "line": "Mọi / thứ / được / sắp / xếp / hoàn / hảo, / nhưng / lạnh / lẽo."
+  },
+  {
+   "shot": "P1S36",
+   "a": 3903,
+   "b": 3997,
+   "t0": 0,
+   "t1": 94,
+   "line": "Ánh / sáng / ban / đêm / chỉ / lọt / qua / khe / rèm."
+  },
+  {
+   "shot": "P1S37",
+   "a": 3997,
+   "b": 4121,
+   "t0": 0,
+   "t1": 124,
+   "line": "Một / chiếc / đồng / hồ / điện / tử / hiện / 3 / giờ / 17 / phút / AM."
+  },
+  {
+   "shot": "P1S38",
+   "a": 4121,
+   "b": 4212,
+   "t0": 0,
+   "t1": 91,
+   "line": "SFX / BGM"
+  },
+  {
+   "shot": "P1S39",
+   "a": 4212,
+   "b": 4316,
+   "t0": 0,
+   "t1": 104,
+   "line": "SFX / Tiếng / đồng / hồ / tích / tắc"
+  },
+  {
+   "shot": "P1S40",
+   "a": 4316,
+   "b": 4420,
+   "t0": 0,
+   "t1": 104,
+   "line": "SFX / Tiếng / trẻ / con / gọi / điện / tử. / SFX / BGM"
+  },
+  {
+   "shot": "P1S41",
+   "a": 4420,
+   "b": 4601,
+   "t0": 0,
+   "t1": 181,
+   "line": "SFX / Tiếng / đồng / hồ / tích / tắc / SFX / Tiếng / đồng / hồ / tích / tắc"
+  },
+  {
+   "shot": "P1S42",
+   "a": 4601,
+   "b": 4726,
+   "t0": 0,
+   "t1": 125,
+   "line": "SFX / Tiếng / đồng / hồ / tích / tắc"
+  },
+  {
+   "shot": "P1S43",
+   "a": 4726,
+   "b": 4896,
+   "t0": 0,
+   "t1": 170,
+   "line": "SFX / Tiếng / đồng / hồ / tích / tắc / SFX / Tiếng / đồng / hồ / tích / tắc / SFX / Tiếng / đồng / hồ / tích / tắc / SFX / Tiếng / đồng"
+  },
+  {
+   "shot": "P1S44",
+   "a": 4896,
+   "b": 5056,
+   "t0": 0,
+   "t1": 160,
+   "line": "hồ / tích / tắc / SFX / Tiếng / đồng / hồ / tích / tắc / SFX / Tiếng / đồng / hồ / tích / tắc / SFX / Tiếng / đồng / hồ / tích / tắc / SFX / Tiếng / đồng / hồ /"
+  },
+  {
+   "shot": "P1S45",
+   "a": 5056,
+   "b": 5202,
+   "t0": 0,
+   "t1": 146,
+   "line": "Tiếng / đồng / hồ / tích / tắc / SFX / Tiếng / đồng / hồ / tích / tắc / SFX / Tiếng / đồng"
+  },
+  {
+   "shot": "P1S46",
+   "a": 5202,
+   "b": 5362,
+   "t0": 0,
+   "t1": 160,
+   "line": "hồ / tích / tắc / June / ngồi"
+  },
+  {
+   "shot": "P1S47",
+   "a": 5362,
+   "b": 5441,
+   "t0": 0,
+   "t1": 79,
+   "line": "bật / dậy / June / Ai / đấy?"
+  },
+  {
+   "shot": "P1S48",
+   "a": 5441,
+   "b": 5573,
+   "t0": 0,
+   "t1": 132,
+   "line": "Willa / Con / là / Willa / June / bước / xuống / giường"
+  },
+  {
+   "shot": "P1S49",
+   "a": 5573,
+   "b": 5713,
+   "t0": 0,
+   "t1": 140,
+   "line": "Chạm / vào / khuôn / mặt / mình / trong / gương / June / Đây / là / đâu?"
+  },
+  {
+   "shot": "P1S50",
+   "a": 5713,
+   "b": 5870,
+   "t0": 0,
+   "t1": 157,
+   "line": "Một / tiếng / gõ / cửa / nữa / vang / lên / Willa / Con / có / thể / vào / không?"
+  },
+  {
+   "shot": "P1S51",
+   "a": 5870,
+   "b": 5973,
+   "t0": 0,
+   "t1": 103,
+   "line": "Ngoài / này / lạnh / quá / June / tiến / về / phía / cửa"
+  },
+  {
+   "shot": "P1S52",
+   "a": 5973,
+   "b": 6082,
+   "t0": 0,
+   "t1": 109,
+   "line": "Phân / cảnh / 1 / .3 / Đứa / trẻ / trên / hành / lang"
+  },
+  {
+   "shot": "P1S53",
+   "a": 6082,
+   "b": 6209,
+   "t0": 0,
+   "t1": 127,
+   "line": "Setting / Hành / lang / rộng / Sàn / gỗ / lạnh"
+  },
+  {
+   "shot": "P1S54",
+   "a": 6209,
+   "b": 6356,
+   "t0": 0,
+   "t1": 147,
+   "line": "Đèn / trần / chỉ / bật / một / nửa / Một / chiếc / khăn / bếp / mỏng / nằm / trên / sàn"
+  },
+  {
+   "shot": "P1S55",
+   "a": 6356,
+   "b": 6441,
+   "t0": 0,
+   "t1": 85,
+   "line": "Willa / ngồi / co / ro / cạnh / cánh / cửa / phòng / ngủ"
+  },
+  {
+   "shot": "P1S56",
+   "a": 6441,
+   "b": 6587,
+   "t0": 0,
+   "t1": 146,
+   "line": "Cô / bé / mặc / đồ / ngủ / cũ / Chân / trần / Mái / tóc / rối"
+  },
+  {
+   "shot": "P1S57",
+   "a": 6587,
+   "b": 6752,
+   "t0": 0,
+   "t1": 165,
+   "line": "Đằng / xa / là / một / căn / phòng / trẻ / em / rộng / lớn / Nhưng / gần / như / không / có / dấu / hiệu / được / sử / dụng"
+  },
+  {
+   "shot": "P1S58",
+   "a": 6752,
+   "b": 6903,
+   "t0": 0,
+   "t1": 151,
+   "line": "SFX / BGM / SFX / Tiếng / cửa / mở"
+  },
+  {
+   "shot": "P1S59",
+   "a": 6903,
+   "b": 7017,
+   "t0": 0,
+   "t1": 114,
+   "line": "SFX / Tiếng / chân / trẻ / con / ngột / chuyển / trên / sàn / gỗ"
+  },
+  {
+   "shot": "P1S60",
+   "a": 7017,
+   "b": 7199,
+   "t0": 0,
+   "t1": 182,
+   "line": "BGM / SFX / Piano / đơn / giản / Một / nốt / lập / lại / Tạo / cảm / giác"
+  },
+  {
+   "shot": "P1S61",
+   "a": 7199,
+   "b": 7253,
+   "t0": 0,
+   "t1": 54,
+   "line": "nghẹn / ngào / Visual"
+  },
+  {
+   "shot": "P1S62",
+   "a": 7253,
+   "b": 7352,
+   "t0": 0,
+   "t1": 99,
+   "line": "Góc / máy / thấp / Ngang / tầm / mắt / Willa"
+  },
+  {
+   "shot": "P1S63",
+   "a": 7352,
+   "b": 7484,
+   "t0": 0,
+   "t1": 132,
+   "line": "Cận / bàn / chân / đỏ / lạnh / Cận / chiếc / khăn / bếp / dùng / làm / chăn"
+  },
+  {
+   "shot": "P1S64",
+   "a": 7484,
+   "b": 7585,
+   "t0": 0,
+   "t1": 101,
+   "line": "Gương / mặt / June / thay / đổi / từ / bối / rối / sang / đau / xót"
+  },
+  {
+   "shot": "P1S65",
+   "a": 7585,
+   "b": 7701,
+   "t0": 0,
+   "t1": 116,
+   "line": "Context / June / Con / làm / gì / ở / đây?"
+  },
+  {
+   "shot": "P1S66",
+   "a": 7701,
+   "b": 7826,
+   "t0": 0,
+   "t1": 125,
+   "line": "Willa / cuối / đầu / Con / ngủ / ở / đây / ạ / June"
+  },
+  {
+   "shot": "P1S67",
+   "a": 7826,
+   "b": 7955,
+   "t0": 0,
+   "t1": 129,
+   "line": "Suốt / đêm / sao? / Willa / Con / đã / nằm / im"
+  },
+  {
+   "shot": "P1S68",
+   "a": 7955,
+   "b": 8084,
+   "t0": 0,
+   "t1": 129,
+   "line": "Con / không / làm / ồn / June / quỳ / xú / Con / tên / gì?"
+  },
+  {
+   "shot": "P1S69",
+   "a": 8084,
+   "b": 8237,
+   "t0": 0,
+   "t1": 153,
+   "line": "Willa / Willa / Mommy / lại / quên / tên / con / rồi / à?"
+  },
+  {
+   "shot": "P1S70",
+   "a": 8237,
+   "b": 8312,
+   "t0": 0,
+   "t1": 75,
+   "line": "June / không / nói / nên / lời"
+  },
+  {
+   "shot": "P1S71",
+   "a": 8312,
+   "b": 8427,
+   "t0": 0,
+   "t1": 115,
+   "line": "Còn / có / lạnh / không? / Willa"
+  },
+  {
+   "shot": "P1S72",
+   "a": 8427,
+   "b": 8513,
+   "t0": 0,
+   "t1": 86,
+   "line": "Không / sao / đâu / ạ / Con / quen / rồi"
+  },
+  {
+   "shot": "P1S73",
+   "a": 8513,
+   "b": 8666,
+   "t0": 0,
+   "t1": 153,
+   "line": "June / cởi / áo / khoác / ngoài / Nhẹ / nhàng / phủ / lên / vai / đứa / trẻ"
+  },
+  {
+   "shot": "P1S74",
+   "a": 8666,
+   "b": 8816,
+   "t0": 0,
+   "t1": 150,
+   "line": "Ngày / lúc / cô / định / ôm / Willa / Ký / ức / của / Vivian / bất / ngờ / xuất / hiện"
+  },
+  {
+   "shot": "P1S75",
+   "a": 8816,
+   "b": 8996,
+   "t0": 0,
+   "t1": 180,
+   "line": "Một / tiếng / quát / Một / tiếng / khóc / Một / cánh / cửa / khóa / chặt"
+  },
+  {
+   "shot": "P1S76",
+   "a": 8996,
+   "b": 9050,
+   "t0": 0,
+   "t1": 54,
+   "line": "June / nhắm / mắt"
+  },
+  {
+   "shot": "P1S77",
+   "a": 9050,
+   "b": 9160,
+   "t0": 0,
+   "t1": 110,
+   "line": "June / thì / thầm / Trời / ơi"
+  },
+  {
+   "shot": "P2S1",
+   "a": 9160,
+   "b": 9258,
+   "t0": 0,
+   "t1": 98,
+   "line": "Hồi / 2, / những / ký / ức / không / thuộc / về / mình."
+  },
+  {
+   "shot": "P2S2",
+   "a": 9258,
+   "b": 9375,
+   "t0": 0,
+   "t1": 117,
+   "line": "Phân / cảnh / 1 / .4, / người / cha / xuất / hiện."
+  },
+  {
+   "shot": "P2S3",
+   "a": 9375,
+   "b": 9481,
+   "t0": 0,
+   "t1": 106,
+   "line": "Xét / tiết. / Cuối / hành / lang,"
+  },
+  {
+   "shot": "P2S4",
+   "a": 9481,
+   "b": 9627,
+   "t0": 0,
+   "t1": 146,
+   "line": "cửa / phòng / làm / việc / bật / mở. / Ánh / đèn / trắng / chiếu / ra / từ / căn / phòng / tối / giảng."
+  },
+  {
+   "shot": "P2S5",
+   "a": 9627,
+   "b": 9745,
+   "t0": 0,
+   "t1": 118,
+   "line": "Owen / mặc / sơ / mi / nhăn, / tay / cầm / cốc / cà / phê / nguội."
+  },
+  {
+   "shot": "P2S6",
+   "a": 9745,
+   "b": 9873,
+   "t0": 0,
+   "t1": 128,
+   "line": "Anh / trông / mệt / mỏi / như / người / đã / không / ngủ / đủ / trong / nhiều / tuần."
+  },
+  {
+   "shot": "P2S7",
+   "a": 9873,
+   "b": 10033,
+   "t0": 0,
+   "t1": 160,
+   "line": "SFX / slash / BGM. / SFX, / tiếng / cửa / mở / mạnh."
+  },
+  {
+   "shot": "P2S8",
+   "a": 10033,
+   "b": 10112,
+   "t0": 0,
+   "t1": 79,
+   "line": "Owen, / SFX, / tiếng / cốc / cà / phê / đặt / xuống."
+  },
+  {
+   "shot": "P2S9",
+   "a": 10112,
+   "b": 10213,
+   "t0": 0,
+   "t1": 101,
+   "line": "BGM, / nhạc / dây / trầm, / căng / thẳng."
+  },
+  {
+   "shot": "P2S10",
+   "a": 10213,
+   "b": 10336,
+   "t0": 0,
+   "t1": 123,
+   "line": "Visual, / Owen / xuất / hiện / trong / bóng / tối."
+  },
+  {
+   "shot": "P2S11",
+   "a": 10336,
+   "b": 10456,
+   "t0": 0,
+   "t1": 120,
+   "line": "Ánh / mắt / anh / lập / tức / thay / đổi / khi / nhìn / thấy / June / đang / chạm / vào / Willa."
+  },
+  {
+   "shot": "P2S12",
+   "a": 10456,
+   "b": 10571,
+   "t0": 0,
+   "t1": 115,
+   "line": "Máy / quay / bắt / cận / bàn / tay / Owen / kéo / con / gái / ra / sau / lưng."
+  },
+  {
+   "shot": "P2S13",
+   "a": 10571,
+   "b": 10750,
+   "t0": 0,
+   "t1": 179,
+   "line": "Context, / Owen. / Vivienne, / em / đang / làm / gì?"
+  },
+  {
+   "shot": "P2S14",
+   "a": 10750,
+   "b": 10860,
+   "t0": 0,
+   "t1": 110,
+   "line": "June / nhìn / anh. / June."
+  },
+  {
+   "shot": "P2S15",
+   "a": 10860,
+   "b": 10994,
+   "t0": 0,
+   "t1": 134,
+   "line": "Tôi. / Owen, / đừng / chạm / vào / con / bé."
+  },
+  {
+   "shot": "P2S16",
+   "a": 10994,
+   "b": 11096,
+   "t0": 0,
+   "t1": 102,
+   "line": "Willa / lập / tức / đứng / chắn / trước / mặt / mẹ."
+  },
+  {
+   "shot": "P2S17",
+   "a": 11096,
+   "b": 11249,
+   "t0": 0,
+   "t1": 153,
+   "line": "Willa. / Daddy, / đừng / giận / mami, / là / lỗi / của / con."
+  },
+  {
+   "shot": "P2S18",
+   "a": 11249,
+   "b": 11333,
+   "t0": 0,
+   "t1": 84,
+   "line": "Owen / cúi / xuống / nhìn / con / gái."
+  },
+  {
+   "shot": "P2S19",
+   "a": 11333,
+   "b": 11448,
+   "t0": 0,
+   "t1": 115,
+   "line": "Owen. / Không, / Burke,"
+  },
+  {
+   "shot": "P2S20",
+   "a": 11448,
+   "b": 11489,
+   "t0": 0,
+   "t1": 41,
+   "line": "không / phải / lỗi / của / con."
+  },
+  {
+   "shot": "P2S21",
+   "a": 11489,
+   "b": 11570,
+   "t0": 0,
+   "t1": 81,
+   "line": "June / đứng / chết / lạnh."
+  },
+  {
+   "shot": "P2S22",
+   "a": 11570,
+   "b": 11679,
+   "t0": 0,
+   "t1": 109,
+   "line": "Trong / đầu / cô / vang / lên / từng / ký / ức / đứt / đoạn."
+  },
+  {
+   "shot": "P2S23",
+   "a": 11679,
+   "b": 11819,
+   "t0": 0,
+   "t1": 140,
+   "line": "Người / phụ / nữ / tên / Vivienne / từng / làm / Willa / sợ / hãi, / từng / chê / bai / con."
+  },
+  {
+   "shot": "P2S24",
+   "a": 11819,
+   "b": 11896,
+   "t0": 0,
+   "t1": 77,
+   "line": "Từng / coi / tiếng / khóc / của / con / là / phiền / phức."
+  },
+  {
+   "shot": "P2S25",
+   "a": 11896,
+   "b": 12114,
+   "t0": 0,
+   "t1": 218,
+   "line": "June, / đọc / thoại. / Những / ký / ức / này / không / phải / của / mình, / nhưng / chúng / đang / tràn / vào"
+  },
+  {
+   "shot": "P2S26",
+   "a": 12114,
+   "b": 12202,
+   "t0": 0,
+   "t1": 88,
+   "line": "đầu / mình. / June / nhìn / gương / mặt / Willa."
+  },
+  {
+   "shot": "P2S27",
+   "a": 12202,
+   "b": 12309,
+   "t0": 0,
+   "t1": 107,
+   "line": "Đứa / trẻ / này / đã / sống / với / người / mẹ / ấy / suốt / sáu / năm."
+  },
+  {
+   "shot": "P2S28",
+   "a": 12309,
+   "b": 12432,
+   "t0": 0,
+   "t1": 123,
+   "line": "Cô / ngẩn / lên / nhìn / Owen, / June. / Anh / nói / đúng."
+  },
+  {
+   "shot": "P2S29",
+   "a": 12432,
+   "b": 12513,
+   "t0": 0,
+   "t1": 81,
+   "line": "Con / bé / không / đáng / phải / chịu / thêm / chuyện / gì / nữa."
+  },
+  {
+   "shot": "P2S30",
+   "a": 12513,
+   "b": 12588,
+   "t0": 0,
+   "t1": 75,
+   "line": "Owen / nhìn / cô / đầy / nghi / ngờ."
+  },
+  {
+   "shot": "P2S31",
+   "a": 12588,
+   "b": 12686,
+   "t0": 0,
+   "t1": 98,
+   "line": "Owen, / em / vừa / nói / gì?"
+  },
+  {
+   "shot": "P2S32",
+   "a": 12686,
+   "b": 12869,
+   "t0": 0,
+   "t1": 183,
+   "line": "June / không / trả / lời. / Phân / cảnh / 1 / .5 / Cánh / cửa / đóng / lại"
+  },
+  {
+   "shot": "P2S33",
+   "a": 12869,
+   "b": 13025,
+   "t0": 0,
+   "t1": 156,
+   "line": "Setting / Phòng / ngủ / của / June / Đêm / vẫn / chưa / kết / thúc."
+  },
+  {
+   "shot": "P2S34",
+   "a": 13025,
+   "b": 13139,
+   "t0": 0,
+   "t1": 114,
+   "line": "Bên / ngoài / cửa, / Owen / đưa / Willa / về / phòng / trẻ / em."
+  },
+  {
+   "shot": "P2S35",
+   "a": 13139,
+   "b": 13208,
+   "t0": 0,
+   "t1": 69,
+   "line": "June / đứng / một / mình / trước / gương."
+  },
+  {
+   "shot": "P2S36",
+   "a": 13208,
+   "b": 13284,
+   "t0": 0,
+   "t1": 76,
+   "line": "SFX / slash / BGM"
+  },
+  {
+   "shot": "P2S37",
+   "a": 13284,
+   "b": 13379,
+   "t0": 0,
+   "t1": 95,
+   "line": "SFX, / tiếng / bước / chân / xa / dần."
+  },
+  {
+   "shot": "P2S38",
+   "a": 13379,
+   "b": 13468,
+   "t0": 0,
+   "t1": 89,
+   "line": "SFX, / tiếng / khóa / cửa / chuyển / động."
+  },
+  {
+   "shot": "P2S39",
+   "a": 13468,
+   "b": 13586,
+   "t0": 0,
+   "t1": 118,
+   "line": "BGM, / piano / buồn. / BGM, / âm / thanh / kinh / tế."
+  },
+  {
+   "shot": "P2S40",
+   "a": 13586,
+   "b": 13795,
+   "t0": 0,
+   "t1": 209,
+   "line": "BGM, / âm / thanh / kinh / tế. / June / nhìn / vào / gương, / rồi / nhìn / xuống / bàn / tay."
+  },
+  {
+   "shot": "P2S41",
+   "a": 13795,
+   "b": 13882,
+   "t0": 0,
+   "t1": 87,
+   "line": "Một / loạt / hình / ảnh / ký / ức / thoáng / qua."
+  },
+  {
+   "shot": "P2S42",
+   "a": 13882,
+   "b": 13986,
+   "t0": 0,
+   "t1": 104,
+   "line": "Willa / khóc. / Vivian / gạt / tay / con."
+  },
+  {
+   "shot": "P2S43",
+   "a": 13986,
+   "b": 14069,
+   "t0": 0,
+   "t1": 83,
+   "line": "Một / chiếc / đĩa / thức / ăn / bị / đẩy / đi."
+  },
+  {
+   "shot": "P2S44",
+   "a": 14069,
+   "b": 14192,
+   "t0": 0,
+   "t1": 123,
+   "line": "Cận / cảnh. / June / siết / chặt / hai / bàn / tay."
+  },
+  {
+   "shot": "P2S45",
+   "a": 14192,
+   "b": 14328,
+   "t0": 0,
+   "t1": 136,
+   "line": "Context / June, / đọc / thoại."
+  },
+  {
+   "shot": "P2S46",
+   "a": 14328,
+   "b": 14448,
+   "t0": 0,
+   "t1": 120,
+   "line": "Claire, / không. / Vivian / Hale."
+  },
+  {
+   "shot": "P2S47",
+   "a": 14448,
+   "b": 14562,
+   "t0": 0,
+   "t1": 114,
+   "line": "Cô / nhìn / vào / gương. / 32 / tuổi."
+  },
+  {
+   "shot": "P2S48",
+   "a": 14562,
+   "b": 14639,
+   "t0": 0,
+   "t1": 77,
+   "line": "Có / chồng. / Có / con / gái."
+  },
+  {
+   "shot": "P2S49",
+   "a": 14639,
+   "b": 14793,
+   "t0": 0,
+   "t1": 154,
+   "line": "Có / một / căn / nhà / lớn. / June / nhìn / xuống / đôi / tay / được / chăm / sóc / hoàn / hảo."
+  },
+  {
+   "shot": "P2S50",
+   "a": 14793,
+   "b": 14934,
+   "t0": 0,
+   "t1": 141,
+   "line": "Và / đã / dùng / tất / cả / những / thứ / mình / có / để / khiến / một / đứa / trẻ / sợ / hãi."
+  },
+  {
+   "shot": "P2S51",
+   "a": 14934,
+   "b": 15080,
+   "t0": 0,
+   "t1": 146,
+   "line": "Cô / quay / lại / cửa. / June / không / thể / tiếp / tục / như / thế / này."
+  }
+ ],
+ "shots": [
+  {
+   "id": "P1S1",
+   "size": "story",
+   "key": 0,
+   "len": 65,
+   "first": 0,
+   "line": "Chương bộ. Người mẹ trong gương.",
+   "note": "Chương bộ. Người mẹ trong gương."
+  },
+  {
+   "id": "P1S2",
+   "size": "story",
+   "key": 65,
+   "len": 86,
+   "first": 65,
+   "line": "Hồi một. Một đêm lạnh.",
+   "note": "Hồi một. Một đêm lạnh."
+  },
+  {
+   "id": "P1S3",
+   "size": "story",
+   "key": 54,
+   "len": 133,
+   "first": 151,
+   "line": "Phân cảnh 1 .1. Sưởng mây lúc nửa đêm.",
+   "note": "Phân cảnh 1 .1. Sưởng mây lúc nửa đêm."
+  },
+  {
+   "id": "P1S4",
+   "size": "story",
+   "key": 90,
+   "len": 118,
+   "first": 284,
+   "line": "Setting. Một sưởng mây nhỏ nằm trong con phố cũ.",
+   "note": "Setting. Một sưởng mây nhỏ nằm trong con phố cũ."
+  },
+  {
+   "id": "P1S5",
+   "size": "story",
+   "key": 14,
+   "len": 82,
+   "first": 402,
+   "line": "Bên ngoài cửa kính, tuyết rơi liên tục.",
+   "note": "Bên ngoài cửa kính, tuyết rơi liên tục."
+  },
+  {
+   "id": "P1S6",
+   "size": "story",
+   "key": 96,
+   "len": 170,
+   "first": 484,
+   "line": "Ánh đèn vàng yếu ớt chiếu xuống bàn mây đầy vải vụn, kéo, thước dây,",
+   "note": "Ánh đèn vàng yếu ớt chiếu xuống bàn mây đầy vải vụn, kéo, thước dây,"
+  },
+  {
+   "id": "P1S7",
+   "size": "story",
+   "key": 72,
+   "len": 70,
+   "first": 654,
+   "line": "cuộn chỉ và những bảng phát thảo.",
+   "note": "cuộn chỉ và những bảng phát thảo."
+  },
+  {
+   "id": "P1S8",
+   "size": "story",
+   "key": 45,
+   "len": 97,
+   "first": 724,
+   "line": "Một chiếc vây cưới màu trắng được đặt trên mannequin.",
+   "note": "Một chiếc vây cưới màu trắng được đặt trên mannequin."
+  },
+  {
+   "id": "P1S9",
+   "size": "story",
+   "key": 45,
+   "len": 107,
+   "first": 821,
+   "line": "Chiếc máy may cũ rung lên theo nhịp chân của người thợ.",
+   "note": "Chiếc máy may cũ rung lên theo nhịp chân của người thợ."
+  },
+  {
+   "id": "P1S10",
+   "size": "story",
+   "key": 55,
+   "len": 174,
+   "first": 928,
+   "line": "Không gian mang cảm giác cô độc nhưng ấm áp, như một nơi trú ẩn của người phụ nữ",
+   "note": "Không gian mang cảm giác cô độc nhưng ấm áp, như một nơi trú ẩn của người phụ nữ"
+  },
+  {
+   "id": "P1S11",
+   "size": "story",
+   "key": 35,
+   "len": 82,
+   "first": 1102,
+   "line": "đã dành cả đời để tạo ra vẻ đẹp cho người khác.",
+   "note": "đã dành cả đời để tạo ra vẻ đẹp cho người khác."
+  },
+  {
+   "id": "P1S12",
+   "size": "story",
+   "key": 20,
+   "len": 110,
+   "first": 1184,
+   "line": "SFX xét BGM. SFX.",
+   "note": "SFX xét BGM. SFX."
+  },
+  {
+   "id": "P1S13",
+   "size": "story",
+   "key": 33,
+   "len": 95,
+   "first": 1294,
+   "line": "Tiếng máy may chạy đều. SFX.",
+   "note": "Tiếng máy may chạy đều. SFX."
+  },
+  {
+   "id": "P1S14",
+   "size": "story",
+   "key": 31,
+   "len": 98,
+   "first": 1389,
+   "line": "Tiếng gió rít ngoài cửa. SFX.",
+   "note": "Tiếng gió rít ngoài cửa. SFX."
+  },
+  {
+   "id": "P1S15",
+   "size": "story",
+   "key": 32,
+   "len": 75,
+   "first": 1487,
+   "line": "Tiếng kim loại của chiếc kéo chạm xuống bàn.",
+   "note": "Tiếng kim loại của chiếc kéo chạm xuống bàn."
+  },
+  {
+   "id": "P1S16",
+   "size": "story",
+   "key": 10,
+   "len": 111,
+   "first": 1562,
+   "line": "BGM. Piano chậm, đọc tấu.",
+   "note": "BGM. Piano chậm, đọc tấu."
+  },
+  {
+   "id": "P1S17",
+   "size": "story",
+   "key": 24,
+   "len": 102,
+   "first": 1673,
+   "line": "Giai điệu buồn. Nhưng dịu dàng. Visual.",
+   "note": "Giai điệu buồn. Nhưng dịu dàng. Visual."
+  },
+  {
+   "id": "P1S18",
+   "size": "story",
+   "key": 29,
+   "len": 93,
+   "first": 1775,
+   "line": "Cận cảnh đôi tay June khâu đường chỉ cuối cùng.",
+   "note": "Cận cảnh đôi tay June khâu đường chỉ cuối cùng."
+  },
+  {
+   "id": "P1S19",
+   "size": "story",
+   "key": 25,
+   "len": 101,
+   "first": 1868,
+   "line": "Cận cảnh những đầu ngón tay có nhiều vết kim đâm.",
+   "note": "Cận cảnh những đầu ngón tay có nhiều vết kim đâm."
+  },
+  {
+   "id": "P1S20",
+   "size": "story",
+   "key": 29,
+   "len": 126,
+   "first": 1969,
+   "line": "Máy quay lướt qua những bức ảnh cưới mà khách hàng từng gửi cảm ơn.",
+   "note": "Máy quay lướt qua những bức ảnh cưới mà khách hàng từng gửi cảm ơn."
+  },
+  {
+   "id": "P1S21",
+   "size": "story",
+   "key": 58,
+   "len": 163,
+   "first": 2095,
+   "line": "Một bức ảnh nhỏ của June thời trẻ, chụp trước một căn nhà chăm sóc trẻ em.",
+   "note": "Một bức ảnh nhỏ của June thời trẻ, chụp trước một căn nhà chăm sóc trẻ em."
+  },
+  {
+   "id": "P1S22",
+   "size": "story",
+   "key": 27,
+   "len": 96,
+   "first": 2258,
+   "line": "Context. June. Đọc thoại.",
+   "note": "Context. June. Đọc thoại."
+  },
+  {
+   "id": "P1S23",
+   "size": "story",
+   "key": 26,
+   "len": 98,
+   "first": 2354,
+   "line": "Người ta thường nói vây cưới phải thật hoàn hảo.",
+   "note": "Người ta thường nói vây cưới phải thật hoàn hảo."
+  },
+  {
+   "id": "P1S24",
+   "size": "story",
+   "key": 27,
+   "len": 105,
+   "first": 2452,
+   "line": "Đường chỉ không được lệch, vải không được nhăn.",
+   "note": "Đường chỉ không được lệch, vải không được nhăn."
+  },
+  {
+   "id": "P1S25",
+   "size": "story",
+   "key": 35,
+   "len": 112,
+   "first": 2557,
+   "line": "Chẳng có chỗ nào được phép sai. June nhìn chiếc váy.",
+   "note": "Chẳng có chỗ nào được phép sai. June nhìn chiếc váy."
+  },
+  {
+   "id": "P1S26",
+   "size": "story",
+   "key": 50,
+   "len": 101,
+   "first": 2669,
+   "line": "Nhưng có lẽ chẳng ai cần một cuộc đời hoàn hảo.",
+   "note": "Nhưng có lẽ chẳng ai cần một cuộc đời hoàn hảo."
+  },
+  {
+   "id": "P1S27",
+   "size": "story",
+   "key": 54,
+   "len": 102,
+   "first": 2770,
+   "line": "Người ta chỉ cần một nơi để trở về.",
+   "note": "Người ta chỉ cần một nơi để trở về."
+  },
+  {
+   "id": "P1S28",
+   "size": "story",
+   "key": 59,
+   "len": 90,
+   "first": 2872,
+   "line": "Điện thoại rung. June nhìn đồng hồ.",
+   "note": "Điện thoại rung. June nhìn đồng hồ."
+  },
+  {
+   "id": "P1S29",
+   "size": "story",
+   "key": 52,
+   "len": 148,
+   "first": 2962,
+   "line": "Cô đã làm việc suốt đêm. Cô định đứng dậy lấy nước, thì đột nhiên ôm ngực.",
+   "note": "Cô đã làm việc suốt đêm. Cô định đứng dậy lấy nước, thì đột nhiên ôm ngực."
+  },
+  {
+   "id": "P1S30",
+   "size": "story",
+   "key": 6,
+   "len": 114,
+   "first": 3110,
+   "line": "Chiếc kéo rơi xuống sàn. June ngã cạnh bàn máy.",
+   "note": "Chiếc kéo rơi xuống sàn. June ngã cạnh bàn máy."
+  },
+  {
+   "id": "P1S31",
+   "size": "story",
+   "key": 23,
+   "len": 162,
+   "first": 3224,
+   "line": "Mạng hình điện thoại sáng lên. Cô gọi đến không được trả lời. Cắt đen.",
+   "note": "Mạng hình điện thoại sáng lên. Cô gọi đến không được trả lời. Cắt đen."
+  },
+  {
+   "id": "P1S32",
+   "size": "story",
+   "key": 88,
+   "len": 101,
+   "first": 3386,
+   "line": "Phần cảnh 1 .2. Căn phòng xa lạ.",
+   "note": "Phần cảnh 1 .2. Căn phòng xa lạ."
+  },
+  {
+   "id": "P1S33",
+   "size": "story",
+   "key": 92,
+   "len": 164,
+   "first": 3487,
+   "line": "Setting. Một phòng ngủ sang trọng với tường màu kem, rèm",
+   "note": "Setting. Một phòng ngủ sang trọng với tường màu kem, rèm"
+  },
+  {
+   "id": "P1S34",
+   "size": "story",
+   "key": 62,
+   "len": 112,
+   "first": 3651,
+   "line": "lụa, giường lớn và đồ nội thất đắt tiền.",
+   "note": "lụa, giường lớn và đồ nội thất đắt tiền."
+  },
+  {
+   "id": "P1S35",
+   "size": "story",
+   "key": 77,
+   "len": 140,
+   "first": 3763,
+   "line": "Mọi thứ được sắp xếp hoàn hảo, nhưng lạnh lẽo.",
+   "note": "Mọi thứ được sắp xếp hoàn hảo, nhưng lạnh lẽo."
+  },
+  {
+   "id": "P1S36",
+   "size": "story",
+   "key": 23,
+   "len": 94,
+   "first": 3903,
+   "line": "Ánh sáng ban đêm chỉ lọt qua khe rèm.",
+   "note": "Ánh sáng ban đêm chỉ lọt qua khe rèm."
+  },
+  {
+   "id": "P1S37",
+   "size": "story",
+   "key": 20,
+   "len": 124,
+   "first": 3997,
+   "line": "Một chiếc đồng hồ điện tử hiện 3 giờ 17 phút AM.",
+   "note": "Một chiếc đồng hồ điện tử hiện 3 giờ 17 phút AM."
+  },
+  {
+   "id": "P1S38",
+   "size": "story",
+   "key": 47,
+   "len": 91,
+   "first": 4121,
+   "line": "SFX BGM",
+   "note": "SFX BGM"
+  },
+  {
+   "id": "P1S39",
+   "size": "story",
+   "key": 41,
+   "len": 104,
+   "first": 4212,
+   "line": "SFX Tiếng đồng hồ tích tắc",
+   "note": "SFX Tiếng đồng hồ tích tắc"
+  },
+  {
+   "id": "P1S40",
+   "size": "story",
+   "key": 48,
+   "len": 104,
+   "first": 4316,
+   "line": "SFX Tiếng trẻ con gọi điện tử. SFX BGM",
+   "note": "SFX Tiếng trẻ con gọi điện tử. SFX BGM"
+  },
+  {
+   "id": "P1S41",
+   "size": "story",
+   "key": 55,
+   "len": 181,
+   "first": 4420,
+   "line": "SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc",
+   "note": "SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc"
+  },
+  {
+   "id": "P1S42",
+   "size": "story",
+   "key": 42,
+   "len": 125,
+   "first": 4601,
+   "line": "SFX Tiếng đồng hồ tích tắc",
+   "note": "SFX Tiếng đồng hồ tích tắc"
+  },
+  {
+   "id": "P1S43",
+   "size": "story",
+   "key": 70,
+   "len": 170,
+   "first": 4726,
+   "line": "SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng",
+   "note": "SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng"
+  },
+  {
+   "id": "P1S44",
+   "size": "story",
+   "key": 46,
+   "len": 160,
+   "first": 4896,
+   "line": "hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX",
+   "note": "hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX"
+  },
+  {
+   "id": "P1S45",
+   "size": "story",
+   "key": 12,
+   "len": 146,
+   "first": 5056,
+   "line": "Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng",
+   "note": "Tiếng đồng hồ tích tắc SFX Tiếng đồng hồ tích tắc SFX Tiếng đồng"
+  },
+  {
+   "id": "P1S46",
+   "size": "story",
+   "key": 61,
+   "len": 160,
+   "first": 5202,
+   "line": "hồ tích tắc June ngồi",
+   "note": "hồ tích tắc June ngồi"
+  },
+  {
+   "id": "P1S47",
+   "size": "story",
+   "key": 27,
+   "len": 79,
+   "first": 5362,
+   "line": "bật dậy June Ai đấy?",
+   "note": "bật dậy June Ai đấy?"
+  },
+  {
+   "id": "P1S48",
+   "size": "story",
+   "key": 9,
+   "len": 132,
+   "first": 5441,
+   "line": "Willa Con là Willa June bước xuống giường",
+   "note": "Willa Con là Willa June bước xuống giường"
+  },
+  {
+   "id": "P1S49",
+   "size": "story",
+   "key": 44,
+   "len": 140,
+   "first": 5573,
+   "line": "Chạm vào khuôn mặt mình trong gương June Đây là đâu?",
+   "note": "Chạm vào khuôn mặt mình trong gương June Đây là đâu?"
+  },
+  {
+   "id": "P1S50",
+   "size": "story",
+   "key": 87,
+   "len": 157,
+   "first": 5713,
+   "line": "Một tiếng gõ cửa nữa vang lên Willa Con có thể vào không?",
+   "note": "Một tiếng gõ cửa nữa vang lên Willa Con có thể vào không?"
+  },
+  {
+   "id": "P1S51",
+   "size": "story",
+   "key": 50,
+   "len": 103,
+   "first": 5870,
+   "line": "Ngoài này lạnh quá June tiến về phía cửa",
+   "note": "Ngoài này lạnh quá June tiến về phía cửa"
+  },
+  {
+   "id": "P1S52",
+   "size": "story",
+   "key": 56,
+   "len": 109,
+   "first": 5973,
+   "line": "Phân cảnh 1 .3 Đứa trẻ trên hành lang",
+   "note": "Phân cảnh 1 .3 Đứa trẻ trên hành lang"
+  },
+  {
+   "id": "P1S53",
+   "size": "story",
+   "key": 68,
+   "len": 127,
+   "first": 6082,
+   "line": "Setting Hành lang rộng Sàn gỗ lạnh",
+   "note": "Setting Hành lang rộng Sàn gỗ lạnh"
+  },
+  {
+   "id": "P1S54",
+   "size": "story",
+   "key": 1,
+   "len": 147,
+   "first": 6209,
+   "line": "Đèn trần chỉ bật một nửa Một chiếc khăn bếp mỏng nằm trên sàn",
+   "note": "Đèn trần chỉ bật một nửa Một chiếc khăn bếp mỏng nằm trên sàn"
+  },
+  {
+   "id": "P1S55",
+   "size": "story",
+   "key": 51,
+   "len": 85,
+   "first": 6356,
+   "line": "Willa ngồi co ro cạnh cánh cửa phòng ngủ",
+   "note": "Willa ngồi co ro cạnh cánh cửa phòng ngủ"
+  },
+  {
+   "id": "P1S56",
+   "size": "story",
+   "key": 39,
+   "len": 146,
+   "first": 6441,
+   "line": "Cô bé mặc đồ ngủ cũ Chân trần Mái tóc rối",
+   "note": "Cô bé mặc đồ ngủ cũ Chân trần Mái tóc rối"
+  },
+  {
+   "id": "P1S57",
+   "size": "story",
+   "key": 88,
+   "len": 165,
+   "first": 6587,
+   "line": "Đằng xa là một căn phòng trẻ em rộng lớn Nhưng gần như không có dấu hiệu được sử dụng",
+   "note": "Đằng xa là một căn phòng trẻ em rộng lớn Nhưng gần như không có dấu hiệu được sử dụng"
+  },
+  {
+   "id": "P1S58",
+   "size": "story",
+   "key": 59,
+   "len": 151,
+   "first": 6752,
+   "line": "SFX BGM SFX Tiếng cửa mở",
+   "note": "SFX BGM SFX Tiếng cửa mở"
+  },
+  {
+   "id": "P1S59",
+   "size": "story",
+   "key": 16,
+   "len": 114,
+   "first": 6903,
+   "line": "SFX Tiếng chân trẻ con ngột chuyển trên sàn gỗ",
+   "note": "SFX Tiếng chân trẻ con ngột chuyển trên sàn gỗ"
+  },
+  {
+   "id": "P1S60",
+   "size": "story",
+   "key": 33,
+   "len": 182,
+   "first": 7017,
+   "line": "BGM SFX Piano đơn giản Một nốt lập lại Tạo cảm giác",
+   "note": "BGM SFX Piano đơn giản Một nốt lập lại Tạo cảm giác"
+  },
+  {
+   "id": "P1S61",
+   "size": "story",
+   "key": 21,
+   "len": 54,
+   "first": 7199,
+   "line": "nghẹn ngào Visual",
+   "note": "nghẹn ngào Visual"
+  },
+  {
+   "id": "P1S62",
+   "size": "story",
+   "key": 75,
+   "len": 99,
+   "first": 7253,
+   "line": "Góc máy thấp Ngang tầm mắt Willa",
+   "note": "Góc máy thấp Ngang tầm mắt Willa"
+  },
+  {
+   "id": "P1S63",
+   "size": "story",
+   "key": 77,
+   "len": 132,
+   "first": 7352,
+   "line": "Cận bàn chân đỏ lạnh Cận chiếc khăn bếp dùng làm chăn",
+   "note": "Cận bàn chân đỏ lạnh Cận chiếc khăn bếp dùng làm chăn"
+  },
+  {
+   "id": "P1S64",
+   "size": "story",
+   "key": 15,
+   "len": 101,
+   "first": 7484,
+   "line": "Gương mặt June thay đổi từ bối rối sang đau xót",
+   "note": "Gương mặt June thay đổi từ bối rối sang đau xót"
+  },
+  {
+   "id": "P1S65",
+   "size": "story",
+   "key": 19,
+   "len": 116,
+   "first": 7585,
+   "line": "Context June Con làm gì ở đây?",
+   "note": "Context June Con làm gì ở đây?"
+  },
+  {
+   "id": "P1S66",
+   "size": "story",
+   "key": 38,
+   "len": 125,
+   "first": 7701,
+   "line": "Willa cuối đầu Con ngủ ở đây ạ June",
+   "note": "Willa cuối đầu Con ngủ ở đây ạ June"
+  },
+  {
+   "id": "P1S67",
+   "size": "story",
+   "key": 66,
+   "len": 129,
+   "first": 7826,
+   "line": "Suốt đêm sao? Willa Con đã nằm im",
+   "note": "Suốt đêm sao? Willa Con đã nằm im"
+  },
+  {
+   "id": "P1S68",
+   "size": "story",
+   "key": 1,
+   "len": 129,
+   "first": 7955,
+   "line": "Con không làm ồn June quỳ xú Con tên gì?",
+   "note": "Con không làm ồn June quỳ xú Con tên gì?"
+  },
+  {
+   "id": "P1S69",
+   "size": "story",
+   "key": 33,
+   "len": 153,
+   "first": 8084,
+   "line": "Willa Willa Mommy lại quên tên con rồi à?",
+   "note": "Willa Willa Mommy lại quên tên con rồi à?"
+  },
+  {
+   "id": "P1S70",
+   "size": "story",
+   "key": 89,
+   "len": 75,
+   "first": 8237,
+   "line": "June không nói nên lời",
+   "note": "June không nói nên lời"
+  },
+  {
+   "id": "P1S71",
+   "size": "story",
+   "key": 67,
+   "len": 115,
+   "first": 8312,
+   "line": "Còn có lạnh không? Willa",
+   "note": "Còn có lạnh không? Willa"
+  },
+  {
+   "id": "P1S72",
+   "size": "story",
+   "key": 85,
+   "len": 86,
+   "first": 8427,
+   "line": "Không sao đâu ạ Con quen rồi",
+   "note": "Không sao đâu ạ Con quen rồi"
+  },
+  {
+   "id": "P1S73",
+   "size": "story",
+   "key": 74,
+   "len": 153,
+   "first": 8513,
+   "line": "June cởi áo khoác ngoài Nhẹ nhàng phủ lên vai đứa trẻ",
+   "note": "June cởi áo khoác ngoài Nhẹ nhàng phủ lên vai đứa trẻ"
+  },
+  {
+   "id": "P1S74",
+   "size": "story",
+   "key": 33,
+   "len": 150,
+   "first": 8666,
+   "line": "Ngày lúc cô định ôm Willa Ký ức của Vivian bất ngờ xuất hiện",
+   "note": "Ngày lúc cô định ôm Willa Ký ức của Vivian bất ngờ xuất hiện"
+  },
+  {
+   "id": "P1S75",
+   "size": "story",
+   "key": 86,
+   "len": 180,
+   "first": 8816,
+   "line": "Một tiếng quát Một tiếng khóc Một cánh cửa khóa chặt",
+   "note": "Một tiếng quát Một tiếng khóc Một cánh cửa khóa chặt"
+  },
+  {
+   "id": "P1S76",
+   "size": "story",
+   "key": 72,
+   "len": 54,
+   "first": 8996,
+   "line": "June nhắm mắt",
+   "note": "June nhắm mắt"
+  },
+  {
+   "id": "P1S77",
+   "size": "story",
+   "key": 29,
+   "len": 110,
+   "first": 9050,
+   "line": "June thì thầm Trời ơi",
+   "note": "June thì thầm Trời ơi"
+  },
+  {
+   "id": "P2S1",
+   "size": "story",
+   "key": 42,
+   "len": 98,
+   "first": 9160,
+   "line": "Hồi 2, những ký ức không thuộc về mình.",
+   "note": "Hồi 2, những ký ức không thuộc về mình."
+  },
+  {
+   "id": "P2S2",
+   "size": "story",
+   "key": 43,
+   "len": 117,
+   "first": 9258,
+   "line": "Phân cảnh 1 .4, người cha xuất hiện.",
+   "note": "Phân cảnh 1 .4, người cha xuất hiện."
+  },
+  {
+   "id": "P2S3",
+   "size": "story",
+   "key": 63,
+   "len": 106,
+   "first": 9375,
+   "line": "Xét tiết. Cuối hành lang,",
+   "note": "Xét tiết. Cuối hành lang,"
+  },
+  {
+   "id": "P2S4",
+   "size": "story",
+   "key": 72,
+   "len": 146,
+   "first": 9481,
+   "line": "cửa phòng làm việc bật mở. Ánh đèn trắng chiếu ra từ căn phòng tối giảng.",
+   "note": "cửa phòng làm việc bật mở. Ánh đèn trắng chiếu ra từ căn phòng tối giảng."
+  },
+  {
+   "id": "P2S5",
+   "size": "story",
+   "key": 24,
+   "len": 118,
+   "first": 9627,
+   "line": "Owen mặc sơ mi nhăn, tay cầm cốc cà phê nguội.",
+   "note": "Owen mặc sơ mi nhăn, tay cầm cốc cà phê nguội."
+  },
+  {
+   "id": "P2S6",
+   "size": "story",
+   "key": 45,
+   "len": 128,
+   "first": 9745,
+   "line": "Anh trông mệt mỏi như người đã không ngủ đủ trong nhiều tuần.",
+   "note": "Anh trông mệt mỏi như người đã không ngủ đủ trong nhiều tuần."
+  },
+  {
+   "id": "P2S7",
+   "size": "story",
+   "key": 76,
+   "len": 160,
+   "first": 9873,
+   "line": "SFX slash BGM. SFX, tiếng cửa mở mạnh.",
+   "note": "SFX slash BGM. SFX, tiếng cửa mở mạnh."
+  },
+  {
+   "id": "P2S8",
+   "size": "story",
+   "key": 42,
+   "len": 79,
+   "first": 10033,
+   "line": "Owen, SFX, tiếng cốc cà phê đặt xuống.",
+   "note": "Owen, SFX, tiếng cốc cà phê đặt xuống."
+  },
+  {
+   "id": "P2S9",
+   "size": "story",
+   "key": 24,
+   "len": 101,
+   "first": 10112,
+   "line": "BGM, nhạc dây trầm, căng thẳng.",
+   "note": "BGM, nhạc dây trầm, căng thẳng."
+  },
+  {
+   "id": "P2S10",
+   "size": "story",
+   "key": 28,
+   "len": 123,
+   "first": 10213,
+   "line": "Visual, Owen xuất hiện trong bóng tối.",
+   "note": "Visual, Owen xuất hiện trong bóng tối."
+  },
+  {
+   "id": "P2S11",
+   "size": "story",
+   "key": 54,
+   "len": 120,
+   "first": 10336,
+   "line": "Ánh mắt anh lập tức thay đổi khi nhìn thấy June đang chạm vào Willa.",
+   "note": "Ánh mắt anh lập tức thay đổi khi nhìn thấy June đang chạm vào Willa."
+  },
+  {
+   "id": "P2S12",
+   "size": "story",
+   "key": 77,
+   "len": 115,
+   "first": 10456,
+   "line": "Máy quay bắt cận bàn tay Owen kéo con gái ra sau lưng.",
+   "note": "Máy quay bắt cận bàn tay Owen kéo con gái ra sau lưng."
+  },
+  {
+   "id": "P2S13",
+   "size": "story",
+   "key": 95,
+   "len": 179,
+   "first": 10571,
+   "line": "Context, Owen. Vivienne, em đang làm gì?",
+   "note": "Context, Owen. Vivienne, em đang làm gì?"
+  },
+  {
+   "id": "P2S14",
+   "size": "story",
+   "key": 80,
+   "len": 110,
+   "first": 10750,
+   "line": "June nhìn anh. June.",
+   "note": "June nhìn anh. June."
+  },
+  {
+   "id": "P2S15",
+   "size": "story",
+   "key": 93,
+   "len": 134,
+   "first": 10860,
+   "line": "Tôi. Owen, đừng chạm vào con bé.",
+   "note": "Tôi. Owen, đừng chạm vào con bé."
+  },
+  {
+   "id": "P2S16",
+   "size": "story",
+   "key": 33,
+   "len": 102,
+   "first": 10994,
+   "line": "Willa lập tức đứng chắn trước mặt mẹ.",
+   "note": "Willa lập tức đứng chắn trước mặt mẹ."
+  },
+  {
+   "id": "P2S17",
+   "size": "story",
+   "key": 38,
+   "len": 153,
+   "first": 11096,
+   "line": "Willa. Daddy, đừng giận mami, là lỗi của con.",
+   "note": "Willa. Daddy, đừng giận mami, là lỗi của con."
+  },
+  {
+   "id": "P2S18",
+   "size": "story",
+   "key": 94,
+   "len": 84,
+   "first": 11249,
+   "line": "Owen cúi xuống nhìn con gái.",
+   "note": "Owen cúi xuống nhìn con gái."
+  },
+  {
+   "id": "P2S19",
+   "size": "story",
+   "key": 81,
+   "len": 115,
+   "first": 11333,
+   "line": "Owen. Không, Burke,",
+   "note": "Owen. Không, Burke,"
+  },
+  {
+   "id": "P2S20",
+   "size": "story",
+   "key": 2,
+   "len": 41,
+   "first": 11448,
+   "line": "không phải lỗi của con.",
+   "note": "không phải lỗi của con."
+  },
+  {
+   "id": "P2S21",
+   "size": "story",
+   "key": 43,
+   "len": 81,
+   "first": 11489,
+   "line": "June đứng chết lạnh.",
+   "note": "June đứng chết lạnh."
+  },
+  {
+   "id": "P2S22",
+   "size": "story",
+   "key": 27,
+   "len": 109,
+   "first": 11570,
+   "line": "Trong đầu cô vang lên từng ký ức đứt đoạn.",
+   "note": "Trong đầu cô vang lên từng ký ức đứt đoạn."
+  },
+  {
+   "id": "P2S23",
+   "size": "story",
+   "key": 39,
+   "len": 140,
+   "first": 11679,
+   "line": "Người phụ nữ tên Vivienne từng làm Willa sợ hãi, từng chê bai con.",
+   "note": "Người phụ nữ tên Vivienne từng làm Willa sợ hãi, từng chê bai con."
+  },
+  {
+   "id": "P2S24",
+   "size": "story",
+   "key": 82,
+   "len": 77,
+   "first": 11819,
+   "line": "Từng coi tiếng khóc của con là phiền phức.",
+   "note": "Từng coi tiếng khóc của con là phiền phức."
+  },
+  {
+   "id": "P2S25",
+   "size": "story",
+   "key": 62,
+   "len": 218,
+   "first": 11896,
+   "line": "June, đọc thoại. Những ký ức này không phải của mình, nhưng chúng đang tràn vào",
+   "note": "June, đọc thoại. Những ký ức này không phải của mình, nhưng chúng đang tràn vào"
+  },
+  {
+   "id": "P2S26",
+   "size": "story",
+   "key": 86,
+   "len": 88,
+   "first": 12114,
+   "line": "đầu mình. June nhìn gương mặt Willa.",
+   "note": "đầu mình. June nhìn gương mặt Willa."
+  },
+  {
+   "id": "P2S27",
+   "size": "story",
+   "key": 77,
+   "len": 107,
+   "first": 12202,
+   "line": "Đứa trẻ này đã sống với người mẹ ấy suốt sáu năm.",
+   "note": "Đứa trẻ này đã sống với người mẹ ấy suốt sáu năm."
+  },
+  {
+   "id": "P2S28",
+   "size": "story",
+   "key": 87,
+   "len": 123,
+   "first": 12309,
+   "line": "Cô ngẩn lên nhìn Owen, June. Anh nói đúng.",
+   "note": "Cô ngẩn lên nhìn Owen, June. Anh nói đúng."
+  },
+  {
+   "id": "P2S29",
+   "size": "story",
+   "key": 16,
+   "len": 81,
+   "first": 12432,
+   "line": "Con bé không đáng phải chịu thêm chuyện gì nữa.",
+   "note": "Con bé không đáng phải chịu thêm chuyện gì nữa."
+  },
+  {
+   "id": "P2S30",
+   "size": "story",
+   "key": 0,
+   "len": 75,
+   "first": 12513,
+   "line": "Owen nhìn cô đầy nghi ngờ.",
+   "note": "Owen nhìn cô đầy nghi ngờ."
+  },
+  {
+   "id": "P2S31",
+   "size": "story",
+   "key": 75,
+   "len": 98,
+   "first": 12588,
+   "line": "Owen, em vừa nói gì?",
+   "note": "Owen, em vừa nói gì?"
+  },
+  {
+   "id": "P2S32",
+   "size": "story",
+   "key": 76,
+   "len": 183,
+   "first": 12686,
+   "line": "June không trả lời. Phân cảnh 1 .5 Cánh cửa đóng lại",
+   "note": "June không trả lời. Phân cảnh 1 .5 Cánh cửa đóng lại"
+  },
+  {
+   "id": "P2S33",
+   "size": "story",
+   "key": 65,
+   "len": 156,
+   "first": 12869,
+   "line": "Setting Phòng ngủ của June Đêm vẫn chưa kết thúc.",
+   "note": "Setting Phòng ngủ của June Đêm vẫn chưa kết thúc."
+  },
+  {
+   "id": "P2S34",
+   "size": "story",
+   "key": 27,
+   "len": 114,
+   "first": 13025,
+   "line": "Bên ngoài cửa, Owen đưa Willa về phòng trẻ em.",
+   "note": "Bên ngoài cửa, Owen đưa Willa về phòng trẻ em."
+  },
+  {
+   "id": "P2S35",
+   "size": "story",
+   "key": 44,
+   "len": 69,
+   "first": 13139,
+   "line": "June đứng một mình trước gương.",
+   "note": "June đứng một mình trước gương."
+  },
+  {
+   "id": "P2S36",
+   "size": "story",
+   "key": 16,
+   "len": 76,
+   "first": 13208,
+   "line": "SFX slash BGM",
+   "note": "SFX slash BGM"
+  },
+  {
+   "id": "P2S37",
+   "size": "story",
+   "key": 92,
+   "len": 95,
+   "first": 13284,
+   "line": "SFX, tiếng bước chân xa dần.",
+   "note": "SFX, tiếng bước chân xa dần."
+  },
+  {
+   "id": "P2S38",
+   "size": "story",
+   "key": 90,
+   "len": 89,
+   "first": 13379,
+   "line": "SFX, tiếng khóa cửa chuyển động.",
+   "note": "SFX, tiếng khóa cửa chuyển động."
+  },
+  {
+   "id": "P2S39",
+   "size": "story",
+   "key": 82,
+   "len": 118,
+   "first": 13468,
+   "line": "BGM, piano buồn. BGM, âm thanh kinh tế.",
+   "note": "BGM, piano buồn. BGM, âm thanh kinh tế."
+  },
+  {
+   "id": "P2S40",
+   "size": "story",
+   "key": 6,
+   "len": 209,
+   "first": 13586,
+   "line": "BGM, âm thanh kinh tế. June nhìn vào gương, rồi nhìn xuống bàn tay.",
+   "note": "BGM, âm thanh kinh tế. June nhìn vào gương, rồi nhìn xuống bàn tay."
+  },
+  {
+   "id": "P2S41",
+   "size": "story",
+   "key": 21,
+   "len": 87,
+   "first": 13795,
+   "line": "Một loạt hình ảnh ký ức thoáng qua.",
+   "note": "Một loạt hình ảnh ký ức thoáng qua."
+  },
+  {
+   "id": "P2S42",
+   "size": "story",
+   "key": 11,
+   "len": 104,
+   "first": 13882,
+   "line": "Willa khóc. Vivian gạt tay con.",
+   "note": "Willa khóc. Vivian gạt tay con."
+  },
+  {
+   "id": "P2S43",
+   "size": "story",
+   "key": 18,
+   "len": 83,
+   "first": 13986,
+   "line": "Một chiếc đĩa thức ăn bị đẩy đi.",
+   "note": "Một chiếc đĩa thức ăn bị đẩy đi."
+  },
+  {
+   "id": "P2S44",
+   "size": "story",
+   "key": 4,
+   "len": 123,
+   "first": 14069,
+   "line": "Cận cảnh. June siết chặt hai bàn tay.",
+   "note": "Cận cảnh. June siết chặt hai bàn tay."
+  },
+  {
+   "id": "P2S45",
+   "size": "story",
+   "key": 30,
+   "len": 136,
+   "first": 14192,
+   "line": "Context June, đọc thoại.",
+   "note": "Context June, đọc thoại."
+  },
+  {
+   "id": "P2S46",
+   "size": "story",
+   "key": 69,
+   "len": 120,
+   "first": 14328,
+   "line": "Claire, không. Vivian Hale.",
+   "note": "Claire, không. Vivian Hale."
+  },
+  {
+   "id": "P2S47",
+   "size": "story",
+   "key": 92,
+   "len": 114,
+   "first": 14448,
+   "line": "Cô nhìn vào gương. 32 tuổi.",
+   "note": "Cô nhìn vào gương. 32 tuổi."
+  },
+  {
+   "id": "P2S48",
+   "size": "story",
+   "key": 12,
+   "len": 77,
+   "first": 14562,
+   "line": "Có chồng. Có con gái.",
+   "note": "Có chồng. Có con gái."
+  },
+  {
+   "id": "P2S49",
+   "size": "story",
+   "key": 89,
+   "len": 154,
+   "first": 14639,
+   "line": "Có một căn nhà lớn. June nhìn xuống đôi tay được chăm sóc hoàn hảo.",
+   "note": "Có một căn nhà lớn. June nhìn xuống đôi tay được chăm sóc hoàn hảo."
+  },
+  {
+   "id": "P2S50",
+   "size": "story",
+   "key": 49,
+   "len": 141,
+   "first": 14793,
+   "line": "Và đã dùng tất cả những thứ mình có để khiến một đứa trẻ sợ hãi.",
+   "note": "Và đã dùng tất cả những thứ mình có để khiến một đứa trẻ sợ hãi."
+  },
+  {
+   "id": "P2S51",
+   "size": "story",
+   "key": 93,
+   "len": 146,
+   "first": 14934,
+   "line": "Cô quay lại cửa. June không thể tiếp tục như thế này.",
+   "note": "Cô quay lại cửa. June không thể tiếp tục như thế này."
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "mirror-mother/voice.wav",
+  "voiceVol": 0.9
+ }
+}
