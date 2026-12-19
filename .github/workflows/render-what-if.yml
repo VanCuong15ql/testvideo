@@ -231,8 +231,21 @@ jobs:
           with open(episode_path, encoding='utf-8') as f:
               episode = json.load(f)
           ep_id = episode['id']
-          shots = [s for s in plan['shots'] if s['a_f'] >= start and s['a_f'] <= end]
-          for shot in shots:
+          # One image per scene when scenes.json exists (scene -> representative key shot);
+          # otherwise fall back to one image per shot.
+          scenes_path = f'src/episodes/{slug}/scenes.json'
+          if os.path.exists(scenes_path):
+              with open(scenes_path, encoding='utf-8') as f:
+                  scenes = json.load(f)['scenes']
+              by_id = {s['id']: s for s in plan['shots']}
+              targets = []
+              for sc in scenes:
+                  s = by_id.get(sc['key'])
+                  if s and start <= s['a_f'] <= end:
+                      targets.append({**s, 'id': f"scene-{sc['id']}"})
+          else:
+              targets = [s for s in plan['shots'] if s['a_f'] >= start and s['a_f'] <= end]
+          for shot in targets:
               shot_id = shot['id']
               a_f = shot['a_f']
               b_f = shot['b_f']

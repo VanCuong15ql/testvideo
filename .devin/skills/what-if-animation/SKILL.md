@@ -205,7 +205,10 @@ parallax is what sells depth. Convention:
 Commit the shot files (`episode.json`, `shots.tsx`, `index.tsx`, `timeline.json`, `plan.json`) and push to
 trigger a storyboard render on GitHub Actions. The workflow splits the timeline into chunks and renders
 still frames in parallel (multi-threaded) to generate a storyboard. This runs on CI — never locally,
-as local machines are too weak for this workload.
+as local machines are too weak for this workload. Storyboard is **one image per scene**: add
+`scenes.json` (`{scenes:[{id, file, from, to, key}]}`, `key` = representative shot id) to the episode
+dir; each scene renders the middle frame of its key shot (`scene-<id>.png`). Without `scenes.json`
+the workflow falls back to one image per shot.
 
 **Agent must wait for render automatically** — after pushing, run `ci_wait.py <slug>` to poll until the
 GitHub Actions render completes, then auto-fetch the artifact. Do not ask the user to wait or manually check the render status.
