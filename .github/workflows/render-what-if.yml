@@ -29,6 +29,10 @@ on:
         description: 'Frames between storyboard images (lower = more images, slower)'
         required: false
         default: '10'
+      max_frames:
+        description: 'Optional: render only the first N frames (partial preview); empty = whole timeline'
+        required: false
+        default: ''
 
 jobs:
   plan:
@@ -95,12 +99,17 @@ jobs:
         env:
           SLUG: ${{ steps.slug.outputs.slug }}
           CHUNK_FRAMES: ${{ github.event.inputs.chunk_frames }}
+          MAX_FRAMES: ${{ github.event.inputs.max_frames }}
         run: |
           python - <<'EOF'
           import json, math, os
           slug = os.environ['SLUG']
           d = json.load(open(f'studio/src/episodes/{slug}/timeline.json', encoding='utf-8'))
           total = int(d['total'])
+          max_frames = int(os.environ.get('MAX_FRAMES') or 0)
+          if max_frames > 0:
+              total = min(total, max_frames)
+          print(f'render total={total} frames')
           # Per-job frame budget -> job count. Each job pays ~2 min of fixed
           # setup (checkout, npm install, bundle), so chunks under ~200 frames
           # are overhead-dominated; ~320 frames (~11 s of video) is the sweet
