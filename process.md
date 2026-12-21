@@ -1,22 +1,31 @@
 # Process — what-if-animation
 
-## Trạng thái hiện tại: story001 — bước 1 XONG, chờ bước 2 (lồng tiếng)
+## Trạng thái hiện tại: story001 — PREVIEW page 1 đã push, CI đang render video
 
-- `process.md` trước đó là "new" → user đưa `script.txt` mới (truyện "bà nội bí mật huấn luyện cháu", Leo/Evelyn/Barnaby/Stormpoint, 5 chương, ~10–12 phút).
-- Cấu trúc theo skill mới — **6 phần, page khớp 1:1 với script**:
-  - `script/story001/script/script01..06.txt` = bản gốc chia theo phần (Ch1→script01 … Ch4→script04,
-    Ch5 tách ở ranh giới phân cảnh: script05 = 5.1+5.2, script06 = 5.3). Giữ nguyên văn toàn bộ.
-  - `script/story001/page/page1..6.txt` = trang lồng tiếng tương ứng 1:1 (mỗi trang = phần [context]
-    của các phân cảnh trong phần đó, giữ nguyên văn, quote `*"..."*` → `"..."`):
-  - page1 = cảnh 1.1+1.2+1.3 (Chương 1), page2 = 2.1+2.2+2.3 (Chương 2), page3 = 3.1+3.2 (Chương 3),
-    page4 = 4.1+4.2 (Chương 4), page5 = 5.1+5.2, page6 = 5.3.
-  - Lưu ý: page4 có cụm `"việc vặt"` trong văn tường thuật (không phải thoại) — đã đổi thành `«việc vặt»` để không bị parser đếm nhầm.
-- `script/story001/speakers.json` đã viết: 47 quotes, `female: ["evelyn"]`, tags you/evelyn/marcus/noah/other + styles từng câu. Đã kiểm tra khớp 47/47.
-- Slug tập = `story001` (theo quy ước mới: slug luôn = storyNN, đã thêm vào SKILL.md).
-- Các mục [setting]/[SFX]/[BGM]/[VISUAL] trong script.txt KHÔNG đưa vào page (chỉ là ghi chú dựng hình/âm thanh, không lồng tiếng).
+- `script/story001/`: 6 phần — `script/script01..06.txt` (bản gốc, Ch5 tách ở 5.2/5.3) +
+  `page/page1..6.txt` (lồng tiếng, khớp 1:1) + `speakers.json` (47 quotes, female=["evelyn"]).
+- Đã chạy thử pipeline với **chỉ page 1**: voice_story (page1.wav 132.6s) → user làm `page1.srt`
+  → `plan_srt.py story001` (timeline chỉ gồm P1S1–P1S31) → shots → sound → push.
+- **Sets mới** trong `studio/src/engine/sets/`: `hospital.tsx` (export `HOSP_WINDOW`, `hospBedSit`,
+  `HOSPITAL`, `cribSide`, `cribTop`, `CLOCK`), `parlor.tsx` (`PARLOR_WINDOW`, `PARLOR`, `standAt`,
+  `rugAt`, `YarnBall`, `RUG`), `gardenwell.tsx` (`GARDEN`, `GardenWell`, prop `bucketY`/`bucketRot`).
+  Đã đổi tên export tránh trùng `WINDOW`/`bedSit` của sets/bedroom.
+- **Shots**: `episodes/story001/shots/{common,p1c1,p1c2,p1c3}.tsx` + `shots.tsx` + `index.tsx`;
+  `common.tsx` có `EVELYN` Look (grey bob, sage cardigan), `Baby`, `PinkyGrip`, `PocketWatch`,
+  `idle`, `scr`, `Bubble` (Say screen-space). LEON = LOOKS.pip.
+- **Âm thanh**: `episode.json.sound` — 23 clips (14 mới trong `library/sfx/`), nhạc `music_story`
+  loop từ P1S1, levels sfx_lu=-11 / music_lu=-15.5. mixcheck còn 7 flag cố ý (title_boom,
+  baby_cry, camcorder_beep, yarn_pop, 1 music) — chấp nhận.
+- **Verify đã chạy**: `npx tsc --noEmit` sạch, `camaudit.py story001` = 0 flagged.
+- **Commit `5b989b0` đã push main** → workflow render video story001 (âmless). Chờ render xong
+  (`ci_wait.py story001`) rồi mux âm thanh local theo công thức trong SKILL.md.
+- **Lưu ý**: working tree còn nhiều thay đổi KHÔNG liên quan của user (xóa script cũ, mirror-mother
+  p1c4/p1c5, .agents/, dump txt) — chưa commit, để nguyên.
 
-## Bước tiếp theo (bước 2 — giọng nói)
+## Bước tiếp theo
 
-1. `python scripts/voice_story.py story001` (6 requests Gemini TTS).
-2. Kiểm tra `studio/out/story001/turns_pN.json`.
-3. Dọn `I:\My Drive\audiovideo\audio\` (xóa sạch file cũ), chép `studio/public/story001/voice_pN.wav` → `pageN.wav`, báo user làm SRT vào `I:\My Drive\audiovideo\caption\pageN.srt` rồi DỪNG chờ.
+1. Đợi CI render xong → `cd studio && python ../scripts/ci_wait.py story001` → tải artifact.
+2. Mux: ffmpeg amix voice/sfx/music vào `out/story001/ci/video/story001-final.mp4` (voiceVol/
+   sfxVol/musicVol trong timeline.json).
+3. Cho user xem preview page 1 → duyệt → mới làm tiếp page 2–6 (lặp lại: voice → user SRT →
+   plan_srt → shots → sound) rồi render full.
