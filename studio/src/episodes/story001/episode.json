@@ -1,0 +1,429 @@
+{
+ "id": "Story001",
+ "slug": "story001",
+ "title": [
+  "Story001"
+ ],
+ "tail": 2.5,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "P1S1",
+   "size": "story",
+   "note": "Điều gì xảy ra nếu bà nội bạn bí mật huấn luyện bạn suốt từ lúc bạn vừa cất tiếng khóc chào đời"
+  },
+  {
+   "id": "P1S2",
+   "size": "story",
+   "note": "mà bạn không hề hay biết? Bạn mới chào đời chưa đầy 8 phút,"
+  },
+  {
+   "id": "P1S3",
+   "size": "story",
+   "note": "bà nội Evelyn ôm bạn vào lòng, khẽ đặt ngón tay út vào bàn tay nhỏ xíu."
+  },
+  {
+   "id": "P1S4",
+   "size": "story",
+   "note": "Theo bản năng, bạn nắm chặt lấy. Mẹ bạn bật cười vì đáng yêu, vội dơ điện"
+  },
+  {
+   "id": "P1S5",
+   "size": "story",
+   "note": "thoại lên chụp ảnh. Còn bà Evelyn,"
+  },
+  {
+   "id": "P1S6",
+   "size": "story",
+   "note": "bà lén cuối nhìn chiếc đồng hồ bỏ túi."
+  },
+  {
+   "id": "P1S7",
+   "size": "story",
+   "note": "4 ,2 giây, khả lắm. Giờ đổi sang tay trái nào."
+  },
+  {
+   "id": "P1S8",
+   "size": "story",
+   "note": "Buổi tập đầu tiên của bạn chính thức bắt đầu khi bạn còn chưa kịp mở mắt."
+  },
+  {
+   "id": "P1S9",
+   "size": "story",
+   "note": "6 tháng sau khi vừa biết ngồi vững, bà Evelyn rủ bạn chơi trò ném bóng len."
+  },
+  {
+   "id": "P1S10",
+   "size": "story",
+   "note": "Quả thứ nhất, bạn bắt được. Quả thứ hai, bạn cũng tóm gọn."
+  },
+  {
+   "id": "P1S11",
+   "size": "story",
+   "note": "Đến quả thứ ba, bạn cúi xuống nhìn hai tay mình."
+  },
+  {
+   "id": "P1S12",
+   "size": "story",
+   "note": "Rõ ràng mình chỉ có hai tay thôi mà. Trong đoạn băng cũ, mẹ bạn giữ lại."
+  },
+  {
+   "id": "P1S13",
+   "size": "story",
+   "note": "Bạn ngồi đự ra suy nghĩ mất 2 giây, rồi bất ngờ kẹp quả đầu tiên vào giữa hai bàn chân và"
+  },
+  {
+   "id": "P1S14",
+   "size": "story",
+   "note": "dơ tay đón quả thứ ba. Phía sau ống kính, bạn nổi réo."
+  },
+  {
+   "id": "P1S15",
+   "size": "story",
+   "note": "Đến năm một tuổi, bạn có thể tung cùng lúc hai quả bóng len."
+  },
+  {
+   "id": "P1S16",
+   "size": "story",
+   "note": "Còn bà Evelyn bắt gọn cả hai bằng một tay mà chẳng buồn dừng động tác rót trà chiều."
+  },
+  {
+   "id": "P1S17",
+   "size": "story",
+   "note": "Lớn thêm chút nữa, mỗi sáng bạn đều sang nhà bà trên đỉnh vách đá Storm Point."
+  },
+  {
+   "id": "P1S18",
+   "size": "story",
+   "note": "Phía cuối vườn có một chiếc giếng đá thông với hồ nước ngầm."
+  },
+  {
+   "id": "P1S19",
+   "size": "story",
+   "note": "Sinh nhật năm tuổi, bà Evelyn chỉ ra giếng."
+  },
+  {
+   "id": "P1S20",
+   "size": "story",
+   "note": "Cháu muốn tự trồng giường hướng dương không? Mọc cao bao nhiêu và thưởng bấy nhiêu tiền ăn kem?"
+  },
+  {
+   "id": "P1S21",
+   "size": "story",
+   "note": "Những tuần đầu, bạn kéo xô lắc mặt đến mức. Lên tới nơi, chẳng còn nổi một ngụm nước tưới"
+  },
+  {
+   "id": "P1S22",
+   "size": "story",
+   "note": "hoa. Thế là ngày nào bạn cũng kiên trì kéo lại từ đầu cho đến khi mặt nước"
+  },
+  {
+   "id": "P1S23",
+   "size": "story",
+   "note": "trong xô phẳng lặng như gương. Cho tới một buổi sáng, sợi giày bỗng"
+  },
+  {
+   "id": "P1S24",
+   "size": "story",
+   "note": "rung lên hai nhịp nhẹ, rồi bị giật mạnh đến suýt tụt khỏi tay."
+  },
+  {
+   "id": "P1S25",
+   "size": "story",
+   "note": "Bà ơi, dưới giếng có ai kéo ngược lại?"
+  },
+  {
+   "id": "P1S26",
+   "size": "story",
+   "note": "Bà Evelyn thò đầu qua cửa sổ bếp, cười bình thản."
+  },
+  {
+   "id": "P1S27",
+   "size": "story",
+   "note": "À, còn hai cầu già Barnaby lại ghé chơi đấy. Đấy, kéo mạnh hơn nó là được."
+  },
+  {
+   "id": "P1S28",
+   "size": "story",
+   "note": "Bạn hỏi, nó to cỡ nào?"
+  },
+  {
+   "id": "P1S29",
+   "size": "story",
+   "note": "Bà giang tay, mở toan cả hai cánh cửa sổ, rồi giang tiếp."
+  },
+  {
+   "id": "P1S30",
+   "size": "story",
+   "note": "Từ hôm đó, mỗi sáng trước khi ăn,"
+  },
+  {
+   "id": "P1S31",
+   "size": "story",
+   "note": "đối thủ của bạn là một sinh vật vô hình dưới đáy giếng. Bạn hỏi, nó to cỡ nào?"
+  }
+ ],
+ "sound": {
+  "clips": {
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "giggle": [
+    "a teenage girl giggling softly, a short cartoon laugh",
+    0.9
+   ],
+   "baby_cry": [
+    "a newborn baby's first soft cry in a quiet hospital room, gentle and fading, no voices",
+    2.6
+   ],
+   "camera_shutter": [
+    "a vintage film camera shutter click-click, two quick mechanical snaps, retro",
+    0.8
+   ],
+   "watch_tick": [
+    "a small brass pocket watch ticking, delicate and close, rhythmic tick tock",
+    3.5
+   ],
+   "yarn_pop": [
+    "a soft yarn ball bouncing and popping into a small hand, cartoon, short",
+    0.6
+   ],
+   "camcorder_beep": [
+    "a family camcorder recording beep, short electronic beep",
+    0.6
+   ],
+   "cheer_toddler": [
+    "a toddler cheering and clapping happily with grandma, cartoon laugh",
+    1.4
+   ],
+   "pour_tea": [
+    "hot tea pouring into a ceramic cup, gentle pour and settle",
+    1.7
+   ],
+   "rope_creak": [
+    "a thick rope creaking under strain on a wooden pulley, squeak and groan",
+    1.8
+   ],
+   "water_splash": [
+    "water splashing inside a wooden bucket hauled from a well, short splash",
+    1.2
+   ],
+   "rope_yank": [
+    "a taut rope snapping and jerking with a sharp whoosh and wooden creak, cartoon",
+    0.9
+   ],
+   "knock_soft": [
+    "two soft gentle knocks on a wooden surface, hollow tap tap",
+    1.1
+   ],
+   "shutters_creak": [
+    "old wooden window shutters swinging open with a long creak",
+    1.7
+   ],
+   "sea_amb": [
+    "gentle sea wind and distant seagulls on a coastal garden morning, soft ambience, no voices",
+    12.0
+   ],
+   "music_story": [
+    "gentle whimsical storybook music box lullaby that blooms into playful pizzicato strings and warm acoustic guitar, curious and cozy, no vocals",
+    30.0
+   ]
+  },
+  "events": [
+   [
+    "P1S1+12",
+    "title_boom",
+    0.5
+   ],
+   [
+    "P1S2+8",
+    "baby_cry",
+    0.5,
+    "onset",
+    "P1S4"
+   ],
+   [
+    "P1S5+8",
+    "camera_shutter",
+    0.5
+   ],
+   [
+    "P1S6+40",
+    "watch_tick",
+    0.5,
+    "onset",
+    "P1S8"
+   ],
+   [
+    "P1S10+20",
+    "yarn_pop",
+    0.45
+   ],
+   [
+    "P1S11+10",
+    "yarn_pop",
+    0.4
+   ],
+   [
+    "P1S13+45",
+    "yarn_pop",
+    0.5
+   ],
+   [
+    "P1S13+60",
+    "camcorder_beep",
+    0.4
+   ],
+   [
+    "P1S14+25",
+    "yarn_pop",
+    0.45
+   ],
+   [
+    "P1S14+45",
+    "cheer_toddler",
+    0.45
+   ],
+   [
+    "P1S15+40",
+    "yarn_pop",
+    0.4
+   ],
+   [
+    "P1S15+75",
+    "yarn_pop",
+    0.4
+   ],
+   [
+    "P1S16+30",
+    "pour_tea",
+    0.4
+   ],
+   [
+    "P1S16+70",
+    "clink",
+    0.3
+   ],
+   [
+    "P1S21+30",
+    "rope_creak",
+    0.45
+   ],
+   [
+    "P1S22+25",
+    "rope_creak",
+    0.5
+   ],
+   [
+    "P1S22+85",
+    "rope_creak",
+    0.5
+   ],
+   [
+    "P1S22+110",
+    "water_splash",
+    0.4
+   ],
+   [
+    "P1S24+44",
+    "knock_soft",
+    0.5
+   ],
+   [
+    "P1S24+80",
+    "knock_soft",
+    0.55
+   ],
+   [
+    "P1S24+95",
+    "rope_yank",
+    0.6
+   ],
+   [
+    "P1S25+12",
+    "gulp",
+    0.4
+   ],
+   [
+    "P1S26+55",
+    "clink",
+    0.3
+   ],
+   [
+    "P1S29+45",
+    "shutters_creak",
+    0.5
+   ],
+   [
+    "P1S30+35",
+    "rope_creak",
+    0.4
+   ],
+   [
+    "P1S31+40",
+    "rope_creak",
+    0.45
+   ],
+   [
+    "P1S31+95",
+    "clink",
+    0.3
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "P1S17",
+    "clip": "sea_amb",
+    "n": 16,
+    "every": 150,
+    "gain": [
+     0.05,
+     0.07
+    ],
+    "pitch": [
+     1,
+     1
+    ],
+    "note": "sea wind + gulls under the garden scenes"
+   }
+  ],
+  "music": {
+   "clip": "music_story",
+   "from": "P1S1",
+   "loop": true
+  },
+  "levels": {
+   "sfx_lu": -11.0,
+   "music_lu": -15.5
+  }
+ }
+}

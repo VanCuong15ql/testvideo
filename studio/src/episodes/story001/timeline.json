@@ -1,0 +1,546 @@
+{
+ "slug": "story001",
+ "title": "story001",
+ "fps": 30,
+ "total": 4051,
+ "segments": [
+  {
+   "shot": "P1S1",
+   "a": 0,
+   "b": 154,
+   "t0": 0,
+   "t1": 154,
+   "line": "Điều / gì / xảy / ra / nếu / bà / nội / bạn / bí / mật / huấn / luyện / bạn / suốt / từ / lúc / bạn / vừa / cất / tiếng / khóc / chào / đời"
+  },
+  {
+   "shot": "P1S2",
+   "a": 154,
+   "b": 278,
+   "t0": 0,
+   "t1": 124,
+   "line": "mà / bạn / không / hề / hay / biết? / Bạn / mới / chào / đời / chưa / đầy / 8 / phút,"
+  },
+  {
+   "shot": "P1S3",
+   "a": 278,
+   "b": 410,
+   "t0": 0,
+   "t1": 132,
+   "line": "bà / nội / Evelyn / ôm / bạn / vào / lòng, / khẽ / đặt / ngón / tay / út / vào / bàn / tay / nhỏ / xíu."
+  },
+  {
+   "shot": "P1S4",
+   "a": 410,
+   "b": 578,
+   "t0": 0,
+   "t1": 168,
+   "line": "Theo / bản / năng, / bạn / nắm / chặt / lấy. / Mẹ / bạn / bật / cười / vì / đáng / yêu, / vội / dơ / điện"
+  },
+  {
+   "shot": "P1S5",
+   "a": 578,
+   "b": 644,
+   "t0": 0,
+   "t1": 66,
+   "line": "thoại / lên / chụp / ảnh. / Còn / bà / Evelyn,"
+  },
+  {
+   "shot": "P1S6",
+   "a": 644,
+   "b": 723,
+   "t0": 0,
+   "t1": 79,
+   "line": "bà / lén / cuối / nhìn / chiếc / đồng / hồ / bỏ / túi."
+  },
+  {
+   "shot": "P1S7",
+   "a": 723,
+   "b": 851,
+   "t0": 0,
+   "t1": 128,
+   "line": "4 / ,2 / giây, / khả / lắm. / Giờ / đổi / sang / tay / trái / nào."
+  },
+  {
+   "shot": "P1S8",
+   "a": 851,
+   "b": 980,
+   "t0": 0,
+   "t1": 129,
+   "line": "Buổi / tập / đầu / tiên / của / bạn / chính / thức / bắt / đầu / khi / bạn / còn / chưa / kịp / mở / mắt."
+  },
+  {
+   "shot": "P1S9",
+   "a": 980,
+   "b": 1124,
+   "t0": 0,
+   "t1": 144,
+   "line": "6 / tháng / sau / khi / vừa / biết / ngồi / vững, / bà / Evelyn / rủ / bạn / chơi / trò / ném / bóng / len."
+  },
+  {
+   "shot": "P1S10",
+   "a": 1124,
+   "b": 1244,
+   "t0": 0,
+   "t1": 120,
+   "line": "Quả / thứ / nhất, / bạn / bắt / được. / Quả / thứ / hai, / bạn / cũng / tóm / gọn."
+  },
+  {
+   "shot": "P1S11",
+   "a": 1244,
+   "b": 1336,
+   "t0": 0,
+   "t1": 92,
+   "line": "Đến / quả / thứ / ba, / bạn / cúi / xuống / nhìn / hai / tay / mình."
+  },
+  {
+   "shot": "P1S12",
+   "a": 1336,
+   "b": 1479,
+   "t0": 0,
+   "t1": 143,
+   "line": "Rõ / ràng / mình / chỉ / có / hai / tay / thôi / mà. / Trong / đoạn / băng / cũ, / mẹ / bạn / giữ / lại."
+  },
+  {
+   "shot": "P1S13",
+   "a": 1479,
+   "b": 1648,
+   "t0": 0,
+   "t1": 169,
+   "line": "Bạn / ngồi / đự / ra / suy / nghĩ / mất / 2 / giây, / rồi / bất / ngờ / kẹp / quả / đầu / tiên / vào / giữa / hai / bàn / chân / và"
+  },
+  {
+   "shot": "P1S14",
+   "a": 1648,
+   "b": 1750,
+   "t0": 0,
+   "t1": 102,
+   "line": "dơ / tay / đón / quả / thứ / ba. / Phía / sau / ống / kính, / bạn / nổi / réo."
+  },
+  {
+   "shot": "P1S15",
+   "a": 1750,
+   "b": 1891,
+   "t0": 0,
+   "t1": 141,
+   "line": "Đến / năm / một / tuổi, / bạn / có / thể / tung / cùng / lúc / hai / quả / bóng / len."
+  },
+  {
+   "shot": "P1S16",
+   "a": 1891,
+   "b": 2038,
+   "t0": 0,
+   "t1": 147,
+   "line": "Còn / bà / Evelyn / bắt / gọn / cả / hai / bằng / một / tay / mà / chẳng / buồn / dừng / động / tác / rót / trà / chiều."
+  },
+  {
+   "shot": "P1S17",
+   "a": 2038,
+   "b": 2182,
+   "t0": 0,
+   "t1": 144,
+   "line": "Lớn / thêm / chút / nữa, / mỗi / sáng / bạn / đều / sang / nhà / bà / trên / đỉnh / vách / đá / Storm / Point."
+  },
+  {
+   "shot": "P1S18",
+   "a": 2182,
+   "b": 2282,
+   "t0": 0,
+   "t1": 100,
+   "line": "Phía / cuối / vườn / có / một / chiếc / giếng / đá / thông / với / hồ / nước / ngầm."
+  },
+  {
+   "shot": "P1S19",
+   "a": 2282,
+   "b": 2371,
+   "t0": 0,
+   "t1": 89,
+   "line": "Sinh / nhật / năm / tuổi, / bà / Evelyn / chỉ / ra / giếng."
+  },
+  {
+   "shot": "P1S20",
+   "a": 2371,
+   "b": 2542,
+   "t0": 0,
+   "t1": 171,
+   "line": "Cháu / muốn / tự / trồng / giường / hướng / dương / không? / Mọc / cao / bao / nhiêu / và / thưởng / bấy / nhiêu / tiền / ăn / kem?"
+  },
+  {
+   "shot": "P1S21",
+   "a": 2542,
+   "b": 2710,
+   "t0": 0,
+   "t1": 168,
+   "line": "Những / tuần / đầu, / bạn / kéo / xô / lắc / mặt / đến / mức. / Lên / tới / nơi, / chẳng / còn / nổi / một / ngụm / nước / tưới"
+  },
+  {
+   "shot": "P1S22",
+   "a": 2710,
+   "b": 2869,
+   "t0": 0,
+   "t1": 159,
+   "line": "hoa. / Thế / là / ngày / nào / bạn / cũng / kiên / trì / kéo / lại / từ / đầu / cho / đến / khi / mặt / nước"
+  },
+  {
+   "shot": "P1S23",
+   "a": 2869,
+   "b": 3031,
+   "t0": 0,
+   "t1": 162,
+   "line": "trong / xô / phẳng / lặng / như / gương. / Cho / tới / một / buổi / sáng, / sợi / giày / bỗng"
+  },
+  {
+   "shot": "P1S24",
+   "a": 3031,
+   "b": 3152,
+   "t0": 0,
+   "t1": 121,
+   "line": "rung / lên / hai / nhịp / nhẹ, / rồi / bị / giật / mạnh / đến / suýt / tụt / khỏi / tay."
+  },
+  {
+   "shot": "P1S25",
+   "a": 3152,
+   "b": 3240,
+   "t0": 0,
+   "t1": 88,
+   "line": "Bà / ơi, / dưới / giếng / có / ai / kéo / ngược / lại?"
+  },
+  {
+   "shot": "P1S26",
+   "a": 3240,
+   "b": 3374,
+   "t0": 0,
+   "t1": 134,
+   "line": "Bà / Evelyn / thò / đầu / qua / cửa / sổ / bếp, / cười / bình / thản."
+  },
+  {
+   "shot": "P1S27",
+   "a": 3374,
+   "b": 3542,
+   "t0": 0,
+   "t1": 168,
+   "line": "À, / còn / hai / cầu / già / Barnaby / lại / ghé / chơi / đấy. / Đấy, / kéo / mạnh / hơn / nó / là / được."
+  },
+  {
+   "shot": "P1S28",
+   "a": 3542,
+   "b": 3638,
+   "t0": 0,
+   "t1": 96,
+   "line": "Bạn / hỏi, / nó / to / cỡ / nào?"
+  },
+  {
+   "shot": "P1S29",
+   "a": 3638,
+   "b": 3776,
+   "t0": 0,
+   "t1": 138,
+   "line": "Bà / giang / tay, / mở / toan / cả / hai / cánh / cửa / sổ, / rồi / giang / tiếp."
+  },
+  {
+   "shot": "P1S30",
+   "a": 3776,
+   "b": 3873,
+   "t0": 0,
+   "t1": 97,
+   "line": "Từ / hôm / đó, / mỗi / sáng / trước / khi / ăn,"
+  },
+  {
+   "shot": "P1S31",
+   "a": 3873,
+   "b": 3976,
+   "t0": 0,
+   "t1": 103,
+   "line": "đối / thủ / của / bạn / là / một / sinh / vật / vô / hình / dưới / đáy / giếng. / Bạn / hỏi, / nó / to / cỡ / nào?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "P1S1",
+   "size": "story",
+   "key": 0,
+   "len": 154,
+   "first": 0,
+   "line": "Điều gì xảy ra nếu bà nội bạn bí mật huấn luyện bạn suốt từ lúc bạn vừa cất tiếng khóc chào đời",
+   "note": "Điều gì xảy ra nếu bà nội bạn bí mật huấn luyện bạn suốt từ lúc bạn vừa cất tiếng khóc chào đời"
+  },
+  {
+   "id": "P1S2",
+   "size": "story",
+   "key": 57,
+   "len": 124,
+   "first": 154,
+   "line": "mà bạn không hề hay biết? Bạn mới chào đời chưa đầy 8 phút,",
+   "note": "mà bạn không hề hay biết? Bạn mới chào đời chưa đầy 8 phút,"
+  },
+  {
+   "id": "P1S3",
+   "size": "story",
+   "key": 84,
+   "len": 132,
+   "first": 278,
+   "line": "bà nội Evelyn ôm bạn vào lòng, khẽ đặt ngón tay út vào bàn tay nhỏ xíu.",
+   "note": "bà nội Evelyn ôm bạn vào lòng, khẽ đặt ngón tay út vào bàn tay nhỏ xíu."
+  },
+  {
+   "id": "P1S4",
+   "size": "story",
+   "key": 22,
+   "len": 168,
+   "first": 410,
+   "line": "Theo bản năng, bạn nắm chặt lấy. Mẹ bạn bật cười vì đáng yêu, vội dơ điện",
+   "note": "Theo bản năng, bạn nắm chặt lấy. Mẹ bạn bật cười vì đáng yêu, vội dơ điện"
+  },
+  {
+   "id": "P1S5",
+   "size": "story",
+   "key": 93,
+   "len": 66,
+   "first": 578,
+   "line": "thoại lên chụp ảnh. Còn bà Evelyn,",
+   "note": "thoại lên chụp ảnh. Còn bà Evelyn,"
+  },
+  {
+   "id": "P1S6",
+   "size": "story",
+   "key": 62,
+   "len": 79,
+   "first": 644,
+   "line": "bà lén cuối nhìn chiếc đồng hồ bỏ túi.",
+   "note": "bà lén cuối nhìn chiếc đồng hồ bỏ túi."
+  },
+  {
+   "id": "P1S7",
+   "size": "story",
+   "key": 44,
+   "len": 128,
+   "first": 723,
+   "line": "4 ,2 giây, khả lắm. Giờ đổi sang tay trái nào.",
+   "note": "4 ,2 giây, khả lắm. Giờ đổi sang tay trái nào."
+  },
+  {
+   "id": "P1S8",
+   "size": "story",
+   "key": 75,
+   "len": 129,
+   "first": 851,
+   "line": "Buổi tập đầu tiên của bạn chính thức bắt đầu khi bạn còn chưa kịp mở mắt.",
+   "note": "Buổi tập đầu tiên của bạn chính thức bắt đầu khi bạn còn chưa kịp mở mắt."
+  },
+  {
+   "id": "P1S9",
+   "size": "story",
+   "key": 10,
+   "len": 144,
+   "first": 980,
+   "line": "6 tháng sau khi vừa biết ngồi vững, bà Evelyn rủ bạn chơi trò ném bóng len.",
+   "note": "6 tháng sau khi vừa biết ngồi vững, bà Evelyn rủ bạn chơi trò ném bóng len."
+  },
+  {
+   "id": "P1S10",
+   "size": "story",
+   "key": 57,
+   "len": 120,
+   "first": 1124,
+   "line": "Quả thứ nhất, bạn bắt được. Quả thứ hai, bạn cũng tóm gọn.",
+   "note": "Quả thứ nhất, bạn bắt được. Quả thứ hai, bạn cũng tóm gọn."
+  },
+  {
+   "id": "P1S11",
+   "size": "story",
+   "key": 80,
+   "len": 92,
+   "first": 1244,
+   "line": "Đến quả thứ ba, bạn cúi xuống nhìn hai tay mình.",
+   "note": "Đến quả thứ ba, bạn cúi xuống nhìn hai tay mình."
+  },
+  {
+   "id": "P1S12",
+   "size": "story",
+   "key": 75,
+   "len": 143,
+   "first": 1336,
+   "line": "Rõ ràng mình chỉ có hai tay thôi mà. Trong đoạn băng cũ, mẹ bạn giữ lại.",
+   "note": "Rõ ràng mình chỉ có hai tay thôi mà. Trong đoạn băng cũ, mẹ bạn giữ lại."
+  },
+  {
+   "id": "P1S13",
+   "size": "story",
+   "key": 24,
+   "len": 169,
+   "first": 1479,
+   "line": "Bạn ngồi đự ra suy nghĩ mất 2 giây, rồi bất ngờ kẹp quả đầu tiên vào giữa hai bàn chân và",
+   "note": "Bạn ngồi đự ra suy nghĩ mất 2 giây, rồi bất ngờ kẹp quả đầu tiên vào giữa hai bàn chân và"
+  },
+  {
+   "id": "P1S14",
+   "size": "story",
+   "key": 96,
+   "len": 102,
+   "first": 1648,
+   "line": "dơ tay đón quả thứ ba. Phía sau ống kính, bạn nổi réo.",
+   "note": "dơ tay đón quả thứ ba. Phía sau ống kính, bạn nổi réo."
+  },
+  {
+   "id": "P1S15",
+   "size": "story",
+   "key": 4,
+   "len": 141,
+   "first": 1750,
+   "line": "Đến năm một tuổi, bạn có thể tung cùng lúc hai quả bóng len.",
+   "note": "Đến năm một tuổi, bạn có thể tung cùng lúc hai quả bóng len."
+  },
+  {
+   "id": "P1S16",
+   "size": "story",
+   "key": 48,
+   "len": 147,
+   "first": 1891,
+   "line": "Còn bà Evelyn bắt gọn cả hai bằng một tay mà chẳng buồn dừng động tác rót trà chiều.",
+   "note": "Còn bà Evelyn bắt gọn cả hai bằng một tay mà chẳng buồn dừng động tác rót trà chiều."
+  },
+  {
+   "id": "P1S17",
+   "size": "story",
+   "key": 1,
+   "len": 144,
+   "first": 2038,
+   "line": "Lớn thêm chút nữa, mỗi sáng bạn đều sang nhà bà trên đỉnh vách đá Storm Point.",
+   "note": "Lớn thêm chút nữa, mỗi sáng bạn đều sang nhà bà trên đỉnh vách đá Storm Point."
+  },
+  {
+   "id": "P1S18",
+   "size": "story",
+   "key": 48,
+   "len": 100,
+   "first": 2182,
+   "line": "Phía cuối vườn có một chiếc giếng đá thông với hồ nước ngầm.",
+   "note": "Phía cuối vườn có một chiếc giếng đá thông với hồ nước ngầm."
+  },
+  {
+   "id": "P1S19",
+   "size": "story",
+   "key": 51,
+   "len": 89,
+   "first": 2282,
+   "line": "Sinh nhật năm tuổi, bà Evelyn chỉ ra giếng.",
+   "note": "Sinh nhật năm tuổi, bà Evelyn chỉ ra giếng."
+  },
+  {
+   "id": "P1S20",
+   "size": "story",
+   "key": 43,
+   "len": 171,
+   "first": 2371,
+   "line": "Cháu muốn tự trồng giường hướng dương không? Mọc cao bao nhiêu và thưởng bấy nhiêu tiền ăn kem?",
+   "note": "Cháu muốn tự trồng giường hướng dương không? Mọc cao bao nhiêu và thưởng bấy nhiêu tiền ăn kem?"
+  },
+  {
+   "id": "P1S21",
+   "size": "story",
+   "key": 20,
+   "len": 168,
+   "first": 2542,
+   "line": "Những tuần đầu, bạn kéo xô lắc mặt đến mức. Lên tới nơi, chẳng còn nổi một ngụm nước tưới",
+   "note": "Những tuần đầu, bạn kéo xô lắc mặt đến mức. Lên tới nơi, chẳng còn nổi một ngụm nước tưới"
+  },
+  {
+   "id": "P1S22",
+   "size": "story",
+   "key": 91,
+   "len": 159,
+   "first": 2710,
+   "line": "hoa. Thế là ngày nào bạn cũng kiên trì kéo lại từ đầu cho đến khi mặt nước",
+   "note": "hoa. Thế là ngày nào bạn cũng kiên trì kéo lại từ đầu cho đến khi mặt nước"
+  },
+  {
+   "id": "P1S23",
+   "size": "story",
+   "key": 56,
+   "len": 162,
+   "first": 2869,
+   "line": "trong xô phẳng lặng như gương. Cho tới một buổi sáng, sợi giày bỗng",
+   "note": "trong xô phẳng lặng như gương. Cho tới một buổi sáng, sợi giày bỗng"
+  },
+  {
+   "id": "P1S24",
+   "size": "story",
+   "key": 24,
+   "len": 121,
+   "first": 3031,
+   "line": "rung lên hai nhịp nhẹ, rồi bị giật mạnh đến suýt tụt khỏi tay.",
+   "note": "rung lên hai nhịp nhẹ, rồi bị giật mạnh đến suýt tụt khỏi tay."
+  },
+  {
+   "id": "P1S25",
+   "size": "story",
+   "key": 48,
+   "len": 88,
+   "first": 3152,
+   "line": "Bà ơi, dưới giếng có ai kéo ngược lại?",
+   "note": "Bà ơi, dưới giếng có ai kéo ngược lại?"
+  },
+  {
+   "id": "P1S26",
+   "size": "story",
+   "key": 39,
+   "len": 134,
+   "first": 3240,
+   "line": "Bà Evelyn thò đầu qua cửa sổ bếp, cười bình thản.",
+   "note": "Bà Evelyn thò đầu qua cửa sổ bếp, cười bình thản."
+  },
+  {
+   "id": "P1S27",
+   "size": "story",
+   "key": 76,
+   "len": 168,
+   "first": 3374,
+   "line": "À, còn hai cầu già Barnaby lại ghé chơi đấy. Đấy, kéo mạnh hơn nó là được.",
+   "note": "À, còn hai cầu già Barnaby lại ghé chơi đấy. Đấy, kéo mạnh hơn nó là được."
+  },
+  {
+   "id": "P1S28",
+   "size": "story",
+   "key": 50,
+   "len": 96,
+   "first": 3542,
+   "line": "Bạn hỏi, nó to cỡ nào?",
+   "note": "Bạn hỏi, nó to cỡ nào?"
+  },
+  {
+   "id": "P1S29",
+   "size": "story",
+   "key": 49,
+   "len": 138,
+   "first": 3638,
+   "line": "Bà giang tay, mở toan cả hai cánh cửa sổ, rồi giang tiếp.",
+   "note": "Bà giang tay, mở toan cả hai cánh cửa sổ, rồi giang tiếp."
+  },
+  {
+   "id": "P1S30",
+   "size": "story",
+   "key": 90,
+   "len": 97,
+   "first": 3776,
+   "line": "Từ hôm đó, mỗi sáng trước khi ăn,",
+   "note": "Từ hôm đó, mỗi sáng trước khi ăn,"
+  },
+  {
+   "id": "P1S31",
+   "size": "story",
+   "key": 90,
+   "len": 103,
+   "first": 3873,
+   "line": "đối thủ của bạn là một sinh vật vô hình dưới đáy giếng. Bạn hỏi, nó to cỡ nào?",
+   "note": "đối thủ của bạn là một sinh vật vô hình dưới đáy giếng. Bạn hỏi, nó to cỡ nào?"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "story001/voice.wav",
+  "voiceVol": 0.8,
+  "sfx": "story001/sfx.wav",
+  "sfxVol": 0.2839,
+  "music": "story001/music.wav",
+  "musicVol": 0.1019
+ }
+}

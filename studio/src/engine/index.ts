@@ -20,3 +20,6 @@ export * from './sets/bedroom';
 export * from './sets/workshop';
 export * from './sets/gasstation';
 export * from './sets/mirrormother';
+export * from './sets/hospital';
+export * from './sets/parlor';
+export * from './sets/gardenwell';

@@ -2,7 +2,7 @@
 
     python scripts/voice_story.py <slug> [page ...]
 
-Reads   script/<slug>/pageN.txt  (plain story text; "..." spans are dialogue)
+Reads   script/<slug>/page/pageN.txt  (plain story text; "..." spans are dialogue)
         script/<slug>/speakers.json  {"quotes": ["emma"|"you"|"other", ...]} — one tag per quoted line, in order
 Writes  studio/public/<slug>/voice_pN.wav  (44.1 kHz mono) and voice.wav (all pages concatenated)
         studio/out/<slug>/turns_pN.json (the exact turns sent to the API, for review)
@@ -145,14 +145,17 @@ def pcm_to_wav(path, data, mime):
     return secs
 
 
-page_files = sorted(script_dir.glob('page*.txt'), key=lambda p: int(re.search(r'\d+', p.stem).group()))
+pages_dir = script_dir / 'page'
+if not pages_dir.is_dir():
+    pages_dir = script_dir  # legacy layout: pageN.txt next to speakers.json
+page_files = sorted(pages_dir.glob('page*.txt'), key=lambda p: int(re.search(r'\d+', p.stem).group()))
 if pages:
     page_files = [p for p in page_files if int(re.search(r'\d+', p.stem).group()) in pages]
 
 import wave as wave_mod
 qi = 0
 if pages:  # keep global quote indexing when voicing a subset of pages
-    all_pages = sorted(script_dir.glob('page*.txt'), key=lambda p: int(re.search(r'\d+', p.stem).group()))
+    all_pages = sorted(pages_dir.glob('page*.txt'), key=lambda p: int(re.search(r'\d+', p.stem).group()))
     for pf in all_pages:
         if pf in page_files:
             break

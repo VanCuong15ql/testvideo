@@ -2,7 +2,7 @@
 
     python scripts/plan_srt.py <slug> --srt-dir "I:/My Drive/audiovideo/caption" [--target 3.0]
 
-Reads   script/<slug>/pageN.txt + speakers.json (for quote tags), the SRT files pageN.srt,
+Reads   the SRT files pageN.srt,
         and the per-page wav durations under studio/public/<slug>/voice_pN.wav.
 Writes  studio/src/episodes/<slug>/plan.json   — shot list w/ cue text per shot
         studio/src/episodes/<slug>/timeline.json

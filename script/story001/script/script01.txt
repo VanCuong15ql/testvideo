@@ -1,0 +1,36 @@
+# KỊCH BẢN VIDEO: NẾU BÀ NỘI BÍ MẬT HUẤN LUYỆN BẠN TỪ LÚC LỌT LÒNG?
+
+**Thời lượng dự kiến:** 10 – 12 phút  
+**Phong cách dựng:** Hoạt hình 2D (tối ưu cho Remotion: layering chiều sâu parallax, hiệu ứng speed lines, impact frame kiểu truyện tranh, chuyển màu theo cảm xúc, chuyển cảnh match-cut và split-screen hồi ức).  
+**Nhân vật chính:**
+- **Leo:** Cháu trai, từ sơ sinh đến 16 tuổi, ngây thơ, chân thành, không hề biết mình sở hữu sức mạnh siêu phàm.
+- **Evelyn:** Bà nội, dáng vẻ hiền hậu, tóc bạc búi gọn, luôn mặc tạp dề màu vàng nhạt hoặc áo len xanh rêu, sở hữu quá khứ huyền thoại.
+- **Arthur:** Ông nội (xuất hiện ở cú twist cuối).
+- **Noah:** Bạn thân cùng lớp của Leo, mê quay video.
+- **Marcus:** Chàng trai cơ bắp cao lớn, người thách đấu và sau này thành "đệ tử" của bà Evelyn.
+- **Coach Miller:** Giáo viên thể dục.
+- **Chief Vance:** Đội trưởng đội cứu hộ vách đá Stormpoint.
+
+---
+
+## CHƯƠNG 1: BÀI TẬP ĐẦU ĐỜI VÀ GIẾNG NƯỚC BÍ ẨN
+
+### Phân cảnh 1.1: 8 phút tuổi
+- **[setting]** Phòng sinh ấm áp tại bệnh viện vùng biển, buổi sáng sớm. Tường sơn xanh pastel dịu mắt, rèm cửa trắng bay nhẹ theo gió biển. Ánh nắng vàng nhạt xiên qua cửa sổ rọi thẳng vào chiếc nôi gỗ và gương mặt hạnh phúc của người mẹ. Trên tường có một chiếc đồng hồ tròn kim trôi.
+- **[SFX]/[BGM]** BGM: Nhạc piano music-box êm dịu, trong trẻo kiểu cổ tích. SFX: Tiếng khóc chào đời khẽ tắt, tiếng màn trập điện thoại *"tách, tách"*, tiếng kim đồng hồ bỏ túi *"tích-tắc"* đột ngột rõ mồn một.
+- **[VISUAL]** Cận cảnh bàn tay bé xíu của bé Leo mới sinh. Ngón út của bà Evelyn nhẹ nhàng đưa vào; bàn tay nhỏ nắm chặt lại theo bản năng. Góc máy lia nhanh sang mẹ đang cười tươi cầm điện thoại, rồi cắt giật (whip pan) về khuôn mặt bà Evelyn: đôi mắt hiền từ bỗng nheo lại sắc bén, tay kia lén lật nắp chiếc đồng hồ bỏ túi bằng đồng. Hiện chữ kinetic typography: **00:04.2**. Nền mờ dần, chuyển sang khung hình hài hước khi bà rút ngón tay ra và lật sang tay trái của bé.
+- **[context]** Điều gì xảy ra nếu bà nội bạn bí mật huấn luyện bạn suốt từ lúc bạn vừa cất tiếng khóc chào đời… mà bạn không hề hay biết? Bạn mới chào đời chưa đầy 8 phút. Bà nội Evelyn ôm bạn vào lòng, khẽ đặt ngón tay út vào bàn tay nhỏ xíu. Theo bản năng, bạn nắm chặt lấy. Mẹ bạn bật cười vì đáng yêu, vội giơ điện thoại lên chụp ảnh. Còn bà Evelyn? Bà lén cúi nhìn chiếc đồng hồ bỏ túi: *"Bốn phẩy hai giây. Khá lắm. Giờ đổi sang tay trái nào."* Buổi tập đầu tiên của bạn chính thức bắt đầu khi bạn còn chưa kịp mở mắt.
+
+### Phân cảnh 1.2: Những cuộn bóng len "ma thuật"
+- **[setting]** Phòng khách nhỏ ấm cúng trong căn nhà gỗ ven biển của bà Evelyn. Thảm len dệt tay họa tiết sóng biển màu kem và xanh navy, lò sưởi gạch đỏ cháy liu riu, kệ sách gỗ chất đầy hũ thủy tinh và những cuộn len nhiều màu sắc. Ánh sáng cam ấm áp chiều muộn.
+- **[SFX]/[BGM]** BGM: Nhịp đàn pizzicato tinh nghịch, vui nhộn tăng dần tốc độ. SFX: Tiếng *"bụp, bụp"* mềm mại khi bóng chạm tay, tiếng máy quay phim gia đình *"bíp"*, tiếng bà Evelyn reo vui rộn rã, tiếng rót trà *"róc rách"*.
+- **[VISUAL]** Góc quay trung cảnh: Leo 1 tuổi ngồi bệt trên thảm. Bà Evelyn ném quả bóng len đỏ — Leo bắt gọn. Ném tiếp quả xanh — bắt gọn. Quả vàng thứ ba bay tới, máy quay phóng to (zoom-in) vào đôi mắt tròn xoe của Leo nhìn hai bàn tay mình rồi nhìn xuống hai bàn chân; dấu hỏi chấm 2D pop-up trên đầu. Bé bất ngờ kẹp quả đỏ vào giữa hai bàn chân rồi vươn tay chụp gọn quả vàng! Match-cut chuyển nhanh (montage 2 giây): Leo 2 tuổi ném trả hai quả cùng lúc, bà Evelyn một tay bắt dính nhẹ tênh trong khi tay kia vẫn rót trà nóng không sóng sánh một giọt.
+- **[context]** Sáu tháng sau, khi vừa biết ngồi vững, bà Evelyn rủ bạn chơi trò ném bóng len. Quả thứ nhất, bạn bắt được. Quả thứ hai, bạn cũng tóm gọn. Đến quả thứ ba, bạn cúi xuống nhìn hai tay mình — rõ ràng mình chỉ có hai tay thôi mà! Trong đoạn băng cũ mẹ bạn giữ lại, bạn ngồi đực ra suy nghĩ mất hai giây, rồi bất ngờ kẹp quả đầu tiên vào giữa hai bàn chân và giơ tay đón quả thứ ba. Phía sau ống kính, bà nội reo lên sung sướng. Đến năm 1 tuổi, bạn có thể tung cùng lúc hai quả bóng len, còn bà Evelyn bắt gọn cả hai bằng một tay mà chẳng buồn dừng động tác rót trà chiều.
+
+### Phân cảnh 1.3: Vườn hoa hướng dương và người bạn dưới giếng đá
+- **[setting]** Khu vườn trên sườn đồi cạnh ngọn hải đăng cũ của thị trấn cảng Stormpoint. Cỏ xanh mướt, hàng rào gỗ bạc màu vì gió muối, xa xa là mặt biển xanh thẫm lấp lánh dưới nắng ban mai. Ở góc vườn có một chiếc giếng đá ngầm cổ kính gắn khung ròng rọc sắt đen và xô gỗ quấn dây thừng dày.
+- **[SFX]/[BGM]** BGM: Acoustic guitar tươi sáng, phóng khoáng mang màu sắc phiêu lưu. SFX: Tiếng gió biển vi vu, tiếng ròng rọc quay *"két… két…"*, tiếng nước bắn tung tóe, tiếng dây thừng giật mạnh *"phựt"* và **hai tiếng gõ nhẹ *"cốc… cốc…"*** truyền lên từ dưới giếng.
+- **[VISUAL]** Toàn cảnh (wide shot) từ trên cao hạ dần xuống sân vườn. Ngày sinh nhật 5 tuổi, Leo bám chặt sợi dây kéo xô nước; xô lắc lư dữ dội đến mức lên tới miệng giếng chỉ còn đúng một vũng nước nhỏ bằng lòng bàn tay. Tua nhanh (time-lapse) nắng mưa đổi mùa: xô nước dần đầy lên và tĩnh lặng như mặt gương. Đột nhiên, sợi dây rung lên **hai nhịp nhẹ**. Sau đó một lực kéo kinh hoàng giật Leo trượt chân trên cỏ! Cắt cảnh lên khung cửa sổ bếp: bà Evelyn thò đầu ra, hai tay dang rộng dần rồi **bẻ hẳn hai cánh cửa sổ gỗ mở toang** để minh họa độ lớn của "con hải cẩu dưới giếng".
+- **[context]** Lớn thêm chút nữa, mỗi sáng bạn đều sang nhà bà trên đỉnh vách đá Stormpoint. Phía cuối vườn có một chiếc giếng đá thông với hồ nước ngầm. Sinh nhật 5 tuổi, bà Evelyn chỉ ra giếng: *"Cháu muốn tự trồng vườn hướng dương không? Mọc cao bao nhiêu, bà thưởng bấy nhiêu tiền ăn kem."* Những tuần đầu, bạn kéo xô lắc mạnh đến mức lên tới nơi chẳng còn nổi một ngụm nước tưới hoa. Thế là ngày nào bạn cũng kiên trì kéo lại từ đầu, cho đến khi mặt nước trong xô phẳng lặng như gương. Cho tới một buổi sáng, sợi dây bỗng rung lên hai nhịp nhẹ… rồi bị giật mạnh đến suýt tuột khỏi tay! *"Bà ơi! Dưới giếng có ai kéo ngược lại!"* Bà Evelyn thò đầu qua cửa sổ bếp, cười bình thản: *"À, con hải cẩu già Barnaby lại ghé chơi đấy. Kéo mạnh hơn nó là được."* Bạn hỏi nó to cỡ nào — bà dang tay, mở toang cả hai cánh cửa sổ rồi dang tiếp. Từ hôm đó, mỗi sáng trước khi ăn, đối thủ của bạn là một sinh vật vô hình dưới đáy giếng.
+
+---

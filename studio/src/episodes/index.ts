@@ -17,5 +17,6 @@ import { fake3d } from './fake3d';
 import { rigcheck } from './rigcheck';
 import { seamstress } from './seamstress';
 import { MirrorMother } from './mirror-mother';
+import { story001 } from './story001';
 
-export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps, route99, interstate99, motiondemo, fake3d, rigcheck, seamstress, MirrorMother];
+export const EPISODES = [rewind, copyPaste, sandglass, crush, crushP1, drawings, redString, thermos, rules, stepback, emotionProps, route99, interstate99, motiondemo, fake3d, rigcheck, seamstress, MirrorMother, story001];

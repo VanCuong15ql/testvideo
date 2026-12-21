@@ -1,288 +1,180 @@
 ---
 name: what-if-animation
-description: Make a "What If" animated story episode in the dusk-lit stick-figure style of the What If channels. The person supplies the story script and the captions; the pipeline voices the pages with Gemini TTS (two speakers, per-line emotion), copies the takes to a folder the person captions into SRT, plans shots from those cue timings, draws every frame in code (Remotion and SVG, original cast on one rig, rooms in perspective), generates and syncs sound (ElevenLabs SFX), and renders on GitHub Actions. Use when someone asks for a What If episode, animation or cartoon, "make a what if video", a stick-figure story, or to run the What If skill.
+description: Kỹ năng này giúp người dùng tạo một tập phim hoạt hình "What If" theo phong cách stick-figure buổi hoàng hôn của các kênh What If. Người dùng cung cấp kịch bản câu chuyện và phụ đề; quy trình lồng tiếng cho các trang với Gemini TTS (hai diễn viên, cảm xúc từng dòng), sao chép các bản thu vào thư mục người dùng tạo phụ đề SRT, lên kế hoạch các cảnh từ thời gian đánh dấu đó, vẽ từng khung hình bằng code (Remotion và SVG, dàn diễn viên gốc trên một rig, phòng trong góc nhìn), nhân vật nhép miệng theo lời thoại (không dùng bong bóng hội thoại), tạo và đồng bộ hóa âm thanh (ElevenLabs SFX), và render trên GitHub Actions. Sử dụng khi ai đó yêu cầu một tập What If, hoạt hình hoặc phim hoạt hình, "make a what if video", câu chuyện stick-figure, hoặc để chạy kỹ năng What If. nếu user gọi kĩ năng kèm script mà không nói gì thêm thì mặc định không tạo storyboard, viết các short xong thì gửi lên render ở ci github action. Nếu người dùng có kèm theo lệnh "tạo  story board" thì lúc đó mới vần tạo story board.
 ---
 
 # What If animation
 
-One story script in, a finished animated episode out. **The script and the captions are the person's** — the
-pipeline voices the script, hands the audio over for captioning, then builds the episode from the SRT cue
-timings. Every frame is SVG drawn in code (Remotion); the voice is Gemini TTS (one request per page, two
-speakers, emotion per line) and the sound effects are ElevenLabs. Two story episodes ship ready to render in
-`studio/src/episodes/`: `thermos` and `crush` — read the one closest to the topic before writing a new one.
+Một kịch bản câu chuyện vào, một tập phim hoạt hình hoàn chỉnh ra. **Kịch bản và phụ đề là của người dùng** — quy trình lồng tiếng cho kịch bản, giao âm thanh để tạo phụ đề, sau đó xây dựng tập phim từ thời gian đánh dấu SRT. Mỗi khung hình là SVG được vẽ bằng code (Remotion); giọng nói là Gemini TTS (một yêu cầu mỗi trang, hai diễn viên, cảm xúc từng dòng), nhân vật nhép miệng theo lời thoại (không dùng bong bóng hội thoại), và hiệu ứng âm thanh là ElevenLabs. Hai tập câu chuyện đã sẵn sàng để render trong `studio/src/episodes/`: `thermos` và `crush` — đọc cái gần chủ đề nhất trước khi viết cái mới.
 
-**Project root** is the folder containing `references/`, `scripts/`, `studio/` and `script/` (three levels up
-from this file). All paths below are relative to it. The studio is already installed at `studio/` — do **not**
-copy it again and do not create `what-if-studio/`; every episode lives in `studio/src/episodes/<slug>/`.
+Trước khi làm việc đọc process.md ở thư mực gốc của dự án.
 
-| File | What's in it |
+**Thư mục gốc dự án** là thư mục chứa `references/`, `scripts/`, `studio/` và `script/` (ba cấp lên từ file này). Tất cả đường dẫn dưới đây là tương đối với nó. Studio đã được cài đặt tại `studio/` — **không** sao chép lại và không tạo `what-if-studio/`; mỗi tập sống trong `studio/src/episodes/<slug>/`.
+
+| File | Nội dung |
 |---|---|
-| `references/look.md` | The measured look, pace and shot vocabulary |
-| `references/kit.md` | The building blocks: engine, cast, sets, room kit, light, UI, looks, and how to add each |
-| `references/sound.md` | Writing sound events, prompts, levels, costs |
-| `references/voice.md` | The Gemini TTS voice for stories: pages, speakers.json, per-line emotion, one request per page |
-| `references/traps.md` | Everything that cost time on the example episodes — read before inventing a fix |
+| `references/look.md` | Phong cách, nhịp độ và từ vựng cảnh được đo lường |
+| `references/kit.md` | Các khối xây dựng: engine, dàn diễn viên, bối cảnh, bộ phòng, ánh sáng, UI, phong cách, và cách thêm từng cái |
+| `references/sound.md` | Viết sự kiện âm thanh, prompt, mức độ, chi phí |
+| `references/voice.md` | Giọng nói Gemini TTS cho câu chuyện: trang, speakers.json, cảm xúc từng dòng, một yêu cầu mỗi trang |
+| `references/traps.md` | Mọi thứ đã tốn thời gian trên các tập ví dụ — đọc trước khi sửa chữa |
 | `scripts/` | voice_story, plan_srt, sfx, mixcheck, camaudit, ci_fetch, ci_wait, master |
-| `studio/` | The Remotion project the episodes live in |
+| `studio/` | Dự án Remotion nơi các tập sống |
 
-## Rules
+## Quy tắc
 
-- **The script is the user's.** They provide the story text; split it into pages by hand and never rewrite the
-  content — flag factual or continuity problems instead. Every number in it should still be real: check it and
-  say so if something looks wrong.
-- **The captions are the user's.** Once the voice is generated the pipeline stops: they listen, write the SRT,
-  and drop it in the caption folder. `plan_srt.py` consumes their timings **as-is — never "correct" them**.
-- **Original characters only.** Pip (the hero) and Mo are ours, and so are the sister, mum and the suit on the
-  rig. Never a channel's hero and nothing that resembles a famous cartoon character: check every new look on
-  the cast sheet.
-- **Original stories.** Search YouTube for the premise first; don't remake a channel's title.
-- **Keys by name only.** `GEMINI_API_KEY`, `GEMINI_API_KEY_2`, `GEMINI_API_KEY_3` (voice, tried in order) and
-  `ELEVENLABS_API_KEY`, `ELEVENLABS_API_KEY_2` (sound), from the environment or a `.env` above the studio.
-  Never print, paste or hardcode a key.
-- **Report the costs** of every run: Gemini TTS spends free-tier quota (~15 requests/day, one per page) and
-  ElevenLabs credits are logged to `out/<slug>/costs.json` and `report.json` — read the account counter fresh
-  at hand-over time, it can lag.
-- **No Whisper, no word timestamps.** Timing comes from the user's SRT only. Shots cue on shot ids, frames and
-  seconds (`P1S3+2`, `f:46`, `s:1.5`) — there is no `words.json` anymore.
-- **Storyboard pass on GitHub Actions.** After writing shots, create a storyboard render on GitHub Actions
-  (multi-threaded parallel splits, never local — local machines are too weak). Download and review it. Repeat
-  the loop (adjust shots → render storyboard → download → review) until the storyboard meets quality standards.
-  Then pause and show the storyboard to the user. Wait for user approval: if they say OK, continue to video render;
-  if they request changes, apply their feedback and repeat the storyboard loop.
-- **Continuous camera angle changes.** Never keep the camera angle fixed for long periods. Vary the camera
-  continuously to keep the video engaging — change angles, zoom levels, or perspective every few seconds.
-  Motivated camera moves (zoom/pan toward the subject) are preferred, but avoid static shots.
-- **Design before code, per scene.** Before writing a scene's shots, write its design note (in the scene file's
-  header comment or the brief): the set's object inventory, the depth layers (foreground/midground/background),
-  where each character blocks, and the keyframe budget — every shot gets ≥3 independently moving elements
-  (pose keys, motivated camera moves, prop motion, particles). Camera moves must be motivated: zoom or pan only
-  toward the thing the shot is focusing on. See `episodes/crush/shots/common.tsx` (`Hallway`,
-  `Question5Board`, `HallForeground`) for the pattern. Scenes are the unit of parallel work — each scene file
-  `shots/p{n}c{m}.tsx` exports `{mod}Shots: ShotMap`, and `shots.tsx` merges them all.
-- **Bookends are dark, not text.** No title card ("WHAT IF…") and no end-card text — the video opens on a
-  fade-from-black and closes on a fade-to-dark. Opening: in the first shot, a full-frame black rect as a
-  screen-space sibling (outside `camT`), `opacity={1 - clamp(t / 14)}`. Closing: keep the dim overlay but drop
-  the words, e.g. `<rect x={0} y={0} width={1920} height={1080} fill="#14101E" opacity={endK * 0.85} />` in the
-  final shot.
-- **Sets are shared.** A background/room built for one episode is saved into `src/engine/sets/` so later
-  episodes reuse it — never left inline in a scene file.
-- **Script splitting.** If the script is too long, split it into pages (`script/<slug>/pageN.txt`) manually at
-  content boundaries — do NOT use code for splitting. Each page should be a coherent section (~300-450 words).
-- **All renders — video AND images/stills — run on GitHub Actions, never locally.** Nothing produced by a
-  local `remotion render`/`still` is handed over; throwaway dev sanity checks (e.g. the cast sheet) are fine.
-  See "Rendering on GitHub Actions" below: commit the timing and shot files, keep generated audio out of git,
-  expect a silent MP4 you mux audio onto yourself.
+- **Kịch bản là của người dùng.** Họ cung cấp văn bản câu chuyện; chia thành trang thủ công và không bao giờ viết lại nội dung — thay vào đó hãy gắn cờ các vấn đề về sự thật hoặc tính liên tục. Mọi số trong đó vẫn phải là thực: kiểm tra và nói nếu có gì trông sai.
+- **Phụ đề là của người dùng.** Sau khi giọng nói được tạo, quy trình dừng lại: họ nghe, viết SRT, và thả vào thư mục phụ đề. `plan_srt.py` tiêu thụ thời gian của họ **nguyên trạng — không bao giờ "sửa" chúng**.
+- **Chỉ nhân vật gốc.** Pip (người hùng) và Mo là của chúng ta, và cả chị gái, mẹ và bộ đồ trên rig. Không bao giờ là người hùng của kênh và không có gì giống một nhân vật hoạt hình nổi tiếng: kiểm tra mọi phong cách mới trên tờ dàn diễn viên.
+- **Câu chuyện gốc.** Tìm kiếm YouTube cho tiền đề trước; không làm lại tiêu đề của kênh.
+- **Khóa chỉ theo tên.** `GEMINI_API_KEY`, `GEMINI_API_KEY_2`, `GEMINI_API_KEY_3` (giọng nói, thử theo thứ tự) và `ELEVENLABS_API_KEY`, `ELEVENLABS_API_KEY_2` (âm thanh), từ môi trường hoặc `.env` phía trên studio. Không bao giờ in, dán hoặc hardcode một khóa.
+- **Báo cáo chi phí** của mỗi lần chạy: Gemini TTS tiêu thụ quota miễn phí (~15 yêu cầu/ngày, một mỗi trang) và tín dụng ElevenLabs được ghi vào `out/<slug>/costs.json` và `report.json` — đọc bộ đếm tài khoản mới vào thời điểm bàn giao, nó có thể bị trễ.
+- **Không Whisper, không timestamp từ.** Thời gian chỉ đến từ SRT của người dùng. Các cảnh đánh dấu bằng shot id, khung hình và giây (`P1S3+2`, `f:46`, `s:1.5`) — không còn `words.json` nữa.
+- **Nhép miệng, không bong bóng hội thoại.** Lời thoại được thể hiện qua nhép miệng của nhân vật theo thời gian giọng nói, không hiển thị dạng bong bóng hội thoại. Sử dụng rig nhép miệng dựa trên thời gian audio để đồng bộ chuyển động miệng với lời nói.
+- **Lượt storyboard trên GitHub Actions.** Sau khi viết cảnh, tạo render storyboard trên GitHub Actions (chia song song đa luồng, không bao giờ cục bộ — máy cục bộ quá yếu). Tải xuống và xem lại. Lặp lại vòng lặp (điều chỉnh cảnh → render storyboard → tải xuống → xem lại) cho đến khi storyboard đạt tiêu chuẩn chất lượng. Sau đó dừng và hiển thị storyboard cho người dùng. Đợi sự chấp thuận của người dùng: nếu họ nói OK, tiếp tục render video; nếu họ yêu cầu thay đổi, áp dụng phản hồi của họ và lặp lại vòng lặp storyboard.
+- **Thay đổi góc máy liên tục.** Không bao giờ giữ góc máy cố định trong thời gian dài. Thay đổi máy liên tục để giữ video hấp dẫn — thay đổi góc, mức zoom hoặc góc nhìn mỗi vài giây. Các chuyển động máy có động cơ (zoom/pan về phía chủ thể) được ưu tiên, nhưng tránh các cảnh tĩnh.
+- **Thiết kế trước code, mỗi cảnh.** Trước khi viết cảnh của một cảnh, viết ghi chú thiết kế của nó (trong comment header của file cảnh hoặc bản tóm tắt): danh sách vật thể của bối cảnh, các lớp chiều sâu (nền trước/trung cảnh/nền), nơi mỗi nhân vật chặn, và ngân sách keyframe — mỗi cảnh có ≥3 yếu tố chuyển động độc lập (pose keys, chuyển động máy có động cơ, chuyển động đạo cụ, hạt). Chuyển động máy phải có động cơ: zoom hoặc pan chỉ về phía thứ mà cảnh đang tập trung. Xem `episodes/crush/shots/common.tsx` (`Hallway`, `Question5Board`, `HallForeground`) cho mẫu. Các cảnh là đơn vị công việc song song — mỗi file cảnh `shots/p{n}c{m}.tsx` xuất `{mod}Shots: ShotMap`, và `shots.tsx` hợp nhất tất cả.
+- **Bookends tối, không phải văn bản.** Không có thẻ tiêu đề ("WHAT IF…") và không có văn bản thẻ kết thúc — video mở bằng fade-from-black và đóng bằng fade-to-dark. Mở đầu: trong cảnh đầu tiên, một hình chữ nhật đen toàn màn hình như anh chị em screen-space (ngoài `camT`), `opacity={1 - clamp(t / 14)}`. Kết thúc: giữ lớp phủ tối nhưng bỏ từ, ví dụ `<rect x={0} y={0} width={1920} height={1080} fill="#14101E" opacity={endK * 0.85} />` trong cảnh cuối cùng.
+- **Bối cảnh được chia sẻ.** Một nền/phòng được xây dựng cho một tập được lưu vào `src/engine/sets/` để các tập sau tái sử dụng — không bao giờ để inline trong file cảnh.
+- **Chia kịch bản.** Nếu kịch bản quá dài, chia thành trang (`script/<slug>/page/pageN.txt`) thủ công tại ranh giới nội dung — KHÔNG dùng code để chia. Mỗi trang nên là một phần mạch lạc (~300-450 từ).
+- **Tất cả render — video VÀ ảnh/tĩnh — chạy trên GitHub Actions, không bao giờ cục bộ.** Không có gì được tạo bởi `remotion render`/`still` cục bộ được giao; các kiểm tra sanity phát thải (ví dụ tờ dàn diễn viên) thì ổn. Xem "Rendering on GitHub Actions" bên dưới: commit file thời gian và cảnh, giữ âm thanh được tạo ra khỏi git, mong đợi MP4 âmless mà bạn tự mux âm thanh vào.
 
-## Setup (once per machine)
+## Thiết lập (một lần mỗi máy)
 
-Needs Node 18+, ffmpeg and ffprobe on PATH, Python 3.9+ with `numpy` and `Pillow`, and Gemini
-(`GEMINI_API_KEY` + fallbacks) and ElevenLabs (`ELEVENLABS_API_KEY`) keys in a `.env` at the project root.
-The studio is already installed — run `cd studio && npm install` once if it isn't.
+Cần Node 18+, ffmpeg và ffprobe trên PATH, Python 3.9+ với `numpy` và `Pillow`, và khóa Gemini (`GEMINI_API_KEY` + dự phòng) và ElevenLabs (`ELEVENLABS_API_KEY`) trong `.env` tại gốc dự án. Studio đã được cài đặt — chạy `cd studio && npm install` một lần nếu chưa.
 
-## The pipeline
+## Quy trình
 
-Work through the steps in order. Steps 2–3 are a hand-over to the person: voice first, captions second.
+Làm việc qua các bước theo thứ tự. Các bước 2–3 là bàn giao cho người dùng: giọng nói trước, phụ đề sau.
 
-### 1. Script pages
+TRước khi làm việc hãy vào "process.md" (ở thư mục gốc dự án):
+  Nếu có "new" thì tức là user bắt đầu một script mới, bạn hãy vào đọc script.txt (ở thư mục gốc của dự án) để bắt đầu làm việc. hãy tạo một folder mới (tên folder story001, story002, story003,...) trong folder script để chia script ra thành các phần (script01, script02, script03,...) lưu trong folder story{numstory}/script. Khi chia script phải giữ nguyên nội dung của script.
+Sau khi làm đến đâu thì hãy cập nhật process.md (ở thư mục gốc dự án) với múc đích cho chính bạn đọc để session sau này tiếp tục làm việc
+Slug của tập phim luôn là `storyNN` — trùng tên thư mục story trong `script/` (ví dụ `script/story001/` → `studio/src/episodes/story001/`).
+### 1. Trang kịch bản
 
-The person supplies the story text (a `script.txt` or pages directly). Create `script/<slug>/` and split the
-text **manually** into `pageN.txt` at content boundaries — each page a coherent section, no code splitting.
-Then write `script/<slug>/speakers.json`:
+Người dùng cung cấp văn bản câu chuyện (một `script.txt` hoặc trang trực tiếp). Tạo `script/<slug>/` và chia văn bản **thủ công** thành các phần `script/scriptNN.txt` (lưu trong folder "script" của storyNN, theo đúng các phần/chương người dùng cung cấp) và `pageN.txt` (lưu các file page.txt ở folder "page" nằm trong folder của storyNN) — **số page phải bằng số script, mỗi page tương ứng 1:1 một phần script** — tại ranh giới nội dung, không chia bằng code. Mỗi trang là một phần mạch lạc. Sau đó viết `script/<slug>/speakers.json`:
 
+số script và số page phải tương đương nhau để dẽ dàng làm việc và đối chiếu. Nội dung của scriptNN và pageN phải có liên quan đén nhau
 ```json
 {
- "quotes": ["you", "emma", "other", ...],   // one tag per "..." quoted line, in order across all pages
- "female": ["emma"],                          // tags spoken by the female voice (default: emma)
- "styles": {"0": "teasing, playful", ...},    // optional per-quote-index delivery overrides
- "base_styles": {"you": "casual, friendly"},  // optional per-tag default styles
- "narration": "warm, clear, engaging storyteller"  // optional narrator style
+ "quotes": ["you", "emma", "other", ...],   // một tag mỗi dòng "..." được trích dẫn, theo thứ tự qua tất cả các trang
+ "female": ["emma"],                          // tags được nói bằng giọng nữ (mặc định: emma)
+ "styles": {"0": "teasing, playful", ...},    // tùy chọn ghi đè phong cách delivery theo chỉ số trích dẫn
+ "base_styles": {"you": "casual, friendly"},  // tùy chọn phong cách mặc định theo tag
+ "narration": "warm, clear, engaging storyteller"  // tùy chọn phong cách người kể chuyện
 }
 ```
 
-Quoted `"..."` spans become dialogue turns; everything else is narration. Only tags in `female` get the second
-voice (`Emma`/Leda) — every other tag is a delivery style on the narrator voice (`Charon`). `styles` keys are
-the **global quote index** (0-based across all pages). Count the quotes carefully: extract every `"..."` span
-in order and make `quotes` match — the run fails otherwise. See `script/thermos/speakers.json` for a real
-example.
+Các đoạn được trích dẫn `"..."` trở thành lượt hội thoại; mọi thứ khác là tường thuật. Chỉ các tag trong `female` nhận giọng thứ hai (`Emma`/Leda) — mọi tag khác là phong cách delivery trên giọng người kể chuyện (`Charon`). Các khóa `styles` là **chỉ số trích dẫn toàn cầu** (0-based qua tất cả các trang). Đếm các trích dẫn cẩn thận: trích xuất mọi đoạn `"..."` theo thứ tự và làm cho `quotes` khớp — nếu không thì chạy thất bại. Xem `script/thermos/speakers.json` cho ví dụ thực.
 
-### 2. Voice
+### 2. Giọng nói
 
 ```bash
-python scripts/voice_story.py <slug>            # all pages; or: voice_story.py <slug> 2 3  for a subset
+python scripts/voice_story.py <slug>            # tất cả các trang; hoặc: voice_story.py <slug> 2 3  cho một tập con
 ```
 
-One Gemini TTS request per page → `studio/public/<slug>/voice_pN.wav` (44.1 kHz mono) plus the concatenated
-`voice.wav`. Cached per page by a hash of (text, voices, model, spec): unchanged pages never re-call the API.
-Check `studio/out/<slug>/turns_pN.json` — it holds the exact turns sent, for review before spending quota.
+Một yêu cầu Gemini TTS mỗi trang → `studio/public/<slug>/voice_pN.wav` (44.1 kHz mono) cộng với `voice.wav` được nối. Được cache mỗi trang bằng hash của (văn bản, giọng nói, mô hình, thông số): các trang không đổi không bao giờ gọi lại API. Kiểm tra `studio/out/<slug>/turns_pN.json` — nó giữ các lượt chính xác được gửi, để xem lại trước khi tiêu thụ quota.
 
-Then **hand the audio to the person**:
+Sau đó **giao âm thanh cho người dùng**:
 
-1. Clean `I:\My Drive\audiovideo\audio\` first — **delete** every stale `pageN.wav`/old take outright (no
-   backups, no archive folders); the folder must contain only this run's files before copying.
-2. Copy each `studio/public/<slug>/voice_pN.wav` there as `pageN.wav`.
-3. Tell them the pages are ready and **stop**. They caption and write `pageN.srt` into
-   `I:\My Drive\audiovideo\caption\`, then reply.
+1. Dọn dẹp `I:\My Drive\audiovideo\audio\` trước — **xóa** mọi `pageN.wav` cũ/bản thu cũ hoàn toàn (không sao lưu, không thư mục lưu trữ); thư mục phải chỉ chứa các file của lần chạy này trước khi sao chép.
+2. Sao chép mỗi `studio/public/<slug>/voice_pN.wav` vào đó như `pageN.wav`.
+3. Cho họ biết các trang đã sẵn sàng và **dừng**. Họ tạo phụ đề và viết `pageN.srt` vào `I:\My Drive\audiovideo\caption\`, sau đó trả lời.
 
-### 3. Plan from the captions
+### 3. Lập kế hoạch từ phụ đề
 
 ```bash
 python scripts/plan_srt.py <slug> --srt-dir "I:/My Drive/audiovideo/caption"
 ```
 
-Reads `pageN.srt` + the real `voice_pN.wav` durations and writes `studio/src/episodes/<slug>/plan.json`,
-`timeline.json` and `episode.json`. Shots are `P{n}S{k}`, grouped at SRT cue boundaries (~3 s target). Page
-offsets come from the wav durations so timings are exact. **Do not correct the user's cue timings.**
+Đọc `pageN.srt` + thời lượng `voice_pN.wav` thực và viết `studio/src/episodes/<slug>/plan.json`, `timeline.json` và `episode.json`. Các cảnh là `P{n}S{k}`, được nhóm tại ranh giới đánh dấu SRT (~3 s mục tiêu). Các bù đắp trang đến từ thời lượng wav nên thời gian chính xác. **Không sửa thời gian đánh dấu của người dùng.**
 
-### 4. Shots
+### 4. Cảnh
 
-Read `references/kit.md` (and `references/traps.md` → "Captioned-story run" before the first one). Write one
-component per scene in `studio/src/episodes/<slug>/shots/p{n}c{m}.tsx`, each exporting `{mod}Shots: ShotMap`
-whose entries are pure functions of the shot clock `t`; merge them in `shots.tsx` and register the episode in
-`src/episodes/index.ts`. `plan.json` gives each shot's cue text and frame bounds — time the acting (bubbles,
-reactions, camera pushes) to those cues. New sets go in `src/engine/sets/`; new looks get a cast-sheet check
-(`npx remotion still src/index.ts Cast out/cast.png`).
+Đọc `references/kit.md` (và `references/traps.md` → "Captioned-story run" trước cái đầu tiên). **Tham khảo `script/<slug>/script/scriptNN.txt` tương ứng với trang của cảnh** (`P{n}S{k}` → `script0n.txt`): trong đó có các gợi ý `[setting]` (bối cảnh, ánh sáng), `[VISUAL]` (góc máy, hành động, chữ kinetic) và `[context]` để dựng cảnh sát ý đồ của người dùng. Viết một component mỗi cảnh trong `studio/src/episodes/<slug>/shots/p{n}c{m}.tsx`, mỗi cái xuất `{mod}Shots: ShotMap` có các mục là hàm thuần túy của đồng hồ cảnh `t`; hợp nhất chúng trong `shots.tsx` và đăng ký tập trong `src/episodes/index.ts`. `plan.json` cung cấp văn bản đánh dấu và giới hạn khung hình của mỗi cảnh — thời gian diễn xuất (nhép miệng, phản ứng, đẩy máy) theo các đánh dấu đó. Các bối cảnh mới đi vào `src/engine/sets/`; các phong cách mới được kiểm tra trên tờ dàn diễn viên (`npx remotion still src/index.ts Cast out/cast.png`).
 
-Walking characters: horizontal moves > ~40 px must use `travel(t, x0, x1, {f0, f1, ground, scale,
-facing, extra})` from the rig — its gait phase derives from distance travelled, so feet never slide.
-When `x` is computed by hand (kf keys, orbits, piecewise moves), pass
-`walkPhase(x, xStartX, scale)` as the phase instead of `t * k`. Never pass a hand-computed phase
-(`t * k`) into `walkPose` for a moving character (see `references/traps.md` → Motion engine).
-`<Hero>` already applies procedural `life()` (breathing, blinks) automatically — don't bake idle
-motion into poses.
+Nhân vật đi bộ: các chuyển động ngang > ~40 px phải dùng `travel(t, x0, x1, {f0, f1, ground, scale, facing, extra})` từ rig — pha bước đi của nó dẫn xuất từ khoảng cách đã đi, nên chân không bao giờ trượt. Khi `x` được tính thủ công (kf keys, quỹ đạo, chuyển động từng phần), truyền `walkPhase(x, xStartX, scale)` làm pha thay vì `t * k`. Không bao giờ truyền một pha được tính thủ công (`t * k`) vào `walkPose` cho một nhân vật đang di chuyển (xem `references/traps.md` → Motion engine). `<Hero>` đã áp dụng `life()` thủ tục (thở, nháy mắt) tự động — không nén chuyển động idle vào poses.
 
 ```bash
 cd studio && npx tsc --noEmit
-python scripts/camaudit.py <slug>     # camera frames must stay inside set bounds or they render black
+python scripts/camaudit.py <slug>     # các khung máy phải nằm trong giới hạn bối cảnh hoặc chúng render đen
 ```
 
-Set backgrounds must overscan the canvas like the engine sets (`[-400,2400]×[-400,1500]` or more) — see
-`references/traps.md` → camera black margins.
+Nền bối cảnh phải overscan canvas như các bối cảnh engine (`[-400,2400]×[-400,1500]` hoặc nhiều hơn) — xem `references/traps.md` → lề đen máy ảnh.
 
-**Fake-3D multiplane style** (see `studio/src/episodes/fake3d/` and `interstate99/shots/layers.tsx` +
-`common.tsx` `StoreStack`/`LotStack`/`HallStack`): instead of one flat `camT` group per shot, stack several
-planes that share the same camera anchor but each has its own zoom `z`, via `depthT(cx, cy, s, z)`
-(`engine/anim.ts`). Nearest planes get the largest `z` so they slide fastest on camera moves — that
-parallax is what sells depth. Convention:
+**Phong cách giả 3D nhiều mặt** (xem `studio/src/episodes/fake3d/` và `interstate99/shots/layers.tsx` + `common.tsx` `StoreStack`/`LotStack`/`HallStack`): thay vì một nhóm `camT` phẳng mỗi cảnh, xếp chồng vài mặt phẳng chia sẻ cùng neo máy ảnh nhưng mỗi cái có zoom `z` riêng, qua `depthT(cx, cy, s, z)` (`engine/anim.ts`). Các mặt phẳng gần nhất nhận `z` lớn nhất nên chúng trượt nhanh nhất trên chuyển động máy — parallax đó là thứ bán chiều sâu. Quy ước:
 
-- **Plane order**: set shell/far dressing (z ≈ 0.85–0.95) → haze/midground (≈ 0.9–1.1) → characters
-  (auto) → foreground occluders/dressing (≈ 1.2–1.5).
-- **Auto depth**: never hand-pick `z` per shot. `layers.tsx` exports `zAt(worldY)` — converts a pose's
-  ground-y to a plane zoom (far ≈ 0.9, near ≈ 1.45, clamped) — and `charZ(feetY(pose))` for character
-  size/depth, calibrated so a character at the counter line lands at z ≈ 1.0. Pass `charFeet` to the
-  stack components so each character can sit on its own plane.
-- **Scene conversion pattern**: wrap the shot camera as `{cx, cy, s}` kf object; use `StoreStack` /
-  `LotStack` / `HallStack` (or manual `DG` planes for one-offs) instead of a bare `camT` group; keep
-  screen-space siblings (Say bubbles, Tag, NoteCard, DreadPulse) **outside** the camera groups —
-  `scrZ` (not `scr`) computes their tail-tip projection on the speaker's plane.
-- **Occlusion is automatic per character**: the stacks sort `charFeet` by `charZ` before drawing, so a
-  nearer character always overlaps a farther one regardless of array order. Caller-supplied `mid` /
-  `air` / `counter` nodes are NOT sorted — place them in far→near JSX order yourself.
-- **DOF blur is automatic**: `dofBlur(z, focusZ)` blurs planes away from the focus plane (engine
-  `blur3/6/10` filters); stacks default `focusZ` to the character plane and `dof={false}` disables it.
-  Characters on their own `charZ` planes blur too when they stand well behind/ahead of the focus.
-- **Documents/inserts** (contract pages, ledger cards, memory vignettes) stay flat — they are meant to
-  read as flat paper. Characters inside them still get `charZ`.
+- **Thứ tự mặt phẳng**: vỏ bối cảnh/trang trí xa (z ≈ 0.85–0.95) → sương/trung cảnh (≈ 0.9–1.1) → nhân vật (tự động) → vật che nền trước/trang trí (≈ 1.2–1.5).
+- **Chiều sâu tự động**: không bao giờ chọn `z` thủ công mỗi cảnh. `layers.tsx` xuất `zAt(worldY)` — chuyển đổi ground-y của một pose thành zoom mặt phẳng (xa ≈ 0.9, gần ≈ 1.45, được giới hạn) — và `charZ(feetY(pose))` cho kích thước/chiều sâu nhân vật, được hiệu chuẩn để nhân vật tại đường tính tiền z ≈ 1.0. Truyền `charFeet` cho các component stack để mỗi nhân vật có thể ngồi trên mặt phẳng riêng của nó.
+- **Mẫu chuyển đổi cảnh**: bọc máy ảnh cảnh như đối tượng kf `{cx, cy, s}`; dùng `StoreStack` / `LotStack` / `HallStack` (hoặc mặt phẳng `DG` thủ công cho cái một lần) thay vì nhóm `camT` trần; giữ anh chị em screen-space (Tag, NoteCard, DreadPulse) **ngoài** các nhóm máy ảnh — `scrZ` (không phải `scr`) tính chiếu đầu đuôi của chúng trên mặt phẳng người nói. Lời thoại được thể hiện qua nhép miệng của nhân vật, không dùng bong bóng hội thoại.
+- **Che khuất tự động mỗi nhân vật**: các stack sắp xếp `charFeet` theo `charZ` trước khi vẽ, nên nhân vật gần hơn luôn đè lên nhân vật xa hơn bất kể thứ tự mảng. Các nút `mid` / `air` / `counter` do người gọi cung cấp KHÔNG được sắp xếp — đặt chúng theo thứ tự JSX xa→gần bạn.
+- **Mờ DOF tự động**: `dofBlur(z, focusZ)` làm mờ các mặt phẳng xa khỏi mặt phẳng tiêu điểm (bộ lọc blur3/6/10 của engine); stack mặc định `focusZ` thành mặt phẳng nhân vật và `dof={false}` tắt nó. Nhân vật trên các mặt phẳng `charZ` riêng của chúng cũng bị mờ khi chúng đứng xa/phía trước tiêu điểm tốt.
+- **Tài liệu/chèn** (trang hợp đồng, thẻ sổ cái, hồi ký vignette) giữ phẳng — chúng được định để đọc như giấy phẳng. Nhân vật bên trong chúng vẫn nhận `charZ`.
 
-**Blocking continuity rules** (user-report traps — see `references/traps.md`):
+**Quy tắc liên tục chặn** (bẫy báo cáo người dùng — xem `references/traps.md`):
 
-- **Everyone present stays rendered.** A close-up is a camera move, not a cut to an empty room: keep
-  every character who is physically in the scene in `chars`, even if they land at the frame edge or
-  partially out of frame. Never drop a present character just because the shot focuses someone else.
-- **Characters must enter through a door.** Nobody pops into frame mid-scene — entrances/exits go
-  through a door, window, or edge of frame with a walk cycle (`travel`), then settle into position.
-- **Imagined/memory beats get the `Flashback` wrapper** (sepia + desaturate + vignette + film weave,
-  in `common.tsx`) so the viewer reads them as "in their head", not real time — otherwise imagined
-  characters look like continuity errors.
-- **Cinematic accents** (all screen/world-space, keep Say/Tag outside): `FocusDim` (radial edge dim,
-  draw after stacks), `shake(t, from, len, amp)` added to `cam.cx/cy` on impact beats, `DreadPulse` for
-  dread. Use sparingly — one accent per beat.
-- **Camera angle variety.** Every shot must have camera motion or angle changes. Avoid static shots —
-  pan, zoom, or change perspective every few seconds to keep viewers engaged. Long static shots are
-  a trap; if a shot lasts >5 seconds, it must have some camera movement (dolly, push, pull, or orbit).
+- **Mọi người hiện tại vẫn được render.** Một cận cảnh là chuyển động máy ảnh, không phải cắt sang phòng trống: giữ mọi nhân vật đang vật lý ở trong cảnh trong `chars`, ngay cả khi họ rơi vào cạnh khung hình hoặc một phần ra khỏi khung. Không bao giờ bỏ nhân vật hiện tại chỉ vì cảnh tập trung vào người khác.
+- **Nhân vật phải đi vào qua cửa.** Không ai bật vào giữa khung giữa cảnh — lối vào/ra đi qua cửa, cửa sổ, hoặc cạnh khung hình với chu kỳ đi bộ (`travel`), sau đó vào vị trí.
+- **Nhịp tưởng tượng/hồi ký nhận wrapper `Flashback`** (sepia + khử bão hòa + vignette + rung phim, trong `common.tsx`) để người xem đọc chúng như "trong đầu họ", không thời gian thực — nếu không nhân vật tưởng tượng trông như lỗi liên tục.
+- **Nhấn mạnh điện ảnh** (tất cả screen/world-space, giữ Tag ngoài): `FocusDim` (mờ cạnh radial, vẽ sau stacks), `shake(t, from, len, amp)` thêm vào `cam.cx/cy` trên nhịp tác động, `DreadPulse` cho kinh sợ. Dùng hạn chế — một nhấn mỗi nhịp.
+- **Đa dạng góc máy ảnh.** Mỗi cảnh phải có chuyển động máy ảnh hoặc thay đổi góc. Tránh các cảnh tĩnh — pan, zoom, hoặc thay đổi góc nhìn mỗi vài giây để giữ người xem tham gia. Các cảnh tĩnh dài là bẫy; nếu cảnh kéo dài >5 giây, nó phải có một số chuyển động máy ảnh (dolly, push, pull, hoặc quỹ đạo).
 
-### 5. Storyboard render on GitHub Actions
+### 5. Render storyboard trên GitHub Actions (nếu user đề cập đến)
 
-Commit the shot files (`episode.json`, `shots.tsx`, `index.tsx`, `timeline.json`, `plan.json`) and push to
-trigger a storyboard render on GitHub Actions. The workflow splits the timeline into chunks and renders
-still frames in parallel (multi-threaded) to generate a storyboard. This runs on CI — never locally,
-as local machines are too weak for this workload. Storyboard is **one image per scene**: add
-`scenes.json` (`{scenes:[{id, file, from, to, key}]}`, `key` = representative shot id) to the episode
-dir; each scene renders the middle frame of its key shot (`scene-<id>.png`). Without `scenes.json`
-the workflow falls back to one image per shot.
+Commit các file cảnh (`episode.json`, `shots.tsx`, `index.tsx`, `timeline.json`, `plan.json`) và push để kích hoạt render storyboard trên GitHub Actions. Workflow chia timeline thành các phần và render các khung tĩnh song song (đa luồng) để tạo storyboard. Điều này chạy trên CI — không bao giờ cục bộ, vì máy cục bộ quá yếu cho khối lượng công việc này. Storyboard là **một ảnh mỗi cảnh**: thêm `scenes.json` (`{scenes:[{id, file, from, to, key}]}`, `key` = id cảnh đại diện) vào thư mục tập; mỗi cảnh render khung giữa của cảnh khóa của nó (`scene-<id>.png`). Không có `scenes.json` workflow trả lại một ảnh mỗi cảnh.
 
-**Agent must wait for render automatically** — after pushing, run `ci_wait.py <slug>` to poll until the
-GitHub Actions render completes, then auto-fetch the artifact. Do not ask the user to wait or manually check the render status.
+**Agent phải đợi render tự động** — sau khi push, chạy `ci_wait.py <slug>` để thăm dò cho đến khi render GitHub Actions hoàn thành, sau đó tự động tải xuống artifact. Không yêu cầu người dùng đợi hoặc kiểm tra thủ công trạng thái render.
 
 ```bash
-cd studio && python ../scripts/ci_wait.py <slug>   # poll until render completes, then auto-fetch
+cd studio && python ../scripts/ci_wait.py <slug>   # thăm dò cho đến khi render hoàn thành, sau đó tự động tải xuống
 ```
 
-The script will wait for the render to complete and automatically download the storyboard artifact to
-`studio/out/<slug>/ci/storyboard/`.
+Script sẽ đợi render hoàn thành và tự động tải xuống artifact storyboard vào `studio/out/<slug>/ci/storyboard/`.
 
-Review the storyboard images in `studio/out/<slug>/ci/storyboard/`. Check:
-- Camera angle variety (continuous changes, no long static shots)
-- Character blocking and continuity
-- Scene composition and depth
-- Overall visual quality
+Xem lại các ảnh storyboard trong `studio/out/<slug>/ci/storyboard/`. Kiểm tra:
+- Đa dạng góc máy ảnh (thay đổi liên tục, không có cảnh tĩnh dài)
+- Chặn nhân vật và liên tục
+- Thành phần cảnh và chiều sâu
+- Chất lượng hình ảnh tổng thể
 
-If the storyboard needs fixes:
-1. Adjust the shots code (`shots/p{n}c{m}.tsx`)
-2. Commit and push again
-3. Run `ci_wait.py <slug>` to wait for the new render
-4. Review the downloaded storyboard again
+Nếu storyboard cần sửa:
+1. Điều chỉnh code cảnh (`shots/p{n}c{m}.tsx`)
+2. Commit và push lại
+3. Chạy `ci_wait.py <slug>` để đợi render mới
+4. Xem lại storyboard đã tải xuống lại
 
-Repeat this loop until the storyboard meets quality standards. Then **pause and show the storyboard to the
-user**. Wait for their approval:
-- If they say OK → proceed to Step 6 (Sound)
-- If they request changes → apply their feedback and repeat the storyboard loop
+Lặp lại vòng lặp này cho đến khi storyboard đạt tiêu chuẩn chất lượng. Sau đó **dừng và hiển thị storyboard cho người dùng**. Đợi sự chấp thuận của họ:
+- Nếu họ nói OK → tiếp tục Bước 6 (Âm thanh)
+- Nếu họ yêu cầu thay đổi → áp dụng phản hồi của họ và lặp lại vòng lặp storyboard
 
-### 6. Sound
+### 6. Âm thanh
 
-Read `references/sound.md`. Add `sound` to `episode.json`: clips (prompt and length), one event per visible
-action cued to its shot, ambiences, music bed, levels. Reuse `library/sfx/` clips verbatim (same name + prompt +
-seconds) to spend $0 — check first:
+Đọc `references/sound.md`. **Tham khảo `script/<slug>/script/scriptNN.txt` tương ứng**: mỗi phân cảnh có gợi ý `[SFX]/[BGM]` (tên hiệu ứng, nhạc nền, chuyển trạng thái âm thanh) — dùng chúng làm cơ sở viết `sound` trong `episode.json`. Thêm `sound` vào `episode.json`: clips (prompt và độ dài), một sự kiện mỗi hành động nhìn thấy được đánh dấu theo cảnh của nó, âm thanh, nhạc nền, mức độ. Tái sử dụng các clip `library/sfx/` nguyên trạng (cùng tên + prompt + giây) để tiêu $0 — kiểm tra trước:
 
 ```bash
 cd studio && python ../scripts/sfx.py <slug> --dry
 python ../scripts/sfx.py <slug>
-python ../scripts/mixcheck.py <slug>   # no sound event within 3 dB of a spoken line
+python ../scripts/mixcheck.py <slug>   # không có sự kiện âm thanh trong 3 dB của một dòng được nói
 ```
 
-Cues are shot ids (`P1S3`, `P1S3+2`), frames (`f:46`) and seconds (`s:1.5`) — there is no `words.json`, so cue
-on shot boundaries or fixed offsets, not on individual words.
+Các đánh dấu là shot id (`P1S3`, `P1S3+2`), khung hình (`f:46`) và giây (`s:1.5`) — không có `words.json`, nên đánh dấu trên ranh giới cảnh hoặc bù đắp cố định, không phải trên từng từ.
 
-### 7. Final video render on GitHub Actions and hand over
+### 7. Render video cuối cùng trên GitHub Actions và bàn giao
 
-After storyboard approval and sound design, render the final video on CI — push to `main` or dispatch
-`.github/workflows/render-what-if.yml` with the slug. Commit `episode.json`, `shots.tsx`, `index.tsx`,
-`timeline.json` and `plan.json` under the episode dir; `public/` audio stays gitignored. The workflow
-renders silent chunks in parallel and uploads `what-if-<slug>-video` + `what-if-<slug>` artifacts — see
-"Rendering on GitHub Actions" below for the fetch + audio-mux recipe.
+Sau khi chấp thuận storyboard và thiết kế âm thanh, render video cuối cùng trên CI — push vào `main` hoặc dispatch `.github/workflows/render-what-if.yml` với slug. Commit `episode.json`, `shots.tsx`, `index.tsx`, `timeline.json` và `plan.json` dưới thư mục tập; âm thanh `public/` vẫn gitignored. Workflow render các phần âmless song song và tải lên artifacts `what-if-<slug>-video` + `what-if-<slug>` — xem "Rendering on GitHub Actions" bên dưới cho công thức tải xuống + mux âm thanh.
 
-**After pushing, stop.** The render takes tens of minutes — end the turn and wait for the user to say the
-GitHub render is done before fetching artifacts or muxing audio.
+**Sau khi push, dừng.** Render mất hàng chục phút — kết thúc lượt và đợi người dùng nói render GitHub đã xong trước khi tải xuống artifacts hoặc mux âm thanh.
 
-## Rendering on GitHub Actions
+## Rendering trên GitHub Actions
 
-**All renders — video and stills/images — happen here, never on the local machine.** `.github/workflows/render-what-if.yml` renders the video on GitHub-hosted runners; push to `main` or dispatch
-it with a slug. The workflow is **video-only**: it never calls the voice or sound APIs, so it costs no quota or
-credits. It produces a **silent** `<slug>-final.mp4` plus `report.json` as artifacts; mux the voice/sfx/music
-stems onto it locally afterwards.
+**Tất cả render — video và ảnh/tĩnh — diễn ra ở đây, không bao giờ trên máy cục bộ.** `.github/workflows/render-what-if.yml` render video trên runners được lưu trữ GitHub; push vào `main` hoặc dispatch nó với slug. Workflow là **chỉ video**: nó không bao giờ gọi các API giọng nói hoặc âm thanh, nên không tốn quota hoặc tín dụng. Nó tạo ra một `<slug>-final.mp4` **âmless** cộng với `report.json` như artifacts; mux các stems giọng nói/sfx/nhạc vào nó cục bộ sau đó.
 
-How it works: a `plan` job reads `timeline.json`'s `total` frames and splits into ~320-frame chunks (cap 20);
-a `render` matrix job runs `npx remotion render --frames=start-end` per chunk in parallel; a `join` job
-concatenates the parts with ffmpeg and runs `master.py <slug> --skip-render` (silent renders skip loudnorm). A
-concurrency group cancels stale runs on re-push. Use Python 3.12 in CI — 3.9 is unavailable on current Ubuntu
-runner images.
+Cách nó hoạt động: một công việc `plan` đọc khung `total` của `timeline.json` và chia thành các phần ~320 khung (tối đa 20); một công việc ma trận `render` chạy `npx remotion render --frames=start-end` mỗi phần song song; một công việc `join` nối các phần với ffmpeg và chạy `master.py <slug> --skip-render` (render âmless bỏ qua loudnorm). Nhóm đồng thời hủy các chạy cũ khi re-push. Dùng Python 3.12 trong CI — 3.9 không có sẵn trên hình ảnh runner Ubuntu hiện tại.
 
-Fetch the artifacts with `python scripts/ci_fetch.py <slug>` (or `ci_wait.py <slug>` to poll until the HEAD
-render finishes, then auto-fetch). `what-if-<slug>-video` holds the silent `<slug>-final.mp4`;
-`what-if-<slug>` holds `report.json`. The artifact API needs a token even on public repos — `ci_fetch.py`
-handles that with aria2 multi-connection ranges (fast) or curl.
+Tải xuống các artifact với `python scripts/ci_fetch.py <slug>` (hoặc `ci_wait.py <slug>` để thăm dò cho đến khi render HEAD hoàn thành, sau đó tự động tải xuống). `what-if-<slug>-video` giữ `<slug>-final.mp4` âmless; `what-if-<slug>` giữ `report.json`. API artifact cần token ngay cả trên repos công khai — `ci_fetch.py` xử lý đó với các phạm vi kết nối nhiều aria2 (nhanh) hoặc curl.
 
-**Finishing the audio locally — one command, no loudnorm iteration** (the summed stems can clip, so the
-limiter is required):
+**Hoàn thành âm thanh cục bộ — một lệnh, không lặp lại loudnorm** (các stems tổng có thể clip, nên bộ giới hạn là cần thiết):
 
 ```bash
 cd studio
@@ -293,19 +185,17 @@ ffmpeg -i out/<slug>/ci/video/<slug>-final.mp4 \
   out/<slug>/<slug>-final.mp4
 ```
 
-(`<voiceVol>`/`<sfxVol>`/`<musicVol>` are `audio.*Vol` in `timeline.json`.) Skip stems that don't exist.
-Do **not** use `-shortest`. Result lands around -15 to -16 LUFS; only run `master.py <slug> --skip-render`
-for a true -14 LUFS pass if asked.
+(`<voiceVol>`/`<sfxVol>`/`<musicVol>` là `audio.*Vol` trong `timeline.json`.) Bỏ qua các stems không tồn tại. Không dùng `-shortest`. Kết quả khoảng -15 đến -16 LUFS; chỉ chạy `master.py <slug> --skip-render` cho một lần vượt qua -14 LUFS thực nếu được yêu cầu.
 
-## Where an episode lives
+## Nơi một tập sống
 
-| Path | What |
+| Đường dẫn | Cái gì |
 |---|---|
-| `script/<slug>/pageN.txt`, `speakers.json` | The user's script, split into pages, plus the quote/style spec |
-| `studio/src/episodes/<slug>/plan.json` | Shot list with cue text per shot (written by plan_srt.py) |
-| `studio/src/episodes/<slug>/episode.json`, `timeline.json` | Episode metadata and shot timing (written by plan_srt.py; `sound` added by hand) |
-| `studio/src/episodes/<slug>/shots/p{n}c{m}.tsx`, `shots.tsx`, `index.tsx` | The drawing: one component per scene, merged shot map |
-| `studio/public/<slug>/voice_pN.wav`, `voice.wav`, `sfx.wav`, `music.wav` | Generated audio (gitignored) |
+| `script/<slug>/script/scriptNN.txt`, `page/pageN.txt`, `speakers.json` | Kịch bản của người dùng: bản gốc chia theo chương, các trang lồng tiếng, và thông số trích dẫn/phong cách |
+| `studio/src/episodes/<slug>/plan.json` | Danh sách cảnh với văn bản đánh dấu mỗi cảnh (được viết bởi plan_srt.py) |
+| `studio/src/episodes/<slug>/episode.json`, `timeline.json` | Metadata tập và thời gian cảnh (được viết bởi plan_srt.py; `sound` được thêm thủ công) |
+| `studio/src/episodes/<slug>/shots/p{n}c{m}.tsx`, `shots.tsx`, `index.tsx` | Vẽ: một component mỗi cảnh, bản đồ cảnh hợp nhất |
+| `studio/public/<slug>/voice_pN.wav`, `voice.wav`, `sfx.wav`, `music.wav` | Âm thanh được tạo (gitignored) |
 | `studio/out/<slug>/` | renders, costs.json, report.json, turns_pN.json |
-| `I:\My Drive\audiovideo\audio\pageN.wav`, `caption\pageN.srt` | The hand-over folders: voice out, captions in |
-| `studio/library/sfx/` | Every generated sound clip, shared by all episodes |
+| `I:\My Drive\audiovideo\audio\pageN.wav`, `caption\pageN.srt` | Các thư mục bàn giao: giọng nói ra, phụ đề vào |
+| `studio/library/sfx/` | Mọi clip âm thanh được tạo, được chia sẻ bởi tất cả các tập
