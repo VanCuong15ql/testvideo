@@ -1,0 +1,31 @@
+shortdesignP1S14 — "dơ tay đón quả thứ ba. Phía sau ống kính, bạn nổi réo." — f1648-1750 (~3.4s)
+Trang: P1 → script01.txt | cues: "đón quả thứ ba" t0-24; "sau ống kính nổi réo" t24-102
+
+BỐI CẢNH / ÁNH SÁNG:
+- Parlor. Cú bắt bóng vàng chốt; rồi máy lật sang "phía sau ống kính" — Evelyn/Mom reo.
+- Nửa sau: góc qua vai Mom-camcorder nhìn về phía Leo+Evelyn đang reo — khán giả "ở trong" buổi quay.
+
+NHÂN VẬT & CHẶN:
+- Leo: tay vươn chụp bóng vàng (catch squash ~t15), expr shock→joy; bóng đỏ vẫn kẹp giữa chân.
+- Evelyn: mép trái, tay giơ lên reo (arms up backOut), expr happy→laugh (smug/happy).
+- Mom: foreground camcorder — góc qua vai (silhouette vai + camcorder lớn ở mép trái-dưới frame) ở nửa sau.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-10: bóng vàng đáp tay Leo — catch squash + Sparkle; tay cậu giơ cao quả bóng.
+- t10-24 ("đón quả thứ ba"): máy zoom nhanh vào cú bắt (impact frame nhẹ: s bump); bóng vàng trong tay giơ lên.
+- t24-65 ("Phía sau ống kính"): whip-pan/máy lật sang bên Mom-camcorder — góc qua vai: lưng Mom + camcorder chiếm trái-dưới, trong frame thấy Leo giơ bóng + Evelyn reo.
+- t65-95 ("bạn nổi réo"): Evelyn giơ cả hai tay reo (backOut), miệng cười to; Leo nhảy/bật cười (expr happy, squash nhỏ); Mom (qua vai) lắc camcorder nhẹ.
+- t95-102: giữ khoảnh khắc reo — kết thúc bằng máy kéo nhẹ ra (s 2.4→2.0) → S15 montage.
+
+CAMERA:
+- t0-24: cx→LEO tay bắt (~LEO1.x+40, LEO1.y-140), s→2.8 (impact).
+- t24-40: whip sang Mom-camcorder (cx→~620, cy→~760, s→1.6) + shake(t,26,10,6).
+- t40-102: giữ góc qua vai, s 1.6→1.8 chậm.
+
+SFX / NHỊP:
+- yarn_pop +25 (~t25): pop khi bắt được — khớp cú catch.
+- cheer_toddler +45 (~t45): tiếng reo — đặt đúng lúc Evelyn giơ tay ~t50.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: catch squash impact, whip-pan máy + shake, Evelyn arms-up reo, Leo joy bounce, camcorder foreground, Sparkle.
+- Đủ người: Leo + Evelyn + Mom (camcorder/qua vai).

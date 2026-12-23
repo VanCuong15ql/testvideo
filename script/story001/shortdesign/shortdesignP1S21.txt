@@ -1,0 +1,31 @@
+shortdesignP1S21 — "Những tuần đầu, bạn kéo xô lắc mặt đến mức. Lên tới nơi, chẳng còn nổi một ngụm nước tưới" — f2542-2710 (~5.6s)
+Trang: P1 → script01.txt | cues: "kéo xô lắc" t53-114; "chẳng còn một ngụm" t114-168
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell. Leo 5 tuổi đứng cạnh giếng kéo dây/xô — những tuần đầu vất vả.
+- Xô nước: bucketY gần đáy (nước ít — "chẳng còn nổi một ngụm").
+- Thời gian trôi: montage nhanh "những tuần đầu" — có thể 2-3 nhịp kéo lặp.
+
+NHÂN VẬT & CHẶN:
+- Leo: đứng mép giếng, hai tay nắm dây kéo xuống (hoặc lên — tùy cơ chế); expr tired→worried→determined.
+- Dây: từ pulley (WELL.y-160) xuống xô; Leo giữ đầu dây.
+- Evelyn: KHÔNG có trong shot này (để tập trung nỗ lực của Leo) — hoặc bóng nhỏ ở xa, chọn KHÔNG.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-9: vào medium Leo + giếng; Leo đã cầm dây, tư thế sẵn sàng.
+- t9-53 ("Những tuần đầu, bạn"): Tag "NHỮNG TUẦN ĐẦU" pop ~t20; Leo bắt đầu kéo — chu kỳ kéo: tay kéo xuống (rope căng), xô nhích lên ít (bucketY -30→-10?), lặp 2 lần; expr tired.
+- t53-114 ("kéo xô lắc mặt đến mức. Lên tới"): xô lắc mạnh (bucketRot ±10°), nước bắn tung tóe ít (vệt nước); Leo nghiêng người hết sức (tilt -8→-14), effort lines + mồ hôi (FloatLabel "hộc hộc"); máy rung rất nhẹ theo nhịp kéo.
+- t114-149 ("nơi, chẳng còn nổi"): xô lên tới miệng giếng — NHƯNG nước trong xô gần cạn: chỉ còn vệt nước mỏng đáy xô (vẽ ellipse nước rất dẹt trong xô); Leo nhìn xuống xô, expr disappointed→worried.
+- t149-168 ("một ngụm nước tưới"): cận xô — nước chỉ "lấp lánh một ngụm"; Tag nhỏ "HỤT!" pop ~t160; kết thúc trước montage kiên trì (S22).
+
+CAMERA:
+- t0-60: cx 1200, cy 680, s 1.9.
+- t60-168: cx 1230, cy 660, s 2.1→2.4 (push vào xô lúc cạn nước).
+
+SFX / NHỊP:
+- rope_creak +30 (~t30): đúng nhịp kéo đầu.
+- (rope_creak S22+25/+85 và water_splash S22+110 thuộc shot sau.)
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: chu kỳ kéo lặp + xô nhích, bucketRot lắc + văng nước, expr tired→worried, Tag ×2, máy push.
+- Nhân vật hiện tại: Leo; giếng+xô là prop chuyển động.

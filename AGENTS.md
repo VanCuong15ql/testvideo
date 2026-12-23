@@ -1,17 +1,19 @@
 # AGENTS.md
 
-Studio hoạt hình What If. Kịch bản truyện người dùng đưa + phụ đề SRT người dùng tự làm → một tập hoạt hình hoàn chỉnh
+Studio hoạt hình What If. Kịch bản truyện người dùng đưa → phụ đề SRT word-level do agent tự tạo bằng Whisper trên Colab GPU (MCP `colab-api`) → một tập hoạt hình hoàn chỉnh
 (Remotion + SVG, giọng Gemini TTS, hiệu ứng âm thanh ElevenLabs). **Đọc `.devin/skills/what-if-animation/SKILL.md` trước. File này là bản đồ và bảng lệnh nhanh; `references/` chứa chi tiết từng bước.
 
 ## Bố cục
 
-- Skill — `.devin/skills/what-if-animation/SKILL.md` (quy trình: chia trang kịch bản → lồng tiếng → phụ đề người dùng →
-  plan_srt → shots → storyboard trên CI (nhiều luồng, lặp đến khi duyệt) → âm thanh → render trên CI; bắt buộc phải
-  có lượt storyboard trước video cuối) và luồng render trên GitHub Actions. Làm theo đúng thứ tự.
+- Skill — `.devin/skills/what-if-animation/SKILL.md` (quy trình: chia trang kịch bản → lồng tiếng → phụ đề Whisper
+  trên Colab → plan_srt → shots → storyboard trên CI (nhiều luồng, lặp đến khi duyệt) → âm thanh → render trên CI;
+  bắt buộc phải có lượt storyboard trước video cuối) và luồng render trên GitHub Actions. Làm theo đúng thứ tự.
 - `references/` — look.md, kit.md, sound.md, voice.md, traps.md (bước nào gọi thì đọc file đó).
-- `scripts/` — các script của quy trình (Python 3.9+, numpy+Pillow; **không dùng Whisper** — thời gian lấy từ
-  SRT của người dùng): `voice_story.py` (truyện nhiều trang), `plan_srt.py` (lập kế hoạch từ SRT người dùng — trình
-  lập kế hoạch duy nhất), `voice.py`, `plan_story.py`+`plan.py` (luồng truyện ngắn cũ), `sfx.py`, `mixcheck.py`,
+- `scripts/` — các script của quy trình (Python 3.9+, numpy+Pillow; **Whisper chỉ chạy trên Colab, không ở máy** —
+  thời gian lấy từ SRT word-level do `whisper_colab.py` tải về): `voice_story.py` (truyện nhiều trang),
+  `plan_srt.py` (lập kế hoạch từ SRT — trình lập kế hoạch duy nhất; tự gộp cue từng-từ thành cụm câu, giữ
+  timestamp từng từ trong `cues[].words`), `whisper_colab.py` (prep/push/fetch audio ↔ Colab runtime qua
+  Jupyter contents API), `voice.py`, `plan_story.py`+`plan.py` (luồng truyện ngắn cũ), `sfx.py`, `mixcheck.py`,
   `camaudit.py`+`bordercheck.py` (kiểm tra camera/lề đen), `ci_fetch.py` (tải artifact),
   `BipBipBip.py` (tiếng chuông khi xong việc — `ci_wait.py` gọi nó khi bản render về),
   `master.py`, `wi.py` (hàm dùng chung). Chạy các script phụ thuộc studio **từ thư mục `studio/`**.
@@ -20,7 +22,10 @@ Studio hoạt hình What If. Kịch bản truyện người dùng đưa + phụ 
   được tạo ra, bị gitignore), `out/<slug>/` (bản render, costs.json, report.json), `library/sfx/` (bộ đệm SFX,
   được commit).
 - `script/<slug>/` — `script/scriptNN.txt` (kịch bản gốc chia theo chương, giữ nguyên văn), `page/pageN.txt`
-  (các trang lồng tiếng) + `speakers.json` (định dạng truyện dài; `script.txt` ở thư mục gốc là văn bản gốc).
+  (các trang lồng tiếng), `audio/pageN.wav` (bản ghi âm Gemini TTS gốc — canonical, copy từ
+  `studio/public/<slug>/voice_pN.wav`), `caption/pageN.srt` (phụ đề word-level từ Whisper Colab)
+  + `speakers.json` (định dạng truyện dài) + `shortdesign/shortdesignP{n}S{k}.txt` (thiết kế đạo diễn
+  từng cảnh — viết TRƯỚC khi code shots, code bám sát; `script.txt` ở thư mục gốc là văn bản gốc).
 - `.github/workflows/render-what-if.yml` — render trên CI, chỉ làm video.
 
 ## Lệnh
@@ -47,15 +52,14 @@ python ../scripts/ci_wait.py <slug>               # chờ đến khi bản rende
 - Bộ xương nhân vật (`src/engine/rig.tsx`) dùng chung cho mọi tập — thay đổi API ảnh hưởng tất cả;
   xem lại bảng nhân vật (`npx remotion still src/index.ts Cast out/cast.png`) sau khi đổi ngoại hình.
 - Tập truyện dài chia kịch bản thành `script/<slug>/page/pageN.txt`, lồng tiếng từng trang bằng
-  `voice_story.py`, rồi **dừng lại chờ người dùng tự làm phụ đề** — đây là luồng truyện duy nhất
-  (`plan_story.py`+`plan.py` là luồng cũ). **Xóa hết mọi thứ trong `I:\My Drive\audiovideo\audio\` trước** —
-  bản thu cũ bị xóa hẳn, không sao lưu; thư mục chỉ được chứa file của lần chạy này. Sau đó chép từng
-  `studio/public/<slug>/voice_pN.wav` sang `I:\My Drive\audiovideo\audio\pageN.wav` và giao cho
-  người dùng. Người dùng làm SRT trong `I:\My Drive\audiovideo\caption\` rồi trả lời; không tạo mốc thời gian
-  từng chữ nào cả (`voice_story.py` không chạy Whisper).
-  Khi có SRT, lập kế hoạch bằng `python scripts/plan_srt.py <slug> --srt-dir "I:/My Drive/audiovideo/caption"`
-  (ghi plan.json/timeline.json/episode.json từ thời gian cue — không sửa thời gian của người dùng); các bẫy
-  của lần chạy thermos ở `references/traps.md` → "Captioned-story run".
+  `voice_story.py`, rồi **tự tạo phụ đề** — đây là luồng truyện duy nhất (`plan_story.py`+`plan.py` là luồng cũ).
+  Phụ đề do agent tạo bằng Whisper trên Colab GPU qua MCP `colab-api` (xem SKILL.md → "Phụ đề qua Colab Whisper"):
+  `whisper_colab.py <slug> prep` → runtime T4 → `push` (opus + page text) → `execute_code` transcribe
+  (`faster-whisper`, `word_timestamps=True`, `initial_prompt`=text trang) → `fetch` về
+  `script/<slug>/caption/pageN.srt` (một cue mỗi từ; audio gốc ở `script/<slug>/audio/pageN.wav`). Sau đó lập kế hoạch bằng
+  `python scripts/plan_srt.py <slug> --srt-dir script/<slug>/caption` — script tự gộp cue từng-từ thành cụm câu
+  và giữ timestamp từng từ trong `plan.json → cues[].words`; không sửa timestamp, chỉ sửa text SRT nếu Whisper
+  nghe sai từ; các bẫy của lần chạy thermos ở `references/traps.md` → "Captioned-story run".
   Khi dựng cảnh (`P{n}S{k}` → `script0n.txt`) và viết `sound`, luôn tham khảo `script/<slug>/script/scriptNN.txt`
   tương ứng — trong đó có gợi ý `[setting]`/`[VISUAL]`/`[SFX]/[BGM]` của người dùng.
 - **Bắt buộc có lượt storyboard trên CI.** Sau khi viết shots, kích hoạt render storyboard trên GitHub Actions

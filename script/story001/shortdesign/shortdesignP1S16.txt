@@ -1,0 +1,30 @@
+shortdesignP1S16 — "Còn bà Evelyn bắt gọn cả hai bằng một tay mà chẳng buồn dừng động tác rót trà chiều." — f1891-2038 (~4.9s)
+Trang: P1 → script01.txt | cues: "bắt gọn cả hai bằng một tay" t7-109; "rót trà chiều" t109-147
+
+BỐI CẢNH / ÁNH SÁNG:
+- Parlor. Evelyn đứng cạnh bàn trà nhỏ (side table P(0.6,0.76,0.4)); 2 bóng đang bay tới.
+- Điểm nhấn: tay TRÁI bà bắt cả hai bóng; tay PHẢI vẫn rót trà — bình thản tuyệt đối.
+
+NHÂN VẬT & CHẶN:
+- Evelyn: medium, tay trái giơ đón 2 bóng, tay phải cầm ấm rót vào tách trên bàn.
+- Leo: mép trái frame, vừa tung xong, expr ngạc nhiên→tự hào (smug).
+- Bàn trà + tách đã có trong set (parlor side table).
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-7: 2 bóng đang bay (từ S15), Evelyn tay trái dang sẵn.
+- t7-46 ("Còn bà Evelyn bắt gọn"): 2 bóng đáp tay trái bà cùng lúc ~t25 — squash + Sparkle; expr smug; máy push vào tay bà.
+- t46-75 ("cả hai bằng một tay"): Tag "MỘT TAY" pop ~t50; cận tay trái ôm 2 bóng; tay phải cầm ấm trà.
+- t75-109 ("mà chẳng buồn dừng động tác"): ấm nghiêng rót — dòng trà chảy vào tách (path stroke vẽ theo pour); expr vẫn smug, mắt không rời tách.
+- t109-147 ("rót trà chiều"): rót xong, ấm đặt xuống nhẹ; tách đầy (mực trà dâng); clink nhỏ; kết thúc với Evelyn nhấp trà 1 ngụm nhỏ — "chiều" ấm áp.
+
+CAMERA:
+- t0-46: cx EV.x-40, cy EV.y-140, s 2.2 (theo 2 bóng tới tay).
+- t46-147: cx→EV.x+20, cy→EV.y-160, s→2.4 (giữ cận tay+ấm; bàn trà mép dưới frame).
+
+SFX / NHỊP:
+- pour_tea +30 (~t30): đúng lúc ấm nghiêng.
+- clink +70 (~t70): tách chạm bàn / ấm đặt xuống.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: 2 bóng bắt đồng thời squash, Tag pop, ấm rót (dòng trà vẽ), tách đầy, expr smug bất động, máy push.
+- Đủ người: Evelyn chính; Leo mép trái (vẫn render).

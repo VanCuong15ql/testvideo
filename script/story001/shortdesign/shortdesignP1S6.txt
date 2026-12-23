@@ -1,0 +1,27 @@
+shortdesignP1S6 — "bà lén cúi nhìn chiếc đồng hồ bỏ túi." — f644-723 (~2.6s)
+Trang: P1 → script01.txt | cues: "đồng hồ bỏ túi" t54-79
+
+BỐI CẢNH / ÁNH SÁNG:
+- Medium trên Evelyn + insert macro đồng hồ bỏ túi (PocketWatch) trong lòng bàn tay bà.
+- Nửa đầu: bà cúi nhìn xuống (headTilt tăng); nửa sau: macro watch — mặt đồng hồ quay kim giây nhanh.
+
+NHÂN VẬT & CHẶN:
+- Evelyn: medium, tay phải cầm/mở watch trước ngực; tay trái có thể che nhẹ.
+- Baby ngoài khung (hoặc mép dưới).
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-15: tiếp S5 — máy ở cận mặt, bà cúi đầu xuống (headTilt 10→22°, look hướng xuống).
+- t15-45 ("bà lén cúi nhìn"): máy pull back nhẹ + hạ (cy tăng) lộ cổ tay + watch trong tay bà; watch opacity/scale pop vào ~t35.
+- t45-72 ("chiếc đồng hồ bỏ túi"): chuyển sang macro PocketWatch (có thể giữ trong cùng frame, scale lớn tại vị trí tay) — kim giây quay nhanh, kim phút ở 12 (00:04.2), mặt sáng.
+- t72-79: giữ macro, nắp sau lật hé (open→0.3) gợi cơ chế lên dây cót.
+
+CAMERA:
+- t0-30: cx EV_POS.x+10, cy EV_POS.y-170 → cy+40 (ngả xuống theo mắt bà), s 2.8→2.2.
+- t30-79: neo vào watch world pos (wx,wy), s→3.2 (macro).
+
+SFX / NHỊP:
+- watch_tick ở +40 (đã cấu hình, onset P1S8): tiếng "tích-tắc" rõ mồn một — kim giây nên đang quay đúng lúc này.
+
+NGÂN SÁCH KEYFRAME:
+- ≥3: headTilt/look cúi, watch pop + kim quay, open nắp sau, máy 2 zoom.
+- Nhân vật hiện tại: Evelyn (full/medium); Baby không cần — insert có chủ đích.

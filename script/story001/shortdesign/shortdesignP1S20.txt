@@ -1,0 +1,29 @@
+shortdesignP1S20 — "Cháu muốn tự trồng giường hướng dương không? Mọc cao bao nhiêu và thưởng bấy nhiêu tiền ăn kem?" — f2371-2542 (~5.7s)
+Trang: P1 → script01.txt | cues: "trồng hướng dương" t15-76; "mọc cao thưởng kem" t88-171
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell, medium-close hai bà cháu. Bà đang "pitch" thương vụ vườn hướng dương.
+- Visual gợi ý: hình hướng dương non mọc cao dần + đồng xu kem — icon nhỏ pop theo lời.
+
+NHÂN VẬT & CHẶN:
+- Evelyn: expr happy→smug (thương lượng), tay phải chỉ giếng rồi vẽ vòng tròn "lớn" trên không; tay trái chống hông.
+- Leo: expr neutral→shock (mắt sáng khi nghe "tiền kem")→happy; headTilt theo.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-15: nối S19 — tay bà còn đang chỉ giếng; máy medium-close.
+- t15-52 ("Cháu muốn tự trồng"): BUBBLE thoại bà (Say screen-space): "Cháu muốn tự trồng vườn hướng dương không?" — bubble at ~t18, until ~t80.
+- t52-76 ("giường hướng dương không?"): icon HƯỚNG DƯƠNG non pop lên cạnh bà (DrawOn/scale spring ~t60): thân xanh + đĩa vàng nhỏ; bà gật đầu.
+- t76-126 ("Mọc cao bao nhiêu"): bubble 2: "Mọc cao bao nhiêu…" — bà giơ tay lên cao dần (armR a 40→160°), icon hoa mọc cao theo (scale y tăng); Tag nhỏ "CAO = THƯỞNG" pop ~t110.
+- t126-171 ("thưởng bấy nhiêu tiền ăn kem?"): bubble 3: "…bà thưởng bấy nhiêu tiền ăn kem?" — icon ĐỒNG XU kem pop ~t140 (circle vàng + chữ "KEM"); Leo expr shock→happy, mắt sáng (look lên bà); kết thúc với Leo gật đầu mạnh (headTilt) — nhận lời.
+
+CAMERA:
+- t0-60: cx 1120, cy 650, s 1.8.
+- t60-171: cx 1100, cy 640, s 1.8→2.0 (push nhẹ theo icon hoa mọc).
+- Bubble ở screen-space ngoài camT (đuôi chỉ đầu bà qua scr()).
+
+SFX / NHỊP:
+- Không event riêng; bubble pop tự có.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: 3 bubble thoại nối tiếp, icon hoa mọc theo tay bà, icon kem pop, expr Leo shock→happy, Tag.
+- Đủ người: Evelyn + Leo.

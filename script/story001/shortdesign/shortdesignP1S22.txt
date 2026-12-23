@@ -1,0 +1,29 @@
+shortdesignP1S22 — "hoa. Thế là ngày nào bạn cũng kiên trì kéo lại từ đầu cho đến khi mặt nước" — f2710-2869 (~5.3s)
+Trang: P1 → script01.txt | cues: "ngày nào cũng kiên trì" t51-145; "mặt nước" t145-159
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell. Montage "ngày nào cũng" — Leo kiên trì kéo lại từ đầu; xô dần đầy lên.
+- Cảm giác lặp ngày: có thể 2 chu kỳ kéo rõ ràng + bucketY tăng dần (xô lên cao hơn mỗi lần).
+- Ánh sáng có thể hơi khác giữa các nhịp (sáng sớm → trưa) — đơn giản: giữ nguyên, dùng Dust/ánh nắng.
+
+NHÂN VẬT & CHẶN:
+- Leo: cùng vị trí, nhưng pose thay đổi giữa các nhịp (mệt → quyết tâm → mệt → cười); expr tired→worried→determined→happy.
+- Evelyn: vẫn không có — shot này về sự kiên trì của Leo.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-51 ("hoa. Thế là ngày"): nối S21 — xô cạn; Leo không bỏ cuộc: đứng dậy, phủi tay, nhìn giếng (expr determined); Tag nhỏ "NGÀY LẠI TỚI" ~t30.
+- t51-113 ("nào bạn cũng kiên trì kéo lại từ đầu"): NHỊP 1 kéo mạnh (rope_creak +25 ~t25): tay Leo kéo hết cỡ, xô lên bucketY -60; văng nước; expr determined.
+- t81-145 ("cho đến khi mặt nước"): NHỊP 2 (rope_creak +85 ~t85): kéo tiếp — xô lên bucketY -120; nước trong xô đầy dần (ellipse nước to dần theo bucketY); nước bắn (water_splash +110 ~t110): một vệt nước lớn tung khi xô qua pulley.
+- t113-159 ("mặt nước"): xô treo cao gần pulley, nước bên trong lặng — chuẩn bị "phẳng như gương" (S23); máy pull ra nhẹ thấy toàn cảnh giếng; kết thúc.
+
+CAMERA:
+- t0-60: cx 1230, cy 660, s 2.2.
+- t60-159: cx 1250, cy 640, s 2.2→1.9 (pull ra khi xô lên cao — thấy pulley + trời).
+
+SFX / NHỊP:
+- rope_creak +25, +85 (đã cấu hình): hai nhịp kéo.
+- water_splash +110: đúng cú xô qua đỉnh.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: 2 nhịp kéo (pose + bucketY), nước trong xô đầy dần, văng nước splash, expr đổi qua các nhịp, Tag, máy pull-out.
+- Nhân vật hiện tại: Leo; giếng+xô+nước là prop chuyển động.

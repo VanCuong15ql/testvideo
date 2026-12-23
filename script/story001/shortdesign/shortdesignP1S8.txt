@@ -1,0 +1,29 @@
+shortdesignP1S8 — "Buổi tập đầu tiên của bạn chính thức bắt đầu khi bạn còn chưa kịp mở mắt." — f851-980 (~4.3s)
+Trang: P1 → script01.txt | cues: chia 5 cụm đều, kết "mở mắt" t124-129
+
+BỐI CẢNH / ÁNH SÁNG:
+- Pull-back về wide phòng sinh: toàn cảnh crib + Evelyn + Mom + Baby — "buổi tập số 1" chính thức.
+- Ánh sáng ấm lên nhẹ (veil giảm), như khép lại chương.
+
+NHÂN VẬT & CHẶN:
+- Evelyn: đứng cạnh crib, tay phải cầm watch (cất vào), tay trái vừa rời tay bé — expr smug tự tin.
+- Mom: giường phải, vẫn cười, có thể đã đặt phone xuống.
+- Baby: trong crib, mắt lim dim (blink=1), hai tay nắm chặt (grip 0.8), "ngủ" — FloatLabel "z z z".
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-21 ("Buổi tập đầu tiên"): máy pull back nhanh từ S7 (s 2.0→0.95, cx→960), lộ cả phòng; Tag "BUỔI TẬP SỐ 1" pop ~t25.
+- t21-76 ("của bạn chính thức bắt đầu"): Evelyn cất watch (tay hạ xuống), đứng thẳng, head up — tư thế "huấn luyện viên"; máy bắt đầu pan chậm phải để đưa Mom vào.
+- t76-124 ("khi bạn còn chưa kịp mở"): Baby vẫn ngủ say, ngực phập phồng; Mom vẫy tay chào/chụp thêm 1 tấm (phone giơ nhẹ); máy orbit nhẹ quanh crib (cx 960→1000).
+- t124-129 ("mắt"): Baby chớp mắt RẤT nhanh 1 lần rồi lại nhắm (blink pulse) — "chưa kịp mở mắt"; giữ 1 nhịp → cut sang S9 (parlor, 6 tháng sau).
+
+CAMERA:
+- t0-30: pull-back s 2.0→0.95.
+- t30-129: cx 960→1020, cy 560→545, s 0.95→1.05 (drift chậm, không đứng yên).
+
+SFX / NHỊP:
+- music-box kết thúc cụm; một "tách" máy ảnh nhỏ ở ~t90 (Mom chụp thêm) — không bắt buộc.
+- Đây là shot khép phân cảnh 1.1 — có thể thêm fade nhẹ? KHÔNG: bookend chỉ đầu/cuối video; chuyển cảnh bằng cut thường.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: pull-back máy, Tag pop, watch cất + pose Evelyn, Mom phone, baby blink-pulse, FloatLabel zzz.
+- Đủ người: Evelyn + Mom + Baby.

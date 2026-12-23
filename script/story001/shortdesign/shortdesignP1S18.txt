@@ -1,0 +1,29 @@
+shortdesignP1S18 — "Phía cuối vườn có một chiếc giếng đá thông với hồ nước ngầm." — f2182-2282 (~3.3s)
+Trang: P1 → script01.txt | cues: "giếng đá" t46-71; "hồ nước ngầm" t71-100
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell. Đẩy vào GIẾNG ĐÁ ở cuối vườn (WELL x1330 y700): vành đá, khung A gỗ, ròng rọc sắt, xô treo.
+- "Thông với hồ nước ngầm" — gợi ý: mặt nước trong giếng đen sâu; có thể thêm insert nhỏ nhìn xuống miệng giếng.
+
+NHÂN VẬT & CHẶN:
+- Leo: đứng mép trái giếng, ngước nhìn lên (expr tò mò); có thể chỉ tay.
+- Không ai khác.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-13: tiếp S17 — Leo đã dừng trước giếng; máy bắt đầu push vào giếng.
+- t13-46 ("Phía cuối vườn có"): wide→medium giếng; Tag "GIẾNG ĐÁ" pop ~t30; Leo bước tới mép giếng (x→1150), ngẩng đầu nhìn pulley.
+- t46-71 ("một chiếc giếng đá"): cận vành đá + pulley quay chậm (rot theo t); xô đung đưa nhẹ; máy orbit quanh giếng (cx 1240→1300).
+- t71-92 ("thông với hồ nước ngầm"): INSERT nhanh — nhìn xuống miệng giếng: ellipse nước đen + gợn nhẹ + chữ "hồ ngầm?" nhỏ? HOẶC đơn giản: máy hạ xuống mặt nước trong giếng (ellipse #1E3038) với shimmer; Tag nhỏ "HỒ NGẦM" gợi ý ~t85.
+- t92-100: giữ mặt nước tối + ripple — kết thúc trước S19 (sinh nhật).
+
+CAMERA:
+- t0-46: cx 1200→1280, cy 640→620, s 1.0→1.5.
+- t46-100: cx 1300, cy 620→660 (hạ vào miệng giếng), s 1.5→1.9.
+- Insert "hồ ngầm": có thể là ellipse nước phóng to trong frame (scale trick) thay vì cut — chọn phóng to ellipse nước ở giữa frame ~t80-100.
+
+SFX / NHỊP:
+- Không event riêng; sea_amb tiếp tục; một "tích" pulley nhẹ không bắt buộc.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: push vào giếng, Tag pop, pulley quay + xô đung, insert mặt nước đen, Leo ngước.
+- Nhân vật hiện tại: Leo; giếng là "nhân vật" thứ hai (prop có chuyển động).

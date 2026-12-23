@@ -1,0 +1,29 @@
+shortdesignP1S11 — "Đến quả thứ ba, bạn cúi xuống nhìn hai tay mình." — f1244-1336 (~3.1s)
+Trang: P1 → script01.txt | cues: "quả thứ ba" t14-44; "cúi nhìn hai tay" t47-92
+
+BỐI CẢNH / ÁNH SÁNG:
+- Parlor. Cận Leo: hai bóng len (đỏ+xanh) đang nằm trong tay cậu; bóng vàng thứ ba bay tới từ phải.
+- Máy đẩy sát mặt + tay — khán giả thấy "à chỉ có hai tay".
+
+NHÂN VẬT & CHẶN:
+- Leo: ngồi thảm; đầu cúi xuống nhìn hai tay (headTilt/tilt nhẹ, look xuống); expr neutral→worried→confused.
+- Evelyn: mép phải frame, tay vừa tung bóng vàng, nụ cười "đố" — bà đang thử cậu.
+- Hai bóng cũ nằm trong lòng tay Leo (prop YarnBall tại vị trí tay).
+
+KEYFRAME THEO MÓC THỜI GIAN:
+- t0-14: bóng vàng rời tay bà ~t5 (yarn_pop +10 đã cấu hình — pop nhẹ khi tung).
+- t14-44 ("Đến quả thứ ba"): bóng vàng bay chậm về phía Leo, arc cao; máy zoom vào Leo (s 1.8→2.6).
+- t44-79 ("bạn cúi xuống nhìn"): Leo cúi đầu nhìn hai tay — pose headTilt 10→18°, look hướng xuống; 2 bóng đỏ/xanh lộ rõ trong tay; dấu "?" pop trên đầu ~t60 (spring, circle + text).
+- t79-92 ("hai tay mình"): giữ — Leo nhìn xuống, bóng vàng sắp tới; Tag "HAI BÀN TAY" pop ~t80; kết thúc ngay trước cú đón (S13).
+
+CAMERA:
+- t0-44: cx 940, cy 620, s 1.8→2.4 (push theo bóng vàng).
+- t44-92: cx→LEO1.x+10, cy→LEO1.y-90, s→2.8 (cận mặt+tay).
+
+SFX / NHỊP:
+- yarn_pop +10: tiếng tung bóng vàng.
+- "?" pop visual; không SFX.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: bóng vàng arc, headTilt/look cúi, "?" pop, Tag pop, expr worried, máy zoom 2 nấc.
+- Đủ người: Leo chính; Evelyn mép phải (vẫn render).

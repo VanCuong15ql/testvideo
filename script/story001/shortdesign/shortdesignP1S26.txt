@@ -1,0 +1,28 @@
+shortdesignP1S26 — "Bà Evelyn thò đầu qua cửa sổ bếp, cười bình thản." — f3240-3374 (~4.5s)
+Trang: P1 → script01.txt | cues: "thò đầu qua cửa sổ bếp" t30-100; "cười bình thản" t101-134
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell — góc cửa sổ bếp nhà bà (GARDEN.window x240 y560). Evelyn thò đầu ra, bình thản.
+- Đối lập: Leo đang hoảng ở giếng (xa phải), bà ở cửa sổ (trái) — máy chọn bà làm chủ thể.
+
+NHÂN VẬT & CHẶN:
+- Evelyn: nửa người trên trong cửa sổ (WindowEvelyn pattern từ p1c3 cũ — shoulders-up + che chân dưới sill); expr neutral→happy→smug (cười điềm tĩnh).
+- Leo: nhỏ ở mép phải (đứng cạnh giếng nhìn về phía bà), expr worried — vẫn render (quy tắc mọi người hiện tại).
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-30: vào cận cửa sổ — Evelyn đang trong bếp, tay cầm cốc trà; máy zoom vào cửa sổ (cx→WIN_C.x).
+- t30-77 ("Bà Evelyn thò đầu"): bà nghiêng người ra cửa sổ (đầu nhô ra, shoulders-up rõ); expr chuyển sang cười nhẹ (happy); clink +55 (~t55): tiếng cốc trà chạm — bà nhấp trà.
+- t77-100 ("qua cửa sổ bếp"): bà ngó xuống vườn về phía giếng (look xuống-phải), đầu hơi nghiêng tò mò; rèm cửa khẽ động.
+- t100-134 ("cười bình thản"): mỉm cười ĐỀU — không hề lo lắng; expr smug nhẹ, headTilt nhỏ; Tag "BÌNH THẢN" pop ~t110 (chữ kịch tính nhẹ); kết thúc trước thoại Barnaby.
+
+CAMERA:
+- t0-60: cx WIN_C.x, cy WIN_C.y, s 1.4→1.8 (zoom vào cửa sổ).
+- t60-134: cx WIN_C.x+20, cy WIN.y+80, s 1.8→2.0.
+- Leo nhỏ vẫn trong frame phải nếu góc rộng đủ — nếu máy quá cận thì Leo ngoài khung (chấp nhận: shot chủ thể là bà; Leo quay lại S28).
+
+SFX / NHỊP:
+- clink +55: cốc trà.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: zoom cửa sổ, đầu thò ra, cười bình thản (expr đổi), clink trà, Tag, máy push.
+- Nhân vật hiện tại: Evelyn chính; Leo nếu trong frame.

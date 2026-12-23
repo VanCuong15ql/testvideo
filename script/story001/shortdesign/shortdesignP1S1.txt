@@ -1,0 +1,33 @@
+shortdesignP1S1 — "Điều gì xảy ra nếu bà nội bạn bí mật huấn luyện bạn suốt từ lúc bạn vừa cất tiếng khóc chào đời" — f0-154 (~5.1s)
+Trang: P1 → script01.txt (phân cảnh 1.1) | cues: 6 cụm từ, mở đầu bằng câu hỏi "điều gì xảy ra nếu…"
+
+BỐI CẢNH / ÁNH SÁNG:
+- Phòng sinh bệnh viện buổi sáng: tường xanh pastel, rèm trắng, nắng vàng xiên qua HOSP_WINDOW.
+- Crib gỗ trái-trung (CRIB_POS u0.3 w0.16), giường mẹ phải (hospBedSit 0.72/0.1), đồng hồ tròn trên tường (700,400).
+- Baby nằm trong crib (BABY_POS = cribTop 0.3,0.22), Evelyn đứng cạnh crib (cribSide 0.34,0.16), Mom ngồi giường.
+- SFX gợi ý: music-box piano, tiếng khóc chào đời tắt dần, "tách tách" màn trập (SFX đã có ở episode.json: title_boom ở +12).
+
+NHÂN VẬT & CHẶN:
+- Evelyn: đứng sau crib, hơi cúi nhìn xuống baby — tay phải giơ nhẹ về phía cũi (chuẩn bị đặt ngón út).
+- Mom: tựa đầu giường, tay ôm chăn, mặt mỉm cười mệt-mừng.
+- Baby: mắt nhắm (blink=1), thở nhẹ (squash/bob chậm), nắm tay nhỏ.
+- Không ai đi vào/ra — đây là establishing shot.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-10: fade-from-black tan (overlay đen opacity 1→0 trong 14f). Wide toàn phòng, máy từ từ push-in nhẹ.
+- t10-25 ("nếu bà nội bạn"): TitleCard "NẾU BÀ NỘI BÍ MẬT HUẤN LUYỆN BẠN?" hiện (accentT ~70); máy bắt đầu dolly chậm về phía crib.
+- t57-86 ("bí mật huấn luyện"): Evelyn cúi thấp hơn, tay phải hạ xuống gần mặt baby — khán giả thấy ý đồ lén.
+- t113-137 ("vừa cất tiếng khóc chào đời"): Baby chớp mắt lần đầu (blink 1→0.3 nhanh), Evelyn nhìn xuống — ánh mắt bà chuyển sang "huấn luyện viên".
+- t137-154: giữ cận dần vào crib + mặt Evelyn nghiêng — match-cut sang S2 (cùng hướng nhìn xuống).
+
+CAMERA:
+- camT: cx 960→890, cy 560→530, s 0.8→1.05 (push-in chậm 5s, có động cơ: tiến về chiếc nôi).
+- Cuối shot bắt đầu nghiêng xuống (cy tăng nhẹ) để nối S2 macro đồng hồ→nôi.
+
+SFX / NHỊP:
+- title_boom ở +12 (đã cấu hình). Nhạc music-box loop từ P1S1.
+- "khóc chào đời" tắt: Baby blink + ngực phập phồng chậm lại sau t120.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4 yếu tố: máy push-in, TitleCard, tay Evelyn hạ xuống, baby blink đầu tiên, bụi Dust trong nắng, rèm bay nhẹ (set có sẵn).
+- Mọi người hiện tại render đủ: Evelyn + Mom + Baby.

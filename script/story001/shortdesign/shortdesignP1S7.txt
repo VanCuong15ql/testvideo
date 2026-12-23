@@ -1,0 +1,28 @@
+shortdesignP1S7 — "4,2 giây, khả lắm. Giờ đổi sang tay trái nào." — f723-851 (~4.3s)
+Trang: P1 → script01.txt (thoại trực tiếp của Evelyn — dòng trong ngoặc kép) | cues: "4,2 giây" t19-71; "đổi sang tay trái" t71-128
+
+BỐI CẢNH / ÁNH SÁNG:
+- Medium-close Evelyn bên crib; đồng hồ vẫn trong tay phải bà. Baby trong crib, tay trái giơ sẵn.
+- Không khí "lớp học bí mật": ánh sáng ấm, chỉ hai người biết.
+
+NHÂN VẬT & CHẶN:
+- Evelyn: expr smug→happy khi khen; tay phải giữ watch, tay trái với sang phía baby (sang tay trái của bé).
+- Baby: trong crib, tay trái giơ lên (grip nhỏ), mắt lim dim.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-19: vào medium, bà nhìn watch rồi ngẩng lên nhìn baby — "4,2 giây" sắp đọc.
+- t19-71 ("4,2 giây, khả lắm"): BUBBLE thoại hiện (Say screen-space, đuôi chỉ đầu bà): "Bốn phẩy hai giây. Khá lắm." — expr happy, headTilt về 0, Tag "00:04.2" pop cạnh watch ~t30.
+- t71-111 ("Giờ đổi sang"): bubble text đổi/cue mới "Giờ đổi sang tay trái nào." (hoặc bubble thứ hai — Say hỗ trợ at/until; dùng 2 bubble nối tiếp).
+- t95-128 ("tay trái nào"): tay trái bà với sang trái tới nắm tay trái baby; máy pan nhẹ theo tay (cx dịch trái ~60); baby grip tay trái tăng.
+- t124-128: kết thúc với tay bà chạm tay bé — match sang S8 pull-back.
+
+CAMERA:
+- t0-70: cx≈EV_POS.x+30, cy≈EV_POS.y-160, s≈2.3.
+- t95-128: cx→EV_POS.x-30 (theo tay với sang), s→2.0 (rộng hơn chút để thấy cả hai tay).
+
+SFX / NHỊP:
+- Không SFX riêng; thoại đã có giọng. Tag "00:04.2" là chữ kinetic (UI Tag, không phải bubble).
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: 2 bubble thoại nối tiếp, Tag thời gian, tay bà với sang + baby grip, máy pan theo tay, expr happy→smug.
+- Đủ người: Evelyn + Baby (+Mom có thể mép phải, không bắt buộc).

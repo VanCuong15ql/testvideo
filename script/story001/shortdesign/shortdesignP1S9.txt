@@ -1,0 +1,30 @@
+shortdesignP1S9 — "6 tháng sau khi vừa biết ngồi vững, bà Evelyn rủ bạn chơi trò ném bóng len." — f980-1124 (~4.8s)
+Trang: P1 → script01.txt (phân cảnh 1.2 mở đầu) | cues: "6 tháng sau" t15-50; "ném bóng len" t115-144
+
+BỐI CẢNH / ÁNH SÁNG:
+- Phòng khách ấm cúng của Evelyn: thảm len giữa, lò sưởi trái, kệ sách phải, ấm chiều (Parlor set).
+- Leo 6 tháng = toddler ngồi bệt trên thảm (LEO1, scale ~0.55); Evelyn đứng sau thảm.
+- Ánh sáng cam chiều muộn + lửa lò sưởi flicker.
+
+NHÂN VẬT & CHẶN:
+- Leo: ngồi trên thảm (sitPose), quay về phía Evelyn, expr tò mò→vui.
+- Evelyn: đứng sau thảm (standAt 0.4,0.27), tay cầm 3 quả bóng len (đỏ/xanh/vàng) giơ ra như "bày hàng".
+- Mom: có thể ngồi ghế phụ ngoài lề — KHÔNG bắt buộc (shot này chỉ hai bà cháu).
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-15: cut từ bệnh viện — wide parlor, máy từ từ push (s 0.95→1.15); Leo ngồi chơi với 1 bóng trên thảm.
+- t15-50 ("6 tháng sau khi vừa biết ngồi vững"): Tag "6 THÁNG SAU" pop ~t25; Leo ngẩng lên nhìn bà; máy hạ thấp nhẹ (cy tăng) ngang tầm toddler.
+- t50-115 ("bà Evelyn rủ bạn"): Evelyn bước tới mép thảm (x trượt ~40 vào), giơ 3 bóng len lên — tay trái 1, tay phải 2; expr happy, headTilt -6° (vẫy).
+- t115-144 ("chơi trò ném bóng len"): Tag "TRÒ NÉM BÓNG LEN" pop ~t125; một bóng (đỏ) bắt đầu rời tay bà → arc nhẹ về phía Leo (bóng "mở màn", catch ở S10) — kết thúc shot với bóng đang bay.
+
+CAMERA:
+- t0-60: cx 960→930, cy 560→590, s 0.95→1.25 (push + hạ xuống ngang mặt Leo).
+- t60-144: giữ ~1.3, pan nhẹ theo tay bà giơ bóng (cx→900).
+
+SFX / NHỊP:
+- Nhạc pizzicato bắt đầu (nếu music_story đổi mood — hiện loop chung, giữ).
+- Một yarn_pop rất nhẹ ở ~t135 khi bóng rời tay (đã có clip 'yarn_pop'; event S10+20 lo quả 1 — quả mở màn này có thể dùng 'pop' nhỏ hoặc để S10 lo; chọn: KHÔNG thêm event, bóng bay chậm qua cut).
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: push-in máy, Tag ×2 pop, Evelyn giơ 3 bóng + bước tới, Leo expr tò mò→háo hức, bóng đỏ bắt đầu bay.
+- Đủ người: Leo + Evelyn.

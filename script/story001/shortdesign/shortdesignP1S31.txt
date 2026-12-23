@@ -1,0 +1,32 @@
+shortdesignP1S31 — "đối thủ của bạn là một sinh vật vô hình dưới đáy giếng. Bạn hỏi, nó to cỡ nào?" — f3873-3976 (~3.4s)
+Trang: P1 → script01.txt | cues: "đối thủ sinh vật vô hình" t5-89; "Bạn hỏi nó to cỡ nào" t89-103
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell. Shot kết page 1: Leo kéo dây nhưng xô KHÔNG nhúc nhích — "đối thủ vô hình" đang thắng.
+- Cảm giác vô hình: dây căng đơ, xô đứng yên, mặt nước trong xô phẳng — nhưng DÂY không động dù Leo kéo hết sức.
+- Kết thúc bằng echo câu hỏi "nó to cỡ nào?" — mở sang page 2.
+
+NHÂN VẬT & CHẶN:
+- Leo: hai tay kéo hết cỡ, người nghiêng (tilt), expr struggle→confused→worried; mắt nhìn xuống miệng giếng.
+- Evelyn: ở cửa sổ xa, nhấp trà, cười — "bà biết hết" (continuity).
+- "Sinh vật vô hình": KHÔNG vẽ — chỉ dây căng + xô đứng yên + có thể ripple rất nhẹ trong miệng giếng sâu.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-5: nối S30 — Leo đang kéo; máy medium.
+- t5-35 ("đối thủ của bạn"): Leo kéo MẠNH — tay gồng, người nghiêng hẳn; xô KHÔNG nhúc nhích (bucketY cố định); dây căng thẳng đơ; expr struggle.
+- t35-58 ("là một sinh vật"): Leo ngừng kéo, nhìn xuống miệng giếng (look xuống), expr confused; Tag "ĐỐI THỦ VÔ HÌNH" pop ~t50.
+- t58-89 ("vô hình dưới đáy giếng"): máy hạ xuống miệng giếng — mặt nước đen sâu + ripple nhẹ (có gì đó ở dưới); leo lùi nửa bước (x -30), expr worried→shock; rope_creak +40 (~t40) và clink +95 (~t95, bà nhấp trà).
+- t89-103 ("Bạn hỏi, nó to cỡ nào?"): Leo ngẩng lên nhìn cửa sổ bà (look lên), bubble nhỏ echo: "…nó to cỡ nào?" — at ~t92; Tag nhỏ "TO CỠ NÀO?" ~t98; kết thúc page 1 — có thể fade nhẹ 3-5f cuối? KHÔNG fade (chỉ bookend cuối video); kết bằng hold.
+
+CAMERA:
+- t0-58: cx 1220, cy 650, s 2.1.
+- t58-89: cx→1250, cy 660→680 (hạ vào miệng giếng), s 2.1→2.4.
+- t89-103: cx→1200, cy 640, s→2.0 (pull ra thấy Leo ngẩng lên bà).
+
+SFX / NHỊP:
+- rope_creek +40 (~t40): dây căng kêu.
+- clink +95 (~t95): bà nhấp trà trong cửa sổ — "bà biết".
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: kéo hết sức mà xô đứng yên (đối lập), expr struggle→confused→shock, Tag ×2, máy hạ vào giếng + pull ra, bubble echo, Evelyn trà.
+- Đủ người: Leo + Evelyn (xa).

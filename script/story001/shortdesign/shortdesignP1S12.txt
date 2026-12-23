@@ -1,0 +1,27 @@
+shortdesignP1S12 — "Rõ ràng mình chỉ có hai tay thôi mà. Trong đoạn băng cũ, mẹ bạn giữ lại." — f1336-1479 (~4.8s)
+Trang: P1 → script01.txt | cues: "hai tay thôi mà" t8-57; "đoạn băng cũ mẹ giữ lại" t57-143
+
+BỐI CẢNH / ÁNH SÁNG:
+- Hai lớp: (a) parlor hiện tại — Leo nhìn tay, bóng vàng vẫn đang bay tới; (b) INSET "băng cũ" — sepia film frame (mom quay bằng camcorder) chiếm giữa màn hình từ ~t57.
+- Inset: cùng parlor nhưng tint sepia + viền phim + sprocket holes + Tag "BĂNG CŨ — MẸ QUAY".
+
+NHÂN VẬT & CHẶN:
+- Lớp nền (parlor): Leo + bóng vàng + Evelyn, mờ đi (opacity 0.35) khi inset hiện.
+- Trong inset: Leo ngồi thảm (pose "đang nghĩ"), Mom đứng cầm camcorder quay, Evelyn mép.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-14: parlor rõ — Leo cúi nhìn tay, bóng vàng lơ lửng trên đầu (arc tạm dừng/slow-mo nhẹ).
+- t14-57 ("Rõ ràng mình chỉ có hai tay thôi mà"): máy siết vào 2 tay Leo (cx→tay, s→3.0); đếm "1…2" — hai bóng đỏ/xanh rung nhẹ trong tay; expr worried sâu hơn; bóng vàng vẫn treo (để nối S13).
+- t57-100 ("Trong đoạn băng cũ"): INSET film pop vào (spring scale 0.8→1, viền đen + sprocket); bên trong sepia: cùng khoảnh khắc nhưng máy inset đẩy vào mặt Leo đang nghĩ.
+- t100-143 ("mẹ bạn giữ lại"): trong inset Mom giơ camcorder (đèn đỏ nhấp nháy), quay cận mặt Leo; Tag "BĂNG CŨ — MẸ QUAY"; kết thúc inset giữ — S13 quay lại parlor thật và "2 giây suy nghĩ" diễn ra.
+
+CAMERA:
+- Ngoài: t0-57 push vào tay Leo (s→3.0); t57+ máy giữ nền mờ.
+- Trong inset: camT riêng s≈1.5, cx→LEO mặt.
+
+SFX / NHỊP:
+- Không event mới; nhạc nền. (Camcorder beep đã gán ở S13+60.)
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: push vào tay, 2 bóng rung, inset film pop + sprocket, camcorder Mom + đèn đỏ, Tag.
+- Nhân vật hiện tại: Leo + Evelyn nền; trong inset: Leo + Mom (+Evelyn).

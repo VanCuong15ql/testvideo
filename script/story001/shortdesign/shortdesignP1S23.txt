@@ -1,0 +1,29 @@
+shortdesignP1S23 — "trong xô phẳng lặng như gương. Cho tới một buổi sáng, sợi giày bỗng" — f2869-3031 (~5.4s)
+Trang: P1 → script01.txt | cues: "phẳng lặng như gương" t0-95; "một buổi sáng sợi giày bỗng" t95-162
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell. Xô đã đầy, treo yên — mặt nước "phẳng như gương" (highlight trắng + phản chiếu).
+- Buổi sáng: nắng sớm xiên (có thể tăng Glow mặt trời nhẹ), sương mỏng.
+- Nửa sau: sợi dây bắt đầu RUNG — hai nhịp nhẹ báo trước (setup cho S24).
+
+NHÂN VẬT & CHẶN:
+- Leo: đứng cạnh giếng, tay còn nắm dây; expr calm→alert (nghe thấy rung).
+- Evelyn: không có.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-34 ("trong xô phẳng lặng"): cận mặt nước trong xô — ellipse sáng phẳng + vệt sáng trắng; máy rất chậm push (s 2.4→2.8); Tag nhỏ "PHẲNG NHƯ GƯƠNG" pop ~t15 rồi mờ đi.
+- t34-95 ("như gương. Cho tới một buổi sáng"): pull ra medium — Leo đứng yên nhìn xô; không khí yên tĩnh; chim bay xa (vệt nhỏ); máy drift chậm.
+- t95-150 ("một buổi sáng, sợi giày bỗng"): dây bắt đầu rung NHẸ — bucketRot dao động ±2°, rope line hơi lệch; Leo ngẩng lên nhìn dây (look lên); expr neutral→chú ý; máy tighten nhẹ (s bump +0.1).
+- t150-162 ("giày bỗng" — tức sợi dây bỗng): rung mạnh hơn 1 nhịp (rot ±5°), xô đung đưa; Leo expr shock bắt đầu — kết thúc ngay trước 2 nhịp rõ (S24).
+
+CAMERA:
+- t0-34: cx WELL.x, cy WELL.y+40+bucketY(~-160), s 2.6→3.0 (macro nước).
+- t34-162: cx→1200, cy 640, s→2.0 (pull ra medium Leo).
+
+SFX / NHỊP:
+- Không event riêng; sự im lặng là điểm nhấn (sea_amb vẫn chạy nền).
+- Hai "cốc… cốc" knock_soft thuộc S24 (+44,+80).
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: macro nước gương + Tag, pull ra yên tĩnh, dây rung dần (bucketRot), expr Leo calm→alert→shock, máy 2 tốc độ.
+- Nhân vật hiện tại: Leo; xô+nước+dây là prop chuyển động.

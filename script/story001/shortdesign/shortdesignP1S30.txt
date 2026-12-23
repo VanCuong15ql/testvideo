@@ -1,0 +1,26 @@
+shortdesignP1S30 — "Từ hôm đó, mỗi sáng trước khi ăn," — f3776-3873 (~3.2s)
+Trang: P1 → script01.txt | cues: "Từ hôm đó mỗi sáng" t26-97
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell, buổi sáng sớm. Leo đã thành "đối thủ" của sinh vật vô hình — mỗi sáng kéo dây như nghi thức.
+- Montage ngắn: Leo đứng cạnh giếng, tư thế quyết tâm; có thể lặp 2 nhịp kéo ngắn.
+
+NHÂN VẬT & CHẶN:
+- Leo: đứng mép giếng, hai tay nắm dây kéo; expr smug/determined (đã quen — "đối thủ" của cậu); tóc/lông hơi rối vì tập buổi sáng.
+- Evelyn: có thể nhỏ ở cửa sổ xa với cốc trà (đã "chấp nhận" nghi thức) — optional, chọn CÓ cho continuity (bóng nhỏ trong cửa sổ).
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-26: vào medium Leo kéo dây; nắng sớm thấp (bóng dài); Tag "MỖI SÁNG" pop ~t15.
+- t26-73 ("Từ hôm đó, mỗi"): Leo kéo nhịp 1 — tay kéo xuống, xô nhích (bucketY nhích nhẹ); expr determined; máy theo tay kéo (cx micro).
+- t73-97 ("sáng trước khi ăn,"): nhịp 2 — Leo thở ra, nhìn giếng đáy (look xuống), nụ cười tự tin; rope_creak +35 (~t35) đặt ở nhịp kéo; kết thúc trước "đối thủ vô hình" (S31).
+
+CAMERA:
+- t0-97: cx 1220, cy 660, s 1.9→2.1 (push nhẹ theo Leo); một drift chậm lên (cy -20) để thấy cửa sổ bà xa.
+- Nắng sớm: có thể tăng opacity Glow mặt trời nhẹ (set đã có sun).
+
+SFX / NHỊP:
+- rope_creek +35 (~t35): nhịp kéo đầu.
+
+NGÂN SÁCH KEYFRAME:
+- ≥3: 2 nhịp kéo, Tag pop, expr determined, máy push+drift, Evelyn bóng xa (optional).
+- Nhân vật hiện tại: Leo chính; Evelyn optional trong cửa sổ.

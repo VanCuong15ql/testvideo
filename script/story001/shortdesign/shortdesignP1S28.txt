@@ -1,0 +1,27 @@
+shortdesignP1S28 — "Bạn hỏi, nó to cỡ nào?" — f3542-3638 (~3.2s)
+Trang: P1 → script01.txt | cues: "Bạn hỏi" t21-83; "nó to cỡ nào" t83-96
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell. Leo ngẩng nhìn lên cửa sổ bà (xa trái-trên) — câu hỏi nhỏ mà ý nghĩa lớn.
+- Góc máy thấp từ dưới lên (low angle): Leo nhỏ dưới, cửa sổ/bà trên — nhấn "to cỡ nào".
+
+NHÂN VẬT & CHẶN:
+- Leo: đứng mép giếng, đầu ngẩng lên (look hướng lên-trái), expr curious→worried; một tay chỉ lên.
+- Evelyn: nhỏ trong cửa sổ xa (hoặc chỉ cửa sổ trống + bóng bà) — bà mỉm cười nhìn xuống.
+- Đường nhìn: nét đứt từ mắt Leo lên cửa sổ (eyeline guide nhẹ).
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-21: vào low-angle Leo + giếng; máy thấp (cy cao → thấy trời + cửa sổ xa).
+- t21-83 ("Bạn hỏi, nó to"): bubble Leo: "Bà ơi, nó to cỡ nào?" — at ~t25; expr worried, đầu ngửa; eyeline nét đứt lên cửa sổ ~t50.
+- t83-96 ("cỡ nào?"): giữ — cậu chờ câu trả lời; Tag nhỏ "TO CỠ NÀO?" pop ~t88; kết thúc trước câu trả lời bằng hành động (S29).
+
+CAMERA:
+- t0-96: cx 1250, cy 700 (thấp — chân trời cao trong frame), s 1.4→1.6; cy hơi giảm (máy "ngẩng" theo Leo).
+- Eyeline: line đứt từ đầu Leo lên WIN_C — opacity 0.3.
+
+SFX / NHỊP:
+- Không event; im lặng chờ — nhấn punchline sắp tới.
+
+NGÂN SÁCH KEYFRAME:
+- ≥3: bubble thoại, low-angle máy, eyeline nét đứt, Tag, expr worried.
+- Nhân vật hiện tại: Leo chính; Evelyn/cửa sổ trong nền.

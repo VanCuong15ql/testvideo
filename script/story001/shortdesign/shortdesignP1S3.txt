@@ -1,0 +1,28 @@
+shortdesignP1S3 — "bà nội Evelyn ôm bạn vào lòng, khẽ đặt ngón tay út vào bàn tay nhỏ xíu." — f278-410 (~4.4s)
+Trang: P1 → script01.txt | cues: "đặt ngón tay út" ~t80-100, "bàn tay nhỏ xíu" t100-132
+
+BỐI CẢNH / ÁNH SÁNG:
+- Insert macro cực cận (PinkyGrip): tay Evelyn từ phải, nắm tay Baby từ trái — nền phòng sinh mờ tối (opacity 0.45 phủ lên set).
+- Đây là shot "bí mật" — ánh sáng tập trung vào hai bàn tay, phần còn lại chìm.
+
+NHÂN VẬT & CHẶN:
+- Không Hero — chỉ PinkyGrip (tay bà + nắm tay bé) vẽ raw screen units.
+- Bối cảnh: HospitalRoom mờ + lớp phủ tối + vignette nhẹ.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-5: vào thẳng macro (cut cứng từ S2 — cặp đôi "rộng→cực cận").
+- t5-45 ("bà nội Evelyn ôm bạn vào lòng"): tay bà tiến vào từ mép phải chậm rãi (translate x 120→30), PinkyGrip scale từ 0.9→1.1; nắm tay bé đã sẵn trong frame.
+- t45-80 ("khẽ đặt"): pinky duỗi ra chạm mu bàn tay bé — Sparkle nhỏ tại điểm chạm ~t75.
+- t80-100 ("ngón tay út"): ngón út bà "viết" nhẹ lên nắm tay bé (rotate tay bà ±3°).
+- t100-132 ("vào bàn tay nhỏ xíu"): nắm tay bé bắt đầu siết (grip param của Baby không dùng ở đây — PinkyGrip tự có `close`/squeeze); kết thúc với squeeze rõ ở t120.
+
+CAMERA:
+- camT neo (880,500), s từ 1.15→1.5 (push-in rất chậm) + cx trôi 900→870.
+- Cuối shot giữ nguyên macro → S4 cắt ra wide cho "nắm chặt lấy" (đối lập cỡ cảnh).
+
+SFX / NHỊP:
+- Im lặng gần như tuyệt đối — chỉ music-box; một "tách" rất khẽ ở t120 (nắm tay) nếu muốn (không có clip riêng — dùng sparkle visual).
+
+NGÂN SÁCH KEYFRAME:
+- ≥3: tay bà tiến vào, pinky chạm + Sparkle, tay bé siết (squeeze), push-in máy.
+- Nhân vật hiện tại: chỉ hai bàn tay (macro) — chấp nhận vì là insert cố ý; shot sau render đủ người.

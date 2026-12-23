@@ -1,0 +1,29 @@
+shortdesignP1S15 — "Đến năm một tuổi, bạn có thể tung cùng lúc hai quả bóng len." — f1750-1891 (~4.7s)
+Trang: P1 → script01.txt | cues: "năm một tuổi" t39-73; "tung cùng lúc hai quả" t74-141
+
+BỐI CẢNH / ÁNH SÁNG:
+- Parlor. Leo giờ ~1 tuổi (scale 0.62, cao hơn chút, vẫn ngồi thảm); Evelyn đứng đối diện.
+- Hai quả bóng đỏ+xanh — Leo tung CÙNG LÚC bằng hai tay.
+- Match-cut nhanh từ S14 (montage 2 giây theo [VISUAL]).
+
+NHÂN VẬT & CHẶN:
+- Leo: ngồi thảm, hai tay ôm 2 bóng → vung tung đồng thời (cánh tay đối xứng).
+- Evelyn: đối diện, tay dang sẵn đón; expr neutral→shock (không ngờ) → smug.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-39: match-cut vào — Leo 1 tuổi ngồi thảm, hai bóng trong hai tay (đỏ trái, xanh phải); máy medium-wide hai người.
+- t39-73 ("Đến năm một tuổi"): Tag "1 TUỔI" pop ~t50; Leo ngẩng nhìn bà, hai bóng kẹp nách/tay; máy push nhẹ.
+- t74-103 ("bạn có thể tung"): Leo vung hai tay lên đồng thời (poseAt keys, backOut) — 2 bóng rời tay cùng frame ~t90.
+- t103-132 ("cùng lúc hai quả bóng len"): 2 bóng bay song song (arc lệch nhau ~10f để thấy rõ); Evelyn expr shock — mắt mở to, tay giơ chưa kịp.
+- t132-141: 2 bóng đang lao về phía bà — kết thúc ngay trước cú bắt (S16).
+
+CAMERA:
+- t0-74: cx 950, cy 620, s 1.7.
+- t74-141: cx→920, cy→610, s→1.9 (push theo cú tung); một shake rất nhẹ t90 (động tác mạnh).
+
+SFX / NHỊP:
+- yarn_pop +40 (~t40): khi Leo "chuẩn bị" — hoặc +75 cho cú tung; event ở +40 và +75 đã cấu hình: đặt +40 = bóng rời tay trái? Chọn: +40 = cú tung thật (~t90 lệch — thay vào đó pop +40 khi hai bóng bắt đầu rời tay nếu tung ở t40). QUYẾT ĐỊNH: cú tung ở ~t80-85; pop +40 = tiếng "ụp" khi bóng lăn vào tay lúc đầu shot; pop +75 = cú tung. Đặt tung tại t85.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: Tag pop, 2 bóng cung song song, pose tung đối xứng, expr Evelyn shock→smug, máy push+shake.
+- Đủ người: Leo + Evelyn.

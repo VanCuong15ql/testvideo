@@ -1,0 +1,28 @@
+shortdesignP1S2 — "mà bạn không hề hay biết? Bạn mới chào đời chưa đầy 8 phút," — f154-278 (~4.1s)
+Trang: P1 → script01.txt | cues: "8 phút" rơi vào t112-124
+
+BỐI CẢNH / ÁNH SÁNG:
+- Cùng phòng sinh; shot này là insert macro: mặt đồng hồ tròn trên tường (CLOCK 700,400) chiếm frame.
+- Sau đó máy trượt/pan xuống phải về phía crib — "8 phút tuổi".
+
+NHÂN VẬT & CHẶN:
+- Không nhân vật đứng — chỉ Baby trong crib (xa, hơi mờ qua depth) + tay Evelyn lướt qua mép frame phải ở cuối.
+- Mom ngoài khung.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-40 ("mà bạn không hề hay biết?"): macro đồng hồ — kim giây quay nhanh (đã là "đồng hồ bấm giờ" của bà), kim phút ở 12, kim giờ gần 12.
+- t40-86 ("Bạn mới chào đời"): máy bắt đầu pan xuống-phải, đồng hồ nhỏ dần, lộ ra nóc crib.
+- t86-124 ("chưa đầy 8 phút"): dừng trên Baby ngủ say trong crib; Tag "MỚI 8 PHÚT TUỔI" pop (spring) ngay khi "8 phút" vang (~t110).
+- t124-124: giữ 1 nhịp trước cut.
+
+CAMERA:
+- t0-45: camT neo (CLOCK.x, CLOCK.y), s≈2.8 (macro). t45-100: lerp cx→BABY_POS.x+40, cy→BABY_POS.y-20, s→1.6 (tilt-down có động cơ: từ "thời gian" sang "đứa trẻ").
+- Thêm shake rất nhẹ ở t95 (vào crib) — không, giữ mượt; rung nhẹ chỉ ở S24.
+
+SFX / NHỊP:
+- baby_cry onset→P1S4 (đã cấu hình): khóc chào đời tắt dần suốt shot này.
+- Nhịp "tách tách" màn trập không ở đây (ở S5); ở đây là im lặng + kim đồng hồ tích-tắc (vẽ kim quay nhanh).
+
+NGÂN SÁCH KEYFRAME:
+- ≥3: kim đồng hồ quay, máy pan/tilt, Tag pop, Baby blink một lần chậm (ngủ).
+- Nhân vật hiện tại: Baby (trong crib); Evelyn chỉ lướt mép phải cuối shot nếu cần — không bắt buộc.

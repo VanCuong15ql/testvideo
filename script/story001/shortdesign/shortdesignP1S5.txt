@@ -1,0 +1,27 @@
+shortdesignP1S5 — "thoại lên chụp ảnh. Còn bà Evelyn," — f578-644 (~2.2s)
+Trang: P1 → script01.txt | cues: "Còn bà Evelyn," t37-66
+
+BỐI CẢNH / ÁNH SÁNG:
+- Cùng phòng sinh. Shot chuyển từ Mom (cuối S4) sang cận mặt Evelyn — "còn bà thì sao?".
+- Ánh sáng dịu hơn: máy tiến gần, nền phòng mờ (veil 0.55).
+
+NHÂN VẬT & CHẶN:
+- Evelyn: medium-close từ ngực lên, đứng cạnh crib; Baby nhỏ trong crib dưới chân bà (blur nhẹ).
+- Mom ngoài khung phải.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-10: nối cú whip của S4 — máy đã ở phía Mom, trượt/pan trái về Evelyn trong ~12f (whip ngược, cx lerp).
+- t10-37 ("thoại lên chụp ảnh"): Evelyn nhìn xuống baby, expr neutral ấm; đầu hơi nghiêng (headTilt 4°).
+- t37-66 ("Còn bà Evelyn,"): MÍN T — mắt bà nheo nhẹ (look tăng, headTilt 8-10°), expr chuyển sang smug ở ~t55; tai/mắt đọc rõ "bà không chỉ đang thương cháu".
+
+CAMERA:
+- t0-12: cx lerp MOM_POS.x-60 → EV_POS.x+40 (whip trái, easeInOut nhanh).
+- t12-66: cx→EV_POS.x+20, cy→EV_POS.y-190, s 2.4→2.8 (push-in nhẹ vào mặt).
+- Thêm micro-shake ở t12 (whip landing): shake(t,12,8,4).
+
+SFX / NHỊP:
+- camera_shutter ở +8 (đã cấu hình) — trùng cú chụp ảnh cuối S4; flash đã nổ ở S4, tiếng "tách" vang vào đầu shot này.
+
+NGÂN SÁCH KEYFRAME:
+- ≥3: whip-pan máy, expr neutral→smug, headTilt/look thay đổi, Baby blink trong nền.
+- Nhân vật hiện tại: Evelyn chính; Baby hiện diện nhỏ trong crib (vẫn render).

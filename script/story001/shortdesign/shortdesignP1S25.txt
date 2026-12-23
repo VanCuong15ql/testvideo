@@ -1,0 +1,26 @@
+shortdesignP1S25 — "Bà ơi, dưới giếng có ai kéo ngược lại?" — f3152-3240 (~2.9s)
+Trang: P1 → script01.txt (thoại của Leo) | cues: "Bà ơi dưới giếng" t19-64; "kéo ngược lại" t64-88
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell. Leo vừa bị giật — giờ hét lên hỏi bà; mặt giếng đen phía sau.
+- Cảm giác "có ai đó dưới đó": có thể thêm bóng đen mờ nhúc nhích trong miệng giếng (gợi ý, rất mờ).
+
+NHÂN VẬT & CHẶN:
+- Leo: đứng mép giếng, người hơi ngửa (tilt), một tay vẫn bấu dây; expr shock→worried; miệng há (không có lip-sync — rig không có; dùng expr + bubble).
+- Bóng trong giếng: ellipse đen mờ trong miệng giếng nhúc nhích nhẹ (opacity 0.3) — "sinh vật vô hình" tease.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-19: nối S24 — Leo còn giữ tư thế giật; máy medium.
+- t19-64 ("Bà ơi, dưới giếng"): BUBBLE thoại Leo (Say screen-space): "Bà ơi! Dưới giếng…" — bubble at ~t20; expr shock, tay kia chỉ xuống miệng giếng; Tag nhỏ "KÉO NGƯỢC LẠI?" pop ~t55.
+- t64-88 ("có ai kéo ngược lại?"): bubble 2 hoặc cùng bubble mở rộng: "…có ai kéo ngược lại?"; Leo nhìn xuống miệng giếng (look xuống), đầu nghiêng; bóng đen trong giếng nhúc nhích 1 lần (scale/translate nhỏ) đúng ~t75; kết thúc.
+
+CAMERA:
+- t0-40: cx 1230, cy 650, s 2.2.
+- t40-88: cx→1240, cy 640→620 (hơi cao nhìn xuống Leo+giếng), s 2.2→2.0.
+
+SFX / NHỊP:
+- gulp +12 (~t12): tiếng nuốt nước bọt khi Leo sợ — đặt đầu shot.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: 2 bubble thoại, expr shock→worried, chỉ tay xuống giếng, bóng đen nhúc nhích, Tag, máy hạ.
+- Nhân vật hiện tại: Leo; bóng-gợi-ý trong giếng.

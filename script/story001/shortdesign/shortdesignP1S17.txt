@@ -1,0 +1,31 @@
+shortdesignP1S17 — "Lớn thêm chút nữa, mỗi sáng bạn đều sang nhà bà trên đỉnh vách đá Storm Point." — f2038-2182 (~4.8s)
+Trang: P1 → script01.txt (phân cảnh 1.3 mở đầu) | cues: "mỗi sáng" t51-87; "Storm Point" t109-144
+
+BỐI CẢNH / ÁNH SÁNG:
+- Ngoài trời: vườn nhà bà trên vách đá Stormpoint — cỏ xanh, hàng rào gỗ, biển + hải đăng xa (GardenWell set).
+- Leo giờ ~5 tuổi (scale ~0.72) đi bộ trên đường mòn mỗi sáng; nắng sớm.
+- Chuyển cảnh lớn: từ parlor ấm → ngoài trời mở — cần một nhịp "thở" (wide cao).
+
+NHÂN VẬT & CHẶN:
+- Leo: đi bộ từ trái vào, dừng gần giếng/phía vườn; expr vui vẻ buổi sáng.
+- Evelyn: chưa xuất hiện (hoặc bóng nhỏ ở cửa nhà xa — KHÔNG bắt buộc; giữ shot đơn nhân vật cho sạch).
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-17: cut từ parlor — wide establishing: toàn cảnh vườn + biển + hải đăng; máy từ trên cao hạ xuống (cy giảm) như [VISUAL] "wide shot từ trên cao hạ dần".
+- t17-51 ("Lớn thêm chút nữa"): Leo bước vào từ mép trái theo đường mòn (travel/walkPose), tóc/balo nhỏ; máy bắt đầu theo (cx pan phải).
+- t51-87 ("mỗi sáng bạn đều"): Tag "MỖI SÁNG" pop ~t60; Leo đi đều, đuôi áo/balo đung đưa (sway); lặp cảm giác "thói quen" — bước chân nhịp đều.
+- t87-136 ("sang nhà bà trên đỉnh vách đá"): máy hạ thấp dần (cy tăng) ngang tầm Leo; biển + hải đăng lộ rõ nền; Leo gần tới vườn nhà bà.
+- t136-144 ("Storm Point"): Tag "STORM POINT" pop ~t140; Leo dừng, ngẩng nhìn về phía giếng/nhà — kết thúc trước S18 (giếng lộ rõ).
+
+CAMERA:
+- t0-40: cx 800→950, cy 620→600, s 0.75→0.9 (hạ + theo).
+- t40-144: cx 950→1080 (theo Leo), cy 600→640, s 0.9→1.05.
+- Máy KHÔNG đứng yên: pan theo bước đi + hạ dần.
+
+SFX / NHỊP:
+- sea_amb repeats bắt đầu từ P1S17 (đã cấu hình: 16 lần mỗi 150f) — gió biển + chim.
+- Tiếng bước chân nhẹ? Không có clip — dùng nhịp đi đều visual.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: máy hạ+pan, Leo travel vào, Tag ×2, sway balo, nền biển/hải đăng.
+- Nhân vật hiện tại: Leo (đi bộ); Evelyn chưa cần.

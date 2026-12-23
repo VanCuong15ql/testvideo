@@ -1,0 +1,28 @@
+shortdesignP1S19 — "Sinh nhật năm tuổi, bà Evelyn chỉ ra giếng." — f2282-2371 (~3.0s)
+Trang: P1 → script01.txt | cues: "sinh nhật năm tuổi" t9-41; "chỉ ra giếng" t42-89
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell. Sinh nhật 5 tuổi của Leo: mấy bông hoa nhỏ cắm quanh chân giếng/vườn (đã có trong set wildflowers — thêm vòng hoa nhỏ quanh giếng cho thấy dịp).
+- Evelyn đứng cạnh Leo, tay chỉ về phía giếng.
+
+NHÂN VẬT & CHẶN:
+- Evelyn: đứng trái giếng (EV_GARDEN ~960,858), tay phải chỉ về phía WELL; expr vui→bí hiểm (smug nhẹ).
+- Leo: đứng cạnh bà, nhìn theo tay chỉ, expr háo hức.
+- Cả hai quay mặt về phía giếng (well ở x1330 — họ đứng trái, quay phải/yaw 0.5).
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-9: vào medium hai người trước giếng; vòng hoa sinh nhật quanh chân giếng lấp lánh nhẹ.
+- t9-41 ("Sinh nhật năm tuổi"): Tag "SINH NHẬT 5 TUỔI" pop ~t20; Leo cầm bánh kem nhỏ?/hoặc chỉ thổi nến — đơn giản: Leo cầm cốc kem (prop nhỏ) hoặc tay chắp; Evelyn bước lại gần hơn (x+30).
+- t42-81 ("bà Evelyn chỉ ra giếng"): tay bà duỗi thẳng chỉ về WELL (armR a→80°), đầu bà nghiêng theo; máy pan theo hướng chỉ (cx→1150); mắt Leo dõi theo (look hướng phải).
+- t81-89 ("giếng"): giữ — đường "chỉ" rõ ràng từ tay bà tới giếng; kết thúc trước thoại pitch (S20).
+
+CAMERA:
+- t0-40: cx 1050, cy 660, s 1.5.
+- t40-89: cx 1050→1180 (pan theo chỉ), cy 660→640, s 1.5→1.7.
+
+SFX / NHỊP:
+- Không event; nhạc acoustic nhẹ.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: Tag pop, vòng hoa, Evelyn chỉ tay (arm pose), Leo look theo, máy pan theo hướng chỉ.
+- Đủ người: Evelyn + Leo.

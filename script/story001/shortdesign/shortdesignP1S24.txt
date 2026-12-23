@@ -1,0 +1,29 @@
+shortdesignP1S24 — "rung lên hai nhịp nhẹ, rồi bị giật mạnh đến suýt tụt khỏi tay." — f3031-3152 (~4.0s)
+Trang: P1 → script01.txt | cues: "rung hai nhịp nhẹ" t0-34; "giật mạnh suýt tụt" t34-121
+
+BỐI CẢNH / ÁNH SÁNG:
+- GardenWell. Điểm cao trào: hai tiếng "cốc… cốc" từ đáy giếng → cú giật kinh hoàng.
+- Leo giữ dây — lực kéo NGƯỢC từ dưới lên.
+
+NHÂN VẬT & CHẶN:
+- Leo: hai tay nắm dây; cú giật = cả người bị kéo trượt/giật lùi (slide + tilt mạnh), expr shock→worried; suýt tụt dây.
+- Dây: rung 2 nhịp nhẹ trước, rồi giật căng — rope line thẳng đơ, xô bị kéo lên nhanh.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-20: nối S23 — dây đang rung; máy medium Leo.
+- t20-34 ("rung lên hai nhịp nhẹ" — KẾT THÚC rung): NHỊP 1 rung mạnh tại ~t20 (bucketRot -6°, vòng ripple trên mặt nước) + knock_soft +44? KHÔNG — knock_soft ở +44 và +80 (shot-relative): đặt 2 nhịp "cốc cốc" tại t≈30 và t≈55 (gần +44/+80 — điều chỉnh: nhịp 1 t30, nhịp 2 t55); giữa hai nhịp yên lặng căng thẳng.
+- t34-82 ("nhẹ, rồi bị giật"): sau nhịp 2 — dây CĂNG ĐỘT NGỘT: xô bị giật lên (bucketY -160→-260 nhanh), Leo bị kéo lùi slide +120px, tilt 18°, tay trượt trên dây (hand pose đổi), expr shock; shake(t,60,20,8) + rope_yank +95? rope_yank ở +95 — đặt cú giật chính tại ~t90-95.
+- t82-112 ("mạnh đến suýt tụt"): Leo trượt thêm, một tay suýt tuột (pose tay mở→bấu lại); dây rung tắt dần; mắt cậu nhìn xuống miệng giếng (look xuống).
+- t112-121 ("khỏi tay"): giữ — Leo bấu dây chặt, thở hổn hển (expr worried, hơi ngửa); kết thúc trước tiếng hét (S25).
+
+CAMERA:
+- t0-50: cx 1200, cy 660, s 2.1.
+- t50-121: cx theo Leo bị kéo (1200→1280?), cy 660→640, s 2.1→1.9 (pull ra thấy cú giật toàn thân) + shake lớn t90-110.
+
+SFX / NHỊP:
+- knock_soft +44, +80 (đã cấu hình): hai nhịp "cốc cốc" — đặt rung tại t44 và t80 CHÍNH XÁC (theo event). Cú giật sau t80 → rope_yank +95.
+- Vậy timeline: rung nhịp 1 t≈40-46, nhịp 2 t≈76-82, giật t95. Điều chỉnh keyframes: rung nhẹ t0-40 (dẫn), cốc 1 t44, cốc 2 t80, yank t95-115.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: 2 nhịp rung+cốc (bucketRot + ripple nước), cú giật (bucketY + slide + tilt + shake), tay trượt/bấu, expr shock→worried, máy pull+shake.
+- Nhân vật hiện tại: Leo; dây/xô là prop.

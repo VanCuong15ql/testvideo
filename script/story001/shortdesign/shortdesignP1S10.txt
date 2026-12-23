@@ -1,0 +1,28 @@
+shortdesignP1S10 — "Quả thứ nhất, bạn bắt được. Quả thứ hai, bạn cũng tóm gọn." — f1124-1244 (~4.0s)
+Trang: P1 → script01.txt | cues: "thứ nhất bắt được" t15-80; "thứ hai tóm gọn" t80-120
+
+BỐI CẢNH / ÁNH SÁNG:
+- Parlor, medium trên Leo ngồi thảm + Evelyn ném bóng từ mép phải.
+- Hai quả bóng: đỏ (bắt t15-49), xanh (bắt t80-113) — nối tiếp quả đỏ mở màn cuối S9.
+
+NHÂN VẬT & CHẶN:
+- Leo: ngồi thảm, mỗi cú bắt = armR/armL vươn + expr happy; sau cú 2 expr smug nhỏ.
+- Evelyn: đứng mép thảm, tay tung bóng theo nhịp ném; expr vui, có thể đếm nhịp đầu.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-15: bóng đỏ đang bay (từ cuối S9) — máy medium-tight trên Leo.
+- t15-49 ("Quả thứ nhất, bạn bắt được"): bóng đỏ đáp tay Leo ~t40 — armR vươn up-backOut, Sparkle + squash bóng; expr happy; máy push nhẹ.
+- t49-80 ("Quả thứ hai"): Evelyn tung bóng xanh ~t55 (tay vung), bóng xanh arc sang ~t85.
+- t80-113 ("bạn cũng tóm gọn"): Leo chụp bóng xanh bằng tay trái (hoặc cả hai tay ôm) — catch thứ 2 + Sparkle; expr smug.
+- t113-120: giữ — hai bóng nằm gọn trong tay Leo, máy hơi orbit (cx lệch +20).
+
+CAMERA:
+- t0-60: cx 920, cy 640, s 1.9.
+- t60-120: cx 900→880, cy 630→645, s 1.9→2.05 (theo bóng, micro push).
+
+SFX / NHỊP:
+- yarn_pop ở +20 (đã cấu hình): đúng cú bắt quả 1 (~t40)? Event ở +20 hơi sớm — thiết kế đặt catch quả 1 tại ~t38-42; nếu lệch, nổ pop tại cú bắt thật (SFX timing theo shot offset — đặt quả 1 đáp ~t40, chấp nhận pop +20 sớm 20f hoặc điều chỉnh catch lên t25-30). QUYẾT ĐỊNH: quả 1 đáp ~t35, quả 2 đáp ~t100.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: 2 arc bóng + 2 catch squash, arm poses đổi, Sparkle ×2, expr leo happy→smug, máy push.
+- Đủ người: Leo + Evelyn.

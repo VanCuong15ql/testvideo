@@ -1,0 +1,31 @@
+shortdesignP1S4 — "Theo bản năng, bạn nắm chặt lấy. Mẹ bạn bật cười vì đáng yêu, vội dơ điện thoại lên chụp ảnh." — f410-578 (~5.6s)
+Trang: P1 → script01.txt | cues: "nắm chặt lấy" t45-96; "bật cười" t96-128; "chụp ảnh" t128-168
+
+BỐI CẢNH / ÁNH SÁNG:
+- Phòng sinh wide/medium: quay lại từ macro S3. Crib trái, giường mẹ phải.
+- Baby trong crib nắm chặt (grip tăng), Mom cười giơ điện thoại, Evelyn đứng cạnh với biểu cảm "biết rồi".
+
+NHÂN VẬT & CHẶN:
+- Baby: trong crib, mắt mở to (blink~0.2), grip 0→1 theo cú nắm.
+- Evelyn: sau crib, cúi nhìn — expr chuyển neutral→smug ở cuối (bà đã đo xong).
+- Mom: ngồi giường phải, từ tựa đầu → ngồi thẳng, giơ điện thoại chụp.
+- ĐIỆN THOẠI: prop nhỏ trong tay Mom, xuất hiện khi tay bà giơ lên (~t120).
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-8: cut từ macro — máy ở medium-wide, Baby grip đã 0.6 (nối S3), Evelyn tay phải còn giơ.
+- t8-45 ("Theo bản năng"): Baby grip →1 với spring nhẹ; nắm tay bé siết hẳn; máy push nhẹ về crib.
+- t45-96 ("nắm chặt lấy. Mẹ bạn"): Mom bắt đầu cười (expr happy, đầu ngả), tay trái nhấc điện thoại.
+- t96-140 ("bật cười vì đáng yêu, vội dơ điện"): Mom giơ phone lên ngang mặt, tay phải giữ — poseAt keys; điện thoại hiện (opacity theo tay).
+- t140-168 ("thoại lên chụp ảnh"): FLASH trắng 1-2 frame + Sparkle tại phone; máy whip-pan nhẹ sang Mom (cx dịch phải ~80, s 1.6→1.9) — match sang S5.
+
+CAMERA:
+- t0-45: cx≈BABY_POS.x+60, cy≈BABY_POS.y-40, s 1.7→1.9 (nhẹ về phía nắm tay).
+- t96-168: whip sang Mom: cx lerp → MOM_POS.x-60, s→2.2, kèm shake(t,140,10,5) ở cú chụp.
+
+SFX / NHỊP:
+- baby_cry kết thúc (onset P1S4 — đã cấu hình: nốt khóc tắt ở shot này).
+- camera_shutter ở P1S5+8 — flash nên xảy ra cuối S4/t139-141 để nối tiếng chụp sang S5.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: Baby grip spring, Mom pose keys (ngồi→giơ phone), flash + Sparkle, whip-pan máy, biểu cảm Evelyn chuyển smug.
+- Đủ người: Baby + Evelyn + Mom.

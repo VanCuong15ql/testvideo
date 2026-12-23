@@ -1,0 +1,34 @@
+shortdesignP1S13 — "Bạn ngồi đực ra suy nghĩ mất 2 giây, rồi bất ngờ kẹp quả đầu tiên vào giữa hai bàn chân và" — f1479-1648 (~5.6s)
+Trang: P1 → script01.txt | cues: "suy nghĩ 2 giây" t37-102; "kẹp quả vào hai bàn chân" t102-169
+
+BỐI CẢNH / ÁNH SÁNG:
+- Parlor, medium-tight Leo trên thảm. Bóng vàng đang bay tới — cú "à-ha" của cậu.
+- Camcorder Mom ở mép phải (bíp quay — "phía sau ống kính" nối S14).
+
+NHÂN VẬT & CHẶN:
+- Leo: pose "nghĩ" — ngồi thẳng, tay đặt đầu gối, đầu hơi nghiêng; rồi bật dậy dynamic.
+- Evelyn: mép trái/phải, khoanh tay hoặc chống hông, cười "biết ngay mà".
+- Mom: mép phải cầm camcorder (chỉ nửa người, KHÔNG cần full — hoặc dùng ở S14; ở đây chỉ cần mép).
+- Bóng đỏ (quả đầu tiên) sẽ được kẹp giữa hai bàn chân; bóng vàng bay tới tay.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-11: nối S12 — bóng vàng vẫn lơ lửng/bay chậm; Leo nhìn nó.
+- t11-37 ("Bạn ngồi đực ra suy nghĩ"): Leo pose think — tay lên đầu gối, headTilt nghiêng; 3 chấm "suy nghĩ" nổi lên bên đầu (opacity theo t11-60).
+- t37-102 ("mất 2 giây"): GIỮ pose think ~2s thật (đúng nhịp truyện); mắt chớp nhanh 1-2 cái; bóng vàng đáp xuống thảm cạnh cậu ~t70 (nó "đợi").
+- t62-102 ("rồi bất ngờ" — thực tế t62 là giữa cụm "giây, rồi bất ngờ"): expr shock→happy bật; tay chạm sàn.
+- t102-148 ("kẹp quả đầu tiên vào giữa hai bàn chân"): Leo kẹp bóng đỏ giữa hai bàn chân — pose legL/legR khép + bóng đỏ scale vào giữa chân (clampK spring); máy zoom đúng động tác.
+- t148-169 ("và"): tay Leo vươn lên đón bóng vàng đang rơi xuống — reach bắt đầu, kết thúc ngay trước catch (S14 mở bằng cú chụp).
+
+CAMERA:
+- t0-60: cx LEO1.x-20, cy LEO1.y-50, s 2.2 (medium-tight).
+- t60-169: s→2.6, cx theo tay/bóng (pan nhẹ phải khi reach).
+- Một micro push-in ở t102 (khoảnh khắc "bất ngờ"): s bump +0.15 trong 8f.
+
+SFX / NHỊP:
+- yarn_pop +45 (~t45): khi Leo "bật" khỏi pose think — hoặc khi bóng vàng đáp ~t70; chọn bóng vàng đáp t68.
+- camcorder_beep +60 (~t60): Mom bật/quay rõ — đặt beep đúng t60.
+- Nhạc tăng tốc nhẹ (pizzicato) — nếu music loop cho phép layer, giữ nguyên.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: pose think + chấm suy nghĩ, bóng vàng đáp, kẹp bóng đỏ giữa chân, reach bóng vàng, expr shock→happy, máy zoom 2 nấc.
+- Đủ người: Leo + Evelyn (+Mom mép phải nếu vẽ camcorder).

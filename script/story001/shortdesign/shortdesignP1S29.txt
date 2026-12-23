@@ -1,0 +1,29 @@
+shortdesignP1S29 — "Bà giang tay, mở toan cả hai cánh cửa sổ, rồi giang tiếp." — f3638-3776 (~4.6s)
+Trang: P1 → script01.txt | cues: "giang tay mở cửa sổ" t18-134; "giang tiếp" t134-138
+
+BỐI CẢNH / ÁNH SÁNG:
+- Cửa sổ bếp + vườn. Câu trả lời của bà bằng HÀNH ĐỘNG: dang tay → mở toang 2 cánh cửa sổ → dang tiếp ("to cỡ này").
+- Climax hình ảnh: cửa sổ mở toang lộ ra "kích thước" con hải cẩu tưởng tượng.
+
+NHÂN VẬT & CHẶN:
+- Evelyn: trong cửa sổ — tay dang ngang (arms 165°+), expr happy→smug; sau đó 2 cánh shutters mở toang (shutters 0→1).
+- Leo: mép phải dưới, ngước nhìn, expr shock (miệng há — rig: expr shock).
+- "Con hải cẩu": silhouette LỚN fade-in trong vườn sau cửa sổ mở (scale lớn — to bằng nửa vườn), opacity 0.35.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-18: nối S28 — bà trong cửa sổ, tay bắt đầu dang.
+- t18-65 ("Bà giang tay, mở"): armL/armR → 160-170° (backOut) ~t40; expr happy; Tag "TO CỠ NÀY" pop ~t55.
+- t65-95 ("toan cả hai cánh cửa sổ"): shutters_creak +45 (~t45): 2 cánh cửa sổ gỗ mở toang (shutters 0→1, rotate ±78°) ~t45-75; nắng tràn vào; silhouette hải cẩu fade-in sau cửa sổ ~t70.
+- t95-134 ("rồi giang tiếp"): bà dang tay RỘNG HƠN nữa (arms→175°, hơi nảy người ra); silhouette hải cẩu scale thêm (to rõ); máy pull back rộng (s 2.0→1.4) thấy cả cửa sổ mở + hải cẩu + Leo nhỏ dưới.
+- t134-138 ("tiếp"): giữ khoảnh khắc "to cỡ này" — kết thúc.
+
+CAMERA:
+- t0-65: cx WIN_C.x, cy WIN.y+60, s 2.0 (cửa sổ).
+- t65-138: cx→850, cy 640, s 2.0→1.4 (pull back rộng — reveal kích thước).
+
+SFX / NHỊP:
+- shutters_creek +45 (~t45): đúng lúc cánh cửa mở.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: arms dang backOut, shutters mở (rotate), silhouette hải cẩu fade+scale, Tag, expr Leo shock, máy pull-back reveal.
+- Đủ người: Evelyn + Leo (+silhouette).

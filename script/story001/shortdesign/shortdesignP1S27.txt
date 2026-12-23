@@ -1,0 +1,28 @@
+shortdesignP1S27 — "À, còn hai con hải cẩu già Barnaby lại ghé chơi đấy. Đấy, kéo mạnh hơn nó là được." — f3374-3542 (~5.6s)
+Trang: P1 → script01.txt (thoại Evelyn) | cues: "hải cẩu Barnaby" t36-108; "kéo mạnh hơn nó" t108-168
+
+BỐI CẢNH / ÁNH SÁNG:
+- Cửa sổ bếp + gợi ý "con hải cẩu dưới giếng": bóng hải cẩu mờ trong miệng giếng (rõ hơn S25 một chút) HOẶC silhouette hải cẩu phiêu trong vườn như "tưởng tượng".
+- Chọn: silhouette hải cẩu LỚN mờ trong vườn (daydream gag) — fade in khi bà nói "Barnaby".
+
+NHÂN VẬT & CHẶN:
+- Evelyn: trong cửa sổ, expr happy→smug, tay cầm trà; đầu nghiêng kể chuyện.
+- Leo: mép phải nhìn lên cửa sổ, expr confused→worried.
+- "Barnaby": silhouette hải cẩu xám đậm mờ (opacity 0.4) nằm/đứng trong vườn gần giếng — fade+scale in ~t60-100, gợi ý vô hình.
+
+KEYFRAME THEO MỐC THỜI GIAN:
+- t0-36: nối S26 — bà còn cười; máy medium cửa sổ.
+- t36-76 ("À, còn hai con hải cẩu già"): bubble bà: "À, còn hai con hải cẩu già Barnaby lại ghé chơi đấy." — silhouette hải cẩu fade-in trong vườn ~t50; Tag "BARNABY" pop ~t70 cạnh silhouette.
+- t76-143 ("chơi đấy. Đấy, kéo"): bubble tiếp: "Đấy, kéo mạnh hơn nó là được." — bà vẫy tay ra hiệu "kéo đi" (armR vẫy); silhouette hải cẩu nhún vai/đập đuôi nhẹ (idle motion); máy pan nhẹ từ cửa sổ sang vườn (cx dịch phải) để thấy cả hai.
+- t143-168 ("mạnh hơn nó là được"): bà nhấp trà thêm ngụm, cười; silhouette mờ dần (opacity→0.2) — "vô hình" trở lại; kết thúc trước câu hỏi của Leo.
+
+CAMERA:
+- t0-70: cx WIN_C.x, cy WIN.y+60, s 2.0 (cửa sổ).
+- t70-168: cx WIN_C.x→900 (pan phải ra vườn), cy 620, s 2.0→1.5 (rộng hơn thấy silhouette + giếng xa).
+
+SFX / NHỊP:
+- Không event riêng.
+
+NGÂN SÁCH KEYFRAME:
+- ≥4: 2 bubble thoại, silhouette hải cẩu fade+idle, Tag BARNABY, tay bà vẫy, máy pan cửa sổ→vườn, silhouette mờ dần.
+- Nhân vật hiện tại: Evelyn + Leo (+silhouette gợi ý).
